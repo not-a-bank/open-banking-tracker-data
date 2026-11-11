@@ -4,13 +4,13 @@
     "other"
   ],
   "bankType": [],
-  "name": "LEGAL AND GENERAL ASSURANCE SOCIETY LIMITED",
-  "description": "LEGAL AND GENERAL ASSURANCE SOCIETY LIMITED is a financial institution headquartered in London, the United Kingdom. Its legal form is Private Limited Company. GLEIF lists 1920 as its creation date. Its ultimate parent company is LEGAL & GENERAL GROUP PLC. Its SWIFT/BIC code is LGASGB2LXXX and its Legal Entity Identifier (LEI) is 213800LKFXEMM8WLMA04.",
-  "legalName": "LEGAL AND GENERAL ASSURANCE SOCIETY LIMITED",
+  "name": "Legal & General",
+  "description": "Legal and General Assurance Society Limited is a financial institution headquartered in London, the United Kingdom. Its legal form is Private Limited Company. GLEIF lists 1920 as its creation date. Its ultimate parent company is LEGAL & GENERAL GROUP PLC. Its SWIFT/BIC code is LGASGB2LXXX and its Legal Entity Identifier (LEI) is 213800LKFXEMM8WLMA04.",
+  "legalName": "Legal and General Assurance Society Limited",
   "verified": false,
   "status": "live",
-  "icon": null,
-  "websiteUrl": null,
+  "icon": "https://icons.duckduckgo.com/ip3/www.legalandgeneral.com.ico",
+  "websiteUrl": "https://www.legalandgeneral.com/",
   "countryHQ": "GB",
   "countries": [
     "GB"
@@ -21,7 +21,9 @@
   "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [],
-  "apiAggregators": [],
+  "apiAggregators": [
+    "anessa"
+  ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
