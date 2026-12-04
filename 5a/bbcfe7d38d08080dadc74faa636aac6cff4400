@@ -1,0 +1,19 @@
+data/account-providers/raiffeisen-at.json
+  s_57554c5955b385::t_d2e88e6c036b9f 27-28,31,33-73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5abbcfe7d38d08080dadc74faa636aac6cff4400",
+  "prompts": {},
+  "sessions": {
+    "s_57554c5955b385": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e7e2420b-4395-4c15-8b18-4f823d2b74da",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
