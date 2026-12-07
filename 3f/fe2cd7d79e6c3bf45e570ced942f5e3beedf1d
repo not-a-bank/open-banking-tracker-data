@@ -1,0 +1,63 @@
+data/account-providers/allied-irish-bank.json
+  s_040765eec12f10::t_29fe31878e4ace 84
+data/account-providers/b.json
+  s_040765eec12f10::t_8523ad49d8999f 44
+data/account-providers/bank-of-scotland-gb.json
+  s_040765eec12f10::t_2b8f3f718a31f1 119
+data/account-providers/barclays.json
+  s_040765eec12f10::t_7906486d855a75 210
+data/account-providers/firstdirect.json
+  s_040765eec12f10::t_8a23bd362e6e96 183
+data/account-providers/hsbc.json
+  s_040765eec12f10::t_3ce854f8a6a5df 312
+data/account-providers/kbc-ireland.json
+  s_040765eec12f10::t_74e0290455e6b4 35
+data/account-providers/lloyds.json
+  s_040765eec12f10::t_b0b8da105f3ad8 250
+data/account-providers/marks-spencer-financial-services.json
+  s_040765eec12f10::t_515bb83c5bed24 55
+data/account-providers/mettle.json
+  s_040765eec12f10::t_5468ec65bdbbca 71
+data/account-providers/monzo.json
+  s_040765eec12f10::t_27786b1ffeb2c9 77
+data/account-providers/natwest.json
+  s_040765eec12f10::t_e58fd89e4439d6 190
+data/account-providers/revolut.json
+  s_040765eec12f10::t_08c7c289e3b530 119
+data/account-providers/royal-bank-of-scotland.json
+  s_040765eec12f10::t_d8b4dba12bb07d 71
+data/account-providers/ulster-bank-ni.json
+  s_040765eec12f10::t_fa8269e196ebd5 62
+data/account-providers/ulster-bank-roi.json
+  s_040765eec12f10::t_e9482455413cb4 66
+data/api-aggregators/chirp.json
+  s_040765eec12f10::t_d12f7dccd0b3aa 1-19
+data/api-aggregators/decisionlogic.json
+  s_040765eec12f10::t_d8f00a9261c4d7 1-21
+data/api-aggregators/inverite.json
+  s_040765eec12f10::t_556d0f8030fe7b 1-18
+data/api-aggregators/planky.json
+  s_040765eec12f10::t_171fbd3bed41f9 1-18
+data/api-aggregators/rightfoot.json
+  s_040765eec12f10::t_454ab7b63023b8 1-17
+data/api-aggregators/sophtron.json
+  s_040765eec12f10::t_cb76e7509ef503 1-20
+schema.json
+  s_040765eec12f10::t_aca2ab6dfc9a2e 458-459,475,490,494,499
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3ffe2cd7d79e6c3bf45e570ced942f5e3beedf1d",
+  "prompts": {},
+  "sessions": {
+    "s_040765eec12f10": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "036be10e-21cc-497b-97c6-281dc519b8dc",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
