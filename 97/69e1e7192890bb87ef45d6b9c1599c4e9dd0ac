@@ -1,0 +1,19 @@
+data/account-providers/crelan.json
+  s_b5499d704f9d85::t_14475408869d71 40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "9769e1e7192890bb87ef45d6b9c1599c4e9dd0ac",
+  "prompts": {},
+  "sessions": {
+    "s_b5499d704f9d85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6228ba1d-9c5f-43b6-8300-b0ca425d7902",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
