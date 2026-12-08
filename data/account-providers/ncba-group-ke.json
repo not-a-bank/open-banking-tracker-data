@@ -14,7 +14,7 @@
   "verified": false,
   "status": "live",
   "icon": "https://res.cloudinary.com/apideck/image/upload/v1706000000/radar/icons/ncba-group-ke.png",
-  "websiteUrl": "https://www.ncbagroup.com/",
+  "websiteUrl": "https://ncbagroup.com/",
   "ownership": [],
   "stateOwned": false,
   "countryHQ": "KE",
@@ -38,16 +38,7 @@
   "apiAggregators": [],
   "collections": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/ke/app/ncba-mobile-banking/id1476152089"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.ncba.mobilebanking"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "twitter": "NCaboroup",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/NCBA_Group",
@@ -79,7 +70,7 @@
       "name": "Safaricom (M-Pesa)",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1600000000/radar/icons/safaricom.png",
       "websiteUrl": "https://www.safaricom.co.ke/",
-      "sourceUrl": "https://www.ncbagroup.com/"
+      "sourceUrl": "https://ncbagroup.com/"
     }
   ],
   "rewardPartners": [],

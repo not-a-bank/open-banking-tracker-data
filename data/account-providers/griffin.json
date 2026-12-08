@@ -67,7 +67,7 @@
       ],
       "description": "Securely share financial data from Griffin accounts with other banks and fintechs via Open Banking.",
       "documentationUrl": "https://docs.griffin.com/docs/guides/open-banking/",
-      "apiReferenceUrl": "https://docs.griffin.com/reference/",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -79,7 +79,7 @@
       ],
       "description": "Let payment providers initiate payments on behalf of Griffin account holders.",
       "documentationUrl": "https://docs.griffin.com/docs/guides/open-banking/",
-      "apiReferenceUrl": "https://docs.griffin.com/reference/",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -90,8 +90,8 @@
         "auth"
       ],
       "description": "Customer onboarding and verification services.",
-      "documentationUrl": "https://docs.griffin.com/docs/guides/",
-      "apiReferenceUrl": "https://docs.griffin.com/reference/",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -102,8 +102,8 @@
         "accounts"
       ],
       "description": "Create and manage bank accounts including operational accounts, platform accounts, and client money accounts.",
-      "documentationUrl": "https://docs.griffin.com/docs/guides/",
-      "apiReferenceUrl": "https://docs.griffin.com/reference/",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -114,8 +114,8 @@
         "payments"
       ],
       "description": "Send and receive payments via Faster Payments and other payment rails.",
-      "documentationUrl": "https://docs.griffin.com/docs/guides/",
-      "apiReferenceUrl": "https://docs.griffin.com/reference/",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }

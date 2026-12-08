@@ -1,24 +1,30 @@
 {
   "id": "zurcher-kantonalbank",
-  "type": ["account"],
-  "bankType": ["universal"],
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "universal"
+  ],
   "name": "Zurcher Kantonalbank",
   "legalName": "Zürcher Kantonalbank (ZKB)",
   "ipoStatus": "private",
   "verified": false,
   "icon": "https://res.cloudinary.com/banq/image/upload/v1552296100/radar/icons/Zurcher_Kantonalbank.png",
-  "websiteUrl": "https://www.zkb.ch/en/lg/ew",
+  "websiteUrl": "https://www.zkb.ch/de/private.html",
   "ownership": [
-    { 
+    {
       "shareholderName": "Kanton Zürich",
       "shareholderIconUrl": "https://res.cloudinary.com/banq/image/upload/v1552482059/radar/icons/Kanton_Zurich.png",
       "providerId": null,
-      "percentage": 100.0
+      "percentage": 100
     }
   ],
   "stateOwned": true,
   "countryHQ": "CH",
-  "countries": ["CH"],
+  "countries": [
+    "CH"
+  ],
   "compliance": [],
   "sandbox": {
     "status": "unavailable",
@@ -37,7 +43,7 @@
     }
   ],
   "stockSymbol": null,
-  "investorRelationsUrl": "https://www.zkb.ch/en/lg/ew/dsc-investor-relations",
+  "investorRelationsUrl": null,
   "financialReports": [
     {
       "label": "Q4 2018",

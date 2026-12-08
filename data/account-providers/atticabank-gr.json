@@ -14,7 +14,7 @@
   "verified": false,
   "status": "live",
   "icon": "https://res.cloudinary.com/apideck/image/upload/v1590732491/radar/icons/atticabank-gr.jpg",
-  "websiteUrl": "https://www.atticabank.gr/",
+  "websiteUrl": "https://www.crediabank.com/",
   "ownership": [],
   "stateOwned": false,
   "countryHQ": "GR",
@@ -32,7 +32,7 @@
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://www.atticabank.gr/el/attica-bank-api-portal",
+  "apiReferenceUrl": null,
   "apiProducts": [
     {
       "label": "Account and Transaction API",
@@ -41,8 +41,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://developer.atticabank.gr/node/233",
-      "apiReferenceUrl": "https://developer.atticabank.gr/node/164",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -53,8 +53,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.atticabank.gr/node/214",
-      "apiReferenceUrl": "https://developer.atticabank.gr/node/213",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -65,8 +65,8 @@
         "funds"
       ],
       "description": "",
-      "documentationUrl": "https://developer.atticabank.gr/node/211",
-      "apiReferenceUrl": "https://developer.atticabank.gr/node/210",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }

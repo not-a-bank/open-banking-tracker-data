@@ -1,7 +1,11 @@
 {
   "id": "osper",
-  "type": ["account"],
-  "bankType": ["challenger"],
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "challenger"
+  ],
   "name": "Osper",
   "legalName": "OSPER LTD",
   "ipoStatus": "private",
@@ -11,9 +15,11 @@
   "ownership": [],
   "stateOwned": false,
   "countryHQ": "GB",
-  "countries": ["GB"],
+  "countries": [
+    "GB"
+  ],
   "compliance": [
-    { 
+    {
       "regulation": "OB",
       "status": "inProgress"
     }
@@ -34,10 +40,6 @@
     {
       "operatingSystem": "ios",
       "storeUrl": "https://apps.apple.com/gb/app/osper-banking-for-8-18s/id881886636"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.osper.app&hl=en"
     }
   ],
   "stockSymbol": null,
@@ -82,10 +84,10 @@
   "debitCards": [
     "mastercard"
   ],
-  "applePay": false, 
-  "googlePay": false, 
-  "samsungPay": false, 
-  "fitbitPay": false, 
+  "applePay": false,
+  "googlePay": false,
+  "samsungPay": false,
+  "fitbitPay": false,
   "fscsProtected": true,
   "products": {
     "currentAccounts": {
@@ -104,7 +106,7 @@
     "pfm": true,
     "internationalMoneyTransfers": true
   },
-  "partnerships": [], 
+  "partnerships": [],
   "platforms": [
     "mobile"
   ],

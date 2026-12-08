@@ -28,31 +28,31 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://developer.zen.com/payments/"
+    "status": "available"
   },
   "developerPortalUrl": "https://developer.zen.com/payments",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://developer.zen.com/api",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiServerEndpoints": [],
   "apiSpecs": [],
   "apiProducts": [
-  {
+    {
       "label": "Payments API",
       "type": "paymentInitiation",
       "categories": [
         "payments"
       ],
       "description": "ZEN allows you to start accepting more than 150 global and local payment options (including credit cards, instant bank transfers, and many more). The following document will guide you through integration process and introduce to main features of the Public API",
-      "documentationUrl": "https://developer.zen.com/payments/api/",
-      "apiReferenceUrl": "https://developer.zen.com/payments/api/",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
-    }],
+    }
+  ],
   "apiStandards": [],
   "apiStatusUrls": [],
   "apiAggregators": [],

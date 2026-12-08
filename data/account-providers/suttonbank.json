@@ -23,15 +23,14 @@
   ],
   "compliance": [],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://play.google.com/store/apps/developer?id=sutton+bank"
+    "status": "available"
   },
   "developerPortalUrl": "https://play.google.com/store/apps/developer?id=sutton+bank",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://play.google.com/store/apps/developer?id=sutton+bank",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiServerEndpoints": [],
   "apiSpecs": [],
@@ -47,10 +46,6 @@
     {
       "operatingSystem": "ios",
       "storeUrl": "https://itunes.apple.com/us/app/sutton-bank-mobile/id1410391069?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/developer?id=sutton+bank"
     }
   ],
   "financialReports": [],

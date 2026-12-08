@@ -27,7 +27,7 @@
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://devs.bs2.com/manual/banking/",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiSpecs": [],
   "apiProducts": [],
@@ -38,16 +38,7 @@
   ],
   "collections": [],
   "webApplication": false,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/us/app/bs2-hub-banco-digital/id1434721684"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.bs2.mobilebanking.hub.conta.digital"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "twitter": "@bs2hub",
   "bloomberg": null,

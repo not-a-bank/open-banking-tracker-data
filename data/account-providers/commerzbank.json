@@ -50,8 +50,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://psd2.developer.commerzbank.com/psd2-ais-prod/apis",
-      "apiReferenceUrl": "https://psd2.developer.commerzbank.com/psd2-ais-prod/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "apiSpecs": []
@@ -63,8 +63,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://psd2.developer.commerzbank.com/psd2-pis-prod/apis",
-      "apiReferenceUrl": "https://psd2.developer.commerzbank.com/psd2-pis-prod/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "apiSpecs": []
@@ -76,8 +76,8 @@
         "funds"
       ],
       "description": "",
-      "documentationUrl": "https://psd2.developer.commerzbank.com/psd2-fcs-prod/apis",
-      "apiReferenceUrl": "https://psd2.developer.commerzbank.com/psd2-fcs-prod/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "apiSpecs": []
@@ -89,8 +89,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://psd2.developer.commerzbank.com/psd2-oauth2-prod/apis",
-      "apiReferenceUrl": "https://psd2.developer.commerzbank.com/psd2-oauth2-prod/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "apiSpecs": []
@@ -247,8 +247,7 @@
     {
       "id": "sepa",
       "name": "SEPA",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1599720012/icons/sepa.png",
-      "websiteUrl": "https://ec.europa.eu/info/business-economy-euro/banking-and-finance/consumer-finance-and-payments/payment-services/single-euro-payments-area-sepa_en"
+      "icon": "https://res.cloudinary.com/apideck/image/upload/v1599720012/icons/sepa.png"
     }
   ],
   "platforms": [],

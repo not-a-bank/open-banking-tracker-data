@@ -30,14 +30,13 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://developers.bankdata.dk"
+    "status": "available"
   },
   "developerPortalUrl": "https://www.bankdata.dk/developers",
   "developerCommunityUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://developers.bankdata.dk",
+  "apiReferenceUrl": null,
   "apiAggregators": [
     "banksapi",
     "enablebanking",
@@ -61,7 +60,7 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://developers.bankdata.dk/products/ais/docs/reference",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
@@ -73,7 +72,7 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developers.bankdata.dk/products/pis/docs/reference",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
@@ -85,7 +84,7 @@
       "categories": [
         "funds"
       ],
-      "documentationUrl": "https://developers.bankdata.dk/products/cof/docs/reference",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
@@ -93,16 +92,7 @@
   ],
   "apiStandards": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/be/app/syndicate-bank-syndmobile/id569440107?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.paymate.syndicatebank&hl=en"
-    }
-  ],
+  "mobileApps": [],
   "investorRelationsUrl": "https://www.sydbank.com/sydbankcom/about/ir/finreports",
   "financialReports": [
     {

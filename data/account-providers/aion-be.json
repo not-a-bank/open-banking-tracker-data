@@ -34,8 +34,7 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://devportal.psd2.aion.be/content/howto/sandbox"
+    "status": "available"
   },
   "developerPortalUrl": "https://devportal.psd2.aion.be/",
   "developerCommunityUrl": null,
@@ -54,7 +53,7 @@
       ],
       "description": "",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://devportal.psd2.aion.be/psd2-ais-v5/apis",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -66,7 +65,7 @@
       ],
       "description": "",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://devportal.psd2.aion.be/psd2-pis-v5/apis",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }

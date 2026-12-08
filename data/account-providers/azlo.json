@@ -12,7 +12,7 @@
   "ipoStatus": "private",
   "stockSymbol": null,
   "verified": false,
-  "status": "live",
+  "status": "discontinued",
   "icon": "https://res.cloudinary.com/apideck/image/upload/v1599335538/icons/azlo.jpg",
   "websiteUrl": "https://www.azlo.com/",
   "ownership": [],
@@ -36,16 +36,7 @@
   "apiAggregators": [],
   "collections": [],
   "webApplication": false,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/us/app/azlo/id1266213406?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.azlo.android&hl=en"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "twitter": "AzloNow",
   "bloomberg": null,
@@ -80,8 +71,7 @@
     {
       "id": "bbvausa",
       "name": "BBVA USA",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1599336001/icons/bbvausa.png",
-      "websiteUrl": "https://www.bbvausa.com/"
+      "icon": "https://res.cloudinary.com/apideck/image/upload/v1599336001/icons/bbvausa.png"
     }
   ],
   "rewardPartners": [],

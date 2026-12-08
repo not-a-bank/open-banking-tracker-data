@@ -39,8 +39,7 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://developer.tsb.co.uk/product"
+    "status": "available"
   },
   "developerPortalUrl": "https://apis.developer.tsb.co.uk/",
   "developerCommunityUrl": null,
@@ -60,8 +59,8 @@
         "accounts"
       ],
       "description": "Access to account information, balances and transaction history for personal and business current accounts, subject to customer consent.",
-      "documentationUrl": "https://apis.developer.tsb.co.uk/doc-aisp.html",
-      "apiReferenceUrl": "https://apis.developer.tsb.co.uk/doc-aisp.html",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "specs": [
         {
           "url": "https://apis.developer.tsb.co.uk/swagger/ukobie_accounts_v3.1.json",
@@ -78,8 +77,8 @@
         "payments"
       ],
       "description": "Initiate single immediate domestic payments from UK personal and business current accounts on behalf of consenting customers.",
-      "documentationUrl": "https://apis.developer.tsb.co.uk/doc-pisp.html",
-      "apiReferenceUrl": "https://apis.developer.tsb.co.uk/doc-pisp.html",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "specs": [
         {
           "url": "https://apis.developer.tsb.co.uk/swagger/ukobie_payments_v3.1.json",
@@ -96,8 +95,8 @@
         "funds"
       ],
       "description": "Verify that an account holds sufficient funds for a payment (CBPII).",
-      "documentationUrl": "https://apis.developer.tsb.co.uk/doc-funds.html",
-      "apiReferenceUrl": "https://apis.developer.tsb.co.uk/doc-funds.html",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "specs": [
         {
           "url": "https://apis.developer.tsb.co.uk/swagger/ukobie_funds_confirmations_v3.1.json",

@@ -36,14 +36,13 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://www.co-operativebank.co.uk/onlinebanking/open-banking/third-party-providers"
+    "status": "available"
   },
   "developerPortalUrl": "https://www.co-operativebank.co.uk/onlinebanking/open-banking/third-party-providers",
   "developerCommunityUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://www.co-operativebank.co.uk/onlinebanking/open-banking/third-party-providers",
+  "apiReferenceUrl": null,
   "apiAggregators": [
     "akahu",
     "klarna",
@@ -60,7 +59,7 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://www.co-operativebank.co.uk/assets/pdf/bank/onlinebanking/The-Co-operative-Bank-Open-Banking-Platform-Overview-v3.pdf",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
@@ -72,7 +71,7 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://www.co-operativebank.co.uk/assets/pdf/bank/onlinebanking/The-Co-operative-Bank-Open-Banking-Platform-Overview-v3.pdf",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
@@ -84,7 +83,7 @@
         "funds"
       ],
       "description": "",
-      "documentationUrl": "https://www.co-operativebank.co.uk/assets/pdf/bank/onlinebanking/The-Co-operative-Bank-Open-Banking-Platform-Overview-v3.pdf",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
@@ -97,10 +96,6 @@
     {
       "operatingSystem": "ios",
       "storeUrl": "https://itunes.apple.com/gb/app/co-operative-bank/id1439204021?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.monitise.coop&hl=en"
     }
   ],
   "investorRelationsUrl": "https://www.co-operativebank.co.uk/investorrelations",
