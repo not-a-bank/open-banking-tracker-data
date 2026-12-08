@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Wilhelmshaven eG",
+  "description": "Volksbank Wilhelmshaven eG is a universal bank headquartered in Wilhelmshaven, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1911 as its creation date. Its SWIFT/BIC code is GENODEF1WHV and its Legal Entity Identifier (LEI) is 5299002EY9UVVABHCB26.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vobawhv.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1WHV"
+  "bic": "GENODEF1WHV",
+  "legalEntityIdentifier": "5299002EY9UVVABHCB26"
 }

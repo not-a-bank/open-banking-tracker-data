@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SBERBANK CIB",
+  "description": "SBERBANK CIB is a retail bank headquartered in Russia. Its registered legal name is Joint-Stock Company \"Sberbank CIB\". GLEIF lists 1993 as its creation date. Its SWIFT/BIC code is TDICRUMMXXX and its Legal Entity Identifier (LEI) is 253400JYF26KUD0RLW67.",
   "legalName": "SBERBANK CIB",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "TDICRUMMXXX"
+  "bic": "TDICRUMMXXX",
+  "legalEntityIdentifier": "253400JYF26KUD0RLW67"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Staufen eG",
+  "description": "Volksbank Staufen eG is a universal bank headquartered in Staufen im Breisgau, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1923 as its creation date. Its SWIFT/BIC code is GENODE61STF and its Legal Entity Identifier (LEI) is 529900EJEGWOQ5WT5M65.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-staufen.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE61STF"
+  "bic": "GENODE61STF",
+  "legalEntityIdentifier": "529900EJEGWOQ5WT5M65"
 }

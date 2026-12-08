@@ -9,6 +9,7 @@
   "bankingGroup": true,
   "numberOfBanks": 5,
   "name": "Alpha Bank",
+  "description": "Alpha Bank is a universal bank headquartered in Athens, Greece. Its registered legal name is ALPHA BANK S.A. GLEIF lists 2021 as its creation date. Its SWIFT/BIC code is CRBAGRAA and its Legal Entity Identifier (LEI) is 213800DBQIB6VBNU5C64.",
   "legalName": "Alpha Bank S.A.",
   "ipoStatus": "public",
   "stockSymbol": "Athens:ALPHA",
@@ -139,5 +140,6 @@
   "platforms": [],
   "awards": [],
   "bic": "CRBAGRAA",
-  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/alpha-bank"
+  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/alpha-bank",
+  "legalEntityIdentifier": "213800DBQIB6VBNU5C64"
 }

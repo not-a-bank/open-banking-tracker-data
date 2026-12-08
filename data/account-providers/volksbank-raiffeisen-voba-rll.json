@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Rhein-Lahn-Limburg eG",
+  "description": "Volksbank Rhein-Lahn-Limburg eG is a universal bank headquartered in Limburg, Germany. Its registered legal name is Volksbank Rheingau-Lahn-Limburg eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2016 as its creation date. Its SWIFT/BIC code is GENODE51DIE and its Legal Entity Identifier (LEI) is 529900F4IYQMTFUT5A65.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-rll.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE51DIE"
+  "bic": "GENODE51DIE",
+  "legalEntityIdentifier": "529900F4IYQMTFUT5A65"
 }

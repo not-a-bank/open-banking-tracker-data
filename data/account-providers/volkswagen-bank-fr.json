@@ -8,6 +8,7 @@
     "corporate"
   ],
   "name": "VOLKSWAGEN BANK",
+  "description": "VOLKSWAGEN BANK is the France office of Volkswagen Bank Gesellschaft mit beschränkter Haftung, which is headquartered in Braunschweig, Germany. Its SWIFT/BIC code is VOWAFR21XXX. The Legal Entity Identifier (LEI) of Volkswagen Bank Gesellschaft mit beschränkter Haftung is 875500J0LOSJBO59AE62.",
   "legalName": "VOLKSWAGEN BANK",
   "verified": false,
   "status": "live",
@@ -92,5 +93,6 @@
   ],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "VOWAFR21XXX"
+  "bic": "VOWAFR21XXX",
+  "legalEntityIdentifier": "875500J0LOSJBO59AE62"
 }

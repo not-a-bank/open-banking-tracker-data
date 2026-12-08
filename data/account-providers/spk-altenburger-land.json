@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Altenburger Land",
+  "description": "SPK Altenburger Land is a universal bank headquartered in Altenburg, Germany. Its registered legal name is Sparkasse Altenburger Land. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1ALT and its Legal Entity Identifier (LEI) is 52990087JS7539BV4781.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-altenburgerland.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1ALT"
+  "bic": "HELADEF1ALT",
+  "legalEntityIdentifier": "52990087JS7539BV4781"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Nordnet Bank AB",
+  "description": "Nordnet Bank AB is a retail bank headquartered in Stockholm, Sweden. Its legal form is Bankaktiebolag. GLEIF lists 2002 as its creation date. Its ultimate parent company is Nordnet AB (publ). Its SWIFT/BIC code is NNSESE22XXX and its Legal Entity Identifier (LEI) is 549300JSC82O1L4XV837.",
   "legalName": "Nordnet Bank AB",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "stateOwned": false,
   "stockSymbol": null,
   "bic": "NNSESE22XXX",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/nordnet"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/nordnet",
+  "legalEntityIdentifier": "549300JSC82O1L4XV837"
 }

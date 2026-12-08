@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "United National Bank Limited (UBL)",
+  "description": "United National Bank Limited (UBL) is a private bank headquartered in London, the United Kingdom. Its registered legal name is UNITED NATIONAL BANK LIMITED. Its legal form is Private Limited Company. GLEIF lists 2001 as its creation date. Its ultimate parent company is Bestway Group Limited (Guernsey). Its SWIFT/BIC code is NBPAGB2LXXX and its Legal Entity Identifier (LEI) is 213800W6KCECL8MCGZ36.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/gb/united_limited_bank_gb.svg",
   "verified": false,
   "websiteUrl": "https://www.ubluk.com",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "NBPAGB2LXXX"
+  "bic": "NBPAGB2LXXX",
+  "legalEntityIdentifier": "213800W6KCECL8MCGZ36"
 }

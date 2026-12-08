@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Spree-Neiße eG",
+  "description": "Volksbank Spree-Neiße eG is a universal bank headquartered in Forst, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is GENODEF1SPM and its Legal Entity Identifier (LEI) is 529900QT5EC38D0LX010.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vbspn.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1SPM"
+  "bic": "GENODEF1SPM",
+  "legalEntityIdentifier": "529900QT5EC38D0LX010"
 }

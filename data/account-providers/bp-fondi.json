@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Popolare di Fondi",
+  "description": "Banca Popolare di Fondi is a private bank headquartered in Fondi, Italy. Its registered legal name is BANCA POPOLARE DI FONDI SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1891 as its creation date. Its SWIFT/BIC code is POFOIT3FXXX and its Legal Entity Identifier (LEI) is 8156002B59DB115DFF81.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bp_fondi_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bpfondi.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "POFOIT3FXXX"
+  "bic": "POFOIT3FXXX",
+  "legalEntityIdentifier": "8156002B59DB115DFF81"
 }

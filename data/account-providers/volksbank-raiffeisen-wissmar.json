@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Wißmar eG",
+  "description": "Volksbank Wißmar eG is a universal bank headquartered in Wettenberg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODE51WWI and its Legal Entity Identifier (LEI) is 529900TMVLQDNAOQAJ40.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-wissmar.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE51WWI"
+  "bic": "GENODE51WWI",
+  "legalEntityIdentifier": "529900TMVLQDNAOQAJ40"
 }

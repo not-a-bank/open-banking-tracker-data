@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Freudenberg-Niederfischbach eG",
+  "description": "VR-Bank Freudenberg-Niederfischbach eG is a universal bank headquartered in Freudenberg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1971 as its creation date. Its SWIFT/BIC code is GENODEM1FRF and its Legal Entity Identifier (LEI) is 391200OIQY7GS2XGU869.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-bank-freudenberg-niederfischbach.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEM1FRF"
+  "bic": "GENODEM1FRF",
+  "legalEntityIdentifier": "391200OIQY7GS2XGU869"
 }

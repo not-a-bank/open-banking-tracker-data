@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SBERBANK",
+  "description": "Sberbank is a retail bank headquartered in Russia. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is SABRRUMMXXX and its Legal Entity Identifier (LEI) is 549300WE6TAF5EEWQS81.",
   "legalName": "SBERBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SABRRUMMXXX"
+  "bic": "SABRRUMMXXX",
+  "legalEntityIdentifier": "549300WE6TAF5EEWQS81"
 }

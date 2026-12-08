@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BM-BANK",
+  "description": "BM-Bank Joint-Stock Company is a retail bank headquartered in Russia. GLEIF lists 1994 as its creation date. Its ultimate parent company is VTB Bank (PJSC). Its SWIFT/BIC code is MOSWRUM2XXX and its Legal Entity Identifier (LEI) is 2534006SR63SEUSS8172.",
   "legalName": "BM-BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MOSWRUM2XXX"
+  "bic": "MOSWRUM2XXX",
+  "legalEntityIdentifier": "2534006SR63SEUSS8172"
 }

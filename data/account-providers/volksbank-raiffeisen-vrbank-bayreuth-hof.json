@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Bayreuth-Hof eG",
+  "description": "VR Bank Bayreuth-Hof eG is a universal bank headquartered in Bayreuth, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2017 as its creation date. Its SWIFT/BIC code is GENODEF1HO1 and its Legal Entity Identifier (LEI) is 529900LVPYUEZSNSKM72.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-bayreuth-hof.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1HO1"
+  "bic": "GENODEF1HO1",
+  "legalEntityIdentifier": "529900LVPYUEZSNSKM72"
 }

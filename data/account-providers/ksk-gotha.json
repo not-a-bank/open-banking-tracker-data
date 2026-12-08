@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Gotha",
+  "description": "KSK Gotha is a universal bank headquartered in Gotha, Germany. Its registered legal name is Kreissparkasse Gotha. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is HELADEF1GTH and its Legal Entity Identifier (LEI) is 529900MQ8PEMY841JJ04.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kreissparkasse-gotha.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1GTH"
+  "bic": "HELADEF1GTH",
+  "legalEntityIdentifier": "529900MQ8PEMY841JJ04"
 }

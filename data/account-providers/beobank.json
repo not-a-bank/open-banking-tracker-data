@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Beobank",
+  "description": "Beobank is a retail bank headquartered in Brussel, Belgium. Its registered legal name is BEOBANK NV/SA. Its legal form is Naamloze vennootschap. GLEIF lists 1919 as its creation date. Its ultimate parent company is CONFEDERATION NATIONALE CREDIT MUTUEL (France). Its SWIFT/BIC code is CTBKBEBX and its Legal Entity Identifier (LEI) is 529900GQWNQZIWLG8D46.",
   "legalName": "BEOBANK NV/SA",
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -118,5 +119,6 @@
     "oas3",
     "euro-information"
   ],
-  "bic": "CTBKBEBX"
+  "bic": "CTBKBEBX",
+  "legalEntityIdentifier": "529900GQWNQZIWLG8D46"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Caixa Central de Crédito Agrícola Mútuo CRL",
+  "description": "Caixa Central de Crédito Agrícola Mútuo CRL is a universal bank headquartered in Lisbon, Portugal. Its registered legal name is CAIXA CENTRAL-CAIXA CENTRAL DE CRÉDITO AGRÍCOLA MÚTUO CRL. Its legal form is Cooperative de Responsabilidade Limitada. GLEIF lists 2007 as its creation date. Its SWIFT/BIC code is CCCMPTPL and its Legal Entity Identifier (LEI) is 529900H2MBEC07BLTB26.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/credito_agricola_oauth_client_pt.svg",
   "verified": false,
   "websiteUrl": "https://www.creditoagricola.pt",
@@ -37,5 +38,6 @@
     "volt",
     "wealthreader"
   ],
-  "bic": "CCCMPTPL"
+  "bic": "CCCMPTPL",
+  "legalEntityIdentifier": "529900H2MBEC07BLTB26"
 }

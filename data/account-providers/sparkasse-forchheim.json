@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Forchheim",
+  "description": "Sparkasse Forchheim is a retail bank headquartered in Forchheim, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BYLADEM1FOR and its Legal Entity Identifier (LEI) is 529900PUKP3ST64FSG09.",
   "legalName": "Sparkasse Forchheim",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BYLADEM1FOR"
+  "bic": "BYLADEM1FOR",
+  "legalEntityIdentifier": "529900PUKP3ST64FSG09"
 }

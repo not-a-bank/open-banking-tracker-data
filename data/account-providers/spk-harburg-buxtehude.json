@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Harburg-Buxtehude",
+  "description": "SPK Harburg-Buxtehude is a universal bank headquartered in Hamburg, Germany. Its registered legal name is Sparkasse Harburg-Buxtehude. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is NOLADE21HAM and its Legal Entity Identifier (LEI) is 529900QSMH3HXBJ9SL46.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spkhb.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21HAM"
+  "bic": "NOLADE21HAM",
+  "legalEntityIdentifier": "529900QSMH3HXBJ9SL46"
 }

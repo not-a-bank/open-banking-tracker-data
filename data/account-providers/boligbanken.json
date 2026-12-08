@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BoligBanken",
+  "description": "BoligBanken is a retail bank headquartered in Lillestrøm, Norway. Its registered legal name is BOLIGBANKEN ASA. Its legal form is Allmennaksjeselskap. GLEIF lists 2014 as its creation date. Its SWIFT/BIC code is PRBONO22 and its Legal Entity Identifier (LEI) is 894500ODSPS2E5QWS317.",
   "legalName": "BoligBanken",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "PRBONO22"
+  "bic": "PRBONO22",
+  "legalEntityIdentifier": "894500ODSPS2E5QWS317"
 }

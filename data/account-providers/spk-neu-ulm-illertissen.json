@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Neu-Ulm-Illertissen",
+  "description": "SPK Neu-Ulm-Illertissen is a universal bank headquartered in Neu-Ulm, Germany. Its registered legal name is Sparkasse Neu-Ulm - Illertissen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1NUL and its Legal Entity Identifier (LEI) is 5299003VTP6ZWXLP4P45.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-neu-ulm-illertissen.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1NUL"
+  "bic": "BYLADEM1NUL",
+  "legalEntityIdentifier": "5299003VTP6ZWXLP4P45"
 }

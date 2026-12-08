@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Hausbank",
+  "description": "Hausbank is a retail bank headquartered in München, Germany. Its registered legal name is Hausbank München eG Bank für Haus- und Grundbesitz. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1908 as its creation date. Its SWIFT/BIC code is GENODEF1M04 and its Legal Entity Identifier (LEI) is 529900EDWLRSBBNPOK20.",
   "legalName": "Hausbank",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1M04"
+  "bic": "GENODEF1M04",
+  "legalEntityIdentifier": "529900EDWLRSBBNPOK20"
 }

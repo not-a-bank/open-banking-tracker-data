@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Westküste eG",
+  "description": "VR Bank Westküste eG is a universal bank headquartered in Osterrönfeld, Germany. Its registered legal name is VR Bank Schleswig-Holstein Mitte eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODEF1HUM and its Legal Entity Identifier (LEI) is 52990017DZKEH3Q6PV63.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-westkueste.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1HUM"
+  "bic": "GENODEF1HUM",
+  "legalEntityIdentifier": "52990017DZKEH3Q6PV63"
 }

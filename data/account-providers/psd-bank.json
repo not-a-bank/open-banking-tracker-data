@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "PSD Bank",
+  "description": "PSD Bank is a retail bank headquartered in Nürnberg, Germany. Its registered legal name is PSD Bank Nürnberg eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is GENODEF1P17 and its Legal Entity Identifier (LEI) is 529900YUKZ4C8FPONG83.",
   "legalName": "PSD Bank",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1P17"
+  "bic": "GENODEF1P17",
+  "legalEntityIdentifier": "529900YUKZ4C8FPONG83"
 }

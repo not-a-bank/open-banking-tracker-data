@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "AL BARID BANK",
+  "description": "AL BARID BANK is a retail bank headquartered in Casablanca, Morocco. GLEIF lists 2010 as its creation date. Its SWIFT/BIC code is ABBMMAMCXXX and its Legal Entity Identifier (LEI) is 2549005R2IMV6INT3744.",
   "legalName": "AL BARID BANK",
   "verified": false,
   "status": "live",
@@ -22,9 +23,12 @@
   "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [],
-  "apiAggregators": ["sahl"],
+  "apiAggregators": [
+    "sahl"
+  ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ABBMMAMCXXX"
+  "bic": "ABBMMAMCXXX",
+  "legalEntityIdentifier": "2549005R2IMV6INT3744"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Jena-Saale-Holzland",
+  "description": "SPK Jena-Saale-Holzland is a universal bank headquartered in Jena, Germany. Its registered legal name is Sparkasse Jena-Saale-Holzland. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1JEN and its Legal Entity Identifier (LEI) is 529900XBR72PUSCRF755.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.s-jena.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1JEN"
+  "bic": "HELADEF1JEN",
+  "legalEntityIdentifier": "529900XBR72PUSCRF755"
 }

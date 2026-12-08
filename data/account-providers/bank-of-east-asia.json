@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Bank of East Asia",
+  "description": "Bank of East Asia is the United Kingdom office of THE BANK OF EAST ASIA, LIMITED, which is headquartered in Central and Western District, Hong Kong SAR China. Its SWIFT/BIC code is BEASGB2LXXX. The Legal Entity Identifier (LEI) of THE BANK OF EAST ASIA, LIMITED is CO6GC26LCGGRTUESIP55.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/gb/bank_of_ireland_gb.svg",
   "verified": false,
   "websiteUrl": "https://priora.saltedge.com",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "BEASGB2LXXX"
+  "bic": "BEASGB2LXXX",
+  "legalEntityIdentifier": "CO6GC26LCGGRTUESIP55"
 }

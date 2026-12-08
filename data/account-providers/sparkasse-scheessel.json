@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Scheeßel",
+  "description": "Sparkasse Scheeßel is a retail bank headquartered in Scheeßel, Germany. Its registered legal name is Sparkasse Scheeßel -Zweckverbandssparkasse-. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BRLADE21SHL and its Legal Entity Identifier (LEI) is 529900G6TZXG6I9R5I04.",
   "legalName": "Sparkasse Scheeßel",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BRLADE21SHL"
+  "bic": "BRLADE21SHL",
+  "legalEntityIdentifier": "529900G6TZXG6I9R5I04"
 }

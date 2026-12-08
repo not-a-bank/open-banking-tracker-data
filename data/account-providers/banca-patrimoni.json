@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Patrimoni Sella & C.",
+  "description": "Banca Patrimoni Sella & C. is a private bank headquartered in Torino, Italy. Its registered legal name is BANCA PATRIMONI SELLA & C. S.P.A. IN SIGLA BPS S.P.A. Its legal form is Società Per Azioni. GLEIF lists 2001 as its creation date. Its ultimate parent company is MAURIZIO SELLA - SOCIETA' IN ACCOMANDITA PER AZIONI. Its SWIFT/BIC code is SENVITT1XXX and its Legal Entity Identifier (LEI) is 5493000G0BV36KLF7M63.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_patrimoni_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancapatrimoni.it/bpa/la_banca/index.jsp",
@@ -35,5 +36,6 @@
     "salt-edge",
     "synci"
   ],
-  "bic": "SENVITT1XXX"
+  "bic": "SENVITT1XXX",
+  "legalEntityIdentifier": "5493000G0BV36KLF7M63"
 }

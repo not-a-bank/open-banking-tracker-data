@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Banca Akros",
+  "description": "Banca Akros is a retail bank headquartered in Milano, Italy. Its registered legal name is BANCA AKROS SPA. Its legal form is Società Per Azioni. GLEIF lists 1973 as its creation date. Its ultimate parent company is BANCO BPM SOCIETA' PER AZIONI. Its SWIFT/BIC code is AKROITMM and its Legal Entity Identifier (LEI) is 549300GRXFI7D6PNEA68.",
   "legalName": "Banca Akros",
   "verified": false,
   "status": "live",
@@ -46,5 +47,6 @@
   ],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "AKROITMM"
+  "bic": "AKROITMM",
+  "legalEntityIdentifier": "549300GRXFI7D6PNEA68"
 }

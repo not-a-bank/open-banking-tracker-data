@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Lastrup eG",
+  "description": "Volksbank Lastrup eG is a universal bank headquartered in Lastrup, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2006 as its creation date. Its SWIFT/BIC code is GENODEF1LAP and its Legal Entity Identifier (LEI) is 5299008CO6IFREMCTY71.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vblastrup.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1LAP"
+  "bic": "GENODEF1LAP",
+  "legalEntityIdentifier": "5299008CO6IFREMCTY71"
 }

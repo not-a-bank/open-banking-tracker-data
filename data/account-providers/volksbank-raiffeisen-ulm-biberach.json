@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Ulm-Biberach eG",
+  "description": "Volksbank Ulm-Biberach eG is a universal bank headquartered in Ulm, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1872 as its creation date. Its SWIFT/BIC code is ULMVDE66XXX and its Legal Entity Identifier (LEI) is 529900XYAXTB0XN4U371.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-ulm-biberach.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "ULMVDE66XXX"
+  "bic": "ULMVDE66XXX",
+  "legalEntityIdentifier": "529900XYAXTB0XN4U371"
 }

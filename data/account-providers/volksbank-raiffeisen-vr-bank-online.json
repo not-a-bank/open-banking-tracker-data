@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Taufkirchen-Dorfen eG",
+  "description": "VR-Bank Taufkirchen-Dorfen eG is a universal bank headquartered in Taufkirchen/Vils, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is GENODEF1TAV and its Legal Entity Identifier (LEI) is 529900J13PABN57GUO30.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-bank-online.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1TAV"
+  "bic": "GENODEF1TAV",
+  "legalEntityIdentifier": "529900J13PABN57GUO30"
 }

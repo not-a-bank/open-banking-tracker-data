@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Stade",
+  "description": "KSK Stade is a universal bank headquartered in Stade, Germany. Its registered legal name is Kreissparkasse Stade. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is NOLADE21STK and its Legal Entity Identifier (LEI) is 529900ALRWVJW8UUH641.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-stade.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21STK"
+  "bic": "NOLADE21STK",
+  "legalEntityIdentifier": "529900ALRWVJW8UUH641"
 }

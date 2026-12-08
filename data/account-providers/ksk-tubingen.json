@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Tübingen",
+  "description": "KSK Tübingen is a universal bank headquartered in Tübingen, Germany. Its registered legal name is Kreissparkasse Tübingen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SOLADES1TUB and its Legal Entity Identifier (LEI) is 529900VZSHKAB0ZU6Z09.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-tuebingen.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1TUB"
+  "bic": "SOLADES1TUB",
+  "legalEntityIdentifier": "529900VZSHKAB0ZU6Z09"
 }

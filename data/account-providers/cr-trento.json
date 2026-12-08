@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CR Trento",
+  "description": "CR Trento is a private bank headquartered in Trento, Italy. Its registered legal name is BANCA PER IL TRENTINO ALTO ADIGE - BANK FUR TRENTINO-SUDTIROL - CREDITO COOPERATIVO ITALIANO SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1898 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2T76A and its Legal Entity Identifier (LEI) is 54930034BCN4UKQP6G13.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cr_bologna_it.svg",
   "verified": false,
   "websiteUrl": "http://www.cassaditrento.it/",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CCRTIT2T76A"
+  "bic": "CCRTIT2T76A",
+  "legalEntityIdentifier": "54930034BCN4UKQP6G13"
 }

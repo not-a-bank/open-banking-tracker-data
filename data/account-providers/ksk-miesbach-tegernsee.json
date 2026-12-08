@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Miesbach-Tegernsee",
+  "description": "KSK Miesbach-Tegernsee is a universal bank headquartered in Miesbach, Germany. Its registered legal name is Kreissparkasse Miesbach-Tegernsee. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1MIB and its Legal Entity Identifier (LEI) is 5299009W2BWIO9MJJC09.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-mbteg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1MIB"
+  "bic": "BYLADEM1MIB",
+  "legalEntityIdentifier": "5299009W2BWIO9MJJC09"
 }

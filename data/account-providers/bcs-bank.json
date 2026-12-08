@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BCS BANK",
+  "description": "\"BCS Bank\" AO is a retail bank headquartered in Russia. GLEIF lists 2005 as its creation date. Its ultimate parent company is BCS Holding, Limited Liability Company. Its SWIFT/BIC code is BCSBRU55XXX and its Legal Entity Identifier (LEI) is 253400AU1YFUM0C4QG84.",
   "legalName": "BCS BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BCSBRU55XXX"
+  "bic": "BCSBRU55XXX",
+  "legalEntityIdentifier": "253400AU1YFUM0C4QG84"
 }

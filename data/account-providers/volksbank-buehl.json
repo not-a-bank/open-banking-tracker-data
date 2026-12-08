@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Bühl",
+  "description": "Volksbank Bühl is a retail bank headquartered in Bühl, Germany. Its registered legal name is Volksbank Bühl eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODE61BHL and its Legal Entity Identifier (LEI) is 529900HJ5YK02028J735.",
   "legalName": "Volksbank Bühl",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61BHL"
+  "bic": "GENODE61BHL",
+  "legalEntityIdentifier": "529900HJ5YK02028J735"
 }

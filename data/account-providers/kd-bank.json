@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "KD Bank",
+  "description": "KD Bank is a retail bank headquartered in Dortmund, Germany. Its registered legal name is Bank für Kirche und Diakonie eG - KD-Bank. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2006 as its creation date. Its SWIFT/BIC code is GENODED1DKD and its Legal Entity Identifier (LEI) is 529900A5E8HID9W8L033.",
   "legalName": "KD Bank",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODED1DKD"
+  "bic": "GENODED1DKD",
+  "legalEntityIdentifier": "529900A5E8HID9W8L033"
 }

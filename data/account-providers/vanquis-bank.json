@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Vanquis Bank",
+  "description": "Vanquis Bank is a retail bank headquartered in Bradford, the United Kingdom. Its registered legal name is VANQUIS BANK LIMITED. Its legal form is Private Limited Company. GLEIF lists 1990 as its creation date. Its ultimate parent company is VANQUIS BANKING GROUP PLC. Its SWIFT/BIC code is VQISGB21 and its Legal Entity Identifier (LEI) is 2138005IBE41C824QF22.",
   "legalName": "Vanquis Bank",
   "verified": false,
   "status": "live",
@@ -113,5 +114,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "VQISGB21"
+  "bic": "VQISGB21",
+  "legalEntityIdentifier": "2138005IBE41C824QF22"
 }

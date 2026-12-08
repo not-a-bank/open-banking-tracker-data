@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "MPS - Banca Monte dei Paschi di Siena Persone",
+  "description": "MPS - Banca Monte dei Paschi di Siena Persone is a universal bank headquartered in Siena, Italy. Its registered legal name is BANCA MONTE DEI PASCHI DI SIENA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1995 as its creation date. Its SWIFT/BIC code is PASCITMM and its Legal Entity Identifier (LEI) is J4CP7MHCXR8DAQMKIL78.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/carta_mps_it.svg",
   "verified": false,
   "websiteUrl": "https://www.gruppomps.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "PASCITMM"
+  "bic": "PASCITMM",
+  "legalEntityIdentifier": "J4CP7MHCXR8DAQMKIL78"
 }

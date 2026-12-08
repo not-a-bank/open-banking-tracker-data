@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank NXT",
+  "description": "Bank NXT is a retail bank headquartered in Cairo, Egypt. GLEIF lists 1979 as its creation date. Its ultimate parent company is EFG Holding S.A.E. Its SWIFT/BIC code is AINBEGCATFC and its Legal Entity Identifier (LEI) is 549300QSSBTJGX05TF19.",
   "legalName": "BANK NXT",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
       "websiteUrl": "https://www.temenos.com/"
     }
   ],
-  "bic": "AINBEGCATFC"
+  "bic": "AINBEGCATFC",
+  "legalEntityIdentifier": "549300QSSBTJGX05TF19"
 }

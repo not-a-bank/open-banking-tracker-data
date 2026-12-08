@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Bönen eG",
+  "description": "Volksbank Bönen eG is a universal bank headquartered in Bönen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1896 as its creation date. Its SWIFT/BIC code is GENODEM1BO1 and its Legal Entity Identifier (LEI) is 5299008FMU1SJTXKE870.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-boenen.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1BO1"
+  "bic": "GENODEM1BO1",
+  "legalEntityIdentifier": "5299008FMU1SJTXKE870"
 }

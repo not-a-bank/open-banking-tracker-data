@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Maj Bank",
+  "description": "Maj Bank is a retail bank headquartered in København K, Denmark. Its registered legal name is MAJ BANK A/S. Its legal form is Aktieselskab. GLEIF lists 2014 as its creation date. Its ultimate parent company is MAJ INVEST HOLDING A/S. Its SWIFT/BIC code is MAAJDKL1 and its Legal Entity Identifier (LEI) is 5493006MHPAV2BNIGO24.",
   "legalName": "Maj Bank",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MAAJDKL1"
+  "bic": "MAAJDKL1",
+  "legalEntityIdentifier": "5493006MHPAV2BNIGO24"
 }

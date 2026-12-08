@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Oyten eG",
+  "description": "Volksbank Oyten eG is a universal bank headquartered in Oyten, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1907 as its creation date. Its SWIFT/BIC code is GENODEF1OYT and its Legal Entity Identifier (LEI) is 529900XS69W3AGFH2T52.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vboyten.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1OYT"
+  "bic": "GENODEF1OYT",
+  "legalEntityIdentifier": "529900XS69W3AGFH2T52"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "GLS Gemeinschaftsbank eG",
+  "description": "GLS Gemeinschaftsbank eG is a universal bank headquartered in Bochum, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1974 as its creation date. Its SWIFT/BIC code is GENODEM1GLS and its Legal Entity Identifier (LEI) is 52990026HQOTT4AJP655.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.gls-online-filiale.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1GLS"
+  "bic": "GENODEM1GLS",
+  "legalEntityIdentifier": "52990026HQOTT4AJP655"
 }

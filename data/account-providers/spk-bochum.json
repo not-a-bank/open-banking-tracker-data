@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Bochum",
+  "description": "SPK Bochum is a universal bank headquartered in Bochum, Germany. Its registered legal name is Sparkasse Bochum. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is WELADED1BOC and its Legal Entity Identifier (LEI) is 529900SG2UQ5FWFMPL82.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-bochum.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1BOC"
+  "bic": "WELADED1BOC",
+  "legalEntityIdentifier": "529900SG2UQ5FWFMPL82"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "LVIV BANK",
+  "description": "LVIV BANK is a retail bank headquartered in Ukraine. Its registered legal name is JOINT-STOCK COMPANY JOINT STOCK BANK \"LVIV\". GLEIF lists 2008 as its creation date. Its SWIFT/BIC code is LVIVUA2XXXX and its Legal Entity Identifier (LEI) is 894500DIJKB9GSPLKK15.",
   "legalName": "LVIV BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "LVIVUA2XXXX"
+  "bic": "LVIVUA2XXXX",
+  "legalEntityIdentifier": "894500DIJKB9GSPLKK15"
 }

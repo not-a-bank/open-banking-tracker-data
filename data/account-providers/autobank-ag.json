@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "AUTOBANK AG",
+  "description": "Autobank Aktiengesellschaft is a retail bank headquartered in Wien, Austria. Its legal form is Aktiengesellschaft. Its SWIFT/BIC code is AUTOATW1XXX and its Legal Entity Identifier (LEI) is 529900PBZ8SJWIJ40119.",
   "legalName": "AUTOBANK AG",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "AUTOATW1XXX"
+  "bic": "AUTOATW1XXX",
+  "legalEntityIdentifier": "529900PBZ8SJWIJ40119"
 }

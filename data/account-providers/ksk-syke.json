@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Syke",
+  "description": "KSK Syke is a universal bank headquartered in Syke, Germany. Its registered legal name is Kreissparkasse Diepholz. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BRLADE21SYK and its Legal Entity Identifier (LEI) is 529900IZPJ195088J625.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-syke.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BRLADE21SYK"
+  "bic": "BRLADE21SYK",
+  "legalEntityIdentifier": "529900IZPJ195088J625"
 }

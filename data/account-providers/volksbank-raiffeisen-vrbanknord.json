@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Nord eG",
+  "description": "VR Bank Nord eG is a universal bank headquartered in Flensburg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1911 as its creation date. Its SWIFT/BIC code is GENODEF1BDS and its Legal Entity Identifier (LEI) is 52990089LBIKLBM8YB23.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbanknord.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1BDS"
+  "bic": "GENODEF1BDS",
+  "legalEntityIdentifier": "52990089LBIKLBM8YB23"
 }

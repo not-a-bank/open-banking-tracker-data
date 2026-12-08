@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Møns Bank",
+  "description": "Møns Bank is a retail bank headquartered in Stege, Denmark. Its registered legal name is MØNS BANK A/S. Its legal form is Aktieselskab. GLEIF lists 1967 as its creation date. Its SWIFT/BIC code is MONSDK21 and its Legal Entity Identifier (LEI) is 213800BGF1TQB5M6PH65.",
   "legalName": "Møns Bank",
   "verified": false,
   "status": "live",
@@ -32,5 +33,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MONSDK21"
+  "bic": "MONSDK21",
+  "legalEntityIdentifier": "213800BGF1TQB5M6PH65"
 }

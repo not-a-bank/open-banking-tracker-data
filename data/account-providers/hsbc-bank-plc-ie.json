@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "HSBC BANK PLC",
+  "description": "HSBC BANK PLC is the Ireland office of HSBC CONTINENTAL EUROPE, which is headquartered in Paris, France. Its SWIFT/BIC code is HSBCIE2DXXX. The Legal Entity Identifier (LEI) of HSBC CONTINENTAL EUROPE is F0HUI1NY1AZMJMD8LP67.",
   "legalName": "HSBC BANK PLC",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HSBCIE2DXXX"
+  "bic": "HSBCIE2DXXX",
+  "legalEntityIdentifier": "F0HUI1NY1AZMJMD8LP67"
 }

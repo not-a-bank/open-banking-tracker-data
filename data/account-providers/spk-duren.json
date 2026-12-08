@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Düren",
+  "description": "SPK Düren is a universal bank headquartered in Düren, Germany. Its registered legal name is Sparkasse Düren. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SDUEDE33XXX and its Legal Entity Identifier (LEI) is 529900BXR8FHQ0546E89.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-dueren.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SDUEDE33XXX"
+  "bic": "SDUEDE33XXX",
+  "legalEntityIdentifier": "529900BXR8FHQ0546E89"
 }

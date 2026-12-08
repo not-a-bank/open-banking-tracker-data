@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Alxing-Brucker Genossenschaftsbank eG",
+  "description": "Alxing-Brucker Genossenschaftsbank eG is a universal bank headquartered in Alxing, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is GENODEF1ALX and its Legal Entity Identifier (LEI) is 529900LZDW2COOVSK824.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.onlinebanking-alxinger-bank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1ALX"
+  "bic": "GENODEF1ALX",
+  "legalEntityIdentifier": "529900LZDW2COOVSK824"
 }

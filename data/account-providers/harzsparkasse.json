@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Harzsparkasse",
+  "description": "Harzsparkasse is a universal bank headquartered in Wernigerode, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is NOLADE21HRZ and its Legal Entity Identifier (LEI) is 529900JHQ2OFFMM02038.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/harzsparkasse_de.svg",
   "verified": false,
   "websiteUrl": "https://www.harzsparkasse.de",
@@ -40,5 +41,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "NOLADE21HRZ"
+  "bic": "NOLADE21HRZ",
+  "legalEntityIdentifier": "529900JHQ2OFFMM02038"
 }

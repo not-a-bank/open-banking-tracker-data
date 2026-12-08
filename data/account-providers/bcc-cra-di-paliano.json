@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC CRA di Paliano",
+  "description": "BCC CRA di Paliano is a private bank headquartered in Paliano, Italy. Its registered legal name is CREDITO COOPERATIVO - CASSA RURALE ED ARTIGIANA DI PALIANO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1909 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRJX0 and its Legal Entity Identifier (LEI) is 815600C58CB170C66887.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_cra_di_paliano_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bcccanosa.it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRJX0"
+  "bic": "ICRAITRRJX0",
+  "legalEntityIdentifier": "815600C58CB170C66887"
 }

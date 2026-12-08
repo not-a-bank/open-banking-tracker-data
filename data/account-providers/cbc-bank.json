@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CBC Bank",
+  "description": "CBC Bank is a retail bank headquartered in Namur, Belgium. Its registered legal name is CBC BANQUE. Its legal form is Naamloze vennootschap. GLEIF lists 1958 as its creation date. Its ultimate parent company is KBC GROEP. Its SWIFT/BIC code is CREGBEBBNBB and its Legal Entity Identifier (LEI) is DVCTKZJG5QM5XGM4TR05.",
   "legalName": "CBC Bank",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CREGBEBBNBB"
+  "bic": "CREGBEBBNBB",
+  "legalEntityIdentifier": "DVCTKZJG5QM5XGM4TR05"
 }

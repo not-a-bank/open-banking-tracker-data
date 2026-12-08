@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco de Investimento Global S.A",
+  "description": "Banco de Investimento Global S.A is a universal bank headquartered in Lisboa, Portugal. Its legal form is Sociedade Anónima. GLEIF lists 2014 as its creation date. Its SWIFT/BIC code is BDIGPTPLXXX and its Legal Entity Identifier (LEI) is 213800KYUPNOQPAQL758.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/big_oauth_client_pt.svg",
   "verified": false,
   "websiteUrl": "https://www.big.pt",
@@ -34,5 +35,6 @@
     "salt-edge",
     "wealthreader"
   ],
-  "bic": "BDIGPTPLXXX"
+  "bic": "BDIGPTPLXXX",
+  "legalEntityIdentifier": "213800KYUPNOQPAQL758"
 }

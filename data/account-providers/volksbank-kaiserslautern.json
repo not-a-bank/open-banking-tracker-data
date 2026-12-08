@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Kaiserslautern",
+  "description": "Volksbank Kaiserslautern is a retail bank headquartered in Kaiserslautern, Germany. Its registered legal name is Volksbank Kaiserslautern eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1899 as its creation date. Its SWIFT/BIC code is GENODE61KL1 and its Legal Entity Identifier (LEI) is 529900QDA09XCDSATK82.",
   "legalName": "Volksbank Kaiserslautern",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61KL1"
+  "bic": "GENODE61KL1",
+  "legalEntityIdentifier": "529900QDA09XCDSATK82"
 }

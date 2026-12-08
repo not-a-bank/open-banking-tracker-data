@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Vereinigte Volksbank eG Ganderkesee - Hude- Bookholzberg - Lemwerder",
+  "description": "Vereinigte Volksbank eG Ganderkesee - Hude- Bookholzberg - Lemwerder is a universal bank headquartered in Hude, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1899 as its creation date. Its SWIFT/BIC code is GENODEF1HUD and its Legal Entity Identifier (LEI) is 52990041P1DQ40W2VL68.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vereinigtevolksbankeg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1HUD"
+  "bic": "GENODEF1HUD",
+  "legalEntityIdentifier": "52990041P1DQ40W2VL68"
 }

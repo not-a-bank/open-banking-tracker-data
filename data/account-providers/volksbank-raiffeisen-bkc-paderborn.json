@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Bank für Kirche und Caritas eG",
+  "description": "Bank für Kirche und Caritas eG is a universal bank headquartered in Paderborn, Germany. Its registered legal name is Pax-Bank für Kirche und Caritas eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1972 as its creation date. Its SWIFT/BIC code is GENODEM1BKC and its Legal Entity Identifier (LEI) is 529900DFGOXK0YLFQ697.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.bkc-paderborn.de",
@@ -33,5 +34,6 @@
     "banksapi",
     "salt-edge"
   ],
-  "bic": "GENODEM1BKC"
+  "bic": "GENODEM1BKC",
+  "legalEntityIdentifier": "529900DFGOXK0YLFQ697"
 }

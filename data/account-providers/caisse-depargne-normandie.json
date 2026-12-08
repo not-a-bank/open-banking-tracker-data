@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Caisse d'Epargne Normandie",
+  "description": "Caisse d'Epargne Normandie is a retail bank headquartered in Bois-Guillaume, France. Its registered legal name is CAISSE D'EPARGNE ET DE PREVOYANCE DE NORMANDIE. Its legal form is SA à directoire (s.a.i.). GLEIF lists 1991 as its creation date. Its ultimate parent company is BPCE. Its SWIFT/BIC code is CEPAFRPP142 and its Legal Entity Identifier (LEI) is 9695007N7RATI6VK7E92.",
   "legalName": "Caisse d'Epargne Normandie",
   "verified": false,
   "status": "live",
@@ -32,5 +33,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CEPAFRPP142"
+  "bic": "CEPAFRPP142",
+  "legalEntityIdentifier": "9695007N7RATI6VK7E92"
 }

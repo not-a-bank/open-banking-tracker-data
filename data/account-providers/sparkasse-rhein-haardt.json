@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Rhein-Haardt",
+  "description": "Sparkasse Rhein-Haardt is a retail bank headquartered in Bad Dürkheim, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is MALADE51DKH and its Legal Entity Identifier (LEI) is 5299004CHGUXFJGS9O10.",
   "legalName": "Sparkasse Rhein-Haardt",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MALADE51DKH"
+  "bic": "MALADE51DKH",
+  "legalEntityIdentifier": "5299004CHGUXFJGS9O10"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANQUE MAROCAINE POUR LE COMMERCE ET L'INDUSTRIE (BMCI)",
+  "description": "BANQUE MAROCAINE POUR LE COMMERCE ET L'INDUSTRIE (BMCI) is a retail bank headquartered in Casablanca, Morocco. Its registered legal name is BANQUE MAROCAINE POUR LE COMMERCE ET L'INDUSTRIE. GLEIF lists 1940 as its creation date. Its ultimate parent company is BNP PARIBAS (France). Its SWIFT/BIC code is BMCIMAMC and its Legal Entity Identifier (LEI) is 549300GW1GZ75KNZYX18.",
   "legalName": "BANQUE MAROCAINE POUR LE COMMERCE ET L'INDUSTRIE (BMCI)",
   "verified": false,
   "status": "live",
@@ -22,9 +23,12 @@
   "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [],
-  "apiAggregators": ["sahl"],
+  "apiAggregators": [
+    "sahl"
+  ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BMCIMAMC"
+  "bic": "BMCIMAMC",
+  "legalEntityIdentifier": "549300GW1GZ75KNZYX18"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cassa di Sovvenzioni e Risparmio",
+  "description": "Cassa di Sovvenzioni e Risparmio is a private bank headquartered in Roma, Italy. Its registered legal name is CASSA DI SOVVENZIONI E RISPARMIO FRA IL PERSONALE DELLA BANCA D' ITALIA - SOCIETA' COOPERATIVA PER AZIONI A RESPONSABILITA' LIMITATA. Its legal form is Società Cooperativa. GLEIF lists 1902 as its creation date. Its SWIFT/BIC code is CSRFITR1XXX and its Legal Entity Identifier (LEI) is 81560071421F0C4FF002.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/csrpbi_it.svg",
   "verified": false,
   "websiteUrl": "https://www.csrpbi.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CSRFITR1XXX"
+  "bic": "CSRFITR1XXX",
+  "legalEntityIdentifier": "81560071421F0C4FF002"
 }

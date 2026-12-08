@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Valle del Torto",
+  "description": "BCC Valle del Torto is a private bank headquartered in Lercara Friddi, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO VALLE DEL TORTO SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1896 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRGP0 and its Legal Entity Identifier (LEI) is 8156002B686285A23661.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_abruzzese_cappelle_sul_tavo_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccvalledeltorto.it",
@@ -33,5 +34,6 @@
     "salt-edge",
     "volt"
   ],
-  "bic": "ICRAITRRGP0"
+  "bic": "ICRAITRRGP0",
+  "legalEntityIdentifier": "8156002B686285A23661"
 }

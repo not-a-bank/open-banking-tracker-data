@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK am Niederrhein",
+  "description": "SPK am Niederrhein is a universal bank headquartered in Moers, Germany. Its registered legal name is Sparkasse am Niederrhein - Sparkasse des Kreises Wesel und der Städte Moers, Neukirchen- Vluyn und Rheinberg -. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADED1MOR and its Legal Entity Identifier (LEI) is 529900LJI5C0YJDQA424.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-am-niederrhein.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1MOR"
+  "bic": "WELADED1MOR",
+  "legalEntityIdentifier": "529900LJI5C0YJDQA424"
 }

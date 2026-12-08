@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank pur",
+  "description": "Volksbank pur is a retail bank headquartered in Karlsruhe, Germany. Its registered legal name is Volksbank pur eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODE61KA1 and its Legal Entity Identifier (LEI) is 529900TG5WKTAKF9BL36.",
   "legalName": "Volksbank pur",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61KA1"
+  "bic": "GENODE61KA1",
+  "legalEntityIdentifier": "529900TG5WKTAKF9BL36"
 }

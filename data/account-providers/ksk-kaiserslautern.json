@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Kaiserslautern",
+  "description": "KSK Kaiserslautern is a universal bank headquartered in Kaiserslautern, Germany. Its registered legal name is Sparkasse Kaiserslautern. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1984 as its creation date. Its SWIFT/BIC code is MALADE51KLK and its Legal Entity Identifier (LEI) is 52990021HAPOILUFSF84.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kskkl.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MALADE51KLK"
+  "bic": "MALADE51KLK",
+  "legalEntityIdentifier": "52990021HAPOILUFSF84"
 }

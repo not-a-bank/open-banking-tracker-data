@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Pontassieve",
+  "description": "BCC di Pontassieve is a private bank headquartered in Pontassieve, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI PONTASSIEVE - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1956 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRKG0 and its Legal Entity Identifier (LEI) is 549300TUB5TU8NU5CC18.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_pontassieve_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccpontassieve.it/site/home.html",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRKG0"
+  "bic": "ICRAITRRKG0",
+  "legalEntityIdentifier": "549300TUB5TU8NU5CC18"
 }

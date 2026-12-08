@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Gelsenkirchen",
+  "description": "SPK Gelsenkirchen is a universal bank headquartered in Gelsenkirchen, Germany. Its registered legal name is Stadt-Sparkasse Gelsenkirchen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADED1GEK and its Legal Entity Identifier (LEI) is 529900ZHPGXS033GRJ11.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-gelsenkirchen.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1GEK"
+  "bic": "WELADED1GEK",
+  "legalEntityIdentifier": "529900ZHPGXS033GRJ11"
 }

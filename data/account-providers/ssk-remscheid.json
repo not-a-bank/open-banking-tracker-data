@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Remscheid",
+  "description": "SSK Remscheid is a universal bank headquartered in Remscheid, Germany. Its registered legal name is Stadtsparkasse Remscheid. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1840 as its creation date. Its SWIFT/BIC code is WELADEDRXXX and its Legal Entity Identifier (LEI) is 529900P6U2PA9R0YTT15.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.stadtsparkasse-remscheid.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADEDRXXX"
+  "bic": "WELADEDRXXX",
+  "legalEntityIdentifier": "529900P6U2PA9R0YTT15"
 }

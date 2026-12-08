@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FORA-BANK AO",
+  "description": "FORA-BANK AO is a retail bank headquartered in Russia. Its registered legal name is \"FORA-BANK\". GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is FOJSRUMMXXX and its Legal Entity Identifier (LEI) is 253400USPWD55XXK2223.",
   "legalName": "FORA-BANK AO",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "FOJSRUMMXXX"
+  "bic": "FOJSRUMMXXX",
+  "legalEntityIdentifier": "253400USPWD55XXK2223"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Altötting-Mühldorf",
+  "description": "SPK Altötting-Mühldorf is a universal bank headquartered in Mühldorf am Inn, Germany. Its registered legal name is Sparkasse Altötting-Mühldorf. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1MDF and its Legal Entity Identifier (LEI) is 529900NJ4Q1DCL4PDE25.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spkam.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1MDF"
+  "bic": "BYLADEM1MDF",
+  "legalEntityIdentifier": "529900NJ4Q1DCL4PDE25"
 }

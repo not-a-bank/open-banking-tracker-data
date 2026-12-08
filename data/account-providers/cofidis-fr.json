@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "COFIDIS",
+  "description": "COFIDIS is a financial institution headquartered in Villeneuve-D'ascq, France. Its legal form is SA à directoire (s.a.i.). GLEIF lists 1982 as its creation date. Its ultimate parent company is CONFEDERATION NATIONALE CREDIT MUTUEL. Its SWIFT/BIC code is CFFIFR21XXX and its Legal Entity Identifier (LEI) is 969500EJMFFRSWFDJG41.",
   "legalName": "COFIDIS",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CFFIFR21XXX"
+  "bic": "CFFIFR21XXX",
+  "legalEntityIdentifier": "969500EJMFFRSWFDJG41"
 }

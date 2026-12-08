@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Offenbach",
+  "description": "SSK Offenbach is a universal bank headquartered in Offenbach am Main, Germany. Its registered legal name is Städtische Sparkasse Offenbach a. M. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is HELADEF1OFF and its Legal Entity Identifier (LEI) is 5299006B79LKOVMTXV20.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-offenbach.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1OFF"
+  "bic": "HELADEF1OFF",
+  "legalEntityIdentifier": "5299006B79LKOVMTXV20"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Huttenberger Bank",
+  "description": "Huttenberger Bank is a retail bank headquartered in Hüttenberg, Germany. Its registered legal name is Hüttenberger Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1907 as its creation date. Its SWIFT/BIC code is GENODE51HUT and its Legal Entity Identifier (LEI) is 529900WVTLE8OTNZY156.",
   "legalName": "Huttenberger Bank",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE51HUT"
+  "bic": "GENODE51HUT",
+  "legalEntityIdentifier": "529900WVTLE8OTNZY156"
 }

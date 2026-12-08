@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank RSA",
+  "description": "Raiffeisenbank RSA is a retail bank headquartered in Rechtmehring, Germany. Its registered legal name is Bankhaus RSA eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODEF1RME and its Legal Entity Identifier (LEI) is 529900LG6H0NY5EF9I06.",
   "legalName": "Raiffeisenbank RSA",
   "verified": false,
   "status": "live",
@@ -32,5 +33,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1RME"
+  "bic": "GENODEF1RME",
+  "legalEntityIdentifier": "529900LG6H0NY5EF9I06"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Nordea Business",
+  "description": "Nordea Business is the Denmark office of Nordea Bank Abp, which is headquartered in Helsinki, Finland. Its SWIFT/BIC code is NDEADKKK. The Legal Entity Identifier (LEI) of Nordea Bank Abp is 529900ODI3047E2LIV03.",
   "legalName": "Nordea Business",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NDEADKKK"
+  "bic": "NDEADKKK",
+  "legalEntityIdentifier": "529900ODI3047E2LIV03"
 }

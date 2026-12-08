@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "NOVIKOMBANK",
+  "description": "NOVIKOMBANK is a retail bank headquartered in Russia. Its registered legal name is Joint-Stock Commercial Bank \"NOVIKOMBANK\". GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is CNOVRUMMXXX and its Legal Entity Identifier (LEI) is 2534005RJREQQGY26K86.",
   "legalName": "NOVIKOMBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CNOVRUMMXXX"
+  "bic": "CNOVRUMMXXX",
+  "legalEntityIdentifier": "2534005RJREQQGY26K86"
 }

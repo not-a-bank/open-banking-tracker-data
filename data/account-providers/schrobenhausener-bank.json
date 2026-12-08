@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Schrobenhausener Bank",
+  "description": "Schrobenhausener Bank is a retail bank headquartered in Schrobenhausen, Germany. Its registered legal name is Schrobenhausener Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1929 as its creation date. Its SWIFT/BIC code is GENODEF1SBN and its Legal Entity Identifier (LEI) is 529900MPMMYCFBVTJ234.",
   "legalName": "Schrobenhausener Bank",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1SBN"
+  "bic": "GENODEF1SBN",
+  "legalEntityIdentifier": "529900MPMMYCFBVTJ234"
 }

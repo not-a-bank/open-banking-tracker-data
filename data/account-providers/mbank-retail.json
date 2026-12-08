@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "mBank Retail",
+  "description": "mBank Retail is the Slovakia office of mBank Spółka Akcyjna, which is headquartered in Warszawa, Poland. Its SWIFT/BIC code is BREXSKBX. The Legal Entity Identifier (LEI) of mBank Spółka Akcyjna is 259400DZXF7UJKK2AY35.",
   "legalName": "mBank Retail",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BREXSKBX"
+  "bic": "BREXSKBX",
+  "legalEntityIdentifier": "259400DZXF7UJKK2AY35"
 }

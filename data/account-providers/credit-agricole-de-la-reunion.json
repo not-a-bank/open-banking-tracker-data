@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Crédit Agricole de la Réunion",
+  "description": "Crédit Agricole de la Réunion is a retail bank headquartered in Saint Denis, France. Its registered legal name is CAISSE REGIONALE DE CREDIT AGRICOLE MUTUEL DE LA REUNION ET DE MAYOTTE. Its legal form is Caisse de crédit agricole mutuel. GLEIF lists 1977 as its creation date. Its SWIFT/BIC code is AGRIRERXXXX and its Legal Entity Identifier (LEI) is 969500SRQKP7167VWF70.",
   "legalName": "Crédit Agricole de la Réunion",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "AGRIRERXXXX"
+  "bic": "AGRIRERXXXX",
+  "legalEntityIdentifier": "969500SRQKP7167VWF70"
 }

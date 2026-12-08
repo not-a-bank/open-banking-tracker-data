@@ -8,6 +8,7 @@
     "private"
   ],
   "name": "Arquia Banca",
+  "description": "Arquia Banca is a retail bank headquartered in Madrid, Spain. Its registered legal name is ARQUIA BANK S.A. Its legal form is Sociedad Anonima. GLEIF lists 1983 as its creation date. Its SWIFT/BIC code is CASDESBB and its Legal Entity Identifier (LEI) is 959800AQXRU3780MW094.",
   "legalName": "Arquia Banca",
   "verified": false,
   "status": "live",
@@ -79,5 +80,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CASDESBB"
+  "bic": "CASDESBB",
+  "legalEntityIdentifier": "959800AQXRU3780MW094"
 }

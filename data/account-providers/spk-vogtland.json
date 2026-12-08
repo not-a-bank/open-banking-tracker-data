@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Vogtland",
+  "description": "SPK Vogtland is a universal bank headquartered in Plauen, Germany. Its registered legal name is Sparkasse Vogtland. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADED1PLX and its Legal Entity Identifier (LEI) is 5299005F6C3ZN303M461.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-vogtland.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1PLX"
+  "bic": "WELADED1PLX",
+  "legalEntityIdentifier": "5299005F6C3ZN303M461"
 }

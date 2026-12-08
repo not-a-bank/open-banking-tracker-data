@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Herford",
+  "description": "SPK Herford is a universal bank headquartered in Herford, Germany. Its registered legal name is Sparkasse im Kreis Herford -Zweckverbandssparkasse des Kreises Herford und der Städte Bünde, Herford, Löhne und Vlotho-. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WLAHDE44XXX and its Legal Entity Identifier (LEI) is 529900D06C9IHN6BR131.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_herford_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-herford.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WLAHDE44XXX"
+  "bic": "WLAHDE44XXX",
+  "legalEntityIdentifier": "529900D06C9IHN6BR131"
 }

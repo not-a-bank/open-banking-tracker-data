@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANK OF AFRICA",
+  "description": "BANK OF AFRICA is a retail bank headquartered in Casablanca, Morocco. GLEIF lists 1959 as its creation date. Its SWIFT/BIC code is BMCEMAMC and its Legal Entity Identifier (LEI) is 21380047DNBRQ54F9W43.",
   "legalName": "BANK OF AFRICA",
   "verified": false,
   "status": "live",
@@ -22,10 +23,13 @@
   "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [],
-  "apiAggregators": ["sahl"],
+  "apiAggregators": [
+    "sahl"
+  ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
   "bic": "BMCEMAMC",
-  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/bank-of-africa"
+  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/bank-of-africa",
+  "legalEntityIdentifier": "21380047DNBRQ54F9W43"
 }

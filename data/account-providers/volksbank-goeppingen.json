@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Göppingen",
+  "description": "Volksbank Göppingen is a retail bank headquartered in Göppingen, Germany. Its registered legal name is Volksbank Göppingen eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1882 as its creation date. Its SWIFT/BIC code is GENODES1VGP and its Legal Entity Identifier (LEI) is 529900K1110GFV3VUM61.",
   "legalName": "Volksbank Göppingen",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODES1VGP"
+  "bic": "GENODES1VGP",
+  "legalEntityIdentifier": "529900K1110GFV3VUM61"
 }

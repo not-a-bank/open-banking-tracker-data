@@ -8,6 +8,7 @@
     "corporate"
   ],
   "name": "IBANFIRST",
+  "description": "IBANFIRST is a financial institution headquartered in Brussels, Belgium. Its legal form is Naamloze vennootschap. GLEIF lists 2012 as its creation date. Its SWIFT/BIC code is FXBBBEBBXXX and its Legal Entity Identifier (LEI) is 549300CGF6CED54T4Y96.",
   "legalName": "IBANFIRST",
   "verified": false,
   "status": "live",
@@ -75,5 +76,6 @@
   "stateOwned": false,
   "stockSymbol": null,
   "bic": "FXBBBEBBXXX",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/ibanfirst"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/ibanfirst",
+  "legalEntityIdentifier": "549300CGF6CED54T4Y96"
 }

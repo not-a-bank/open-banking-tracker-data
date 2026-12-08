@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank",
+  "description": "Raiffeisenbank is a retail bank headquartered in Wien, Austria. Its registered legal name is Raiffeisen Bank International AG. Its legal form is Aktiengesellschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is RZBAATWWXXX and its Legal Entity Identifier (LEI) is 9ZHRYM6F437SQJ6OUG95.",
   "legalName": "Raiffeisenbank",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "RZBAATWWXXX"
+  "bic": "RZBAATWWXXX",
+  "legalEntityIdentifier": "9ZHRYM6F437SQJ6OUG95"
 }

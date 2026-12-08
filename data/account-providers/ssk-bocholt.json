@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Bocholt",
+  "description": "SSK Bocholt is a universal bank headquartered in Bocholt, Germany. Its registered legal name is Stadtsparkasse Bocholt. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is WELADED1BOH and its Legal Entity Identifier (LEI) is 529900B9I2UNZF005Z76.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.stadtsparkasse-bocholt.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1BOH"
+  "bic": "WELADED1BOH",
+  "legalEntityIdentifier": "529900B9I2UNZF005Z76"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Ostlippe eG",
+  "description": "Volksbank Ostlippe eG is a universal bank headquartered in Blomberg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1971 as its creation date. Its SWIFT/BIC code is GENODEM1OLB and its Legal Entity Identifier (LEI) is 529900ZTTVM08R1SB420.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-ostlippe.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1OLB"
+  "bic": "GENODEM1OLB",
+  "legalEntityIdentifier": "529900ZTTVM08R1SB420"
 }

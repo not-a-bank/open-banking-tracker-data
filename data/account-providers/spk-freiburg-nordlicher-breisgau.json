@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Freiburg-Nördlicher Breisgau",
+  "description": "SPK Freiburg-Nördlicher Breisgau is a universal bank headquartered in Freiburg im Breisgau, Germany. Its registered legal name is Sparkasse Freiburg - Nördlicher Breisgau. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is FRSPDE66XXX and its Legal Entity Identifier (LEI) is 529900FQZL2INESW9U34.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-freiburg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "FRSPDE66XXX"
+  "bic": "FRSPDE66XXX",
+  "legalEntityIdentifier": "529900FQZL2INESW9U34"
 }

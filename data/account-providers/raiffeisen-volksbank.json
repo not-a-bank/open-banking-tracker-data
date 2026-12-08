@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "RAIFFEISEN-VOLKSBANK",
+  "description": "Raiffeisen-Volksbank eG is a retail bank headquartered in Aurich, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2006 as its creation date. Its SWIFT/BIC code is GENODEF1UPL and its Legal Entity Identifier (LEI) is 529900GZTFUU5FP9DX16.",
   "legalName": "RAIFFEISEN-VOLKSBANK",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1UPL"
+  "bic": "GENODEF1UPL",
+  "legalEntityIdentifier": "529900GZTFUU5FP9DX16"
 }

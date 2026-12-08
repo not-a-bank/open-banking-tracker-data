@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "NORDEA BANK ABP",
+  "description": "Nordea Bank Abp is a retail bank headquartered in Helsinki, Finland. Its legal form is Julkinen osakeyhtiö. GLEIF lists 2017 as its creation date. Its SWIFT/BIC code is NDEAFIHH and its Legal Entity Identifier (LEI) is 529900ODI3047E2LIV03.",
   "legalName": "NORDEA BANK ABP",
   "verified": false,
   "status": "live",
@@ -27,5 +28,6 @@
   "stateOwned": false,
   "stockSymbol": null,
   "bic": "NDEAFIHH",
-  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/nordea-bank-abp"
+  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/nordea-bank-abp",
+  "legalEntityIdentifier": "529900ODI3047E2LIV03"
 }

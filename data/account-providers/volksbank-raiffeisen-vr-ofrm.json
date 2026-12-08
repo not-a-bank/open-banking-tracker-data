@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Oberfranken Mitte eG",
+  "description": "VR Bank Oberfranken Mitte eG is a universal bank headquartered in Kulmbach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1890 as its creation date. Its SWIFT/BIC code is GENODEF1KU1 and its Legal Entity Identifier (LEI) is 529900GB1AZRHCRY1V75.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-ofrm.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1KU1"
+  "bic": "GENODEF1KU1",
+  "legalEntityIdentifier": "529900GB1AZRHCRY1V75"
 }

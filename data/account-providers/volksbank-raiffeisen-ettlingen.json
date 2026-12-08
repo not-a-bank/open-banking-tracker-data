@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Ettlingen eG",
+  "description": "Volksbank Ettlingen eG is a universal bank headquartered in Ettlingen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODE61ETT and its Legal Entity Identifier (LEI) is 529900AOT7DX392W5U75.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-ettlingen.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61ETT"
+  "bic": "GENODE61ETT",
+  "legalEntityIdentifier": "529900AOT7DX392W5U75"
 }

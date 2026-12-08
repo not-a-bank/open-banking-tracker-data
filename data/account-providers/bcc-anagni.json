@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Anagni",
+  "description": "BCC Anagni is a private bank headquartered in Anagni, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI ANAGNI - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1925 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TN00 and its Legal Entity Identifier (LEI) is 8156009A05D870E43030.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_anagni_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancanagni.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CCRTIT2TN00"
+  "bic": "CCRTIT2TN00",
+  "legalEntityIdentifier": "8156009A05D870E43030"
 }

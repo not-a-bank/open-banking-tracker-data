@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banco Ripley",
+  "description": "Banco Ripley is a retail bank headquartered in Santiago, Chile. Its legal form is Sociedad Anónima. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is RPLYCLRMXXX and its Legal Entity Identifier (LEI) is 2549006Z78UKVUDHTF79.",
   "legalName": "BANCO RIPLEY",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "RPLYCLRMXXX"
+  "bic": "RPLYCLRMXXX",
+  "legalEntityIdentifier": "2549006Z78UKVUDHTF79"
 }

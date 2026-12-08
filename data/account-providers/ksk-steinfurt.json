@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Steinfurt",
+  "description": "KSK Steinfurt is a universal bank headquartered in Ibbenbüren, Germany. Its registered legal name is Kreissparkasse Steinfurt. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADED1STF and its Legal Entity Identifier (LEI) is 5299001SSGO8MMQN8E03.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-steinfurt.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1STF"
+  "bic": "WELADED1STF",
+  "legalEntityIdentifier": "5299001SSGO8MMQN8E03"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Sandhofen",
+  "description": "Volksbank Sandhofen is a retail bank headquartered in Mannheim, Germany. Its registered legal name is Volksbank Sandhofen eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1887 as its creation date. Its SWIFT/BIC code is GENODE61MA3 and its Legal Entity Identifier (LEI) is 529900GNI3ZMT50DBG92.",
   "legalName": "Volksbank Sandhofen",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61MA3"
+  "bic": "GENODE61MA3",
+  "legalEntityIdentifier": "529900GNI3ZMT50DBG92"
 }

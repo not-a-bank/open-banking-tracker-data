@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Rottal-Inn",
+  "description": "Sparkasse Rottal-Inn is a retail bank headquartered in Eggenfelden, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1EGF and its Legal Entity Identifier (LEI) is 529900CHS8N7O4D0SX11.",
   "legalName": "Sparkasse Rottal-Inn",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BYLADEM1EGF"
+  "bic": "BYLADEM1EGF",
+  "legalEntityIdentifier": "529900CHS8N7O4D0SX11"
 }

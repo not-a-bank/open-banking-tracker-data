@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Osterode am Harz",
+  "description": "SPK Osterode am Harz is a universal bank headquartered in Osterode am Harz, Germany. Its registered legal name is Sparkasse Osterode am Harz. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1990 as its creation date. Its SWIFT/BIC code is NOLADE21HZB and its Legal Entity Identifier (LEI) is 529900KQQ3U43RX70E54.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-osterode.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21HZB"
+  "bic": "NOLADE21HZB",
+  "legalEntityIdentifier": "529900KQQ3U43RX70E54"
 }

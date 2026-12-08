@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Rhede eG",
+  "description": "Volksbank Rhede eG is a universal bank headquartered in Rhede, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1885 as its creation date. Its SWIFT/BIC code is GENODEM1RHD and its Legal Entity Identifier (LEI) is 529900FW2HOCU1QBTN33.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-rhede.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEM1RHD"
+  "bic": "GENODEM1RHD",
+  "legalEntityIdentifier": "529900FW2HOCU1QBTN33"
 }

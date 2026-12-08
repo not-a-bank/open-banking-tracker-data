@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Werra-Meißner",
+  "description": "SPK Werra-Meißner is a universal bank headquartered in Eschwege, Germany. Its registered legal name is Sparkasse Werra-Meißner. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2001 as its creation date. Its SWIFT/BIC code is HELADEF1ESW and its Legal Entity Identifier (LEI) is 529900AONE10IZH5SS46.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-werra-meissner.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1ESW"
+  "bic": "HELADEF1ESW",
+  "legalEntityIdentifier": "529900AONE10IZH5SS46"
 }

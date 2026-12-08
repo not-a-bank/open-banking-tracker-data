@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Hanauerland",
+  "description": "Sparkasse Hanauerland is a retail bank headquartered in Kehl, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SOLADES1KEL and its Legal Entity Identifier (LEI) is 529900FS9462U7FFUX40.",
   "legalName": "Sparkasse Hanauerland",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SOLADES1KEL"
+  "bic": "SOLADES1KEL",
+  "legalEntityIdentifier": "529900FS9462U7FFUX40"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Cagliari",
+  "description": "BCC di Cagliari is a private bank headquartered in Cagliari, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI CAGLIARI - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 2002 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRUG0 and its Legal Entity Identifier (LEI) is 81560085614CE4044842.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_cagliari_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancadicagliari.it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRUG0"
+  "bic": "ICRAITRRUG0",
+  "legalEntityIdentifier": "81560085614CE4044842"
 }

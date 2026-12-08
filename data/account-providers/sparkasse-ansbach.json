@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Ansbach",
+  "description": "Sparkasse Ansbach is a retail bank headquartered in Ansbach, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1823 as its creation date. Its SWIFT/BIC code is BYLADEM1ANS and its Legal Entity Identifier (LEI) is 529900LUBMIN39VO2E71.",
   "legalName": "Sparkasse Ansbach",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BYLADEM1ANS"
+  "bic": "BYLADEM1ANS",
+  "legalEntityIdentifier": "529900LUBMIN39VO2E71"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SOVCOMBANK",
+  "description": "SOVCOMBANK is a retail bank headquartered in Russia. Its registered legal name is PJSC \"Sovcombank\". GLEIF lists 2014 as its creation date. Its ultimate parent company is Sovco Capital Partners B.V (Netherlands). Its SWIFT/BIC code is SOMRRUMMXXX and its Legal Entity Identifier (LEI) is 253400BBBP7990NS0M56.",
   "legalName": "SOVCOMBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SOMRRUMMXXX"
+  "bic": "SOMRRUMMXXX",
+  "legalEntityIdentifier": "253400BBBP7990NS0M56"
 }

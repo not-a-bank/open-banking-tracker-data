@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cassa Lombarda",
+  "description": "Cassa Lombarda is a private bank headquartered in Milano, Italy. Its registered legal name is CASSA LOMBARDA SOCIETA' PER AZIONI O - IN FORMA ABBREVIATA - CASSA LOMBARDA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1923 as its creation date. Its SWIFT/BIC code is LOMCITMMXXX and its Legal Entity Identifier (LEI) is 8156003D79D064FB5360.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cassa_lombarda_it.svg",
   "verified": false,
   "websiteUrl": "https://www.cassalombarda.it",
@@ -35,5 +36,6 @@
     "salt-edge",
     "synci"
   ],
-  "bic": "LOMCITMMXXX"
+  "bic": "LOMCITMMXXX",
+  "legalEntityIdentifier": "8156003D79D064FB5360"
 }

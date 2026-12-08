@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Arborea",
+  "description": "BCC di Arborea is a private bank headquartered in Arborea, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DELL'ISOLA DI SARDEGNA - SOCIETA' CO OPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1980 as its creation date. Its SWIFT/BIC code is ICRAITRRA20 and its Legal Entity Identifier (LEI) is 815600394B60C2D3BE77.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_arborea_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bancadiarborea.it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRA20"
+  "bic": "ICRAITRRA20",
+  "legalEntityIdentifier": "815600394B60C2D3BE77"
 }

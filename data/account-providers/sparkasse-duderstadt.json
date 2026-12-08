@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Duderstadt",
+  "description": "Sparkasse Duderstadt is a retail bank headquartered in Duderstadt, Germany. Its registered legal name is Zweckverbandssparkasse Duderstadt. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is NOLADE21DUD and its Legal Entity Identifier (LEI) is 529900WC8X3A11AGMF63.",
   "legalName": "Sparkasse Duderstadt",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NOLADE21DUD"
+  "bic": "NOLADE21DUD",
+  "legalEntityIdentifier": "529900WC8X3A11AGMF63"
 }

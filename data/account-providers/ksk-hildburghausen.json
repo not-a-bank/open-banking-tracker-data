@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Hildburghausen",
+  "description": "KSK Hildburghausen is a universal bank headquartered in Hildburghausen, Germany. Its registered legal name is Kreissparkasse Hildburghausen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1995 as its creation date. Its SWIFT/BIC code is HELADEF1HIL and its Legal Entity Identifier (LEI) is 529900Z8UBNQXJICNG59.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-hildburghausen.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1HIL"
+  "bic": "HELADEF1HIL",
+  "legalEntityIdentifier": "529900Z8UBNQXJICNG59"
 }

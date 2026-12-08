@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Kierspe eG",
+  "description": "Volksbank Kierspe eG is a universal bank headquartered in Kierspe, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1901 as its creation date. Its SWIFT/BIC code is GENODEM1KIE and its Legal Entity Identifier (LEI) is 529900PHZ5D6JB7VUQ39.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-kierspe.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1KIE"
+  "bic": "GENODEM1KIE",
+  "legalEntityIdentifier": "529900PHZ5D6JB7VUQ39"
 }

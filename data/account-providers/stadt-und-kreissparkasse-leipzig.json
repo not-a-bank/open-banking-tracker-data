@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Stadt- und Kreissparkasse Leipzig",
+  "description": "Stadt- und Kreissparkasse Leipzig is a universal bank headquartered in Leipzig, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADE8LXXX and its Legal Entity Identifier (LEI) is 529900PN8G0BF33H3G31.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/stadt_und_kreissparkasse_leipzig_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-leipzig.de",
@@ -38,5 +39,6 @@
     "yapily",
     "yaxi"
   ],
-  "bic": "WELADE8LXXX"
+  "bic": "WELADE8LXXX",
+  "legalEntityIdentifier": "529900PN8G0BF33H3G31"
 }

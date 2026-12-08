@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparda-Bank Berlin",
+  "description": "Sparda-Bank Berlin is a retail bank headquartered in Berlin, Germany. Its registered legal name is Sparda-Bank Berlin eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GENODEF1S10 and its Legal Entity Identifier (LEI) is 5299006EWDEFUDNTOW13.",
   "legalName": "Sparda-Bank Berlin",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1S10"
+  "bic": "GENODEF1S10",
+  "legalEntityIdentifier": "5299006EWDEFUDNTOW13"
 }

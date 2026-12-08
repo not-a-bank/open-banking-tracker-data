@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Caja Rural Onda",
+  "description": "Caja Rural Onda is a universal bank headquartered in Onda, Spain. Its registered legal name is CAJA RURAL NUESTRA SENORA DE LA ESPERANZA DE ONDA S. COOP. DE CREDITO V. Its legal form is Cooperativa de Credito. GLEIF lists 1930 as its creation date. Its SWIFT/BIC code is BCOEESMM134 and its Legal Entity Identifier (LEI) is 95980020140005523939.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/cr_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bde.es",
@@ -79,5 +80,6 @@
     "sourceUrl": "https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BCE/v1.1"
   },
   "bic": "BCOEESMM134",
-  "legalName": "Caja Rural Onda"
+  "legalName": "Caja Rural Onda",
+  "legalEntityIdentifier": "95980020140005523939"
 }

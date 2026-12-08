@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Gera-Greiz",
+  "description": "Sparkasse Gera-Greiz is a retail bank headquartered in Gera, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1GER and its Legal Entity Identifier (LEI) is 529900XBSCFQFJBYMR43.",
   "legalName": "Sparkasse Gera-Greiz",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HELADEF1GER"
+  "bic": "HELADEF1GER",
+  "legalEntityIdentifier": "529900XBSCFQFJBYMR43"
 }

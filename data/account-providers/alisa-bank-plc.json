@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Alisa Bank PLC",
+  "description": "Alisa Bank PLC is a retail bank headquartered in Helsinki, Finland. Its registered legal name is Alisa Pankki Oyj. Its legal form is Julkinen osakeyhtiö. GLEIF lists 1983 as its creation date. Its SWIFT/BIC code is EVSEFIHHFND and its Legal Entity Identifier (LEI) is 743700VK1NB8HRGTQH74.",
   "legalName": "ALISA BANK PLC",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "EVSEFIHHFND"
+  "bic": "EVSEFIHHFND",
+  "legalEntityIdentifier": "743700VK1NB8HRGTQH74"
 }

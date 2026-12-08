@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Hanau",
+  "description": "Sparkasse Hanau is a retail bank headquartered in Hanau, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is HELADEF1HAN and its Legal Entity Identifier (LEI) is 529900R5ERJA9VIZHJ29.",
   "legalName": "Sparkasse Hanau",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HELADEF1HAN"
+  "bic": "HELADEF1HAN",
+  "legalEntityIdentifier": "529900R5ERJA9VIZHJ29"
 }

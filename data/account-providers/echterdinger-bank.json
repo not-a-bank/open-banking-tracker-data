@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Echterdinger Bank",
+  "description": "Echterdinger Bank is a retail bank headquartered in Leinfelden-Echterdingen, Germany. Its registered legal name is Echterdinger Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1914 as its creation date. Its SWIFT/BIC code is GENODES1ECH and its Legal Entity Identifier (LEI) is 529900UZ5LPUOSWYC555.",
   "legalName": "Echterdinger Bank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODES1ECH"
+  "bic": "GENODES1ECH",
+  "legalEntityIdentifier": "529900UZ5LPUOSWYC555"
 }

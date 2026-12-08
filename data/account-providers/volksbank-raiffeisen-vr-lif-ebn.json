@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Lichtenfels-Ebern eG",
+  "description": "VR-Bank Lichtenfels-Ebern eG is a universal bank headquartered in Lichtenfels, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1976 as its creation date. Its SWIFT/BIC code is GENODEF1LIF and its Legal Entity Identifier (LEI) is 391200ZNJFEKQQPEIB08.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-lif-ebn.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1LIF"
+  "bic": "GENODEF1LIF",
+  "legalEntityIdentifier": "391200ZNJFEKQQPEIB08"
 }

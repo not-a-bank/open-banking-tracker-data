@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Metropolregion Nürnberg eG",
+  "description": "VR Bank Metropolregion Nürnberg eG is a universal bank headquartered in Neustadt an der Aisch, Germany. Its registered legal name is VR TeilhaberBank Metropolregion Nürnberg eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1960 as its creation date. Its SWIFT/BIC code is GENODEF1NEA and its Legal Entity Identifier (LEI) is 529900ZMDTSQYEYCKL45.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-teilhaberbank.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1NEA"
+  "bic": "GENODEF1NEA",
+  "legalEntityIdentifier": "529900ZMDTSQYEYCKL45"
 }

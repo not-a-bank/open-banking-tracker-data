@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Centro Calabria",
+  "description": "BCC Centro Calabria is a private bank headquartered in Cropani, Italy. Its registered legal name is BANCA CENTRO CALABRIA - CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1993 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TCAL and its Legal Entity Identifier (LEI) is 815600E124FA09C12E37.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_centro_calabria_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bcccentrocalabria.it/privati",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CCRTIT2TCAL"
+  "bic": "CCRTIT2TCAL",
+  "legalEntityIdentifier": "815600E124FA09C12E37"
 }

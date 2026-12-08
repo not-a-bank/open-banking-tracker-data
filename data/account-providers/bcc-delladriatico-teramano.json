@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Dell'Adriatico Teramano",
+  "description": "BCC Dell'Adriatico Teramano is a private bank headquartered in Atri, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DELL'ADRIATICO TERAMANO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 2001 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRU60 and its Legal Entity Identifier (LEI) is 815600ADE74B26BBC232.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_delladriatico_teramano_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccadriaticoteramano.it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRU60"
+  "bic": "ICRAITRRU60",
+  "legalEntityIdentifier": "815600ADE74B26BBC232"
 }

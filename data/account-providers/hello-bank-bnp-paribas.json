@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Hello Bank! - BNP Paribas",
+  "description": "Hello Bank! - BNP Paribas is a retail bank headquartered in Brussel, Belgium. Its registered legal name is BNP Paribas Fortis. Its legal form is Naamloze vennootschap. GLEIF lists 1934 as its creation date. Its ultimate parent company is BNP PARIBAS (France). Its SWIFT/BIC code is GEBABEBBXXX and its Legal Entity Identifier (LEI) is KGCEPHLVVKVRZYO1T647.",
   "legalName": "Hello Bank! - BNP Paribas",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GEBABEBBXXX"
+  "bic": "GEBABEBBXXX",
+  "legalEntityIdentifier": "KGCEPHLVVKVRZYO1T647"
 }

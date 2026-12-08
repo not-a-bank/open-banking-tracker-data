@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Esslingen-Nürtingen",
+  "description": "KSK Esslingen-Nürtingen is a universal bank headquartered in Esslingen am Neckar, Germany. Its registered legal name is Kreissparkasse Esslingen-Nürtingen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is ESSLDE66XXX and its Legal Entity Identifier (LEI) is 529900ICDZY7LEZHKJ46.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-es.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "ESSLDE66XXX"
+  "bic": "ESSLDE66XXX",
+  "legalEntityIdentifier": "529900ICDZY7LEZHKJ46"
 }

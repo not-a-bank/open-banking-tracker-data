@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Mittelbrandenburgische SPK in Potsdam",
+  "description": "Mittelbrandenburgische SPK in Potsdam is a universal bank headquartered in Potsdam, Germany. Its registered legal name is Mittelbrandenburgische Sparkasse in Potsdam. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADED1PMB and its Legal Entity Identifier (LEI) is 529900X200JCQZE8VX28.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/mittelbrandenburgische_spk_in_potsdam_de.svg",
   "verified": false,
   "websiteUrl": "https://www.mbs.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1PMB"
+  "bic": "WELADED1PMB",
+  "legalEntityIdentifier": "529900X200JCQZE8VX28"
 }

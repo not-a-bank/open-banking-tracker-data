@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cater Allen Private Bank",
+  "description": "Cater Allen Private Bank is a private bank headquartered in London, the United Kingdom. Its registered legal name is CATER ALLEN LIMITED. Its legal form is Private Limited Company. GLEIF lists 1943 as its creation date. Its ultimate parent company is BANCO SANTANDER S.A. (Spain). Its SWIFT/BIC code is CATEGB21XXX and its Legal Entity Identifier (LEI) is NJ2Z3LWOIYWE0BE0UJ21.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/gb/cater_allen_gb.svg",
   "verified": false,
   "websiteUrl": "https://www.caterallen.co.uk",
@@ -39,5 +40,6 @@
     "tink",
     "volt"
   ],
-  "bic": "CATEGB21XXX"
+  "bic": "CATEGB21XXX",
+  "legalEntityIdentifier": "NJ2Z3LWOIYWE0BE0UJ21"
 }

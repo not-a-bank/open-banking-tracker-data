@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "VR Bank Rhein-Neckar",
+  "description": "VR Bank Rhein-Neckar is a retail bank headquartered in Mannheim, Germany. Its registered legal name is VR Bank Rhein-Neckar eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1881 as its creation date. Its SWIFT/BIC code is GENODE61MA2 and its Legal Entity Identifier (LEI) is 529900E0WY09Z3H21393.",
   "legalName": "VR Bank Rhein-Neckar",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61MA2"
+  "bic": "GENODE61MA2",
+  "legalEntityIdentifier": "529900E0WY09Z3H21393"
 }

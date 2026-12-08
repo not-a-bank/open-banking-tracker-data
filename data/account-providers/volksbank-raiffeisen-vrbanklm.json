@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Landau-Mengkofen eG",
+  "description": "VR-Bank Landau-Mengkofen eG is a universal bank headquartered in Landau a.d. Isar, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1912 as its creation date. Its SWIFT/BIC code is GENODEF1LND and its Legal Entity Identifier (LEI) is 529900E9AS5RG8YBF660.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbanklm.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1LND"
+  "bic": "GENODEF1LND",
+  "legalEntityIdentifier": "529900E9AS5RG8YBF660"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK München Starnberg Ebersberg",
+  "description": "KSK München Starnberg Ebersberg is a universal bank headquartered in München, Germany. Its registered legal name is Kreissparkasse München Starnberg Ebersberg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1KMS and its Legal Entity Identifier (LEI) is 529900NY4QE4LF18FA62.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kskmse.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1KMS"
+  "bic": "BYLADEM1KMS",
+  "legalEntityIdentifier": "529900NY4QE4LF18FA62"
 }

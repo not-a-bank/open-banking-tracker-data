@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Chase",
+  "description": "Chase is the United Kingdom office of JPMorgan Chase Bank, National Association, which is headquartered in Columbus, United States. Its SWIFT/BIC code is CHASGB2L. The Legal Entity Identifier (LEI) of JPMorgan Chase Bank, National Association is 7H6GLXDRUGQFU57RNE97.",
   "legalName": "Chase",
   "verified": false,
   "status": "live",
@@ -36,5 +37,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CHASGB2L"
+  "bic": "CHASGB2L",
+  "legalEntityIdentifier": "7H6GLXDRUGQFU57RNE97"
 }

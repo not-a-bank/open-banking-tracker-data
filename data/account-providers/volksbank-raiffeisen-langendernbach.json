@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Langendernbach eG",
+  "description": "Volksbank Langendernbach eG is a universal bank headquartered in Dornburg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2003 as its creation date. Its SWIFT/BIC code is GENODE51LDD and its Legal Entity Identifier (LEI) is 529900SXUGFOM8LA5Y95.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-langendernbach.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE51LDD"
+  "bic": "GENODE51LDD",
+  "legalEntityIdentifier": "529900SXUGFOM8LA5Y95"
 }

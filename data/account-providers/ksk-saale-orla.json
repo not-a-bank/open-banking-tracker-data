@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Saale-Orla",
+  "description": "KSK Saale-Orla is a universal bank headquartered in Schleiz, Germany. Its registered legal name is Kreissparkasse Saale-Orla. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is HELADEF1SOK and its Legal Entity Identifier (LEI) is 5299000K05SFBDX9PV30.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-saale-orla.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1SOK"
+  "bic": "HELADEF1SOK",
+  "legalEntityIdentifier": "5299000K05SFBDX9PV30"
 }

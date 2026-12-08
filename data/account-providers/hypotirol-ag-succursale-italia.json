@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Hypo Tirol Bank Ag Succursale Italia",
+  "description": "Hypo Tirol Bank Ag Succursale Italia is the Italy office of HYPO TIROL BANK AG, which is headquartered in Innsbruck, Austria. Its SWIFT/BIC code is HYPTIT2B. The Legal Entity Identifier (LEI) of HYPO TIROL BANK AG is 0W5QHUNYV4W7GJO62R27.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/hypotirol_ag_succursale_italia_it.svg",
   "verified": false,
   "websiteUrl": "https://www.hypotirol.com",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "HYPTIT2B"
+  "bic": "HYPTIT2B",
+  "legalEntityIdentifier": "0W5QHUNYV4W7GJO62R27"
 }

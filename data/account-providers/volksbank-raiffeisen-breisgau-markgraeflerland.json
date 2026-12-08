@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Breisgau- Markgräflerland eG",
+  "description": "Volksbank Breisgau- Markgräflerland eG is a universal bank headquartered in Eschbach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1904 as its creation date. Its SWIFT/BIC code is GENODE61IHR and its Legal Entity Identifier (LEI) is 529900CR5152VSCMSA83.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-breisgau-markgraeflerland.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61IHR"
+  "bic": "GENODE61IHR",
+  "legalEntityIdentifier": "529900CR5152VSCMSA83"
 }

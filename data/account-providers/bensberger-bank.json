@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bensberger Bank",
+  "description": "Bensberger Bank is a retail bank headquartered in Bergisch Gladbach, Germany. Its registered legal name is Bensberger Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1971 as its creation date. Its SWIFT/BIC code is GENODED1BGL and its Legal Entity Identifier (LEI) is 529900H4JD9LEALS6S16.",
   "legalName": "Bensberger Bank",
   "verified": false,
   "status": "live",
@@ -36,5 +37,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODED1BGL"
+  "bic": "GENODED1BGL",
+  "legalEntityIdentifier": "529900H4JD9LEALS6S16"
 }

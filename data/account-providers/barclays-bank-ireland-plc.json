@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Barclays Bank Ireland PLC",
+  "description": "Barclays Bank Ireland PLC is a retail bank headquartered in Dublin, Ireland. Its registered legal name is BARCLAYS EUROPE SE. Its legal form is Societas Europaea. GLEIF lists 2005 as its creation date. Its ultimate parent company is BARCLAYS PLC (United Kingdom). Its SWIFT/BIC code is BARCIE2DSEC and its Legal Entity Identifier (LEI) is 2G5BKIC2CB69PRJH1W31.",
   "legalName": "BARCLAYS BANK IRELAND PLC",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BARCIE2DSEC"
+  "bic": "BARCIE2DSEC",
+  "legalEntityIdentifier": "2G5BKIC2CB69PRJH1W31"
 }

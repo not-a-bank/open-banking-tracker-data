@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Harzer Volksbank eG",
+  "description": "Harzer Volksbank eG is a universal bank headquartered in Wernigerode, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GENODEF1QLB and its Legal Entity Identifier (LEI) is 5299001OKQX8MIF6CX78.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.harzer-volksbank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1QLB"
+  "bic": "GENODEF1QLB",
+  "legalEntityIdentifier": "5299001OKQX8MIF6CX78"
 }

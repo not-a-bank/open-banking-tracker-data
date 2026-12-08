@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Caja Rural San Jose Alcora",
+  "description": "Caja Rural San Jose Alcora is a universal bank headquartered in Alcora, l', Spain. Its registered legal name is CAJA RURAL SAN JOSE DE ALCORA S. COOP DE CREDITO V. Its legal form is Cooperativa de Credito. GLEIF lists 1925 as its creation date. Its SWIFT/BIC code is BCOEESMM113 and its Legal Entity Identifier (LEI) is 95980020140005485430.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/cr_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bde.es",
@@ -80,5 +81,6 @@
     "sourceUrl": "https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BCE/v1.1"
   },
   "bic": "BCOEESMM113",
-  "legalName": "Caja Rural San Jose Alcora"
+  "legalName": "Caja Rural San Jose Alcora",
+  "legalEntityIdentifier": "95980020140005485430"
 }

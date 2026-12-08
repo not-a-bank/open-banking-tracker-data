@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Hypo Vorarlberg",
+  "description": "Hypo Vorarlberg is a universal bank headquartered in Bregenz, Austria. Its registered legal name is HYPO VORARLBERG BANK AG. Its legal form is Aktiengesellschaft. GLEIF lists 1996 as its creation date. Its SWIFT/BIC code is HYPVAT2BXXX and its Legal Entity Identifier (LEI) is NS54DT27LJMDYN1YFP35.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/hypo_vorarlberg_oauth_client_at.svg",
   "verified": true,
   "websiteUrl": "https://www.hypovbg.at",
@@ -33,5 +34,6 @@
     "banksapi",
     "salt-edge"
   ],
-  "bic": "HYPVAT2BXXX"
+  "bic": "HYPVAT2BXXX",
+  "legalEntityIdentifier": "NS54DT27LJMDYN1YFP35"
 }

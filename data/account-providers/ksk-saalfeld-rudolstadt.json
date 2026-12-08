@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Saalfeld-Rudolstadt",
+  "description": "KSK Saalfeld-Rudolstadt is a universal bank headquartered in Saalfeld, Germany. Its registered legal name is Kreissparkasse Saalfeld-Rudolstadt. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1SAR and its Legal Entity Identifier (LEI) is 529900DFS6YI9LIZAJ72.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-saalfeld-rudolstadt.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1SAR"
+  "bic": "HELADEF1SAR",
+  "legalEntityIdentifier": "529900DFS6YI9LIZAJ72"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "DEUTSCHE BANK AG",
+  "description": "DEUTSCHE BANK AG is the Netherlands office of DEUTSCHE BANK AKTIENGESELLSCHAFT, which is headquartered in Frankfurt am Main, Germany. Its SWIFT/BIC code is DEUTNL2AXXX. The Legal Entity Identifier (LEI) of DEUTSCHE BANK AKTIENGESELLSCHAFT is 724500G414AWQVQ8WV64.",
   "legalName": "DEUTSCHE BANK AG",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "DEUTNL2AXXX"
+  "bic": "DEUTNL2AXXX",
+  "legalEntityIdentifier": "724500G414AWQVQ8WV64"
 }

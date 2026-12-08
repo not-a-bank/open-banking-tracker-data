@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banca Santa Giulia",
+  "description": "Banca Santa Giulia is a retail bank headquartered in Chiari, Italy. Its registered legal name is BANCA SANTA GIULIA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1984 as its creation date. Its SWIFT/BIC code is SGIUIT21 and its Legal Entity Identifier (LEI) is 8156003095855CBF7E98.",
   "legalName": "Banca Santa Giulia",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SGIUIT21"
+  "bic": "SGIUIT21",
+  "legalEntityIdentifier": "8156003095855CBF7E98"
 }

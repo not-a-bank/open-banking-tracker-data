@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Meißen",
+  "description": "Sparkasse Meißen is a retail bank headquartered in Riesa, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SOLADES1MEI and its Legal Entity Identifier (LEI) is 529900TYDYSH5ELZME80.",
   "legalName": "Sparkasse Meißen",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SOLADES1MEI"
+  "bic": "SOLADES1MEI",
+  "legalEntityIdentifier": "529900TYDYSH5ELZME80"
 }

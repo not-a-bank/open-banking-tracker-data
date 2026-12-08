@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SAS UNOFI",
+  "description": "SAS UNOFI is a financial institution headquartered in Paris, France. Its legal form is Société par actions simplifiée. GLEIF lists 2002 as its creation date. Its ultimate parent company is FINANCIERE THEMIS. Its SWIFT/BIC code is SAUFFRP1XXX and its Legal Entity Identifier (LEI) is 96950063IWFGHYR8SI09.",
   "legalName": "SAS UNOFI",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SAUFFRP1XXX"
+  "bic": "SAUFFRP1XXX",
+  "legalEntityIdentifier": "96950063IWFGHYR8SI09"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SGB-BANK S.A.",
+  "description": "SGB-BANK S.A. is a retail bank headquartered in Poznań, Poland. Its registered legal name is SGB-BANK SPÓŁKA AKCYJNA. Its legal form is Spółka akcyjna. GLEIF lists 2001 as its creation date. Its SWIFT/BIC code is GBWCPLPP and its Legal Entity Identifier (LEI) is 259400P9KF07OP2K5P83.",
   "legalName": "SGB-BANK S.A.",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GBWCPLPP"
+  "bic": "GBWCPLPP",
+  "legalEntityIdentifier": "259400P9KF07OP2K5P83"
 }

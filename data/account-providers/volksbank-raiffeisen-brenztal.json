@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Brenztal eG",
+  "description": "Volksbank Brenztal eG is a universal bank headquartered in Giengen an der Brenz, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1890 as its creation date. Its SWIFT/BIC code is GENODES1RNS and its Legal Entity Identifier (LEI) is 529900QCGTEJS0X6AA21.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-brenztal.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1RNS"
+  "bic": "GENODES1RNS",
+  "legalEntityIdentifier": "529900QCGTEJS0X6AA21"
 }

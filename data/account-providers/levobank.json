@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "levoBank",
+  "description": "levoBank is a retail bank headquartered in Lebach, Germany. Its registered legal name is levoBank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1986 as its creation date. Its SWIFT/BIC code is GENODE51LEB and its Legal Entity Identifier (LEI) is 529900P5SXLD86FO1N96.",
   "legalName": "levoBank",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE51LEB"
+  "bic": "GENODE51LEB",
+  "legalEntityIdentifier": "529900P5SXLD86FO1N96"
 }

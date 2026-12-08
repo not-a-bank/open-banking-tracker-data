@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Viersen",
+  "description": "Volksbank Viersen is a retail bank headquartered in Viersen, Germany. Its registered legal name is Volksbank Viersen e G. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1924 as its creation date. Its SWIFT/BIC code is GENODED1VSN and its Legal Entity Identifier (LEI) is 529900BQ2Y2140F0IC48.",
   "legalName": "Volksbank Viersen",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODED1VSN"
+  "bic": "GENODED1VSN",
+  "legalEntityIdentifier": "529900BQ2Y2140F0IC48"
 }

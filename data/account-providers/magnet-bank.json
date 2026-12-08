@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "MagNet Bank",
+  "description": "MagNet Bank is a retail bank headquartered in Budapest, Hungary. Its registered legal name is MagNet Magyar Közösségi Bank Zrt. Its legal form is Zártkörűen működő részvénytársaság. GLEIF lists 2008 as its creation date. Its SWIFT/BIC code is HBWEHUHB and its Legal Entity Identifier (LEI) is 529900ZI7XUPMMT8JF96.",
   "legalName": "MagNet Bank",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HBWEHUHB"
+  "bic": "HBWEHUHB",
+  "legalEntityIdentifier": "529900ZI7XUPMMT8JF96"
 }

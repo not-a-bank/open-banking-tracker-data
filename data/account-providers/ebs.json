@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "EBS",
+  "description": "EBS is a financial institution headquartered in Dublin, Ireland. Its registered legal name is EBS DESIGNATED ACTIVITY COMPANY. Its legal form is Designated Activity Company. GLEIF lists 2011 as its creation date. Its ultimate parent company is AIB GROUP PUBLIC LIMITED COMPANY. Its SWIFT/BIC code is EBSIIE2DSDD and its Legal Entity Identifier (LEI) is 549300QS0R6M20VUB380.",
   "legalName": "EBS",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "EBSIIE2DSDD"
+  "bic": "EBSIIE2DSDD",
+  "legalEntityIdentifier": "549300QS0R6M20VUB380"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Ostra Vetere",
+  "description": "BCC di Ostra Vetere is a private bank headquartered in Ostra Vetere, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI OSTRA VETERE SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1921 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRJL0 and its Legal Entity Identifier (LEI) is 213800WWEG2ERRNV4T32.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_ostra_vetere_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.ostravetere.bcc.it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRJL0"
+  "bic": "ICRAITRRJL0",
+  "legalEntityIdentifier": "213800WWEG2ERRNV4T32"
 }

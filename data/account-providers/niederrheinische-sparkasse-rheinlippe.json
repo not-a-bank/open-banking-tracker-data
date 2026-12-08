@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Niederrheinische Sparkasse RheinLippe",
+  "description": "Niederrheinische Sparkasse RheinLippe is a universal bank headquartered in Wesel, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is WELADED1WES and its Legal Entity Identifier (LEI) is 5299005S9J7CTFNBXH55.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/niederrheinische_sparkasse_rheinlippe_de.svg",
   "verified": false,
   "websiteUrl": "https://www.nispa.de",
@@ -39,5 +40,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "WELADED1WES"
+  "bic": "WELADED1WES",
+  "legalEntityIdentifier": "5299005S9J7CTFNBXH55"
 }

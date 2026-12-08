@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Demmin eG",
+  "description": "Volksbank Demmin eG is a universal bank headquartered in Demmin, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GENODEF1DM1 and its Legal Entity Identifier (LEI) is 529900FNO3XSY10KOB97.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-demmin.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1DM1"
+  "bic": "GENODEF1DM1",
+  "legalEntityIdentifier": "529900FNO3XSY10KOB97"
 }

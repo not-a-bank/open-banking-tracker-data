@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Skjern Bank Corporate",
+  "description": "Skjern Bank Corporate is a retail bank headquartered in Skjern, Denmark. Its registered legal name is SKJERN BANK A/S. Its legal form is Aktieselskab. GLEIF lists 1906 as its creation date. Its SWIFT/BIC code is SKJBDK22 and its Legal Entity Identifier (LEI) is 549300I3ZBJQDXA7AS20.",
   "legalName": "Skjern Bank Corporate",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SKJBDK22"
+  "bic": "SKJBDK22",
+  "legalEntityIdentifier": "549300I3ZBJQDXA7AS20"
 }

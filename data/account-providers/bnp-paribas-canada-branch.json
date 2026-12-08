@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BNP Paribas, Canada Branch",
+  "description": "BNP Paribas, Canada Branch is the Canada office of BNP PARIBAS, which is headquartered in Paris, France. Its SWIFT/BIC code is BNPACAMMVVV. The Legal Entity Identifier (LEI) of BNP PARIBAS is R0MUWSFPU8MPRO8K5P83.",
   "legalName": "BNP PARIBAS, CANADA BRANCH",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BNPACAMMVVV"
+  "bic": "BNPACAMMVVV",
+  "legalEntityIdentifier": "R0MUWSFPU8MPRO8K5P83"
 }

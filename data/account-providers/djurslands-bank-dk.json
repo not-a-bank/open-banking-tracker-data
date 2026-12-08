@@ -7,6 +7,7 @@
     "universal"
   ],
   "name": "Djurslands Bank",
+  "description": "Djurslands Bank is a universal bank headquartered in Grenaa, Denmark. Its registered legal name is DJURSLANDS BANK A/S. Its legal form is Aktieselskab. GLEIF lists 1965 as its creation date. Its SWIFT/BIC code is DJURDK22EUR and its Legal Entity Identifier (LEI) is 5299005QIT19WQ32N972.",
   "legalName": "DJURSLANDS BANK A/S",
   "verified": false,
   "icon": "https://ucarecdn.com/49abd7a4-74f2-419e-b4b0-a082e7894565/-/preview/170x170/-/crop/180x180/center/DK40713816.png",
@@ -62,5 +63,6 @@
   "webApplication": true,
   "mobileApps": [],
   "stockSymbol": null,
-  "bic": "DJURDK22EUR"
+  "bic": "DJURDK22EUR",
+  "legalEntityIdentifier": "5299005QIT19WQ32N972"
 }

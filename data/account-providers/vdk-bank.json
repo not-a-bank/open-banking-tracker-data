@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "VDK BANK",
+  "description": "vdk bank is a retail bank headquartered in Gent, Belgium. Its legal form is Naamloze vennootschap. GLEIF lists 1926 as its creation date. Its SWIFT/BIC code is VDSPBE22XXX and its Legal Entity Identifier (LEI) is 54930060Q00W1SRIUI57.",
   "legalName": "VDK BANK",
   "verified": false,
   "status": "live",
@@ -95,5 +96,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "VDSPBE22XXX"
+  "bic": "VDSPBE22XXX",
+  "legalEntityIdentifier": "54930060Q00W1SRIUI57"
 }

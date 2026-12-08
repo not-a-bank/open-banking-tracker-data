@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FINANCE BANK",
+  "description": "Finance Bank SAL is a retail bank headquartered in Beirut, Lebanon. Its legal form is Société anonyme libanaise. Its SWIFT/BIC code is FBLBLBBXXXX and its Legal Entity Identifier (LEI) is 894500GESI90GUNX4I61.",
   "legalName": "FINANCE BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "FBLBLBBXXXX"
+  "bic": "FBLBLBBXXXX",
+  "legalEntityIdentifier": "894500GESI90GUNX4I61"
 }

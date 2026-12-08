@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Mittlerer Schwarzwald eG",
+  "description": "Volksbank Mittlerer Schwarzwald eG is a universal bank headquartered in Wolfach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1907 as its creation date. Its SWIFT/BIC code is GENODE61KZT and its Legal Entity Identifier (LEI) is 5299009A1SAL2URXG283.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-msw.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61KZT"
+  "bic": "GENODE61KZT",
+  "legalEntityIdentifier": "5299009A1SAL2URXG283"
 }

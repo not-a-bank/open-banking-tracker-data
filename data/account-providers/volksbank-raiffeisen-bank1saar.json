@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Bank 1 Saar eG",
+  "description": "Bank 1 Saar eG is a universal bank headquartered in Saarbrücken, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2003 as its creation date. Its SWIFT/BIC code is SABADE5SXXX and its Legal Entity Identifier (LEI) is 5299007I4FXQ3DWNYO94.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.bank1saar.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SABADE5SXXX"
+  "bic": "SABADE5SXXX",
+  "legalEntityIdentifier": "5299007I4FXQ3DWNYO94"
 }

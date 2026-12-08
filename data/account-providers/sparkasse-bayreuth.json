@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Bayreuth",
+  "description": "Sparkasse Bayreuth is a retail bank headquartered in Bayreuth, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1SBT and its Legal Entity Identifier (LEI) is 529900PZGUNUKBMH0471.",
   "legalName": "Sparkasse Bayreuth",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BYLADEM1SBT"
+  "bic": "BYLADEM1SBT",
+  "legalEntityIdentifier": "529900PZGUNUKBMH0471"
 }

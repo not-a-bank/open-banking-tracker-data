@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "GLARNER KANTONALBANK",
+  "description": "Glarner Kantonalbank is a retail bank headquartered in Glarus, Switzerland. Its legal form is Spezialgesetzliche Aktiengesellschaft. GLEIF lists 1884 as its creation date. Its SWIFT/BIC code is GLKBCH22XXX and its Legal Entity Identifier (LEI) is 549300AY225QXN79YF87.",
   "legalName": "GLARNER KANTONALBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GLKBCH22XXX"
+  "bic": "GLKBCH22XXX",
+  "legalEntityIdentifier": "549300AY225QXN79YF87"
 }

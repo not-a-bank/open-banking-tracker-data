@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "PrimaCassa Credito Cooperativo FVG",
+  "description": "PrimaCassa Credito Cooperativo FVG is a private bank headquartered in Martignacco, Italy. Its registered legal name is PRIMACASSA - CREDITO COOPERATIVO FVG - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1906 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2T99A and its Legal Entity Identifier (LEI) is 81560016432945B31773.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/primacassa_credito_cooperativo_fvg_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/99999.htm",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CCRTIT2T99A"
+  "bic": "CCRTIT2T99A",
+  "legalEntityIdentifier": "81560016432945B31773"
 }

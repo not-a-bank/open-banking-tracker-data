@@ -7,6 +7,7 @@
     "universal"
   ],
   "name": "Aktia Bank",
+  "description": "Aktia Bank is a universal bank headquartered in Helsinki, Finland. Its registered legal name is Aktia Bank Abp. Its legal form is Julkinen osakeyhtiö. GLEIF lists 2008 as its creation date. Its SWIFT/BIC code is HELSFIHH and its Legal Entity Identifier (LEI) is 743700GC62JLHFBUND16.",
   "legalName": "Aktia Bank Abp",
   "ipoStatus": "public",
   "stockSymbol": "OMXH:AKTIA",
@@ -124,5 +125,6 @@
   "integrations": [],
   "platforms": [],
   "awards": [],
-  "bic": "HELSFIHH"
+  "bic": "HELSFIHH",
+  "legalEntityIdentifier": "743700GC62JLHFBUND16"
 }

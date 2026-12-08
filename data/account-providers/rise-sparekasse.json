@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Rise Sparekasse",
+  "description": "Rise Sparekasse is a retail bank headquartered in Ærøskøbing, Denmark. Its legal form is Særlig Finansiel virksomhed. GLEIF lists 1964 as its creation date. Its SWIFT/BIC code is RISEDK21 and its Legal Entity Identifier (LEI) is 213800MLL4APN9UP1J53.",
   "legalName": "Rise Sparekasse",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "RISEDK21"
+  "bic": "RISEDK21",
+  "legalEntityIdentifier": "213800MLL4APN9UP1J53"
 }

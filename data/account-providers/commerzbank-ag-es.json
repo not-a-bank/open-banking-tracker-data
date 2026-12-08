@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "COMMERZBANK AG",
+  "description": "COMMERZBANK AG is the Spain office of COMMERZBANK Aktiengesellschaft, which is headquartered in Frankfurt am Main, Germany. Its SWIFT/BIC code is COBAESMXXXX. The Legal Entity Identifier (LEI) of COMMERZBANK Aktiengesellschaft is 851WYGNLUQLFZBSYGB56.",
   "legalName": "COMMERZBANK AG",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "COBAESMXXXX"
+  "bic": "COBAESMXXXX",
+  "legalEntityIdentifier": "851WYGNLUQLFZBSYGB56"
 }

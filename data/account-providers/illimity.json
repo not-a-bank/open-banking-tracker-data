@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "illimity",
+  "description": "illimity is a private bank headquartered in Milano, Italy. Its registered legal name is ILLIMITY BANK S.P.A. IN FORMA ABBREVIATA \"ILLIMITY S.P.A.\". Its legal form is Società Per Azioni. GLEIF lists 2008 as its creation date. Its ultimate parent company is BANCA IFIS S.P.A. Its SWIFT/BIC code is ITTPIT2MXXX and its Legal Entity Identifier (LEI) is 815600A029117B20DD63.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/illimity_it.svg",
   "verified": false,
   "websiteUrl": "https://www.illimity.com/it",
@@ -37,5 +38,6 @@
     "tink"
   ],
   "bic": "ITTPIT2MXXX",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/illimity"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/illimity",
+  "legalEntityIdentifier": "815600A029117B20DD63"
 }

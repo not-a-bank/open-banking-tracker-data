@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Banca Capasso Antonio",
+  "description": "Banca Capasso Antonio is a private bank headquartered in Roma, Italy. Its registered legal name is BANCA CREDITO ATTIVO S.P.A. O IN FORMA ABBREVIATA \"BCA BANCA\". Its legal form is Società Per Azioni. GLEIF lists 1969 as its creation date. Its ultimate parent company is IBL ISTITUTO BANCARIO DEL LAVORO S.P.A. O IN FORMA ABBREVIATA IBL BANCA. Its SWIFT/BIC code is CAOTIT31 and its Legal Entity Identifier (LEI) is 815600154F8F91CF6B05.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bancacapasso_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancacapasso.it",
@@ -35,5 +36,6 @@
     "tink"
   ],
   "legalName": "Banca Capasso Antonio",
-  "bic": "CAOTIT31"
+  "bic": "CAOTIT31",
+  "legalEntityIdentifier": "815600154F8F91CF6B05"
 }

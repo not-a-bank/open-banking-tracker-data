@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "LANDESBANK SAAR",
+  "description": "Landesbank Saar is a retail bank headquartered in Saarbrücken, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1941 as its creation date. Its SWIFT/BIC code is SALADE55XXX and its Legal Entity Identifier (LEI) is 52990050SU0S4QQ4Z793.",
   "legalName": "LANDESBANK SAAR",
   "verified": false,
   "status": "live",
@@ -41,5 +42,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SALADE55XXX"
+  "bic": "SALADE55XXX",
+  "legalEntityIdentifier": "52990050SU0S4QQ4Z793"
 }

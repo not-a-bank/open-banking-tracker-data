@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank Straubing",
+  "description": "Raiffeisenbank Straubing is a retail bank headquartered in Straubing, Germany. Its registered legal name is Raiffeisenbank Straubing eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1970 as its creation date. Its SWIFT/BIC code is GENODEF1SR2 and its Legal Entity Identifier (LEI) is 529900NF26TL8TI2U277.",
   "legalName": "Raiffeisenbank Straubing",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1SR2"
+  "bic": "GENODEF1SR2",
+  "legalEntityIdentifier": "529900NF26TL8TI2U277"
 }

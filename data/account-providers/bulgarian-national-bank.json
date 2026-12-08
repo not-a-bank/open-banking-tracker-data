@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bulgarian National Bank",
+  "description": "Bulgarian National Bank is a retail bank headquartered in Sofia, Bulgaria. Its legal form is Legal Entity of Public Law. GLEIF lists 1879 as its creation date. Its SWIFT/BIC code is BNBGBGSFXXX and its Legal Entity Identifier (LEI) is 5299001WEKCK7E65TI48.",
   "legalName": "BULGARIAN NATIONAL BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BNBGBGSFXXX"
+  "bic": "BNBGBGSFXXX",
+  "legalEntityIdentifier": "5299001WEKCK7E65TI48"
 }

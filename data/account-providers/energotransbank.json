@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ENERGOTRANSBANK",
+  "description": "ENERGOTRANSBANK is a retail bank headquartered in Russia. Its registered legal name is CB \"ENERGOTRANSBANK\" (JSC). GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is ENGORU2KXXX and its Legal Entity Identifier (LEI) is 253400UEEJPNF0G35X65.",
   "legalName": "ENERGOTRANSBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ENGORU2KXXX"
+  "bic": "ENGORU2KXXX",
+  "legalEntityIdentifier": "253400UEEJPNF0G35X65"
 }

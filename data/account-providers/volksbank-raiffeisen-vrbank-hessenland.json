@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank HessenLand eG",
+  "description": "VR Bank HessenLand eG is a universal bank headquartered in Alsfeld, Germany. Its registered legal name is VR VerbundBank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1889 as its creation date. Its SWIFT/BIC code is GENODE51ALS and its Legal Entity Identifier (LEI) is 5299005WFRJFZHFAJN13.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-hessenland.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE51ALS"
+  "bic": "GENODE51ALS",
+  "legalEntityIdentifier": "5299005WFRJFZHFAJN13"
 }

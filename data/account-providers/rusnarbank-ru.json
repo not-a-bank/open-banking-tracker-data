@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "RUSNARBANK",
+  "description": "RUSNARBANK is a retail bank headquartered in Russia. Its registered legal name is Joint stock company Commercial bank \"RUSNARBANK\". GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is RUNBRUMMXXX and its Legal Entity Identifier (LEI) is 25340031B17DBDF14181.",
   "legalName": "RUSNARBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "RUNBRUMMXXX"
+  "bic": "RUNBRUMMXXX",
+  "legalEntityIdentifier": "25340031B17DBDF14181"
 }

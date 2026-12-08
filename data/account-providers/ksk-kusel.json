@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Kusel",
+  "description": "KSK Kusel is a universal bank headquartered in Kusel, Germany. Its registered legal name is Kreissparkasse Kusel. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is MALADE51KUS and its Legal Entity Identifier (LEI) is 529900BBD7C7JXDKE759.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-kusel.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MALADE51KUS"
+  "bic": "MALADE51KUS",
+  "legalEntityIdentifier": "529900BBD7C7JXDKE759"
 }

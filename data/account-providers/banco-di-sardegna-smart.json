@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banco di Sardegna Smart",
+  "description": "Banco di Sardegna Smart is a retail bank headquartered in Cagliari, Italy. Its registered legal name is BANCO DI SARDEGNA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1992 as its creation date. Its ultimate parent company is BPER BANCA S.P.A. Its SWIFT/BIC code is SARDIT31 and its Legal Entity Identifier (LEI) is 549300VD62S16PRFF473.",
   "legalName": "Banco di Sardegna Smart",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SARDIT31"
+  "bic": "SARDIT31",
+  "legalEntityIdentifier": "549300VD62S16PRFF473"
 }

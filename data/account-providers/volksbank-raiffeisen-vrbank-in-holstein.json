@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank in Holstein eG",
+  "description": "VR Bank in Holstein eG is a universal bank headquartered in Pinneberg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1927 as its creation date. Its SWIFT/BIC code is GENODEF1PIN and its Legal Entity Identifier (LEI) is 529900MRB4F62DNHSA61.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-in-holstein.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1PIN"
+  "bic": "GENODEF1PIN",
+  "legalEntityIdentifier": "529900MRB4F62DNHSA61"
 }

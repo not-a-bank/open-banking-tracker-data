@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Cynergy Bank",
+  "description": "Cynergy Bank is a retail bank headquartered in London, the United Kingdom. Its registered legal name is CYNERGY BANK PLC. Its legal form is Public Limited Company. GLEIF lists 2003 as its creation date. Its SWIFT/BIC code is BCYPGB2LXXX and its Legal Entity Identifier (LEI) is 2138008LEZ3ZLF8HJ541.",
   "legalName": "Cynergy Bank Ltd",
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -96,5 +97,6 @@
   "stack": [
     "swagger"
   ],
-  "bic": "BCYPGB2LXXX"
+  "bic": "BCYPGB2LXXX",
+  "legalEntityIdentifier": "2138008LEZ3ZLF8HJ541"
 }

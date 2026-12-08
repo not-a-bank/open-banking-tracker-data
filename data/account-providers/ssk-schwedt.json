@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Schwedt",
+  "description": "SSK Schwedt is a universal bank headquartered in Schwedt /Oder, Germany. Its registered legal name is Stadtsparkasse Schwedt. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1990 as its creation date. Its SWIFT/BIC code is WELADED1UMX and its Legal Entity Identifier (LEI) is 529900QBI3R5MK9DI295.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-schwedt.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1UMX"
+  "bic": "WELADED1UMX",
+  "legalEntityIdentifier": "529900QBI3R5MK9DI295"
 }

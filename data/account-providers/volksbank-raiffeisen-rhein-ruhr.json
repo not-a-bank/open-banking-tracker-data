@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Rhein-Ruhr eG",
+  "description": "Volksbank Rhein-Ruhr eG is a universal bank headquartered in Duisburg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1897 as its creation date. Its SWIFT/BIC code is GENODED1VRR and its Legal Entity Identifier (LEI) is 529900RBVBIDM0RMJ748.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-rhein-ruhr.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODED1VRR"
+  "bic": "GENODED1VRR",
+  "legalEntityIdentifier": "529900RBVBIDM0RMJ748"
 }

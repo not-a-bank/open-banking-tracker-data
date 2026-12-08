@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Cronbank",
+  "description": "Cronbank is a retail bank headquartered in Dreieich, Germany. Its registered legal name is CRONBANK Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is GENODE51CRO and its Legal Entity Identifier (LEI) is 529900EKHINI3PE9J144.",
   "legalName": "Cronbank",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE51CRO"
+  "bic": "GENODE51CRO",
+  "legalEntityIdentifier": "529900EKHINI3PE9J144"
 }

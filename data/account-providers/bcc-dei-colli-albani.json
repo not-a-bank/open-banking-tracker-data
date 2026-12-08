@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Dei Colli Albani",
+  "description": "BCC Dei Colli Albani is a private bank headquartered in Genzano Di Roma, Italy. Its registered legal name is BANCA COLLI ALBANI E NETTUNO CREDITO COOPERATIVO - SOCIETA' COOPE RATIVA. Its legal form is Società Cooperativa. GLEIF lists 1947 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRQF0 and its Legal Entity Identifier (LEI) is 8156003E7C83E0E5A794.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_dei_colli_albani_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bcccollialbani.it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRQF0"
+  "bic": "ICRAITRRQF0",
+  "legalEntityIdentifier": "8156003E7C83E0E5A794"
 }

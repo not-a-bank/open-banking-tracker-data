@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "WiZink",
+  "description": "WiZink is a universal bank headquartered in Madrid, Spain. Its registered legal name is WIZINK BANK SA. Its legal form is Sociedad Anonima. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is POPLESMM and its Legal Entity Identifier (LEI) is 549300Q17EOFMB1AGS79.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/wizink_es.svg",
   "verified": false,
   "websiteUrl": "https://www.wizink.es",
@@ -78,5 +79,6 @@
     "status": "available",
     "sourceUrl": "https://market.apis-i.redsys.es/psd2/xs2a/nodos/wizink"
   },
-  "bic": "POPLESMM"
+  "bic": "POPLESMM",
+  "legalEntityIdentifier": "549300Q17EOFMB1AGS79"
 }

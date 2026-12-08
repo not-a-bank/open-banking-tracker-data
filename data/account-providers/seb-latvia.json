@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SEB Latvia",
+  "description": "SEB Latvia is a retail bank headquartered in Riga, Latvia. Its registered legal name is AS \"SEB BANKA\". Its legal form is Akciju sabiedrība. GLEIF lists 1993 as its creation date. Its ultimate parent company is Skandinaviska Enskilda Banken AB (Sweden). Its SWIFT/BIC code is UNLALV2X and its Legal Entity Identifier (LEI) is 549300YW95G1VBBGGV07.",
   "legalName": "SEB Latvia",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "UNLALV2X"
+  "bic": "UNLALV2X",
+  "legalEntityIdentifier": "549300YW95G1VBBGGV07"
 }

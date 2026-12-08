@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Bamberg",
+  "description": "SPK Bamberg is a universal bank headquartered in Bamberg, Germany. Its registered legal name is Sparkasse Bamberg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1996 as its creation date. Its SWIFT/BIC code is BYLADEM1SKB and its Legal Entity Identifier (LEI) is 52990020SMIEX1JAAC63.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-bamberg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1SKB"
+  "bic": "BYLADEM1SKB",
+  "legalEntityIdentifier": "52990020SMIEX1JAAC63"
 }

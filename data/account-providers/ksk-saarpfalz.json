@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Saarpfalz",
+  "description": "KSK Saarpfalz is a universal bank headquartered in Homburg, Germany. Its registered legal name is Kreissparkasse Saarpfalz. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SALADE51HOM and its Legal Entity Identifier (LEI) is 5299001BHV0GYRSE1192.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-saarpfalz.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SALADE51HOM"
+  "bic": "SALADE51HOM",
+  "legalEntityIdentifier": "5299001BHV0GYRSE1192"
 }

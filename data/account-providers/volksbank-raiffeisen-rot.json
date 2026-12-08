@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Rot eG",
+  "description": "Volksbank Rot eG is a universal bank headquartered in Sankt Leon-Rot, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1896 as its creation date. Its SWIFT/BIC code is GENODE61LRO and its Legal Entity Identifier (LEI) is 529900CZRU19C9QD1F05.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-rot.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE61LRO"
+  "bic": "GENODE61LRO",
+  "legalEntityIdentifier": "529900CZRU19C9QD1F05"
 }

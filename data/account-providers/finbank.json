@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FINBANK",
+  "description": "FINBANK is a retail bank headquartered in Bujumbura, Burundi. Its registered legal name is FINBANK S.A. Its SWIFT/BIC code is FIKNBIBIXXX and its Legal Entity Identifier (LEI) is 2138005FD9MF6EWMPQ38.",
   "legalName": "FINBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "FIKNBIBIXXX"
+  "bic": "FIKNBIBIXXX",
+  "legalEntityIdentifier": "2138005FD9MF6EWMPQ38"
 }

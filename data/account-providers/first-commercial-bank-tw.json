@@ -7,6 +7,7 @@
     "commercial"
   ],
   "name": "First Commercial Bank",
+  "description": "First Commercial Bank is a commercial bank headquartered in Taipei, Taiwan. Its registered legal name is FIRST COMMERCIAL BANK, LTD. GLEIF lists 1949 as its creation date. Its ultimate parent company is First Financial Holding Co. Ltd. Its SWIFT/BIC code is FCBKTWTPXXX and its Legal Entity Identifier (LEI) is 5493003NOCSC6LUWUF03.",
   "legalName": "First Commercial Bank, Ltd.",
   "ipoStatus": "public",
   "stockSymbol": "TWSE:2892",
@@ -50,7 +51,9 @@
     {
       "label": "Account Information",
       "type": "accountInformation",
-      "categories": ["accounts"],
+      "categories": [
+        "accounts"
+      ],
       "description": "OBIE AISP specification for retrieving account information and transaction data.",
       "documentationUrl": "https://openapi.firstbank.com.tw/en/home.html",
       "apiReferenceUrl": null,
@@ -62,7 +65,9 @@
     {
       "label": "Payment Initiation",
       "type": "paymentInitiation",
-      "categories": ["payments"],
+      "categories": [
+        "payments"
+      ],
       "description": "OBIE PISP specification for initiating general payment orders.",
       "documentationUrl": "https://openapi.firstbank.com.tw/en/home.html",
       "apiReferenceUrl": null,
@@ -74,7 +79,9 @@
     {
       "label": "Funds Confirmation",
       "type": "fundsConfirmation",
-      "categories": ["funds"],
+      "categories": [
+        "funds"
+      ],
       "description": "OBIE CBPII specification for confirming availability of funds.",
       "documentationUrl": "https://openapi.firstbank.com.tw/en/home.html",
       "apiReferenceUrl": null,
@@ -112,5 +119,6 @@
   "integrations": [],
   "platforms": [],
   "awards": [],
-  "bic": "FCBKTWTPXXX"
+  "bic": "FCBKTWTPXXX",
+  "legalEntityIdentifier": "5493003NOCSC6LUWUF03"
 }

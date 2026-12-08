@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SVEA Bank",
+  "description": "SVEA Bank is a retail bank headquartered in Solna, Sweden. Its registered legal name is Svea Bank AB. Its legal form is Bankaktiebolag. GLEIF lists 1972 as its creation date. Its SWIFT/BIC code is SVEASESS and its Legal Entity Identifier (LEI) is 54930034HWW2QC4U7Z48.",
   "legalName": "SVEA Bank",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "stateOwned": false,
   "stockSymbol": null,
   "bic": "SVEASESS",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/svea-bank"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/svea-bank",
+  "legalEntityIdentifier": "54930034HWW2QC4U7Z48"
 }

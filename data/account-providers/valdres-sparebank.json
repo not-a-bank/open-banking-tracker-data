@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Valdres Sparebank",
+  "description": "Valdres Sparebank is a retail bank headquartered in Slidre, Norway. Its legal form is Sparebank. GLEIF lists 1860 as its creation date. Its SWIFT/BIC code is VESLNO21 and its Legal Entity Identifier (LEI) is 5967007LIEEXZX6QVC82.",
   "legalName": "Valdres Sparebank",
   "verified": false,
   "status": "live",
@@ -66,5 +67,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "VESLNO21"
+  "bic": "VESLNO21",
+  "legalEntityIdentifier": "5967007LIEEXZX6QVC82"
 }

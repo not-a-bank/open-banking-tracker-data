@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Brühler Bank",
+  "description": "Brühler Bank is a retail bank headquartered in Brühl, Germany. Its registered legal name is Brühler Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1971 as its creation date. Its SWIFT/BIC code is GENODED1BRL and its Legal Entity Identifier (LEI) is 529900SU9499SQ6N8G87.",
   "legalName": "Brühler Bank",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODED1BRL"
+  "bic": "GENODED1BRL",
+  "legalEntityIdentifier": "529900SU9499SQ6N8G87"
 }

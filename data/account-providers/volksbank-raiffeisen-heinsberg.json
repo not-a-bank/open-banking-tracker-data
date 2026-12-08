@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Heinsberg eG",
+  "description": "Volksbank Heinsberg eG is a universal bank headquartered in Heinsberg, Germany. Its registered legal name is Volksbank im Westen eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1895 as its creation date. Its SWIFT/BIC code is GENODED1HRB and its Legal Entity Identifier (LEI) is 529900T9WPBNVHZ7X372.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-heinsberg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1HRB"
+  "bic": "GENODED1HRB",
+  "legalEntityIdentifier": "529900T9WPBNVHZ7X372"
 }

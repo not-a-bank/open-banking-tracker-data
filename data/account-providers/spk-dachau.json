@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Dachau",
+  "description": "SPK Dachau is a universal bank headquartered in Dachau, Germany. Its registered legal name is Sparkasse Dachau. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1DAH and its Legal Entity Identifier (LEI) is 529900G6UCC7ITW6FJ76.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-dachau.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1DAH"
+  "bic": "BYLADEM1DAH",
+  "legalEntityIdentifier": "529900G6UCC7ITW6FJ76"
 }

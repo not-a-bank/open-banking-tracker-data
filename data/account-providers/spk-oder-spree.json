@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Oder-Spree",
+  "description": "SPK Oder-Spree is a universal bank headquartered in Frankfurt (Oder), Germany. Its registered legal name is Sparkasse Oder-Spree. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is WELADED1LOS and its Legal Entity Identifier (LEI) is 529900AMQUYPTRK56V94.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.s-os.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1LOS"
+  "bic": "WELADED1LOS",
+  "legalEntityIdentifier": "529900AMQUYPTRK56V94"
 }

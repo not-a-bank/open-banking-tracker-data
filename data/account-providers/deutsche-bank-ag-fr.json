@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "DEUTSCHE BANK AG",
+  "description": "DEUTSCHE BANK AG is the France office of DEUTSCHE BANK AKTIENGESELLSCHAFT, which is headquartered in Frankfurt am Main, Germany. Its SWIFT/BIC code is DEUTFRPPXXX. The Legal Entity Identifier (LEI) of DEUTSCHE BANK AKTIENGESELLSCHAFT is 529900IH9V4I3VHQVO92.",
   "legalName": "DEUTSCHE BANK AG",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "DEUTFRPPXXX"
+  "bic": "DEUTFRPPXXX",
+  "legalEntityIdentifier": "529900IH9V4I3VHQVO92"
 }

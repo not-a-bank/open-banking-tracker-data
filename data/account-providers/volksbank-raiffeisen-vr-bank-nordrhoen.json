@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank NordRhön eG",
+  "description": "VR-Bank NordRhön eG is a universal bank headquartered in Hünfeld, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1878 as its creation date. Its SWIFT/BIC code is GENODEF1HUE and its Legal Entity Identifier (LEI) is 529900JDNFGNWFDT0F88.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-bank-nordrhoen.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1HUE"
+  "bic": "GENODEF1HUE",
+  "legalEntityIdentifier": "529900JDNFGNWFDT0F88"
 }

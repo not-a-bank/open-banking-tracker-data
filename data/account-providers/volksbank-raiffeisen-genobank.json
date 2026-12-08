@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "GENO BANK ESSEN eG",
+  "description": "GENO BANK ESSEN eG is a universal bank headquartered in Essen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODEM1GBE and its Legal Entity Identifier (LEI) is 5299008M5D5QGM9F2M17.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.genobank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1GBE"
+  "bic": "GENODEM1GBE",
+  "legalEntityIdentifier": "5299008M5D5QGM9F2M17"
 }

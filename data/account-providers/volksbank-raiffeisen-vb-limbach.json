@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Limbach eG",
+  "description": "Volksbank Limbach eG is a universal bank headquartered in Limbach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1901 as its creation date. Its SWIFT/BIC code is GENODE61LMB and its Legal Entity Identifier (LEI) is 529900TGONABTUJ96595.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-limbach.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61LMB"
+  "bic": "GENODE61LMB",
+  "legalEntityIdentifier": "529900TGONABTUJ96595"
 }

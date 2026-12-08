@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "DKM Darlehnskasse Münster eG",
+  "description": "DKM Darlehnskasse Münster eG is a universal bank headquartered in Münster, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1961 as its creation date. Its SWIFT/BIC code is GENODEM1DKM and its Legal Entity Identifier (LEI) is 529900RSKB4L1LC0HT02.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.dkm.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1DKM"
+  "bic": "GENODEM1DKM",
+  "legalEntityIdentifier": "529900RSKB4L1LC0HT02"
 }

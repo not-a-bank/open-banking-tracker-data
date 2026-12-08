@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banque CPH",
+  "description": "Banque CPH is a retail bank headquartered in Tournai, Belgium. Its legal form is Coöperatieve vennootschap. GLEIF lists 1930 as its creation date. Its SWIFT/BIC code is CPHBBE75XXX and its Legal Entity Identifier (LEI) is 549300GN1OZCOY5S7285.",
   "legalName": "Banque CPH",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CPHBBE75XXX"
+  "bic": "CPHBBE75XXX",
+  "legalEntityIdentifier": "549300GN1OZCOY5S7285"
 }

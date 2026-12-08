@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Lahr",
+  "description": "Volksbank Lahr is a retail bank headquartered in Lahr, Germany. Its registered legal name is Volksbank Lahr eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1870 as its creation date. Its SWIFT/BIC code is GENODE61LAH and its Legal Entity Identifier (LEI) is 529900VZ18VEA57VLE08.",
   "legalName": "Volksbank Lahr",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61LAH"
+  "bic": "GENODE61LAH",
+  "legalEntityIdentifier": "529900VZ18VEA57VLE08"
 }

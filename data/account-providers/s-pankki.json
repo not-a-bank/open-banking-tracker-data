@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "S-Pankki",
+  "description": "S-Pankki is a retail bank headquartered in Helsinki, Finland. Its registered legal name is S-Pankki Oyj. Its legal form is Julkinen osakeyhtiö. GLEIF lists 2013 as its creation date. Its SWIFT/BIC code is SBANFIHH and its Legal Entity Identifier (LEI) is 743700FTBNXAUN57RH30.",
   "legalName": "S-Pankki",
   "verified": false,
   "status": "live",
@@ -92,5 +93,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SBANFIHH"
+  "bic": "SBANFIHH",
+  "legalEntityIdentifier": "743700FTBNXAUN57RH30"
 }

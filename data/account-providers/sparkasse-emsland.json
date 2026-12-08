@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Emsland",
+  "description": "Sparkasse Emsland is a retail bank headquartered in Meppen, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is NOLADE21EMS and its Legal Entity Identifier (LEI) is 529900JR1L6WNLIJJD61.",
   "legalName": "Sparkasse Emsland",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NOLADE21EMS"
+  "bic": "NOLADE21EMS",
+  "legalEntityIdentifier": "529900JR1L6WNLIJJD61"
 }

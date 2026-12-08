@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Postepay (Prepagata)",
+  "description": "Postepay (Prepagata) is a private bank headquartered in Roma, Italy. Its registered legal name is POSTEPAY S.P.A. Its legal form is Società Per Azioni. GLEIF lists 2001 as its creation date. Its ultimate parent company is POSTE ITALIANE - SOCIETA' PER AZIONI. Its SWIFT/BIC code is PPAYITR1 and its Legal Entity Identifier (LEI) is 81560006CC40E9A86833.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/poste_italiane_it.svg",
   "verified": false,
   "websiteUrl": "https://postepay.poste.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "PPAYITR1"
+  "bic": "PPAYITR1",
+  "legalEntityIdentifier": "81560006CC40E9A86833"
 }

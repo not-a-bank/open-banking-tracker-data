@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "UBS AG AUSTRALIA BRANCH",
+  "description": "UBS AG AUSTRALIA BRANCH is the Australia office of UBS AG, which is headquartered in Zurich, Switzerland. Its SWIFT/BIC code is UBSWAU2SXXX. The Legal Entity Identifier (LEI) of UBS AG is BFM8T61CT2L1QCEMIK50.",
   "legalName": "UBS AG AUSTRALIA BRANCH",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "UBSWAU2SXXX"
+  "bic": "UBSWAU2SXXX",
+  "legalEntityIdentifier": "BFM8T61CT2L1QCEMIK50"
 }

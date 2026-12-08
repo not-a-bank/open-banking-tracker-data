@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "DEUTSCHE BANK A.G.",
+  "description": "DEUTSCHE BANK A.G. is the Belgium office of DEUTSCHE BANK AKTIENGESELLSCHAFT, which is headquartered in Frankfurt am Main, Germany. Its SWIFT/BIC code is DEUTBEBEXXX. The Legal Entity Identifier (LEI) of DEUTSCHE BANK AKTIENGESELLSCHAFT is 7LTWFZYICNSX8D621K86.",
   "legalName": "DEUTSCHE BANK A.G.",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "DEUTBEBEXXX"
+  "bic": "DEUTBEBEXXX",
+  "legalEntityIdentifier": "7LTWFZYICNSX8D621K86"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Nest Bank Corporate",
+  "description": "Nest Bank Corporate is a retail bank headquartered in Warszawa, Poland. Its registered legal name is Nest Bank Spółka Akcyjna. Its legal form is Spółka akcyjna. GLEIF lists 2001 as its creation date. Its SWIFT/BIC code is NESBPLPW and its Legal Entity Identifier (LEI) is 259400WNAOMT2E4OIS38.",
   "legalName": "Nest Bank Corporate",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NESBPLPW"
+  "bic": "NESBPLPW",
+  "legalEntityIdentifier": "259400WNAOMT2E4OIS38"
 }

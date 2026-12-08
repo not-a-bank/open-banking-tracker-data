@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "BNP PARIBAS",
+  "description": "BNP PARIBAS is the Hong Kong SAR China office of BNP PARIBAS, which is headquartered in Paris, France. Its SWIFT/BIC code is BNPAHKHHXXX. The Legal Entity Identifier (LEI) of BNP PARIBAS is R0MUWSFPU8MPRO8K5P83.",
   "legalName": "BNP PARIBAS",
   "verified": false,
   "status": "live",
@@ -101,5 +102,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": "EPA:BNP",
-  "bic": "BNPAHKHHXXX"
+  "bic": "BNPAHKHHXXX",
+  "legalEntityIdentifier": "R0MUWSFPU8MPRO8K5P83"
 }

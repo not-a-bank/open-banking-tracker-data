@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Mittlerer Neckar eG",
+  "description": "Volksbank Mittlerer Neckar eG is a universal bank headquartered in Esslingen am Neckar, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1870 as its creation date. Its SWIFT/BIC code is GENODES1NUE and its Legal Entity Identifier (LEI) is 529900HHCMGEXXJAGA76.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.v-mn.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1NUE"
+  "bic": "GENODES1NUE",
+  "legalEntityIdentifier": "529900HHCMGEXXJAGA76"
 }

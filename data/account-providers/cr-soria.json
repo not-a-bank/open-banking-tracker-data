@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Caja Rural Soria",
+  "description": "Caja Rural Soria is a universal bank headquartered in Soria, Spain. Its registered legal name is CAJA RURAL DE SORIA SOCIEDAD COOPERATIVA DE CREDITO. Its legal form is Cooperativa de Credito. GLEIF lists 1960 as its creation date. Its SWIFT/BIC code is BCOEESMM017 and its Legal Entity Identifier (LEI) is 95980020140005396966.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/cr_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bde.es",
@@ -79,5 +80,6 @@
     "sourceUrl": "https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BCE/v1.1"
   },
   "bic": "BCOEESMM017",
-  "legalName": "Caja Rural Soria"
+  "legalName": "Caja Rural Soria",
+  "legalEntityIdentifier": "95980020140005396966"
 }

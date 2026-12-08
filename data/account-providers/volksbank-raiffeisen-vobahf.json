@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank eG Horb-Freudenstadt",
+  "description": "Volksbank eG Horb-Freudenstadt is a universal bank headquartered in Freudenstadt, Germany. Its registered legal name is Volksbank Nordschwarzwald eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1872 as its creation date. Its SWIFT/BIC code is GENODES1FDS and its Legal Entity Identifier (LEI) is 529900H5V9U8I2K26D19.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-fds.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1FDS"
+  "bic": "GENODES1FDS",
+  "legalEntityIdentifier": "529900H5V9U8I2K26D19"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cassa di Risparmio di Fermo",
+  "description": "Cassa di Risparmio di Fermo is a private bank headquartered in Fermo, Italy. Its registered legal name is CASSA DI RISPARMIO DI FERMO SPA. Its legal form is Società Per Azioni. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is CRFEIT3FXXX and its Legal Entity Identifier (LEI) is 81560017C4A61A529235.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/carifermo_it.svg",
   "verified": false,
   "websiteUrl": "https://www.carifermo.it",
@@ -33,5 +34,6 @@
     "salt-edge",
     "zenith"
   ],
-  "bic": "CRFEIT3FXXX"
+  "bic": "CRFEIT3FXXX",
+  "legalEntityIdentifier": "81560017C4A61A529235"
 }

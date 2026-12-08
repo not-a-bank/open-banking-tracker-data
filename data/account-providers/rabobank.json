@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Rabobank",
+  "description": "Rabobank is a retail bank headquartered in Utrecht, the Netherlands. Its registered legal name is Coöperatieve Rabobank U.A. Its legal form is Coöperatie. GLEIF lists 1970 as its creation date. Its SWIFT/BIC code is RABONL2U and its Legal Entity Identifier (LEI) is DG3RU1DBUFHT4ZF9WN62.",
   "legalName": "Rabobank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "RABONL2U"
+  "bic": "RABONL2U",
+  "legalEntityIdentifier": "DG3RU1DBUFHT4ZF9WN62"
 }

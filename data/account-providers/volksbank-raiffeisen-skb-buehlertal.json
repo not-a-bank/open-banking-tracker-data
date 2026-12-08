@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Spar- und Kreditbank Bühlertal eG",
+  "description": "Spar- und Kreditbank Bühlertal eG is a universal bank headquartered in Bühlertal, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1890 as its creation date. Its SWIFT/BIC code is GENODE61BHT and its Legal Entity Identifier (LEI) is 529900592WLTRIGATR51.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.skb-buehlertal.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61BHT"
+  "bic": "GENODE61BHT",
+  "legalEntityIdentifier": "529900592WLTRIGATR51"
 }

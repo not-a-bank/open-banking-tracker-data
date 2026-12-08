@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Mülheim a.d. Ruhr",
+  "description": "SPK Mülheim a.d. Ruhr is a universal bank headquartered in Mülheim an der Ruhr, Germany. Its registered legal name is Sparkasse Mülheim an der Ruhr. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SPMHDE3EXXX and its Legal Entity Identifier (LEI) is 529900ZKHIYCD4HX7360.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-muelheim-ruhr.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SPMHDE3EXXX"
+  "bic": "SPMHDE3EXXX",
+  "legalEntityIdentifier": "529900ZKHIYCD4HX7360"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Wiedenbrück",
+  "description": "KSK Wiedenbrück is a universal bank headquartered in Rheda-Wiedenbrück, Germany. Its registered legal name is Kreissparkasse Halle-Wiedenbrück. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1995 as its creation date. Its SWIFT/BIC code is WELADED1WDB and its Legal Entity Identifier (LEI) is 529900CDFH7GJ76LXH43.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kskwd.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1WDB"
+  "bic": "WELADED1WDB",
+  "legalEntityIdentifier": "529900CDFH7GJ76LXH43"
 }

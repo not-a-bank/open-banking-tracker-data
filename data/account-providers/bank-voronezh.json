@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANK VORONEZH",
+  "description": "BANK VORONEZH is a retail bank headquartered in Russia. Its registered legal name is Joint-stock company \"Bank Voronezh\". GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is VORZRUM1XXX and its Legal Entity Identifier (LEI) is 253400HG4LFS780VDR17.",
   "legalName": "BANK VORONEZH",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "VORZRUM1XXX"
+  "bic": "VORZRUM1XXX",
+  "legalEntityIdentifier": "253400HG4LFS780VDR17"
 }

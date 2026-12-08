@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Grafschafter Volksbank eG",
+  "description": "Grafschafter Volksbank eG is a universal bank headquartered in Nordhorn, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1921 as its creation date. Its SWIFT/BIC code is GENODEF1NEV and its Legal Entity Identifier (LEI) is 529900T5ON7PES0TL534.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.grafschafter-volksbank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1NEV"
+  "bic": "GENODEF1NEV",
+  "legalEntityIdentifier": "529900T5ON7PES0TL534"
 }

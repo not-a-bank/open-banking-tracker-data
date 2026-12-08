@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Rhein-Erft-Köln eG",
+  "description": "Volksbank Rhein-Erft-Köln eG is a universal bank headquartered in Hürth, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1901 as its creation date. Its SWIFT/BIC code is GENODED1FHH and its Legal Entity Identifier (LEI) is 5299009WBL493K1UK415.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-rhein-erft-koeln.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODED1FHH"
+  "bic": "GENODED1FHH",
+  "legalEntityIdentifier": "5299009WBL493K1UK415"
 }

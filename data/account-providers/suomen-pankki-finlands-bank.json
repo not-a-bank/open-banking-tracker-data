@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SUOMEN PANKKI - FINLANDS BANK",
+  "description": "Suomen Pankki is a retail bank headquartered in Helsinki, Finland. Its legal form is Erillishallinnollinen valtion laitos. GLEIF lists 1978 as its creation date. Its SWIFT/BIC code is SPFBFIHHXXX and its Legal Entity Identifier (LEI) is 7437007ALEZNCJGTGA67.",
   "legalName": "SUOMEN PANKKI - FINLANDS BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SPFBFIHHXXX"
+  "bic": "SPFBFIHHXXX",
+  "legalEntityIdentifier": "7437007ALEZNCJGTGA67"
 }

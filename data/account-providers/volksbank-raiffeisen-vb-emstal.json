@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Emstal eG",
+  "description": "Volksbank Emstal eG is a universal bank headquartered in Lathen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is GENODEF1LTH and its Legal Entity Identifier (LEI) is 529900Z8NURZEOHKWK86.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-emstal.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1LTH"
+  "bic": "GENODEF1LTH",
+  "legalEntityIdentifier": "529900Z8NURZEOHKWK86"
 }

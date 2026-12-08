@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "COMMERZBANK AG",
+  "description": "COMMERZBANK Aktiengesellschaft is a retail bank headquartered in Frankfurt am Main, Germany. Its legal form is Aktiengesellschaft. GLEIF lists 1952 as its creation date. Its SWIFT/BIC code is COBADEFFXXX and its Legal Entity Identifier (LEI) is 851WYGNLUQLFZBSYGB56.",
   "legalName": "COMMERZBANK AG",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "COBADEFFXXX"
+  "bic": "COBADEFFXXX",
+  "legalEntityIdentifier": "851WYGNLUQLFZBSYGB56"
 }

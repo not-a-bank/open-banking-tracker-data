@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "J&T BANKA",
+  "description": "J&T BANKA is the Germany office of J&T BANKA, a.s., which is headquartered in Praha 8, Czechia. Its SWIFT/BIC code is JTBPDEFFXXX. The Legal Entity Identifier (LEI) of J&T BANKA, a.s. is 31570010000000043842.",
   "legalName": "J&T BANKA",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "JTBPDEFFXXX"
+  "bic": "JTBPDEFFXXX",
+  "legalEntityIdentifier": "31570010000000043842"
 }

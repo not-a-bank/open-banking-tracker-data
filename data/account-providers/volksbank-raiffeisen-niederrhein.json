@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Niederrhein eG",
+  "description": "Volksbank Niederrhein eG is a universal bank headquartered in Alpen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1901 as its creation date. Its SWIFT/BIC code is GENODED1NRH and its Legal Entity Identifier (LEI) is 529900SH7SAVJN3TFQ06.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-niederrhein.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1NRH"
+  "bic": "GENODED1NRH",
+  "legalEntityIdentifier": "529900SH7SAVJN3TFQ06"
 }

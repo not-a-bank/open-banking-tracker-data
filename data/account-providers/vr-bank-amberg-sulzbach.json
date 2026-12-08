@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "VR Bank Amberg-Sulzbach",
+  "description": "VR Bank Amberg-Sulzbach is a retail bank headquartered in Sulzbach-Rosenberg, Germany. Its registered legal name is VR Bank Amberg-Sulzbach eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1870 as its creation date. Its SWIFT/BIC code is GENODEF1AMV and its Legal Entity Identifier (LEI) is 529900AC1I6EBNC45I23.",
   "legalName": "VR Bank Amberg-Sulzbach",
   "verified": false,
   "status": "live",
@@ -32,5 +33,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1AMV"
+  "bic": "GENODEF1AMV",
+  "legalEntityIdentifier": "529900AC1I6EBNC45I23"
 }

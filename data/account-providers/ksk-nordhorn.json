@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Nordhorn",
+  "description": "KSK Nordhorn is a universal bank headquartered in Nordhorn, Germany. Its registered legal name is Kreissparkasse Grafschaft Bentheim zu Nordhorn. Its legal form is HRA Juristische Person. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is NOLADE21NOH and its Legal Entity Identifier (LEI) is 529900MBX1YTKVWAEZ43.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-nordhorn.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21NOH"
+  "bic": "NOLADE21NOH",
+  "legalEntityIdentifier": "529900MBX1YTKVWAEZ43"
 }

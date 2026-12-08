@@ -9,6 +9,7 @@
   "bankingGroup": true,
   "numberOfBanks": 12,
   "name": "OTP Bank",
+  "description": "OTP Bank is a universal bank headquartered in Budapest, Hungary. Its registered legal name is OTP Bank Nyrt. Its legal form is Részvénytársaság. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is OTPVHUHB and its Legal Entity Identifier (LEI) is 529900W3MOO00A18X956.",
   "legalName": "OTP Bank Nyrt.",
   "ipoStatus": "public",
   "stockSymbol": "OTCMKTS:OTPBF",
@@ -130,5 +131,6 @@
   "integrations": [],
   "platforms": [],
   "awards": [],
-  "bic": "OTPVHUHB"
+  "bic": "OTPVHUHB",
+  "legalEntityIdentifier": "529900W3MOO00A18X956"
 }
