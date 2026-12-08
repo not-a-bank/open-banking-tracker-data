@@ -22,7 +22,13 @@
   "countries": [
     "US"
   ],
-  "compliance": [],
+  "compliance": [
+    {
+      "regulation": "CFPB1033",
+      "status": "ready",
+      "sourceUrl": "https://developer.usbank.com/case-studies-library/akoya"
+    }
+  ],
   "developerPortalUrl": "https://developer.usbank.com/",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
