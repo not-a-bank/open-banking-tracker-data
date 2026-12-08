@@ -1,0 +1,45 @@
+data/account-providers/banque-nationale-du-canada.json
+  s_b5499d704f9d85::t_e4de57238a4dbb 10,26-28
+data/account-providers/chase-us.json
+  s_b5499d704f9d85::t_99601761428379 96
+data/account-providers/citi.json
+  s_b5499d704f9d85::t_46a5b38ab4325b 151,347-348,354
+data/account-providers/citizensbank.json
+  s_b5499d704f9d85::t_b11c6ea507bc3d 184-185,187
+data/account-providers/meridian-credit-union-limited.json
+  s_b5499d704f9d85::t_dcf0e3e96a559d 26-28
+data/account-providers/td-bank-na.json
+  s_b5499d704f9d85::t_8bcc9d5d93ef7c 45-46
+data/account-providers/us-bank-trust.json
+  s_aa5dbadde5150b::t_7f8c027c9b441e 25
+data/account-providers/usbank.json
+  s_b5499d704f9d85::t_e26649502b97e6 251-252,254
+scraped-data/flinks/flinks-coverage.json
+  s_b5499d704f9d85::t_170825c2a11855 2-3,6,21,25,34,43
+scrapers/flinks_scraper.py
+  s_b5499d704f9d85::t_2caaec6dfa3261 5,7,13-17,23,42,52,81,252-299,302-306,310-311,315-321,323,325,327-330,335-345,359,400-403,419-422,424-435,437-438,443-456,458-459,461-462,464-468,470-471,473,476,480,488,493,495,497-498,501,572-578,592-600,621,644,678,695,699-703
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fe544973a4ec53e4bc4730b10b05b8660783a9de",
+  "prompts": {},
+  "sessions": {
+    "s_aa5dbadde5150b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4c5cedc5-beaa-4a89-b515-8a04f4f29db4",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    },
+    "s_b5499d704f9d85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6228ba1d-9c5f-43b6-8300-b0ca425d7902",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
