@@ -118,6 +118,26 @@
       "description": "Acquirer of an announced but not yet completed acquisition, i.e. one still subject to regulatory approval. Moves to parentCompany once the deal closes.",
       "examples": ["Mollie"]
     },
+    "status": {
+      "title": "Status",
+      "type": "string",
+      "enum": ["live", "discontinued"],
+      "description": "Whether the aggregator still offers its service. Leave it out for a live aggregator. Use discontinued when the service closed, or when the business went to another company and the product is no longer sold.",
+      "examples": ["discontinued"]
+    },
+    "statusNote": {
+      "title": "Status Note",
+      "type": "string",
+      "description": "One sentence on what happened, with the date. Give it when status is discontinued.",
+      "examples": ["ING wound down Yolt Technology Services. The phase-out was planned to end in April 2023."]
+    },
+    "statusSourceUrl": {
+      "title": "Status Source URL",
+      "type": "string",
+      "format": "uri",
+      "description": "A source that supports the status.",
+      "examples": ["https://www.ing.com/Newsroom/News/Yolt-to-phase-out-its-business-to-business-open-banking-operations.htm"]
+    },
     "marketFocus": {
       "title": "Market Focus",
       "type": "string",
