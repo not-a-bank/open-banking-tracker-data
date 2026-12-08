@@ -25,7 +25,8 @@
   "compliance": [
     {
       "regulation": "OB",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://www.mbna.co.uk/assets/pdfs/mbna-open-banking-performance-q3-2025.pdf"
     }
   ],
   "sandbox": {
@@ -122,7 +123,9 @@
       "stage": "live"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "OBIE"
+  ],
   "apiAggregators": [
     "bridgeapi-io",
     "finexer",

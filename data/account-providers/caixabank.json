@@ -35,7 +35,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://market.apis-i.redsys.es/psd2/xs2a/nodos/caixabank"
     }
   ],
   "sandbox": {
@@ -89,7 +90,9 @@
       "stage": "live"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "bankingsdk",

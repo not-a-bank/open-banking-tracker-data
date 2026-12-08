@@ -40,7 +40,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://pay.sibs.com/en/solutions/api-market/api-providers"
     }
   ],
   "sandbox": {
@@ -304,7 +305,9 @@
       "stage": "live"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "budget-insight",

@@ -26,7 +26,8 @@
   "compliance": [
     {
       "regulation": "OB",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://openbanking.atlassian.net/wiki/spaces/AD/pages/110133829/Implementation+Guide+Barclays"
     }
   ],
   "sandbox": {
@@ -199,7 +200,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "OBIE"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "banked",

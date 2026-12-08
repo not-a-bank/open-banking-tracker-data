@@ -9,7 +9,7 @@
   "bankingGroup": true,
   "numberOfBanks": 15,
   "name": "Nordea",
-  "description": null,
+  "description": "Nordea Bank Abp is a Nordic financial services group headquartered in Helsinki, Finland, with banking operations in Denmark, Finland, Norway and Sweden.",
   "legalName": "Nordea Bank Abp",
   "ipoStatus": "public",
   "stockSymbol": "HEL:NDA-FI",
@@ -36,7 +36,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://openapi.portal.nordea.com/support"
     }
   ],
   "sandbox": {

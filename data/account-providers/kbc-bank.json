@@ -33,7 +33,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://developer.kbc.be/production"
     }
   ],
   "sandbox": {
@@ -148,7 +149,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "banqup",
