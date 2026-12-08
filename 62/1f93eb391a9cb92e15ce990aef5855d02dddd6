@@ -1,0 +1,21 @@
+data/account-providers/activobank.json
+  s_b5499d704f9d85::t_43652d0625ffa7 7
+data/account-providers/nordea.json
+  s_b5499d704f9d85::t_0fb7869c3938c9 12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "621f93eb391a9cb92e15ce990aef5855d02dddd6",
+  "prompts": {},
+  "sessions": {
+    "s_b5499d704f9d85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6228ba1d-9c5f-43b6-8300-b0ca425d7902",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
