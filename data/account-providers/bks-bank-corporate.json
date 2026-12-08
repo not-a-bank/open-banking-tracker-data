@@ -1,0 +1,33 @@
+{
+  "id": "bks-bank-corporate",
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "retail"
+  ],
+  "name": "BKS Bank Corporate",
+  "legalName": "BKS Bank Corporate",
+  "verified": false,
+  "status": "live",
+  "icon": "https://icons.duckduckgo.com/ip3/www.bks-bank-corporate.com.ico",
+  "websiteUrl": null,
+  "countryHQ": "HR",
+  "countries": [
+    "HR"
+  ],
+  "webApplication": true,
+  "mobileApps": [],
+  "compliance": [],
+  "developerPortalUrl": null,
+  "apiStandards": [],
+  "apiProducts": [],
+  "apiAggregators": [
+    "gocardless",
+    "lunchflow"
+  ],
+  "ownership": [],
+  "stateOwned": false,
+  "stockSymbol": null,
+  "bic": "BFKKHR22XXX"
+}

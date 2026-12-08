@@ -138,11 +138,12 @@
     "FDX"
   ],
   "apiAggregators": [
+    "akoya",
     "banksync",
-    "mastercard-open-banking",
     "flinks",
-    "plaid",
-    "akoya"
+    "lunchflow",
+    "mastercard-open-banking",
+    "plaid"
   ],
   "collections": [],
   "webApplication": false,

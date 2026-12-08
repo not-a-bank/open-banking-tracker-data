@@ -12,7 +12,7 @@
     "BMO",
     "BMO Bank",
     "BMO Financial Group",
-    "Banque de Montr\u00e9al",
+    "Banque de Montréal",
     "Bank of Montreal, The"
   ],
   "verified": false,
@@ -30,8 +30,9 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
-    "mastercard-open-banking",
-    "flinks"
+    "flinks",
+    "lunchflow",
+    "mastercard-open-banking"
   ],
   "ownership": [],
   "stateOwned": false,

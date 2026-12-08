@@ -108,11 +108,12 @@
     }
   ],
   "apiAggregators": [
+    "akoya",
     "banksync",
-    "mastercard-open-banking",
     "flinks",
-    "plaid",
-    "akoya"
+    "lunchflow",
+    "mastercard-open-banking",
+    "plaid"
   ],
   "ownership": [],
   "stateOwned": false,

@@ -11,8 +11,13 @@
     "transport": "stdio",
     "npmPackage": "@lunchflow/mcp",
     "command": "npx",
-    "args": ["-y", "@lunchflow/mcp"],
-    "env": ["LUNCHFLOW_API_KEY"],
+    "args": [
+      "-y",
+      "@lunchflow/mcp"
+    ],
+    "env": [
+      "LUNCHFLOW_API_KEY"
+    ],
     "authType": "api_key",
     "repositoryUrl": null,
     "documentationUrl": "https://www.lunchflow.app/docs/guides/destinations/mcp",
@@ -81,13 +86,13 @@
       "VN"
     ]
   },
-  "lastUpdated": "2026-02-02T16:59:19.388Z",
+  "lastUpdated": "2026-12-08T21:12:16.752Z",
   "coverage": {
     "total": 43,
     "byUpstream": {
       "gocardless": 31,
       "mx": 0,
-      "mastercard-open-banking": 0,
+      "mastercard-open-banking": 3,
       "pluggy": 2,
       "akahu": 1,
       "finverse": 6,
