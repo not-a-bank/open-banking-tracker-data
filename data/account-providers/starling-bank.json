@@ -27,7 +27,8 @@
   "compliance": [
     {
       "regulation": "OB",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://openbanking.atlassian.net/wiki/spaces/AD/pages/1108280584/Implementation+Guide+Starling+Bank+Limited"
     }
   ],
   "sandbox": {
@@ -71,7 +72,9 @@
       "stage": "live"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "OBIE"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "banked",

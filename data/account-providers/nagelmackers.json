@@ -31,7 +31,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://openbankingdevportal.nagelmackers.be/"
     }
   ],
   "sandbox": {
@@ -109,7 +110,9 @@
       "specifications": "BERLIN1.3"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "webApplication": true,
   "mobileApps": [],
   "investorRelationsUrl": "https://www.nagelmackers.be/fr/donnees-entreprise-et-structure/donnees-de-l-entreprise",

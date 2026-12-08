@@ -35,7 +35,8 @@
   "compliance": [
     {
       "regulation": "OB",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://www.lloydsbank.com/assets/assets-business-banking/pdfs/lloyds-commercial-open-banking-performance-q2-2026.pdf"
     }
   ],
   "sandbox": {
@@ -239,7 +240,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "OBIE"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "banked",

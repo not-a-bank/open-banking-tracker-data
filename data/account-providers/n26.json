@@ -48,7 +48,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://github.com/n26/psd2-tpp-docs"
     },
     {
       "regulation": "OB",
@@ -109,7 +110,9 @@
       "stage": "live"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "webApplication": true,
   "mobileApps": [
     {

@@ -37,7 +37,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://developers.danskebank.com/regulatory-apis/endpoints"
     },
     {
       "regulation": "OB",
@@ -200,7 +201,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "OBIE"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "enablebanking",

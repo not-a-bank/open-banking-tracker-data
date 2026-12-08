@@ -31,7 +31,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://oauth2.creditmutuel.fr/en/devportal/index.html"
     }
   ],
   "sandbox": {
@@ -99,7 +100,9 @@
       "stage": "live"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "STET"
+  ],
   "webApplication": true,
   "mobileApps": [
     {

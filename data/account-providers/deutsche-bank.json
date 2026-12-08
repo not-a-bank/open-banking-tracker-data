@@ -26,7 +26,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://www.deutsche-bank.de/pk/lp/xs2a/psd2-faq.html"
     }
   ],
   "sandbox": {
@@ -214,7 +215,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "banksapi",

@@ -32,7 +32,8 @@
   "compliance": [
     {
       "regulation": "OB",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://openbanking.atlassian.net/wiki/spaces/AD/pages/1189478874/Natwest+Group+PLC+NatWest+RBS+Ulster+Bank"
     }
   ],
   "sandbox": {
@@ -179,7 +180,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "OBIE"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "banked",

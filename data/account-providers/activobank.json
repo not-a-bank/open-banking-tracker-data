@@ -36,7 +36,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "available"
+      "status": "ready",
+      "sourceUrl": "https://pay.sibs.com/en/solutions/api-market/api-providers"
     },
     {
       "regulation": "PSD2",
@@ -93,7 +94,9 @@
       "stage": "live"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "bankingsdk",

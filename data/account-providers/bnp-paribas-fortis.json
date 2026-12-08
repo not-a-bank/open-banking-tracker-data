@@ -30,7 +30,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://www.hellobank.be/legal-notice/psd2-stats"
     }
   ],
   "sandbox": {
@@ -81,7 +82,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "STET"
+  ],
   "apiAggregators": [
     "bankingsdk",
     "banqup",
