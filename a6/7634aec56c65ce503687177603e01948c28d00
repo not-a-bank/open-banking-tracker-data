@@ -1,0 +1,69 @@
+data/account-providers/allianz-banque.json
+  s_b5499d704f9d85::t_33f744c293ac91 28
+data/account-providers/arkea-banking-services.json
+  s_b5499d704f9d85::t_878a0f625eed11 45
+data/account-providers/arkea-banque-ei.json
+  s_b5499d704f9d85::t_c52be3aea27725 44
+data/account-providers/arkeabanqueprivee-fr.json
+  s_b5499d704f9d85::t_4c167ecc837462 45
+data/account-providers/axa-bank.json
+  s_b5499d704f9d85::t_7803333068ca2a 151-152
+data/account-providers/bankofamerica.json
+  s_b5499d704f9d85::t_b0bb9b2962ca11 25-31
+data/account-providers/bpe-fr.json
+  s_b5499d704f9d85::t_15943ebf6a3610 45
+data/account-providers/caisse-epargne.json
+  s_b5499d704f9d85::t_c3b0c2c4824b63 44
+data/account-providers/chase-us.json
+  s_b5499d704f9d85::t_fb5456545e64e7 23-29
+data/account-providers/comdirect.json
+  s_b5499d704f9d85::t_ec4bffdd1c92f5 40
+data/account-providers/credit-mutuel-de-bretagne.json
+  s_b5499d704f9d85::t_f460c8af7bf85f 45
+data/account-providers/credit-mutuel-du-sud-quest.json
+  s_b5499d704f9d85::t_da392bbacffaa7 45
+data/account-providers/credit-mutuel.json
+  s_b5499d704f9d85::t_9a69f7fbad8e7e 42
+data/account-providers/cynergy-bank.json
+  s_b5499d704f9d85::t_aae77fb95813a7 34
+data/account-providers/fortuneo.json
+  s_b5499d704f9d85::t_20e5a07c39ed6f 28
+data/account-providers/intesa-sanpaolo.json
+  s_b5499d704f9d85::t_145035ea1c953f 43
+data/account-providers/jyske-bank.json
+  s_b5499d704f9d85::t_dcfaac8ed1f97a 38
+data/account-providers/max-fr.json
+  s_b5499d704f9d85::t_bb0880b6c76315 15
+data/account-providers/pko.json
+  s_b5499d704f9d85::t_e51387e17bbacc 37
+data/account-providers/pnc.json
+  s_b5499d704f9d85::t_1f3776bd112ec7 22-28
+data/account-providers/sydbank.json
+  s_b5499d704f9d85::t_b8f23577e95196 36
+data/account-providers/truist.json
+  s_b5499d704f9d85::t_f194ca31ddebd6 24-30
+data/account-providers/usbank.json
+  s_b5499d704f9d85::t_d1894ad0e267e7 25-31
+data/account-providers/volksbank-at.json
+  s_b5499d704f9d85::t_2c1cdbf2d8eaed 40
+data/account-providers/wellsfargo.json
+  s_b5499d704f9d85::t_fe43b956151232 28-34
+schema.json
+  s_b5499d704f9d85::t_9e47d73cae9793 337-338
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a67634aec56c65ce503687177603e01948c28d00",
+  "prompts": {},
+  "sessions": {
+    "s_b5499d704f9d85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6228ba1d-9c5f-43b6-8300-b0ca425d7902",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
