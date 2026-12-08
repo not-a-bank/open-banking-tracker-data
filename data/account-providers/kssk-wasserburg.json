@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSSK Wasserburg",
+  "description": "KSSK Wasserburg is a universal bank headquartered in Wasserburg am Inn, Germany. Its registered legal name is Kreis- und Stadtsparkasse Wasserburg am Inn. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is BYLADEM1WSB and its Legal Entity Identifier (LEI) is 529900GP93B3EF6Y1989.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/kssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-wasserburg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1WSB"
+  "bic": "BYLADEM1WSB",
+  "legalEntityIdentifier": "529900GP93B3EF6Y1989"
 }

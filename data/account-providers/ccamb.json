@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Caixa de Crédito Agrícola Mútuo de Bombarral CRL",
+  "description": "Caixa de Crédito Agrícola Mútuo de Bombarral CRL is a universal bank headquartered in Bombarral, Portugal. Its legal form is Cooperativa. GLEIF lists 2014 as its creation date. Its SWIFT/BIC code is CERTPTP1 and its Legal Entity Identifier (LEI) is 549300K42HUHZN128246.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/ccamb_oauth_client_pt.svg",
   "verified": false,
   "websiteUrl": "http://www.ccambombarral.pt",
@@ -33,5 +34,6 @@
     "salt-edge",
     "wealthreader"
   ],
-  "bic": "CERTPTP1"
+  "bic": "CERTPTP1",
+  "legalEntityIdentifier": "549300K42HUHZN128246"
 }

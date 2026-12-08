@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Hohenlimburg eG",
+  "description": "Volksbank Hohenlimburg eG is a universal bank headquartered in Hagen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1925 as its creation date. Its SWIFT/BIC code is GENODEM1HLH and its Legal Entity Identifier (LEI) is 5299005R7YI2DWX7I620.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-hohenlimburg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1HLH"
+  "bic": "GENODEM1HLH",
+  "legalEntityIdentifier": "5299005R7YI2DWX7I620"
 }

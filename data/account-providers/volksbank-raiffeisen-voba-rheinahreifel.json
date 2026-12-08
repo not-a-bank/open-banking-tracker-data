@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank RheinAhrEifel eG",
+  "description": "Volksbank RheinAhrEifel eG is a universal bank headquartered in Koblenz, Germany. Its registered legal name is VR Bank RheinAhrEifel eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1903 as its creation date. Its SWIFT/BIC code is GENODED1BNA and its Legal Entity Identifier (LEI) is 529900C9OP6Y0DPYSK11.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-rheinahreifel.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODED1BNA"
+  "bic": "GENODED1BNA",
+  "legalEntityIdentifier": "529900C9OP6Y0DPYSK11"
 }

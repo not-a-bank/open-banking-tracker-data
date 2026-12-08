@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "UKRGASBANK JSB",
+  "description": "UKRGASBANK JSB is a retail bank headquartered in Ukraine. Its registered legal name is Public Joint Stock Company Joint Stock Bank \"Ukrgasbank\". GLEIF lists 1993 as its creation date. Its SWIFT/BIC code is UGASUAUKXXX and its Legal Entity Identifier (LEI) is 254900M9927XDGPXJ562.",
   "legalName": "UKRGASBANK JSB",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "UGASUAUKXXX"
+  "bic": "UGASUAUKXXX",
+  "legalEntityIdentifier": "254900M9927XDGPXJ562"
 }

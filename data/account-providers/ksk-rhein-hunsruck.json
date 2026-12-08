@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Rhein-Hunsrück",
+  "description": "KSK Rhein-Hunsrück is a universal bank headquartered in Simmern, Germany. Its registered legal name is Kreissparkasse Rhein-Hunsrück. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1983 as its creation date. Its SWIFT/BIC code is MALADE51SIM and its Legal Entity Identifier (LEI) is 529900M6K8MY9AX8XV65.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kskrh.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MALADE51SIM"
+  "bic": "MALADE51SIM",
+  "legalEntityIdentifier": "529900M6K8MY9AX8XV65"
 }

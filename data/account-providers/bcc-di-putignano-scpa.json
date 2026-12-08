@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Putignano Scpa",
+  "description": "BCC di Putignano Scpa is a private bank headquartered in Putignano, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI PUTIGNANO SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 2007 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRUX0 and its Legal Entity Identifier (LEI) is 815600BDB91CFF904A37.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_putignano_scpa_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccputignano.it",
@@ -33,5 +34,6 @@
     "salt-edge",
     "zenith"
   ],
-  "bic": "ICRAITRRUX0"
+  "bic": "ICRAITRRUX0",
+  "legalEntityIdentifier": "815600BDB91CFF904A37"
 }

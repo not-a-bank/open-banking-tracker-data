@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco di Lucca",
+  "description": "Banco di Lucca is a private bank headquartered in Lucca, Italy. Its registered legal name is BANCO DI LUCCA E DEL TIRRENO S.P.A. Its legal form is Società Per Azioni. GLEIF lists 2002 as its creation date. Its ultimate parent company is LA CASSA DI RAVENNA S.P.A. Its SWIFT/BIC code is BLUCIT31 and its Legal Entity Identifier (LEI) is 815600FF506562CD6332.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_monte_di_lucca_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancodilucca.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "BLUCIT31"
+  "bic": "BLUCIT31",
+  "legalEntityIdentifier": "815600FF506562CD6332"
 }

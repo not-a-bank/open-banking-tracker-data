@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Groß-Gerau",
+  "description": "KSK Groß-Gerau is a universal bank headquartered in Groß-Gerau, Germany. Its registered legal name is Kreissparkasse Groß-Gerau. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1GRG and its Legal Entity Identifier (LEI) is 529900RJT960CY3TAK43.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kskgrossgerau.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1GRG"
+  "bic": "HELADEF1GRG",
+  "legalEntityIdentifier": "529900RJT960CY3TAK43"
 }

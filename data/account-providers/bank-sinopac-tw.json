@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANK SINOPAC",
+  "description": "BANK SINOPAC is a retail bank headquartered in Taipei, Taiwan. Its registered legal name is BANK SINOPAC COMPANY LIMITED. GLEIF lists 2013 as its creation date. Its SWIFT/BIC code is SINOTWTPXXX and its Legal Entity Identifier (LEI) is 549300MTLEDCCBA8DW32.",
   "legalName": "BANK SINOPAC",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SINOTWTPXXX"
+  "bic": "SINOTWTPXXX",
+  "legalEntityIdentifier": "549300MTLEDCCBA8DW32"
 }

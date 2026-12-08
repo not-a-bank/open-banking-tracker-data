@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Pordenonese e Monsile",
+  "description": "BCC Pordenonese e Monsile is a private bank headquartered in Azzano Decimo, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO PORDENONESE E MONSILE - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1895 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRR9W0 and its Legal Entity Identifier (LEI) is 5493005B0M5DJBZW1L20.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_pordenonese_e_monsile_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bccpm.it",
@@ -37,5 +38,6 @@
     "volt",
     "zenith"
   ],
-  "bic": "ICRAITRR9W0"
+  "bic": "ICRAITRR9W0",
+  "legalEntityIdentifier": "5493005B0M5DJBZW1L20"
 }

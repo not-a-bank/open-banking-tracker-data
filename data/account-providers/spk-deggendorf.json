@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Deggendorf",
+  "description": "SPK Deggendorf is a universal bank headquartered in Deggendorf, Germany. Its registered legal name is Sparkasse Deggendorf, bezogen auf die früheren Geschäftsbezirksteile auch: Sparkasse Osterhofen bzw. Sparkasse Plattling. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2001 as its creation date. Its SWIFT/BIC code is BYLADEM1DEG and its Legal Entity Identifier (LEI) is 391200IEV1ZDPNC0US12.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkassedeggendorf.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1DEG"
+  "bic": "BYLADEM1DEG",
+  "legalEntityIdentifier": "391200IEV1ZDPNC0US12"
 }

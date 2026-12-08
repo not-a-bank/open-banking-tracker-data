@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Caja Rural Albal",
+  "description": "Caja Rural Albal is a universal bank headquartered in Albal, Spain. Its registered legal name is CAJA RURAL DE ALBAL COOP DE CREDITO V. Its legal form is Cooperativa de Credito. GLEIF lists 1969 as its creation date. Its SWIFT/BIC code is BCOEESMM150 and its Legal Entity Identifier (LEI) is 95980020140005350406.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/cr_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bde.es",
@@ -81,5 +82,6 @@
     "sourceUrl": "https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BCE/v1.1"
   },
   "bic": "BCOEESMM150",
-  "legalName": "Caja Rural Albal"
+  "legalName": "Caja Rural Albal",
+  "legalEntityIdentifier": "95980020140005350406"
 }

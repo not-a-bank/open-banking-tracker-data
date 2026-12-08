@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Sparda-Bank Baden-Württemberg eG",
+  "description": "Sparda-Bank Baden-Württemberg eG is a private bank headquartered in Stuttgart, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1931 as its creation date. Its SWIFT/BIC code is GENODEF1S02 and its Legal Entity Identifier (LEI) is 5299004HBAECUACNWN98.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/sparda_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparda-bw.de",
@@ -40,5 +41,6 @@
     "zenith"
   ],
   "bic": "GENODEF1S02",
-  "legalName": "Sparda-Bank Baden-Württemberg eG"
+  "legalName": "Sparda-Bank Baden-Württemberg eG",
+  "legalEntityIdentifier": "5299004HBAECUACNWN98"
 }

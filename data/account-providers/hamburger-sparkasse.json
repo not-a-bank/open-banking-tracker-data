@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Hamburger Sparkasse",
+  "description": "Hamburger Sparkasse is a universal bank headquartered in Hamburg, Germany. Its registered legal name is Hamburger Sparkasse AG. Its legal form is Aktiengesellschaft. GLEIF lists 2001 as its creation date. Its ultimate parent company is HASPA Finanzholding. Its SWIFT/BIC code is HASPDEHHXXX and its Legal Entity Identifier (LEI) is 529900F5KTT6ZUPA8N40.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/hamburger_sparkasse_de.svg",
   "verified": false,
   "websiteUrl": "https://www.haspa.de",
@@ -39,5 +40,6 @@
     "volt",
     "yaxi"
   ],
-  "bic": "HASPDEHHXXX"
+  "bic": "HASPDEHHXXX",
+  "legalEntityIdentifier": "529900F5KTT6ZUPA8N40"
 }

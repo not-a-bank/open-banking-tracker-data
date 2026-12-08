@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Plochingen eG",
+  "description": "Volksbank Plochingen eG is a universal bank headquartered in Plochingen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1908 as its creation date. Its SWIFT/BIC code is GENODES1VBP and its Legal Entity Identifier (LEI) is 5299002L2ADKMUUHYE52.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-plochingen.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1VBP"
+  "bic": "GENODES1VBP",
+  "legalEntityIdentifier": "5299002L2ADKMUUHYE52"
 }

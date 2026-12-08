@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "COMMERZBANK AG",
+  "description": "COMMERZBANK AG is the France office of COMMERZBANK Aktiengesellschaft, which is headquartered in Frankfurt am Main, Germany. Its SWIFT/BIC code is COBAFRPXXXX. The Legal Entity Identifier (LEI) of COMMERZBANK Aktiengesellschaft is 5299000SAWQZ3FCO7056.",
   "legalName": "COMMERZBANK AG",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "COBAFRPXXXX"
+  "bic": "COBAFRPXXXX",
+  "legalEntityIdentifier": "5299000SAWQZ3FCO7056"
 }

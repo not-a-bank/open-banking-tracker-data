@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Nienburg",
+  "description": "SPK Nienburg is a universal bank headquartered in Nienburg, Germany. Its registered legal name is Sparkasse Nienburg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is NOLADE21NIB and its Legal Entity Identifier (LEI) is 529900UYPEYBLPPXEO59.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-nienburg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21NIB"
+  "bic": "NOLADE21NIB",
+  "legalEntityIdentifier": "529900UYPEYBLPPXEO59"
 }

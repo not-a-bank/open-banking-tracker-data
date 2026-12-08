@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Westholstein",
+  "description": "Sparkasse Westholstein is a retail bank headquartered in Itzehoe, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is NOLADE21WHO and its Legal Entity Identifier (LEI) is 5299000237YH143E2993.",
   "legalName": "Sparkasse Westholstein",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NOLADE21WHO"
+  "bic": "NOLADE21WHO",
+  "legalEntityIdentifier": "5299000237YH143E2993"
 }

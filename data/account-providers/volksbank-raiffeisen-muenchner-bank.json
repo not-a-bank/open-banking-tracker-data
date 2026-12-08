@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Münchner Bank eG",
+  "description": "Münchner Bank eG is a universal bank headquartered in München, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is GENODEF1M01 and its Legal Entity Identifier (LEI) is 529900VHU3S8ZYAQYZ61.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.muenchner-bank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1M01"
+  "bic": "GENODEF1M01",
+  "legalEntityIdentifier": "529900VHU3S8ZYAQYZ61"
 }

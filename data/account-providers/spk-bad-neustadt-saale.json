@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Bad Neustadt a.d. Saale",
+  "description": "SPK Bad Neustadt a.d. Saale is a universal bank headquartered in Bad Neustadt an der Saale, Germany. Its registered legal name is Sparkasse Bad Neustadt a.d. Saale. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1NES and its Legal Entity Identifier (LEI) is 529900566QCZUTPT0Z19.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-badneustadt.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1NES"
+  "bic": "BYLADEM1NES",
+  "legalEntityIdentifier": "529900566QCZUTPT0Z19"
 }

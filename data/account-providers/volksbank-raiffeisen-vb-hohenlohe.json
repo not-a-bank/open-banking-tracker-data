@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Hohenlohe eG",
+  "description": "Volksbank Hohenlohe eG is a universal bank headquartered in Öhringen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1899 as its creation date. Its SWIFT/BIC code is GENODES1VHL and its Legal Entity Identifier (LEI) is 3912002VNY2QF3Z0BL76.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-hohenlohe.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1VHL"
+  "bic": "GENODES1VHL",
+  "legalEntityIdentifier": "3912002VNY2QF3Z0BL76"
 }

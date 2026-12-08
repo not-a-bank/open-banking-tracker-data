@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Unstrut-Hainich",
+  "description": "SPK Unstrut-Hainich is a universal bank headquartered in Mühlhausen, Germany. Its registered legal name is Sparkasse Unstrut-Hainich. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1MUE and its Legal Entity Identifier (LEI) is 529900MCH0FVQ089YR60.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-unstrut-hainich.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1MUE"
+  "bic": "HELADEF1MUE",
+  "legalEntityIdentifier": "529900MCH0FVQ089YR60"
 }

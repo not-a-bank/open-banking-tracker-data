@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Renta 4 Banco",
+  "description": "Renta 4 Banco is a universal bank headquartered in Madrid, Spain. Its registered legal name is RENTA 4 BANCO SA. Its legal form is Sociedad Anonima. GLEIF lists 2014 as its creation date. Its SWIFT/BIC code is RENBESMM and its Legal Entity Identifier (LEI) is 213800IMKAUV5KW28586.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/renta4_es.svg",
   "verified": false,
   "websiteUrl": "https://www.r4.com",
@@ -75,5 +76,6 @@
     "status": "available",
     "sourceUrl": "https://market.apis-i.redsys.es/psd2/xs2a/nodos/renta4"
   },
-  "bic": "RENBESMM"
+  "bic": "RENBESMM",
+  "legalEntityIdentifier": "213800IMKAUV5KW28586"
 }

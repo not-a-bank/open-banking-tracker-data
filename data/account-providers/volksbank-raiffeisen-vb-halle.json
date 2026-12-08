@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Halle/Westf. eG",
+  "description": "Volksbank Halle/Westf. eG is a universal bank headquartered in Halle, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1889 as its creation date. Its SWIFT/BIC code is GENODEM1HLW and its Legal Entity Identifier (LEI) is 529900WQC6ZXA1TEJU17.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-halle.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1HLW"
+  "bic": "GENODEM1HLW",
+  "legalEntityIdentifier": "529900WQC6ZXA1TEJU17"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CR Alta Valsugana",
+  "description": "CR Alta Valsugana is a private bank headquartered in Pergine Valsugana, Italy. Its registered legal name is CASSA RURALE ALTA VALSUGANA BANCA DI CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1920 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2T47A and its Legal Entity Identifier (LEI) is 549300L4VGUHIHBN5T53.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cr_bologna_it.svg",
   "verified": false,
   "websiteUrl": "https://www.cr-altavalsugana.net/privati",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CCRTIT2T47A"
+  "bic": "CCRTIT2T47A",
+  "legalEntityIdentifier": "549300L4VGUHIHBN5T53"
 }

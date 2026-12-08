@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Dünnwald-Holweide eG",
+  "description": "Volksbank Dünnwald-Holweide eG is a universal bank headquartered in Köln, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1897 as its creation date. Its SWIFT/BIC code is GENODED1DHK and its Legal Entity Identifier (LEI) is 529900W4ON33WN16NN90.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vobadhk.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1DHK"
+  "bic": "GENODED1DHK",
+  "legalEntityIdentifier": "529900W4ON33WN16NN90"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "JSC BSB Bank",
+  "description": "JSC BSB Bank is a retail bank headquartered in Belarus. Its registered legal name is Joint stock company \"Belarusian-Swiss Bank \"BSB Bank\". GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is UNBSBY2XXXX and its Legal Entity Identifier (LEI) is 253400W559GLXW7E4W37.",
   "legalName": "JSC BSB BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "UNBSBY2XXXX"
+  "bic": "UNBSBY2XXXX",
+  "legalEntityIdentifier": "253400W559GLXW7E4W37"
 }

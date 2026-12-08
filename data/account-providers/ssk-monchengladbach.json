@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Mönchengladbach",
+  "description": "SSK Mönchengladbach is a universal bank headquartered in Mönchengladbach, Germany. Its registered legal name is Stadtsparkasse Mönchengladbach. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is MGLSDE33XXX and its Legal Entity Identifier (LEI) is 529900OVJEPTFQUFBJ30.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-moenchengladbach.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MGLSDE33XXX"
+  "bic": "MGLSDE33XXX",
+  "legalEntityIdentifier": "529900OVJEPTFQUFBJ30"
 }

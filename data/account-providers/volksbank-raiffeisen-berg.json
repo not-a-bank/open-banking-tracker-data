@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Berg eG",
+  "description": "Volksbank Berg eG is a universal bank headquartered in Wipperfürth, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1963 as its creation date. Its SWIFT/BIC code is GENODED1RKO and its Legal Entity Identifier (LEI) is 529900YJK5DRCFU0KC32.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-berg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1RKO"
+  "bic": "GENODED1RKO",
+  "legalEntityIdentifier": "529900YJK5DRCFU0KC32"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CR Val di Non",
+  "description": "CR Val di Non is a private bank headquartered in Cles, Italy. Its registered legal name is CASSA RURALE VAL DI NON - ROTALIANA E GIOVO - BANCA DI CREDITO COOPERATIVO SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1893 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2T73A and its Legal Entity Identifier (LEI) is 549300FZTQNO0EOY4Y45.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cr_bologna_it.svg",
   "verified": false,
   "websiteUrl": "https://www.crvaldinon.it/",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CCRTIT2T73A"
+  "bic": "CCRTIT2T73A",
+  "legalEntityIdentifier": "549300FZTQNO0EOY4Y45"
 }

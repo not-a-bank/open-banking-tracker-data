@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cronbank AG",
+  "description": "Cronbank AG is a universal bank headquartered in Dreieich, Germany. Its registered legal name is CRONBANK Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is GENODE51CRO and its Legal Entity Identifier (LEI) is 529900EKHINI3PE9J144.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.cronbank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE51CRO"
+  "bic": "GENODE51CRO",
+  "legalEntityIdentifier": "529900EKHINI3PE9J144"
 }

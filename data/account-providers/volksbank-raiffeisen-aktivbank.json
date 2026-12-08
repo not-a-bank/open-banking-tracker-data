@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Aktivbank AG",
+  "description": "Aktivbank AG is a universal bank headquartered in Frankfurt am Main, Germany. Its registered legal name is Aktivbank Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1990 as its creation date. Its SWIFT/BIC code is AKBADES1XXX and its Legal Entity Identifier (LEI) is 391200OM1ASXABQTGF02.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.onlinebanking-aktivbank.de",
@@ -37,5 +38,6 @@
     "yaxi"
   ],
   "legalName": "Aktivbank AG",
-  "bic": "AKBADES1XXX"
+  "bic": "AKBADES1XXX",
+  "legalEntityIdentifier": "391200OM1ASXABQTGF02"
 }

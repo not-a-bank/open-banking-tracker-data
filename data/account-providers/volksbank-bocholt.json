@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Bocholt",
+  "description": "Volksbank Bocholt is a retail bank headquartered in Bocholt, Germany. Its registered legal name is Volksbank Bocholt eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODEM1BOH and its Legal Entity Identifier (LEI) is 5299007I6FRVTRTABF45.",
   "legalName": "Volksbank Bocholt",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEM1BOH"
+  "bic": "GENODEM1BOH",
+  "legalEntityIdentifier": "5299007I6FRVTRTABF45"
 }

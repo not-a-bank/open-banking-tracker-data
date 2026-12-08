@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Limburg",
+  "description": "KSK Limburg is a universal bank headquartered in Limburg an der Lahn, Germany. Its registered legal name is Kreissparkasse Limburg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is HELADEF1LIM and its Legal Entity Identifier (LEI) is 529900BU2W60OCE4EA97.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-limburg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1LIM"
+  "bic": "HELADEF1LIM",
+  "legalEntityIdentifier": "529900BU2W60OCE4EA97"
 }

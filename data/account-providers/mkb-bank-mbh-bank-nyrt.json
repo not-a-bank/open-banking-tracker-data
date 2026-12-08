@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "MKB Bank (MBH Bank Nyrt)",
+  "description": "MKB Bank (MBH Bank Nyrt) is a retail bank headquartered in Budapest, Hungary. Its registered legal name is MBH Bank Nyilvánosan Működő Részvénytársaság. Its legal form is Nyilvánosan működő részvénytársaság. GLEIF lists 1950 as its creation date. Its SWIFT/BIC code is MKKBHUHB and its Legal Entity Identifier (LEI) is 3H0Q3U74FVFED2SHZT16.",
   "legalName": "MKB Bank (MBH Bank Nyrt)",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MKKBHUHB"
+  "bic": "MKKBHUHB",
+  "legalEntityIdentifier": "3H0Q3U74FVFED2SHZT16"
 }

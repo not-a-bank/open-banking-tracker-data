@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BASISBANK A/S",
+  "description": "BASISBANK A/S is a retail bank headquartered in København V, Denmark. Its registered legal name is BASISFINANS A/S. Its legal form is Aktieselskab. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is ISNKDKK1XXX and its Legal Entity Identifier (LEI) is 2138002D8485FW4F4A02.",
   "legalName": "BASISBANK A/S",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ISNKDKK1XXX"
+  "bic": "ISNKDKK1XXX",
+  "legalEntityIdentifier": "2138002D8485FW4F4A02"
 }

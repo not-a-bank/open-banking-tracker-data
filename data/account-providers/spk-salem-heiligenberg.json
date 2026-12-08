@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Salem-Heiligenberg",
+  "description": "SPK Salem-Heiligenberg is a universal bank headquartered in Salem, Germany. Its registered legal name is Sparkasse Salem-Heiligenberg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SOLADES1SAL and its Legal Entity Identifier (LEI) is 529900Y13T748OVUXC90.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-salem.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1SAL"
+  "bic": "SOLADES1SAL",
+  "legalEntityIdentifier": "529900Y13T748OVUXC90"
 }

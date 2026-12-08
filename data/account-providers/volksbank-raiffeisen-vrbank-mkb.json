@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Main-Kinzig-Büdingen eG",
+  "description": "VR Bank Main-Kinzig-Büdingen eG is a universal bank headquartered in Büdingen, Germany. Its registered legal name is VR RegionalBank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2009 as its creation date. Its SWIFT/BIC code is GENODEF1LSR and its Legal Entity Identifier (LEI) is 529900G0Q60XG5UANA05.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-mkb.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1LSR"
+  "bic": "GENODEF1LSR",
+  "legalEntityIdentifier": "529900G0Q60XG5UANA05"
 }

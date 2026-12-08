@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Spree-Neiße",
+  "description": "Sparkasse Spree-Neiße is a retail bank headquartered in Cottbus, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADED1CBN and its Legal Entity Identifier (LEI) is 5299008OPB5IT38HB189.",
   "legalName": "Sparkasse Spree-Neiße",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "WELADED1CBN"
+  "bic": "WELADED1CBN",
+  "legalEntityIdentifier": "5299008OPB5IT38HB189"
 }

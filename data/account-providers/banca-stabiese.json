@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Stabiese",
+  "description": "Banca Stabiese is a private bank headquartered in Castellammare Di Stabia, Italy. Its registered legal name is BANCA STABIESE S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1936 as its creation date. Its SWIFT/BIC code is STAIIT31XXX and its Legal Entity Identifier (LEI) is 815600E5ACA8DECB5C45.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_stabiese_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bancastabiese.it",
@@ -35,5 +36,6 @@
     "salt-edge",
     "synci"
   ],
-  "bic": "STAIIT31XXX"
+  "bic": "STAIIT31XXX",
+  "legalEntityIdentifier": "815600E5ACA8DECB5C45"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Spangenberg-Morschen eG",
+  "description": "VR-Bank Spangenberg-Morschen eG is a universal bank headquartered in Spangenberg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1958 as its creation date. Its SWIFT/BIC code is GENODEF1SPB and its Legal Entity Identifier (LEI) is 529900FL0NSEA839DU38.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrb-spangenberg.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1SPB"
+  "bic": "GENODEF1SPB",
+  "legalEntityIdentifier": "529900FL0NSEA839DU38"
 }

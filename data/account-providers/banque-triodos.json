@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banque Triodos",
+  "description": "Banque Triodos is a retail bank headquartered in Brussel, Belgium. Its registered legal name is TRIODOS BANK. Its legal form is Buitenlandse entiteit. GLEIF lists 1993 as its creation date. Its SWIFT/BIC code is TRIOBEBB and its Legal Entity Identifier (LEI) is 89450081XFAV37VSL284.",
   "legalName": "Banque Triodos",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "TRIOBEBB"
+  "bic": "TRIOBEBB",
+  "legalEntityIdentifier": "89450081XFAV37VSL284"
 }

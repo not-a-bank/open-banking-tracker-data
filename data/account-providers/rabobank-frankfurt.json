@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "RABOBANK FRANKFURT",
+  "description": "RABOBANK FRANKFURT is the Germany office of Coöperatieve Rabobank U.A., which is headquartered in Utrecht, the Netherlands. Its SWIFT/BIC code is RABODEFFXXX. The Legal Entity Identifier (LEI) of Coöperatieve Rabobank U.A. is DG3RU1DBUFHT4ZF9WN62.",
   "legalName": "RABOBANK FRANKFURT",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "RABODEFFXXX"
+  "bic": "RABODEFFXXX",
+  "legalEntityIdentifier": "DG3RU1DBUFHT4ZF9WN62"
 }

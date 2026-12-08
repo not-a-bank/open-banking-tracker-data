@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Islandsbanki",
+  "description": "Islandsbanki is a retail bank headquartered in Kópavogi, Iceland. Its registered legal name is Íslandsbanki hf. Its legal form is Hlutafélag. GLEIF lists 2008 as its creation date. Its SWIFT/BIC code is GLITISREXXX and its Legal Entity Identifier (LEI) is 549300PZMFIQR79Q0T97.",
   "legalName": "Islandsbanki",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GLITISREXXX"
+  "bic": "GLITISREXXX",
+  "legalEntityIdentifier": "549300PZMFIQR79Q0T97"
 }

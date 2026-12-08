@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "MIGROS BANK AG",
+  "description": "Migros Bank AG is a retail bank headquartered in Zürich, Switzerland. Its legal form is Company limited by shares. GLEIF lists 1958 as its creation date. Its ultimate parent company is Migros-Genossenschafts-Bund. Its SWIFT/BIC code is MIGRCHZZ and its Legal Entity Identifier (LEI) is 5493006R1UFP04UR9N08.",
   "legalName": "MIGROS BANK AG",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MIGRCHZZ"
+  "bic": "MIGRCHZZ",
+  "legalEntityIdentifier": "5493006R1UFP04UR9N08"
 }

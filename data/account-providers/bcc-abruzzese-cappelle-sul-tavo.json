@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Abruzzese Cappelle sul Tavo",
+  "description": "BCC Abruzzese Cappelle sul Tavo is a private bank headquartered in Cappelle Sul Tavo, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO ABRUZZESE - CAPPELLE SUL TAVO SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1957 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRC20 and its Legal Entity Identifier (LEI) is 8156000591F6D1881913.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_abruzzese_cappelle_sul_tavo_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccabruzzese.it",
@@ -35,5 +36,6 @@
     "salt-edge",
     "volt"
   ],
-  "bic": "ICRAITRRC20"
+  "bic": "ICRAITRRC20",
+  "legalEntityIdentifier": "8156000591F6D1881913"
 }

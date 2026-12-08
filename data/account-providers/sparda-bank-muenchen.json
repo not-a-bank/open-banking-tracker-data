@@ -8,6 +8,7 @@
     "private"
   ],
   "name": "Sparda-Bank München",
+  "description": "Sparda-Bank München is a retail bank headquartered in München, Germany. Its registered legal name is Sparda-Bank München eingetragene Genossenschaft. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is GENODEF1S04 and its Legal Entity Identifier (LEI) is 529900HB5JPSXLWJO138.",
   "legalName": "Sparda-Bank München",
   "verified": false,
   "status": "live",
@@ -38,5 +39,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1S04"
+  "bic": "GENODEF1S04",
+  "legalEntityIdentifier": "529900HB5JPSXLWJO138"
 }

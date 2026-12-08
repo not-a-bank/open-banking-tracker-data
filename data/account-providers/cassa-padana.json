@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cassa Padana",
+  "description": "Cassa Padana is a private bank headquartered in Leno, Italy. Its registered legal name is CASSA PADANA BANCA DI CREDITO COOPERATIVO SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1993 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TPAD and its Legal Entity Identifier (LEI) is 549300YHNUGLS407SF83.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cassa_padana_it.svg",
   "verified": false,
   "websiteUrl": "https://www.cassapadana.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CCRTIT2TPAD"
+  "bic": "CCRTIT2TPAD",
+  "legalEntityIdentifier": "549300YHNUGLS407SF83"
 }

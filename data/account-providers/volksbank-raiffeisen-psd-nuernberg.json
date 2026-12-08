@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "PSD Bank Nürnberg eG",
+  "description": "PSD Bank Nürnberg eG is a universal bank headquartered in Nürnberg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is GENODEF1P17 and its Legal Entity Identifier (LEI) is 529900YUKZ4C8FPONG83.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_raiffeisen_psd_nuernberg_client_de.svg",
   "verified": false,
   "websiteUrl": "https://www.psd-nuernberg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1P17"
+  "bic": "GENODEF1P17",
+  "legalEntityIdentifier": "529900YUKZ4C8FPONG83"
 }

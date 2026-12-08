@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Biberach",
+  "description": "KSK Biberach is a universal bank headquartered in Biberach an der Riß, Germany. Its registered legal name is Kreissparkasse Biberach. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SBCRDE66XXX and its Legal Entity Identifier (LEI) is 529900FPOU897IEWGV26.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-bc.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SBCRDE66XXX"
+  "bic": "SBCRDE66XXX",
+  "legalEntityIdentifier": "529900FPOU897IEWGV26"
 }

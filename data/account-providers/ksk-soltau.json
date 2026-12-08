@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Soltau",
+  "description": "KSK Soltau is a universal bank headquartered in Soltau, Germany. Its registered legal name is Kreissparkasse Soltau. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1868 as its creation date. Its SWIFT/BIC code is NOLADE21SOL and its Legal Entity Identifier (LEI) is 529900Z53OT4CHNVP677.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-soltau.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21SOL"
+  "bic": "NOLADE21SOL",
+  "legalEntityIdentifier": "529900Z53OT4CHNVP677"
 }

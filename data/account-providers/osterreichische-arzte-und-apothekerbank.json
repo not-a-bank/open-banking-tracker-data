@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Osterreichische Arzte- und Apothekerbank",
+  "description": "Osterreichische Arzte- und Apothekerbank is a universal bank headquartered in Wien, Austria. Its registered legal name is Österreichische Ärzte- und Apothekerbank AG. Its legal form is Aktiengesellschaft. GLEIF lists 1914 as its creation date. Its SWIFT/BIC code is BWFBATW1XXX and its Legal Entity Identifier (LEI) is 529900X1F1MUXHHDIV43.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/osterreichische_arzte_und_apothekerbank_oauth_client_at.svg",
   "verified": true,
   "websiteUrl": "https://www.apobank.at",
@@ -33,5 +34,6 @@
     "banksapi",
     "salt-edge"
   ],
-  "bic": "BWFBATW1XXX"
+  "bic": "BWFBATW1XXX",
+  "legalEntityIdentifier": "529900X1F1MUXHHDIV43"
 }

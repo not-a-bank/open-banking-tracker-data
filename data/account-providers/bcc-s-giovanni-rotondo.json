@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC S. Giovanni Rotondo",
+  "description": "BCC S. Giovanni Rotondo is a private bank headquartered in San Giovanni Rotondo, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI SAN GIOVANNI ROTONDO - SOCIETA' C OOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1937 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TSGR and its Legal Entity Identifier (LEI) is 815600CEC2F5CA193226.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_s_giovanni_rotondo_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/99999.htm",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CCRTIT2TSGR"
+  "bic": "CCRTIT2TSGR",
+  "legalEntityIdentifier": "815600CEC2F5CA193226"
 }

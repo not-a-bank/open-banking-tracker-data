@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BAADER BANK AG",
+  "description": "Baader Bank Aktiengesellschaft is a retail bank headquartered in Unterschleißheim, Germany. Its legal form is Aktiengesellschaft. GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is BDWBDEMMXXX and its Legal Entity Identifier (LEI) is 529900JFOPPEDUR61H13.",
   "legalName": "BAADER BANK AG",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BDWBDEMMXXX"
+  "bic": "BDWBDEMMXXX",
+  "legalEntityIdentifier": "529900JFOPPEDUR61H13"
 }

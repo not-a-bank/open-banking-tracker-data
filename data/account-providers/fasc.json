@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FASC",
+  "description": "FASC is a financial institution headquartered in Milano, Italy. Its registered legal name is FONDO AGENTI SPEDIZIONIERI E CORRIERI. Its legal form is Fondazione. GLEIF lists 1948 as its creation date. Its SWIFT/BIC code is FSSCITM1XXX and its Legal Entity Identifier (LEI) is 213800CTG78NC7H13637.",
   "legalName": "FASC",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "FSSCITM1XXX"
+  "bic": "FSSCITM1XXX",
+  "legalEntityIdentifier": "213800CTG78NC7H13637"
 }

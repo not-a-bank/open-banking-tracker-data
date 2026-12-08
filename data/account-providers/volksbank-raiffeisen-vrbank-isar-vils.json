@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Isar-Vils eG",
+  "description": "VR-Bank Isar-Vils eG is a universal bank headquartered in Vilsbiburg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1914 as its creation date. Its SWIFT/BIC code is GENODEF1VBV and its Legal Entity Identifier (LEI) is 529900PHRTOT9TYQUX25.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-isar-vils.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1VBV"
+  "bic": "GENODEF1VBV",
+  "legalEntityIdentifier": "529900PHRTOT9TYQUX25"
 }

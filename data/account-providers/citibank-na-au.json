@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CITIBANK N.A.",
+  "description": "CITIBANK N.A. is the Australia office of Citibank, National Association, which is headquartered in Sioux Falls, United States. Its SWIFT/BIC code is CITIAUSXXXX. The Legal Entity Identifier (LEI) of Citibank, National Association is E57ODZWZ7FF32TWEFA76.",
   "legalName": "CITIBANK N.A.",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CITIAUSXXXX"
+  "bic": "CITIAUSXXXX",
+  "legalEntityIdentifier": "E57ODZWZ7FF32TWEFA76"
 }

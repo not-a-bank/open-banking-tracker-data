@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "TRANSKAPITALBANK",
+  "description": "TRANSKAPITALBANK is a retail bank headquartered in Russia. Its registered legal name is TKB. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is TJSCRUMMXXX and its Legal Entity Identifier (LEI) is 253400L6NLNGU4FXSB96.",
   "legalName": "TRANSKAPITALBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "TJSCRUMMXXX"
+  "bic": "TJSCRUMMXXX",
+  "legalEntityIdentifier": "253400L6NLNGU4FXSB96"
 }

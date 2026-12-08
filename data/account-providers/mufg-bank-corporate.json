@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "MUFG Bank Corporate",
+  "description": "MUFG Bank Corporate is the Germany office of MUFG Bank (Europe) N.V., which is headquartered in Amsterdam, the Netherlands. Its SWIFT/BIC code is BOTKDEDXXXX. The Legal Entity Identifier (LEI) of MUFG Bank (Europe) N.V. is 724500Q03K04L0479N30.",
   "legalName": "MUFG Bank Corporate",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BOTKDEDXXXX"
+  "bic": "BOTKDEDXXXX",
+  "legalEntityIdentifier": "724500Q03K04L0479N30"
 }

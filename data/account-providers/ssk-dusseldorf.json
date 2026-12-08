@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Düsseldorf",
+  "description": "SSK Düsseldorf is a universal bank headquartered in Düsseldorf, Germany. Its registered legal name is Stadtsparkasse Düsseldorf. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is DUSSDEDDXXX and its Legal Entity Identifier (LEI) is 529900QIQHMC6HSFBW06.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sskduesseldorf.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "DUSSDEDDXXX"
+  "bic": "DUSSDEDDXXX",
+  "legalEntityIdentifier": "529900QIQHMC6HSFBW06"
 }

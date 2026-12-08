@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Caja Rural Les Coves de Vinromá",
+  "description": "Caja Rural Les Coves de Vinromá is a universal bank headquartered in Coves de Vinromà, les, Spain. Its registered legal name is CAIXA RURAL LES COVES DE VINROMA S. COOP DE CREDIT V. Its legal form is Cooperativa de Credito. GLEIF lists 1970 as its creation date. Its SWIFT/BIC code is BCOEESMM166 and its Legal Entity Identifier (LEI) is 95980020140005621036.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/cr_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bde.es",
@@ -73,5 +74,6 @@
     "status": "available",
     "sourceUrl": "https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BCE/v1.1"
   },
-  "bic": "BCOEESMM166"
+  "bic": "BCOEESMM166",
+  "legalEntityIdentifier": "95980020140005621036"
 }

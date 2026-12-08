@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Ostuni",
+  "description": "BCC di Ostuni is a private bank headquartered in Ostuni, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI OSTUNI - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1957 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRJM0 and its Legal Entity Identifier (LEI) is 8156004DCB878A344F61.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_ostuni_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccostuni.it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRJM0"
+  "bic": "ICRAITRRJM0",
+  "legalEntityIdentifier": "8156004DCB878A344F61"
 }

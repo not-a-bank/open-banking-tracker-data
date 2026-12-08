@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANK OF MONTREAL",
+  "description": "BANK OF MONTREAL is the United Kingdom office of Bank of Montréal, which is headquartered in Toronto, Canada. Its SWIFT/BIC code is BOFMGB2XXXX. The Legal Entity Identifier (LEI) of Bank of Montréal is NQQ6HPCNCCU6TUTQYE16.",
   "legalName": "BANK OF MONTREAL",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BOFMGB2XXXX"
+  "bic": "BOFMGB2XXXX",
+  "legalEntityIdentifier": "NQQ6HPCNCCU6TUTQYE16"
 }

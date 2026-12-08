@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Deutsche Bank Corporate",
+  "description": "Deutsche Bank Corporate is a retail bank headquartered in Milano, Italy. Its registered legal name is DEUTSCHE BANK S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1925 as its creation date. Its ultimate parent company is DEUTSCHE BANK AKTIENGESELLSCHAFT (Germany). Its SWIFT/BIC code is DEUTITMM and its Legal Entity Identifier (LEI) is 529900SS7ZWCX82U3W60.",
   "legalName": "Deutsche Bank Corporate",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "DEUTITMM"
+  "bic": "DEUTITMM",
+  "legalEntityIdentifier": "529900SS7ZWCX82U3W60"
 }

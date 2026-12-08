@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Grünberg",
+  "description": "Sparkasse Grünberg is a retail bank headquartered in Grünberg, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1GRU and its Legal Entity Identifier (LEI) is 529900VHCXYMDIQIM016.",
   "legalName": "Sparkasse Grünberg",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HELADEF1GRU"
+  "bic": "HELADEF1GRU",
+  "legalEntityIdentifier": "529900VHCXYMDIQIM016"
 }

@@ -5,6 +5,7 @@
   ],
   "bankType": [],
   "name": "SEC SPA",
+  "description": "SEC SPA is a financial institution headquartered in Milano, Italy. Its registered legal name is SEC NEWGATE S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1989 as its creation date. Its SWIFT/BIC code is EECSITM1XXX and its Legal Entity Identifier (LEI) is 815600BAB205C488D075.",
   "legalName": "SEC SPA",
   "verified": false,
   "status": "live",
@@ -24,5 +25,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "EECSITM1XXX"
+  "bic": "EECSITM1XXX",
+  "legalEntityIdentifier": "815600BAB205C488D075"
 }

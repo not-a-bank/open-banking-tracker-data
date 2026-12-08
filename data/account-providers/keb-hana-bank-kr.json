@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "KEB HANA BANK",
+  "description": "KEB HANA BANK is a retail bank headquartered in Seoul, South Korea. GLEIF lists 1990 as its creation date. Its SWIFT/BIC code is KOEXKRSEXXX and its Legal Entity Identifier (LEI) is 6RPK2YDJN6L35AS0M510.",
   "legalName": "KEB HANA BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "KOEXKRSEXXX"
+  "bic": "KOEXKRSEXXX",
+  "legalEntityIdentifier": "6RPK2YDJN6L35AS0M510"
 }

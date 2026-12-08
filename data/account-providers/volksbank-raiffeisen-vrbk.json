@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Rottal-Inn eG",
+  "description": "VR-Bank Rottal-Inn eG is a universal bank headquartered in Pfarrkirchen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1897 as its creation date. Its SWIFT/BIC code is GENODEF1PFK and its Legal Entity Identifier (LEI) is 529900APX10RF2PBTB22.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbk.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1PFK"
+  "bic": "GENODEF1PFK",
+  "legalEntityIdentifier": "529900APX10RF2PBTB22"
 }

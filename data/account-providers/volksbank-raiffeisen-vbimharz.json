@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank im Harz eG",
+  "description": "Volksbank im Harz eG is a universal bank headquartered in Osterode am Harz, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2006 as its creation date. Its SWIFT/BIC code is GENODEF1OHA and its Legal Entity Identifier (LEI) is 5299000LCG7RQKQKSX46.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vbimharz.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1OHA"
+  "bic": "GENODEF1OHA",
+  "legalEntityIdentifier": "5299000LCG7RQKQKSX46"
 }

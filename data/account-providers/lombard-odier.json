@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Lombard Odier",
+  "description": "Lombard Odier is the United Kingdom office of Lombard Odier (Europe) S.A., which is headquartered in Luxembourg. Its SWIFT/BIC code is LOCYGB2L. The Legal Entity Identifier (LEI) of Lombard Odier (Europe) S.A. is 549300X7IZ26MGLZSL68.",
   "legalName": "Lombard Odier",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "stateOwned": false,
   "stockSymbol": null,
   "bic": "LOCYGB2L",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/lombard-odier"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/lombard-odier",
+  "legalEntityIdentifier": "549300X7IZ26MGLZSL68"
 }

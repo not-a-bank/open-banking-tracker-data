@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Böblingen",
+  "description": "KSK Böblingen is a universal bank headquartered in Böblingen, Germany. Its registered legal name is Kreissparkasse Böblingen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BBKRDE6BXXX and its Legal Entity Identifier (LEI) is 5299007DRP3741GOZM90.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kskbb.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BBKRDE6BXXX"
+  "bic": "BBKRDE6BXXX",
+  "legalEntityIdentifier": "5299007DRP3741GOZM90"
 }

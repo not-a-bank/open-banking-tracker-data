@@ -7,6 +7,7 @@
     "challenger"
   ],
   "name": "Monese",
+  "description": "Monese is a challenger bank headquartered in London, the United Kingdom. Its registered legal name is Monese LTD. Its legal form is Private Limited Company. GLEIF lists 2013 as its creation date. Its SWIFT/BIC code is MNEEGB21 and its Legal Entity Identifier (LEI) is 875500SAVA6II6WVRN34.",
   "legalName": "Monese Ltd",
   "ipoStatus": "private",
   "verified": true,
@@ -52,14 +53,7 @@
   ],
   "stockSymbol": null,
   "investorRelationsUrl": null,
-  "financialReports": [
-    {
-      "label": null,
-      "date": null,
-      "url": null,
-      "documentType": null
-    }
-  ],
+  "financialReports": [],
   "twitter": "monese",
   "crunchbase": "monese",
   "github": null,
@@ -135,5 +129,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "MNEEGB21"
+  "bic": "MNEEGB21",
+  "legalEntityIdentifier": "875500SAVA6II6WVRN34"
 }

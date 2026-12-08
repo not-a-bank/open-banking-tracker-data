@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Heidenheimer Volksbank",
+  "description": "Heidenheimer Volksbank is a retail bank headquartered in Heidenheim an der Brenz, Germany. Its registered legal name is Heidenheimer Volksbank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1871 as its creation date. Its SWIFT/BIC code is GENODES1HDH and its Legal Entity Identifier (LEI) is 5299005T3VDFRFKEDR04.",
   "legalName": "Heidenheimer Volksbank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODES1HDH"
+  "bic": "GENODES1HDH",
+  "legalEntityIdentifier": "5299005T3VDFRFKEDR04"
 }

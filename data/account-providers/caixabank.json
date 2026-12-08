@@ -10,6 +10,7 @@
   "bankingGroup": true,
   "numberOfBanks": 12,
   "name": "CaixaBank",
+  "description": "CaixaBank is a retail bank headquartered in Valencia, Spain. Its registered legal name is CAIXABANK SA. Its legal form is Sociedad Anonima. GLEIF lists 1980 as its creation date. Its SWIFT/BIC code is CAIXESBB and its Legal Entity Identifier (LEI) is 7CUNS533WID6K7DGFI87.",
   "legalName": "Caixabank, SA.",
   "ipoStatus": "public",
   "stockSymbol": "CABK:SM",
@@ -176,5 +177,6 @@
   "integrations": [],
   "platforms": [],
   "awards": [],
-  "bic": "CAIXESBB"
+  "bic": "CAIXESBB",
+  "legalEntityIdentifier": "7CUNS533WID6K7DGFI87"
 }

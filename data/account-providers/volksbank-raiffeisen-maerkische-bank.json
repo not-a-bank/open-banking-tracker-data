@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Märkische Bank eG",
+  "description": "Märkische Bank eG is a universal bank headquartered in Hagen, Germany. Its legal form is Aktiengesellschaft. GLEIF lists 1913 as its creation date. Its SWIFT/BIC code is GENODEM1HGN and its Legal Entity Identifier (LEI) is 529900UV7UT5TCAG0G06.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.maerkische-bank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1HGN"
+  "bic": "GENODEM1HGN",
+  "legalEntityIdentifier": "529900UV7UT5TCAG0G06"
 }

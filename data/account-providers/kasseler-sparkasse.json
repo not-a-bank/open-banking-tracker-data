@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Kasseler Sparkasse",
+  "description": "Kasseler Sparkasse is a universal bank headquartered in Kassel, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is HELADEF1KAS and its Legal Entity Identifier (LEI) is 5299006OWDQGU3FEDK86.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/kasseler_sparkasse_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kasseler-sparkasse.de",
@@ -40,5 +41,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "HELADEF1KAS"
+  "bic": "HELADEF1KAS",
+  "legalEntityIdentifier": "5299006OWDQGU3FEDK86"
 }

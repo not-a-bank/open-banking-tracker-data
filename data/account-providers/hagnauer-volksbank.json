@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Hagnauer Volksbank",
+  "description": "Hagnauer Volksbank is a retail bank headquartered in Hagnau am Bodensee, Germany. Its registered legal name is Hagnauer Volksbank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1872 as its creation date. Its SWIFT/BIC code is GENODE61HAG and its Legal Entity Identifier (LEI) is 529900OPLFNQ83732X45.",
   "legalName": "Hagnauer Volksbank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61HAG"
+  "bic": "GENODE61HAG",
+  "legalEntityIdentifier": "529900OPLFNQ83732X45"
 }

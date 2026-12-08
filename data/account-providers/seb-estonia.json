@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SEB Estonia",
+  "description": "SEB Estonia is a financial institution headquartered in Tallinn, Estonia. Its registered legal name is AS SEB PANK. Its legal form is Aktsiaselts. GLEIF lists 1995 as its creation date. Its ultimate parent company is Skandinaviska Enskilda Banken AB (Sweden). Its SWIFT/BIC code is EEUHEE2X and its Legal Entity Identifier (LEI) is 549300ND1MQ8SNNYMJ22.",
   "legalName": "SEB Estonia",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "EEUHEE2X"
+  "bic": "EEUHEE2X",
+  "legalEntityIdentifier": "549300ND1MQ8SNNYMJ22"
 }

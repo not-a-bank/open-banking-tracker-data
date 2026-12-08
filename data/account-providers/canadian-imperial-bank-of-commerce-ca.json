@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CANADIAN IMPERIAL BANK OF COMMERCE",
+  "description": "Canadian Imperial Bank of Commerce is a retail bank headquartered in Toronto, Canada. GLEIF lists 2012 as its creation date. Its SWIFT/BIC code is CIBCCATTXXX and its Legal Entity Identifier (LEI) is 2IGI19DL77OX0HC3ZE78.",
   "legalName": "CANADIAN IMPERIAL BANK OF COMMERCE",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CIBCCATTXXX"
+  "bic": "CIBCCATTXXX",
+  "legalEntityIdentifier": "2IGI19DL77OX0HC3ZE78"
 }

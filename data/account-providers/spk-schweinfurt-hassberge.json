@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Schweinfurt-Haßberge",
+  "description": "SPK Schweinfurt-Haßberge is a universal bank headquartered in Schweinfurt, Germany. Its registered legal name is Sparkasse Schweinfurt-Haßberge. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BYLADEM1KSW and its Legal Entity Identifier (LEI) is 529900FD6V055NBG4N83.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-sw-has.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1KSW"
+  "bic": "BYLADEM1KSW",
+  "legalEntityIdentifier": "529900FD6V055NBG4N83"
 }

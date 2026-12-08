@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Ismaning Hallbergmoos Neufahrn eG",
+  "description": "VR-Bank Ismaning Hallbergmoos Neufahrn eG is a universal bank headquartered in Ismaning, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is GENODEF1ISV and its Legal Entity Identifier (LEI) is 529900TW43QJ0F6TWD45.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-ihn.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1ISV"
+  "bic": "GENODEF1ISV",
+  "legalEntityIdentifier": "529900TW43QJ0F6TWD45"
 }

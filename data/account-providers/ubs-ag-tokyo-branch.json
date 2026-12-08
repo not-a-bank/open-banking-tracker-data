@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "UBS AG TOKYO BRANCH",
+  "description": "UBS AG TOKYO BRANCH is the Japan office of UBS AG, which is headquartered in Zurich, Switzerland. Its SWIFT/BIC code is UBSWJPJTXXX. The Legal Entity Identifier (LEI) of UBS AG is BFM8T61CT2L1QCEMIK50.",
   "legalName": "UBS AG TOKYO BRANCH",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "UBSWJPJTXXX"
+  "bic": "UBSWJPJTXXX",
+  "legalEntityIdentifier": "BFM8T61CT2L1QCEMIK50"
 }

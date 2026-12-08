@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banco Sabadell",
+  "description": "Banco Sabadell is a retail bank headquartered in Sabadell, Spain. Its registered legal name is BANCO DE SABADELL S.A. Its legal form is Sociedad Anonima. GLEIF lists 1881 as its creation date. Its SWIFT/BIC code is BSABESBBXXX and its Legal Entity Identifier (LEI) is SI5RG2M0WQQLZCXKRM20.",
   "legalName": "Banco Sabadell",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BSABESBBXXX"
+  "bic": "BSABESBBXXX",
+  "legalEntityIdentifier": "SI5RG2M0WQQLZCXKRM20"
 }

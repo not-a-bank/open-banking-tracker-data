@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Lübbecker Land eG",
+  "description": "Volksbank Lübbecker Land eG is a universal bank headquartered in Lübbecke, Germany. Its registered legal name is Volksbank PLUS eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1925 as its creation date. Its SWIFT/BIC code is GENODEM1LUB and its Legal Entity Identifier (LEI) is 529900075JOMI0A9N358.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-luebbecker-land.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1LUB"
+  "bic": "GENODEM1LUB",
+  "legalEntityIdentifier": "529900075JOMI0A9N358"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CR Dolomiti",
+  "description": "CR Dolomiti is a private bank headquartered in Moena, Italy. Its registered legal name is FPB CASSA DI FASSA PRIMIERO BELLUNO - BANCA DI CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1898 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2T38A and its Legal Entity Identifier (LEI) is 549300NCMRN7QO6TPB94.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cr_bologna_it.svg",
   "verified": false,
   "websiteUrl": "https://www.crdolomiti.it/",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CCRTIT2T38A"
+  "bic": "CCRTIT2T38A",
+  "legalEntityIdentifier": "549300NCMRN7QO6TPB94"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SYDBANK A/S",
+  "description": "SYDBANK A/S is a retail bank headquartered in Aabenraa, Denmark. Its registered legal name is AL Sydbank A/S. Its legal form is Aktieselskab. GLEIF lists 1986 as its creation date. Its SWIFT/BIC code is SYBKDK22XXX and its Legal Entity Identifier (LEI) is GP5DT10VX1QRQUKVBK64.",
   "legalName": "SYDBANK A/S",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SYBKDK22XXX"
+  "bic": "SYBKDK22XXX",
+  "legalEntityIdentifier": "GP5DT10VX1QRQUKVBK64"
 }

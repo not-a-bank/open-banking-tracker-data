@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Filder eG",
+  "description": "Volksbank Filder eG is a universal bank headquartered in Filderstadt, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1890 as its creation date. Its SWIFT/BIC code is GENODES1NHB and its Legal Entity Identifier (LEI) is 529900HTEO31Y13DM842.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-filder.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1NHB"
+  "bic": "GENODES1NHB",
+  "legalEntityIdentifier": "529900HTEO31Y13DM842"
 }

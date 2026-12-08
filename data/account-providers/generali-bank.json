@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Generali Bank",
+  "description": "Generali Bank is a universal bank headquartered in Wien, Austria. Its registered legal name is Generali Bank AG. Its legal form is Aktiengesellschaft. GLEIF lists 2001 as its creation date. Its ultimate parent company is ASSICURAZIONI GENERALI SOCIETA' PER AZIONI (Italy). Its SWIFT/BIC code is BGENATWWXXX and its Legal Entity Identifier (LEI) is 529900MTQXTM5IIGOI81.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/generali_bank_oauth_client_at.svg",
   "verified": true,
   "websiteUrl": "https://www.generalibank.at",
@@ -34,5 +35,6 @@
     "salt-edge",
     "tink"
   ],
-  "bic": "BGENATWWXXX"
+  "bic": "BGENATWWXXX",
+  "legalEntityIdentifier": "529900MTQXTM5IIGOI81"
 }

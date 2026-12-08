@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Neckar-Enz eG",
+  "description": "VR-Bank Neckar-Enz eG is a universal bank headquartered in Ludwigsburg, Germany. Its registered legal name is VR-Bank Ludwigsburg eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1874 as its creation date. Its SWIFT/BIC code is GENODES1VBB and its Legal Entity Identifier (LEI) is 529900563YQV1RAPJ183.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-lb.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1VBB"
+  "bic": "GENODES1VBB",
+  "legalEntityIdentifier": "529900563YQV1RAPJ183"
 }

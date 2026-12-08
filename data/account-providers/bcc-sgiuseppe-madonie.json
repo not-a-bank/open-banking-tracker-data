@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC S.Giuseppe Madonie",
+  "description": "BCC S.Giuseppe Madonie is a private bank headquartered in Petralia Sottana, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DELLE MADONIE - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1905 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRR40 and its Legal Entity Identifier (LEI) is 81560033FF167D891734.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_sgiuseppe_madonie_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccpetraliasottana.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "ICRAITRRR40"
+  "bic": "ICRAITRRR40",
+  "legalEntityIdentifier": "81560033FF167D891734"
 }

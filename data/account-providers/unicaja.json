@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Unicaja Banco",
+  "description": "Unicaja Banco is a universal bank headquartered in Málaga, Spain. Its registered legal name is UNICAJA BANCO SA. Its legal form is Sociedad Anonima. GLEIF lists 2011 as its creation date. Its SWIFT/BIC code is UCJAES2M and its Legal Entity Identifier (LEI) is 5493007SJLLCTM6J6M37.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/unicaja_es.svg",
   "verified": false,
   "websiteUrl": "https://www.unicajabanco.es",
@@ -76,5 +77,6 @@
     "status": "available",
     "sourceUrl": "https://market.apis-i.redsys.es/psd2/xs2a/nodos/unicajabanco"
   },
-  "bic": "UCJAES2M"
+  "bic": "UCJAES2M",
+  "legalEntityIdentifier": "5493007SJLLCTM6J6M37"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Emmerich-Rees eG",
+  "description": "Volksbank Emmerich-Rees eG is a universal bank headquartered in Emmerich am Rhein, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2003 as its creation date. Its SWIFT/BIC code is GENODED1EMR and its Legal Entity Identifier (LEI) is 529900SM4IGDJ98ZAH52.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.dervolksbanker.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1EMR"
+  "bic": "GENODED1EMR",
+  "legalEntityIdentifier": "529900SM4IGDJ98ZAH52"
 }

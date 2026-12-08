@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "ODDO BHF-Bank AG",
+  "description": "ODDO BHF-Bank AG is a private bank headquartered in Frankfurt am Main, Germany. Its registered legal name is ODDO BHF SE. Its legal form is Europäische Aktiengesellschaft. GLEIF lists 2022 as its creation date. Its ultimate parent company is FINANCIERE IDAT (France). Its SWIFT/BIC code is BHFBDEFF500 and its Legal Entity Identifier (LEI) is 529900XLAZ15LYK8XK27.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/oddo_bhf_de.svg",
   "verified": false,
   "websiteUrl": "https://www.oddo-bhf.com",
@@ -38,5 +39,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "BHFBDEFF500"
+  "bic": "BHFBDEFF500",
+  "legalEntityIdentifier": "529900XLAZ15LYK8XK27"
 }

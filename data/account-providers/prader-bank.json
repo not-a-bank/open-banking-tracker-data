@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Prader Bank",
+  "description": "Prader Bank is a retail bank headquartered in Bolzano, Italy. Its registered legal name is PRADER BANK S.P.A. IN BREVE PB S.P.A. Its legal form is Società Per Azioni. GLEIF lists 2003 as its creation date. Its SWIFT/BIC code is PRRDIT21XXX and its Legal Entity Identifier (LEI) is 815600DBB2D8C83A6490.",
   "legalName": "Prader Bank",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "PRRDIT21XXX"
+  "bic": "PRRDIT21XXX",
+  "legalEntityIdentifier": "815600DBB2D8C83A6490"
 }

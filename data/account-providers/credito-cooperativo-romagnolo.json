@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Credito Cooperativo Romagnolo",
+  "description": "Credito Cooperativo Romagnolo is a private bank headquartered in Cesena, Italy. Its registered legal name is CREDITO COOPERATIVO ROMAGNOLO - BCC DI CESENA E GATTEO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 2015 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRTQ0 and its Legal Entity Identifier (LEI) is 815600810761E5145524.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/credito_valtellinese_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.ccromagnolo.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "ICRAITRRTQ0"
+  "bic": "ICRAITRRTQ0",
+  "legalEntityIdentifier": "815600810761E5145524"
 }

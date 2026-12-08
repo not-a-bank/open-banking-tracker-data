@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Slatinska Banka",
+  "description": "Slatinska Banka is a retail bank headquartered in Slatina, Croatia. Its registered legal name is SLATINSKA BANKA d.d. Its legal form is Dioničko društvo. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is SBSLHR2XXXX and its Legal Entity Identifier (LEI) is 54930031QFC4ME17BK12.",
   "legalName": "Slatinska Banka",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SBSLHR2XXXX"
+  "bic": "SBSLHR2XXXX",
+  "legalEntityIdentifier": "54930031QFC4ME17BK12"
 }

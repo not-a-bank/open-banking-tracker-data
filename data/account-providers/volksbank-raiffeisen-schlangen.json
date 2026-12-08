@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Schlangen eG",
+  "description": "Volksbank Schlangen eG is a universal bank headquartered in Schlangen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1894 as its creation date. Its SWIFT/BIC code is GENODEM1SLN and its Legal Entity Identifier (LEI) is 529900XMGWY3OLYSGD62.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-schlangen.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEM1SLN"
+  "bic": "GENODEM1SLN",
+  "legalEntityIdentifier": "529900XMGWY3OLYSGD62"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FinecoBank",
+  "description": "FinecoBank is a retail bank headquartered in Milan, Italy. Its registered legal name is FINECOBANK BANCA FINECO S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is FEBIITM2XXX and its Legal Entity Identifier (LEI) is 549300L7YCATGO57ZE10.",
   "legalName": "FinecoBank",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "stateOwned": false,
   "stockSymbol": null,
   "bic": "FEBIITM2XXX",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/finecobank"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/finecobank",
+  "legalEntityIdentifier": "549300L7YCATGO57ZE10"
 }

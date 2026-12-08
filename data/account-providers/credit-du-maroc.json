@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CREDIT DU MAROC",
+  "description": "CREDIT DU MAROC is a financial institution headquartered in Casablanca, Morocco. Its registered legal name is CREDIT DU MAROC (STE). Its legal form is Societe Anonyme - (SA). GLEIF lists 1963 as its creation date. Its SWIFT/BIC code is CDMAMAMCXXX and its Legal Entity Identifier (LEI) is 5493004Y0LYPAJW5JZ38.",
   "legalName": "CREDIT DU MAROC",
   "verified": false,
   "status": "live",
@@ -22,10 +23,13 @@
   "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [],
-  "apiAggregators": ["sahl"],
+  "apiAggregators": [
+    "sahl"
+  ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
   "bic": "CDMAMAMCXXX",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/du-maroc"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/du-maroc",
+  "legalEntityIdentifier": "5493004Y0LYPAJW5JZ38"
 }

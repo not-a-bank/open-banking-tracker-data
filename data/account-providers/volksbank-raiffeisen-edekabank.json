@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "EDEKABANK AG Hamburg",
+  "description": "EDEKABANK AG Hamburg is a universal bank headquartered in Hamburg, Germany. Its registered legal name is EDEKABANK Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1972 as its creation date. Its SWIFT/BIC code is EDEKDEHHXXX and its Legal Entity Identifier (LEI) is 529900XQMOF3BB8ZKT64.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.edekabank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "EDEKDEHHXXX"
+  "bic": "EDEKDEHHXXX",
+  "legalEntityIdentifier": "529900XQMOF3BB8ZKT64"
 }

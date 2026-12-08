@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "POLICOMBANK JSCB",
+  "description": "POLICOMBANK JSCB is a retail bank headquartered in Ukraine. Its registered legal name is JOINT STOCK COMPANY 'POLICOMBANK. GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is PLICUA22XXX and its Legal Entity Identifier (LEI) is 984500B903C2CN2EFF22.",
   "legalName": "POLICOMBANK JSCB",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "PLICUA22XXX"
+  "bic": "PLICUA22XXX",
+  "legalEntityIdentifier": "984500B903C2CN2EFF22"
 }

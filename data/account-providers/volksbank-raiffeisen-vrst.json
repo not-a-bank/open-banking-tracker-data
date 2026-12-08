@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Münsterland Nord eG",
+  "description": "Volksbank Münsterland Nord eG is a universal bank headquartered in Münster, Germany. Its registered legal name is Volksbank im Münsterland eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1921 as its creation date. Its SWIFT/BIC code is GENODEM1IBB and its Legal Entity Identifier (LEI) is 529900QD6F8OCKDH3Y95.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-mn.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1IBB"
+  "bic": "GENODEM1IBB",
+  "legalEntityIdentifier": "529900QD6F8OCKDH3Y95"
 }

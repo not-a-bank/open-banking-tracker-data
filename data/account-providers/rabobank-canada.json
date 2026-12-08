@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "RABOBANK CANADA",
+  "description": "RABOBANK CANADA is the Canada office of Coöperatieve Rabobank U.A., which is headquartered in Utrecht, the Netherlands. Its SWIFT/BIC code is RABOCATTXXX. The Legal Entity Identifier (LEI) of Coöperatieve Rabobank U.A. is DG3RU1DBUFHT4ZF9WN62.",
   "legalName": "RABOBANK CANADA",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "RABOCATTXXX"
+  "bic": "RABOCATTXXX",
+  "legalEntityIdentifier": "DG3RU1DBUFHT4ZF9WN62"
 }

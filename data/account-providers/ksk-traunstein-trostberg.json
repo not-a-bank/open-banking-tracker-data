@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Traunstein-Trostberg",
+  "description": "KSK Traunstein-Trostberg is a universal bank headquartered in Traunstein, Germany. Its registered legal name is Kreissparkasse Traunstein-Trostberg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BYLADEM1TST and its Legal Entity Identifier (LEI) is 529900UV7P5CA8A2L926.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-ts.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1TST"
+  "bic": "BYLADEM1TST",
+  "legalEntityIdentifier": "529900UV7P5CA8A2L926"
 }

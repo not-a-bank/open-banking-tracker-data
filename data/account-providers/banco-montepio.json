@@ -1,47 +1,69 @@
 {
   "id": "banco-montepio",
-  "type": ["account"],
-  "bankType": ["retail", "universal"],
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "retail",
+    "universal"
+  ],
   "name": "Banco Montepio",
+  "description": "Banco Montepio is a retail bank headquartered in Lisboa, Portugal. Its registered legal name is CAIXA ECONÓMICA MONTEPIO GERAL, CAIXA ECONÓMICA BANCÁRIA, S.A. Its legal form is Sociedade Anónima. GLEIF lists 2014 as its creation date. Its ultimate parent company is MONTEPIO GERAL-ASSOCIAÇÃO MUTUALISTA. Its SWIFT/BIC code is MPIOPTPLXXX and its Legal Entity Identifier (LEI) is 2138004FIUXU3B2MR537.",
   "legalName": "Banco Montepio",
   "verified": false,
   "status": "live",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/montepio_oauth_client_pt.svg",
   "websiteUrl": "https://www.bancomontepio.pt",
   "countryHQ": "PT",
-  "countries": ["PT"],
+  "countries": [
+    "PT"
+  ],
   "webApplication": true,
   "mobileApps": [],
-  "compliance": [{"regulation": "PSD2", "status": "unknown"}],
+  "compliance": [
+    {
+      "regulation": "PSD2",
+      "status": "unknown"
+    }
+  ],
   "developerPortalUrl": "https://developer.sibsapimarket.com/",
   "apiStandards": [],
   "apiProducts": [
     {
       "label": "Account information",
       "type": "accountInformation",
-      "categories": ["accounts"],
+      "categories": [
+        "accounts"
+      ],
       "description": "Access to account information, including a list of accounts, balances and movements.",
       "documentationUrl": "https://www.bancomontepio.pt/en/open-banking-apis",
       "premium": false,
-      "stage": "live"
+      "stage": "live",
+      "apiReferenceUrl": null
     },
     {
       "label": "Payment initiation",
       "type": "paymentInitiation",
-      "categories": ["payments"],
+      "categories": [
+        "payments"
+      ],
       "description": "Allows customers to initiate payments on third-party websites or apps, from a Banco Montepio account.",
       "documentationUrl": "https://www.bancomontepio.pt/en/open-banking-apis",
       "premium": false,
-      "stage": "live"
+      "stage": "live",
+      "apiReferenceUrl": null
     },
     {
       "label": "Availability of funds",
       "type": "fundsConfirmation",
-      "categories": ["funds"],
+      "categories": [
+        "funds"
+      ],
       "description": "Check in real time whether an account has money available to make a payment.",
       "documentationUrl": "https://www.bancomontepio.pt/en/open-banking-apis",
       "premium": false,
-      "stage": "live"
+      "stage": "live",
+      "apiReferenceUrl": null
     }
   ],
   "apiAggregators": [
@@ -56,5 +78,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MPIOPTPLXXX"
+  "bic": "MPIOPTPLXXX",
+  "legalEntityIdentifier": "2138004FIUXU3B2MR537"
 }

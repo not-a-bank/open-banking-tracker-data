@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Frankfurter Bankgesellschaft (Deutschland) AG",
+  "description": "Frankfurter Bankgesellschaft (Deutschland) AG is a universal bank headquartered in Frankfurt am Main, Germany. Its legal form is Aktiengesellschaft. GLEIF lists 1970 as its creation date. Its ultimate parent company is Landesbank Hessen-Thüringen Girozentrale. Its SWIFT/BIC code is FBGADEF1XXX and its Legal Entity Identifier (LEI) is 5299008RRLLP8RA53L11.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.onlinebanking-frankfurter-bankgesellschaft.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "FBGADEF1XXX"
+  "bic": "FBGADEF1XXX",
+  "legalEntityIdentifier": "5299008RRLLP8RA53L11"
 }

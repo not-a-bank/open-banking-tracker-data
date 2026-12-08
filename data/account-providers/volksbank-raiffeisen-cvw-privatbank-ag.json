@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CVW-Privatbank AG",
+  "description": "CVW-Privatbank AG is a universal bank headquartered in Wilhermsdorf, Germany. Its legal form is Aktiengesellschaft. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is GENODEF1WHD and its Legal Entity Identifier (LEI) is 529900LSSAD1RBVWHJ37.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.cvw-privatbank-ag.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1WHD"
+  "bic": "GENODEF1WHD",
+  "legalEntityIdentifier": "529900LSSAD1RBVWHJ37"
 }

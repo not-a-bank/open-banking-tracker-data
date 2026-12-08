@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "LIBEA",
+  "description": "LIBEA is a financial institution headquartered in Puteaux, France. Its registered legal name is MACSF LIBEA. Its legal form is SA à conseil d'administration (s.a.i.). GLEIF lists 2001 as its creation date. Its ultimate parent company is MACSF SGAM. Its SWIFT/BIC code is LIEEFR21XXX and its Legal Entity Identifier (LEI) is 969500G0LIJ1AB5CGT66.",
   "legalName": "LIBEA",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "LIEEFR21XXX"
+  "bic": "LIEEFR21XXX",
+  "legalEntityIdentifier": "969500G0LIJ1AB5CGT66"
 }

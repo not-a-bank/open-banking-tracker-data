@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Pergola e Corinaldo",
+  "description": "BCC Pergola e Corinaldo is a private bank headquartered in Pergola, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI PERGOLA E CORINALDO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1966 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRKB0 and its Legal Entity Identifier (LEI) is 2138003K4HA4JNKW7342.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_pergola_e_corinaldo_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.pergolacorinaldo.bcc.it",
@@ -33,5 +34,6 @@
     "salt-edge",
     "volt"
   ],
-  "bic": "ICRAITRRKB0"
+  "bic": "ICRAITRRKB0",
+  "legalEntityIdentifier": "2138003K4HA4JNKW7342"
 }

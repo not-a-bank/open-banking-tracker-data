@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Dettinger Bank eG",
+  "description": "Dettinger Bank eG is a universal bank headquartered in Dettingen an der Erms, Germany. Its registered legal name is Dettinger Bank eG Volks- und Raiffeisenbank. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1901 as its creation date. Its SWIFT/BIC code is GENODES1DBE and its Legal Entity Identifier (LEI) is 529900DBKUI06S4XAS60.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.dettinger-bank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1DBE"
+  "bic": "GENODES1DBE",
+  "legalEntityIdentifier": "529900DBKUI06S4XAS60"
 }

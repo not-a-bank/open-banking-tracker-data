@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Kleverland eG",
+  "description": "Volksbank Kleverland eG is a universal bank headquartered in Kleve, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1890 as its creation date. Its SWIFT/BIC code is GENODED1KLL and its Legal Entity Identifier (LEI) is 5299002GX774MB1XAS02.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-kleverland.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1KLL"
+  "bic": "GENODED1KLL",
+  "legalEntityIdentifier": "5299002GX774MB1XAS02"
 }

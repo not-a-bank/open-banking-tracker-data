@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Borken",
+  "description": "SSK Borken is a universal bank headquartered in Borken, Germany. Its registered legal name is Stadtsparkasse Borken (Hessen). Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1BOR and its Legal Entity Identifier (LEI) is 529900HQBCUQIHN72L96.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sskborken.de",
@@ -33,5 +34,6 @@
     "banksapi",
     "salt-edge"
   ],
-  "bic": "HELADEF1BOR"
+  "bic": "HELADEF1BOR",
+  "legalEntityIdentifier": "529900HQBCUQIHN72L96"
 }

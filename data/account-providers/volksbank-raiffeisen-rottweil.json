@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Rottweil eG",
+  "description": "Volksbank Rottweil eG is a universal bank headquartered in Rottweil, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1872 as its creation date. Its SWIFT/BIC code is GENODES1VRW and its Legal Entity Identifier (LEI) is 529900QYMWEOIGC4QF63.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-rottweil.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODES1VRW"
+  "bic": "GENODES1VRW",
+  "legalEntityIdentifier": "529900QYMWEOIGC4QF63"
 }

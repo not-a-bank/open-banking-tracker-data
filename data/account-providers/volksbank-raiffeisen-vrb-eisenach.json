@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Eisenach-Ronshausen eG",
+  "description": "VR-Bank Eisenach-Ronshausen eG is a universal bank headquartered in Eisenach, Germany. Its registered legal name is VR Bank Ihre Heimatbank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1990 as its creation date. Its SWIFT/BIC code is GENODEF1ESA and its Legal Entity Identifier (LEI) is 529900NGC1AZW7YPSR12.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrb-eisenach.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1ESA"
+  "bic": "GENODEF1ESA",
+  "legalEntityIdentifier": "529900NGC1AZW7YPSR12"
 }

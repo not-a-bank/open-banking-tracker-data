@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ING Romania",
+  "description": "ING Romania is the Romania office of ING BANK N.V., which is headquartered in Amsterdam, the Netherlands. Its SWIFT/BIC code is INGBROBUXXX. The Legal Entity Identifier (LEI) of ING BANK N.V. is 3TK20IVIUJ8J3ZU0QE75.",
   "legalName": "ING Romania",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "INGBROBUXXX"
+  "bic": "INGBROBUXXX",
+  "legalEntityIdentifier": "3TK20IVIUJ8J3ZU0QE75"
 }

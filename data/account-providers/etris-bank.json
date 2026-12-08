@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ETRIS BANK",
+  "description": "ETRIS Bank GmbH is a retail bank headquartered in Wuppertal, Germany. Its legal form is Gesellschaft mit beschränkter Haftung. GLEIF lists 2011 as its creation date. Its SWIFT/BIC code is ETRIDE31XXX and its Legal Entity Identifier (LEI) is 529900FWPX4ZEDGW7972.",
   "legalName": "ETRIS BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ETRIDE31XXX"
+  "bic": "ETRIDE31XXX",
+  "legalEntityIdentifier": "529900FWPX4ZEDGW7972"
 }

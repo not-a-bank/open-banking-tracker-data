@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Düsseldorf",
+  "description": "KSK Düsseldorf is a universal bank headquartered in Düsseldorf, Germany. Its registered legal name is Kreissparkasse Düsseldorf. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is WELADED1KSD and its Legal Entity Identifier (LEI) is 529900Z1V9UDM2YYKI87.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kreissparkasse-duesseldorf.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1KSD"
+  "bic": "WELADED1KSD",
+  "legalEntityIdentifier": "529900Z1V9UDM2YYKI87"
 }

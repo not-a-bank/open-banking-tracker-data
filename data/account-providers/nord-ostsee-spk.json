@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Nord-Ostsee SPK",
+  "description": "Nord-Ostsee SPK is a universal bank headquartered in Flensburg, Germany. Its registered legal name is Nord-Ostsee Sparkasse. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2001 as its creation date. Its SWIFT/BIC code is NOLADE21NOS and its Legal Entity Identifier (LEI) is 529900Y2I953BJ8KOV45.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/nord_ostsee_spk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.nospa.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21NOS"
+  "bic": "NOLADE21NOS",
+  "legalEntityIdentifier": "529900Y2I953BJ8KOV45"
 }

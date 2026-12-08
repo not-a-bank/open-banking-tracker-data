@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bibanca",
+  "description": "Bibanca is a retail bank headquartered in Sassari, Italy. Its registered legal name is BIBANCA, SOCIETA' PER AZIONI. Its legal form is Società Per Azioni. GLEIF lists 1993 as its creation date. Its ultimate parent company is BPER BANCA S.P.A. Its SWIFT/BIC code is BPSAIT31XXX and its Legal Entity Identifier (LEI) is 549300PHVEBLXGO8CN25.",
   "legalName": "Bibanca",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BPSAIT31XXX"
+  "bic": "BPSAIT31XXX",
+  "legalEntityIdentifier": "549300PHVEBLXGO8CN25"
 }

@@ -7,6 +7,7 @@
     "development"
   ],
   "name": "EXPORT-IMPORT BANK OF SLOVAK REPUBLIC",
+  "description": "Exportno-importná banka Slovenskej republiky, skrátene EXIMBANKA SR is a development bank headquartered in Bratislava, Slovakia. Its legal form is Banka-štátny peňažný ústav. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is EXSKSKBXXXX and its Legal Entity Identifier (LEI) is 31570020000000002893.",
   "legalName": "EXPORT-IMPORT BANK OF SLOVAK REPUBLIC",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "EXSKSKBXXXX"
+  "bic": "EXSKSKBXXXX",
+  "legalEntityIdentifier": "31570020000000002893"
 }

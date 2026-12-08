@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Landsberg-Ammersee eG",
+  "description": "VR-Bank Landsberg-Ammersee eG is a universal bank headquartered in Landsberg am Lech, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1906 as its creation date. Its SWIFT/BIC code is GENODEF1DSS and its Legal Entity Identifier (LEI) is 529900O4UD74PVZ3UN92.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-ll.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1DSS"
+  "bic": "GENODEF1DSS",
+  "legalEntityIdentifier": "529900O4UD74PVZ3UN92"
 }

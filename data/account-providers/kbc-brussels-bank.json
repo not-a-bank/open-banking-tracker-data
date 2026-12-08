@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "KBC Brussels Bank",
+  "description": "KBC Brussels Bank is a retail bank headquartered in Brussels, Belgium. Its registered legal name is KBC BANK. Its legal form is Naamloze vennootschap. GLEIF lists 1998 as its creation date. Its ultimate parent company is KBC GROEP. Its SWIFT/BIC code is KREDBEBB and its Legal Entity Identifier (LEI) is 6B2PBRV1FCJDMR45RZ53.",
   "legalName": "KBC Brussels Bank",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "KREDBEBB"
+  "bic": "KREDBEBB",
+  "legalEntityIdentifier": "6B2PBRV1FCJDMR45RZ53"
 }

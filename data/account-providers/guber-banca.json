@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Guber Banca",
+  "description": "Guber Banca is a private bank headquartered in Brescia, Italy. Its registered legal name is GUBER BANCA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GUBEIT21XXX and its Legal Entity Identifier (LEI) is 8156003B4300193DC148.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/guber_banca_it.svg",
   "verified": false,
   "websiteUrl": "https://www.guber.it",
@@ -36,5 +37,6 @@
     "synci",
     "tink"
   ],
-  "bic": "GUBEIT21XXX"
+  "bic": "GUBEIT21XXX",
+  "legalEntityIdentifier": "8156003B4300193DC148"
 }

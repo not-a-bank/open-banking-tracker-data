@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Trøndelag Sparebank",
+  "description": "Trøndelag Sparebank is a retail bank headquartered in Brekstad, Norway. Its legal form is Sparebank. GLEIF lists 1864 as its creation date. Its SWIFT/BIC code is HEMNNO21 and its Legal Entity Identifier (LEI) is 5967007LIEEXZX89NK89.",
   "legalName": "Trøndelag Sparebank",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HEMNNO21"
+  "bic": "HEMNNO21",
+  "legalEntityIdentifier": "5967007LIEEXZX89NK89"
 }

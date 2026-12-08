@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Dessau",
+  "description": "SSK Dessau is a universal bank headquartered in Dessau-Roßlau, Germany. Its registered legal name is Stadtsparkasse Dessau. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is NOLADE21DES and its Legal Entity Identifier (LEI) is 5299009FBWE3747S9112.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-dessau.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21DES"
+  "bic": "NOLADE21DES",
+  "legalEntityIdentifier": "5299009FBWE3747S9112"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Generali",
+  "description": "Banca Generali is a private bank headquartered in Trieste, Italy. Its registered legal name is BANCA GENERALI - SOCIETA' PER AZIONI O IN FORMA ABBREVIATA: GENERBANCA. Its legal form is Società Per Azioni. GLEIF lists 1992 as its creation date. Its ultimate parent company is ASSICURAZIONI GENERALI SOCIETA' PER AZIONI. Its SWIFT/BIC code is BGENIT2TXXX and its Legal Entity Identifier (LEI) is 815600903231FA2E7698.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/generali_bank_oauth_client_at.svg",
   "verified": false,
   "websiteUrl": "https://www.bancagenerali.com",
@@ -36,5 +37,6 @@
     "synci",
     "wealthreader"
   ],
-  "bic": "BGENIT2TXXX"
+  "bic": "BGENIT2TXXX",
+  "legalEntityIdentifier": "815600903231FA2E7698"
 }

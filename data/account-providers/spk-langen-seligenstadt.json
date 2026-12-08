@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Langen-Seligenstadt",
+  "description": "SPK Langen-Seligenstadt is a universal bank headquartered in Seligenstadt, Germany. Its registered legal name is Sparkasse Langen - Seligenstadt. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1SLS and its Legal Entity Identifier (LEI) is 529900LDE3E6OBYFX311.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sls-direkt.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1SLS"
+  "bic": "HELADEF1SLS",
+  "legalEntityIdentifier": "529900LDE3E6OBYFX311"
 }

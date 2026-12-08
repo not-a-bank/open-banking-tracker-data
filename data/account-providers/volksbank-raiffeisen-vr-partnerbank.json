@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR PartnerBank eG Chattengau-Schwalm-Eder",
+  "description": "VR PartnerBank eG Chattengau-Schwalm-Eder is a universal bank headquartered in Melsungen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1889 as its creation date. Its SWIFT/BIC code is GENODEF1HRV and its Legal Entity Identifier (LEI) is 529900H4JTLAYUEBZL09.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-partnerbank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1HRV"
+  "bic": "GENODEF1HRV",
+  "legalEntityIdentifier": "529900H4JTLAYUEBZL09"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "HSBC BANK PLC",
+  "description": "HSBC BANK PLC is a retail bank headquartered in Birmingham, the United Kingdom. Its registered legal name is HSBC UK BANK PLC. Its legal form is Public Limited Company. GLEIF lists 2015 as its creation date. Its ultimate parent company is HSBC HOLDINGS PLC. Its SWIFT/BIC code is HBUKGB41XXX and its Legal Entity Identifier (LEI) is 21380081EP12LC86CB82.",
   "legalName": "HSBC BANK PLC",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HBUKGB41XXX"
+  "bic": "HBUKGB41XXX",
+  "legalEntityIdentifier": "21380081EP12LC86CB82"
 }

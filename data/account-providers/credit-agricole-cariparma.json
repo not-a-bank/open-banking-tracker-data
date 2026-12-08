@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Credit Agricole Cariparma Privati",
+  "description": "Credit Agricole Cariparma Privati is a private bank headquartered in Parma, Italy. Its registered legal name is CREDIT AGRICOLE ITALIA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 2000 as its creation date. Its ultimate parent company is CREDIT AGRICOLE SA (France). Its SWIFT/BIC code is CRPPIT2P and its Legal Entity Identifier (LEI) is 8156007D348794DB1690.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/agricole_it.svg",
   "verified": false,
   "websiteUrl": "https://www.credit-agricole.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CRPPIT2P"
+  "bic": "CRPPIT2P",
+  "legalEntityIdentifier": "8156007D348794DB1690"
 }

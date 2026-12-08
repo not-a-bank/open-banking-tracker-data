@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "MLP Finanzdienstleistungen",
+  "description": "MLP Finanzdienstleistungen is a universal bank headquartered in Wiesloch, Germany. Its registered legal name is MLP Banking AG. Its legal form is Aktiengesellschaft. GLEIF lists 1997 as its creation date. Its ultimate parent company is MLP SE. Its SWIFT/BIC code is MLPBDE61XXX and its Legal Entity Identifier (LEI) is 529900YOBXEE8ZYM4V56.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://financepilot-pe.mlp.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MLPBDE61XXX"
+  "bic": "MLPBDE61XXX",
+  "legalEntityIdentifier": "529900YOBXEE8ZYM4V56"
 }

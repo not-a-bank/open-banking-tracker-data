@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR GenoBank DonauWald eG",
+  "description": "VR GenoBank DonauWald eG is a universal bank headquartered in Viechtach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1925 as its creation date. Its SWIFT/BIC code is GENODEF1DGV and its Legal Entity Identifier (LEI) is 529900CNL32BATSBXF59.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-genobank.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1DGV"
+  "bic": "GENODEF1DGV",
+  "legalEntityIdentifier": "529900CNL32BATSBXF59"
 }

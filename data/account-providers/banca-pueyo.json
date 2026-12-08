@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Pueyo",
+  "description": "Banca Pueyo is a universal bank headquartered in Villanueva de la Serena, Spain. Its registered legal name is BANCA PUEYO S.A. Its legal form is Sociedad Anonima. GLEIF lists 1956 as its creation date. Its SWIFT/BIC code is BAPUES22 and its Legal Entity Identifier (LEI) is 95980020140005487855.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/banca_pueyo_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bancapueyo.es",
@@ -75,7 +76,8 @@
   ],
   "sandbox": {
     "status": "available",
-    "sourceUrl": "No encontrado"
+    "sourceUrl": null
   },
-  "bic": "BAPUES22"
+  "bic": "BAPUES22",
+  "legalEntityIdentifier": "95980020140005487855"
 }

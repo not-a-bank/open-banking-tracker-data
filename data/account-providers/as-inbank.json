@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "AS INBANK",
+  "description": "AS INBANK is a retail bank headquartered in Tallinn, Estonia. Its legal form is Aktsiaselts. GLEIF lists 2010 as its creation date. Its SWIFT/BIC code is IBBNEE21XXX and its Legal Entity Identifier (LEI) is 2138005M92IEIQVEL297.",
   "legalName": "AS INBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "IBBNEE21XXX"
+  "bic": "IBBNEE21XXX",
+  "legalEntityIdentifier": "2138005M92IEIQVEL297"
 }

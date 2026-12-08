@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BNL - Banca Nazionale del Lavoro BNL Individui e Famiglie",
+  "description": "BNL - Banca Nazionale del Lavoro BNL Individui e Famiglie is a private bank headquartered in Roma, Italy. Its registered legal name is BANCA NAZIONALE DEL LAVORO S.P.A. O IN FORMA CONTRATTA BNL S.P.A. Its legal form is Società Per Azioni. GLEIF lists 2007 as its creation date. Its ultimate parent company is BNP PARIBAS (France). Its SWIFT/BIC code is BNLIITRR and its Legal Entity Identifier (LEI) is UI802FYJ52XDB7N4KN18.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bnl_business_it.svg",
   "verified": false,
   "websiteUrl": "https://bnl.it",
@@ -34,5 +35,6 @@
     "salt-edge"
   ],
   "bic": "BNLIITRR",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/bnl"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/bnl",
+  "legalEntityIdentifier": "UI802FYJ52XDB7N4KN18"
 }

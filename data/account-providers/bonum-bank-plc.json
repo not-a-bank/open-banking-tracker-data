@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bonum Bank PLC",
+  "description": "Bonum Bank PLC is a retail bank headquartered in Espoo, Finland. Its registered legal name is Bonum Pankki Oyj. Its legal form is Julkinen osakeyhtiö. GLEIF lists 2008 as its creation date. Its ultimate parent company is POP Pankkikeskus osk. Its SWIFT/BIC code is POPFFI22XXX and its Legal Entity Identifier (LEI) is 743700RFAN8QA5JFA150.",
   "legalName": "BONUM BANK PLC",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "POPFFI22XXX"
+  "bic": "POPFFI22XXX",
+  "legalEntityIdentifier": "743700RFAN8QA5JFA150"
 }

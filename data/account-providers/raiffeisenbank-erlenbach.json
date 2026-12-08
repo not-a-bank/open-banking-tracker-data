@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank Erlenbach",
+  "description": "Raiffeisenbank Erlenbach is a retail bank headquartered in Erlenbach, Germany. Its registered legal name is Raiffeisenbank Erlenbach eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1897 as its creation date. Its SWIFT/BIC code is GENODES1ERL and its Legal Entity Identifier (LEI) is 529900YMMZ97HOH40U86.",
   "legalName": "Raiffeisenbank Erlenbach",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODES1ERL"
+  "bic": "GENODES1ERL",
+  "legalEntityIdentifier": "529900YMMZ97HOH40U86"
 }

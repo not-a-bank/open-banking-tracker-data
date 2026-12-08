@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Ruhr Mitte eG",
+  "description": "Volksbank Ruhr Mitte eG is a universal bank headquartered in Gelsenkirchen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1884 as its creation date. Its SWIFT/BIC code is GENODEM1GBU and its Legal Entity Identifier (LEI) is 529900DOO8VDUMU17A39.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-ruhrmitte.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEM1GBU"
+  "bic": "GENODEM1GBU",
+  "legalEntityIdentifier": "529900DOO8VDUMU17A39"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Mendener Bank",
+  "description": "Mendener Bank is a retail bank headquartered in Menden, Germany. Its registered legal name is Mendener Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1901 as its creation date. Its SWIFT/BIC code is GENODEM1MEN and its Legal Entity Identifier (LEI) is 529900FVNS34ENY5A496.",
   "legalName": "Mendener Bank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEM1MEN"
+  "bic": "GENODEM1MEN",
+  "legalEntityIdentifier": "529900FVNS34ENY5A496"
 }

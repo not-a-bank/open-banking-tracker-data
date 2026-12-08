@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Südliche Weinstraße-Wasgau eG",
+  "description": "VR Bank Südliche Weinstraße-Wasgau eG is a universal bank headquartered in Bad Bergzabern, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1872 as its creation date. Its SWIFT/BIC code is GENODE61BZA and its Legal Entity Identifier (LEI) is 5299003IIN0MVUQTXJ55.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-sww.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE61BZA"
+  "bic": "GENODE61BZA",
+  "legalEntityIdentifier": "5299003IIN0MVUQTXJ55"
 }

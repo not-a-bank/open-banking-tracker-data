@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Pfullendorf eG",
+  "description": "Volksbank Pfullendorf eG is a universal bank headquartered in Pfullendorf, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1902 as its creation date. Its SWIFT/BIC code is GENODE61PFD and its Legal Entity Identifier (LEI) is 5299007COP8MZ4KSJK69.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-pfullendorf.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61PFD"
+  "bic": "GENODE61PFD",
+  "legalEntityIdentifier": "5299007COP8MZ4KSJK69"
 }

@@ -9,6 +9,7 @@
   "bankingGroup": true,
   "numberOfBanks": 2,
   "name": "Jyske Bank",
+  "description": "Jyske Bank is a universal bank headquartered in Silkeborg, Denmark. Its registered legal name is JYSKE BANK A/S. Its legal form is Aktieselskab. GLEIF lists 1917 as its creation date. Its SWIFT/BIC code is JYBADKKK and its Legal Entity Identifier (LEI) is 3M5E1GQGKL17HI6CPN30.",
   "legalName": "Jyske Bank A/S",
   "ipoStatus": "public",
   "stockSymbol": "CPH:JYSK",
@@ -130,5 +131,6 @@
   "integrations": [],
   "platforms": [],
   "awards": [],
-  "bic": "JYBADKKK"
+  "bic": "JYBADKKK",
+  "legalEntityIdentifier": "3M5E1GQGKL17HI6CPN30"
 }

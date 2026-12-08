@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Avetrana",
+  "description": "BCC Avetrana is a private bank headquartered in Avetrana, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI AVETRANA - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1957 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRR9U0 and its Legal Entity Identifier (LEI) is 549300MB8JNPSH0NIZ61.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_avetrana_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccavetrana.it",
@@ -33,5 +34,6 @@
     "salt-edge",
     "volt"
   ],
-  "bic": "ICRAITRR9U0"
+  "bic": "ICRAITRR9U0",
+  "legalEntityIdentifier": "549300MB8JNPSH0NIZ61"
 }

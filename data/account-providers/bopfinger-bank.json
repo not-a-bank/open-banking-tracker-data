@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bopfinger Bank",
+  "description": "Bopfinger Bank is a retail bank headquartered in Bopfingen, Germany. Its registered legal name is Bopfinger Bank Sechta-Ries eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1898 as its creation date. Its SWIFT/BIC code is GENODES1BPF and its Legal Entity Identifier (LEI) is 529900GK2AGSDVLQ0P42.",
   "legalName": "Bopfinger Bank",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODES1BPF"
+  "bic": "GENODES1BPF",
+  "legalEntityIdentifier": "529900GK2AGSDVLQ0P42"
 }

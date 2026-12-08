@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cassa di Risparmio di Ravenna",
+  "description": "Cassa di Risparmio di Ravenna is a private bank headquartered in Ravenna, Italy. Its registered legal name is LA CASSA DI RAVENNA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is CRRAIT2RXXX and its Legal Entity Identifier (LEI) is 815600A32DA05F693F24.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/lacassa_ravenna_it.svg",
   "verified": false,
   "websiteUrl": "https://www.lacassa.com",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CRRAIT2RXXX"
+  "bic": "CRRAIT2RXXX",
+  "legalEntityIdentifier": "815600A32DA05F693F24"
 }

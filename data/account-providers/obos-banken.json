@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "OBOS-banken",
+  "description": "OBOS-banken is a retail bank headquartered in Oslo, Norway. Its registered legal name is OBOS-BANKEN AS. Its legal form is Aksjeselskap. GLEIF lists 2013 as its creation date. Its ultimate parent company is OBOS BBL. Its SWIFT/BIC code is OBOSNOK1XXX and its Legal Entity Identifier (LEI) is 5967007LIEEXZX76AW36.",
   "legalName": "OBOS-banken",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "OBOSNOK1XXX"
+  "bic": "OBOSNOK1XXX",
+  "legalEntityIdentifier": "5967007LIEEXZX76AW36"
 }

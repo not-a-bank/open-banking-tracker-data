@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CR Valsugana e Tesino",
+  "description": "CR Valsugana e Tesino is a private bank headquartered in Borgo Valsugana, Italy. Its registered legal name is CASSA RURALE VALSUGANA E TESINO - BANCA DI CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1907 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2T27A and its Legal Entity Identifier (LEI) is 549300HM84IFXD1X6652.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cr_bologna_it.svg",
   "verified": false,
   "websiteUrl": "https://www.cr-valsuganaetesino.net/",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CCRTIT2T27A"
+  "bic": "CCRTIT2T27A",
+  "legalEntityIdentifier": "549300HM84IFXD1X6652"
 }

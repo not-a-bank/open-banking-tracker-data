@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CAMFIN",
+  "description": "CAMFIN is a financial institution headquartered in Milano, Italy. Its registered legal name is CAMFIN S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1915 as its creation date. Its ultimate parent company is MARCO TRONCHETTI PROVERA & C. S.P.A. Its SWIFT/BIC code is CMFNITM1XXX and its Legal Entity Identifier (LEI) is 815600DE76EC1C588825.",
   "legalName": "CAMFIN",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CMFNITM1XXX"
+  "bic": "CMFNITM1XXX",
+  "legalEntityIdentifier": "815600DE76EC1C588825"
 }

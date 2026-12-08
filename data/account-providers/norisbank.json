@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Norisbank",
+  "description": "Norisbank is a retail bank headquartered in Bonn, Germany. Its registered legal name is norisbank GmbH. Its legal form is Gesellschaft mit beschränkter Haftung. GLEIF lists 1957 as its creation date. Its ultimate parent company is DEUTSCHE BANK AKTIENGESELLSCHAFT. Its SWIFT/BIC code is NORSDE51XXX and its Legal Entity Identifier (LEI) is 529900WMBOJTFWCJ6Z71.",
   "legalName": "Norisbank",
   "verified": false,
   "status": "live",
@@ -58,5 +59,6 @@
   ],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NORSDE51XXX"
+  "bic": "NORSDE51XXX",
+  "legalEntityIdentifier": "529900WMBOJTFWCJ6Z71"
 }

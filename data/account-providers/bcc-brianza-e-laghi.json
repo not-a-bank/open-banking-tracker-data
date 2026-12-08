@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Brianza e Laghi",
+  "description": "BCC Brianza e Laghi is a private bank headquartered in Alzate Brianza, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO BRIANZA E LAGHI - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1953 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRR950 and its Legal Entity Identifier (LEI) is 549300NPPVK0H2XGQ639.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_brianza_e_laghi_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccbrianzaelaghi.it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRR950"
+  "bic": "ICRAITRR950",
+  "legalEntityIdentifier": "549300NPPVK0H2XGQ639"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Augsburg-Ostallgäu eG",
+  "description": "VR Bank Augsburg-Ostallgäu eG is a universal bank headquartered in Augsburg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2019 as its creation date. Its SWIFT/BIC code is GENODEF1AUB and its Legal Entity Identifier (LEI) is 529900CG5HHEUT0AHK10.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-augsburg-ostallgaeu.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1AUB"
+  "bic": "GENODEF1AUB",
+  "legalEntityIdentifier": "529900CG5HHEUT0AHK10"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CREDIT AGRICOLE DU MAROC",
+  "description": "CREDIT AGRICOLE DU MAROC is a financial institution headquartered in Rabat, Morocco. GLEIF lists 2004 as its creation date. Its SWIFT/BIC code is CNCAMAMRXXX and its Legal Entity Identifier (LEI) is 549300IXL0NHY6E5W175.",
   "legalName": "CREDIT AGRICOLE DU MAROC",
   "verified": false,
   "status": "live",
@@ -22,9 +23,12 @@
   "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [],
-  "apiAggregators": ["sahl"],
+  "apiAggregators": [
+    "sahl"
+  ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CNCAMAMRXXX"
+  "bic": "CNCAMAMRXXX",
+  "legalEntityIdentifier": "549300IXL0NHY6E5W175"
 }

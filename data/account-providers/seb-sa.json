@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SEB S.A.",
+  "description": "SEB S.A. is a financial institution headquartered in Ecully, France. Its legal form is SA à conseil d'administration (s.a.i.). GLEIF lists 1973 as its creation date. Its SWIFT/BIC code is SKSAFR22XXX and its Legal Entity Identifier (LEI) is 969500WP61NBK098AC47.",
   "legalName": "SEB S.A.",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SKSAFR22XXX"
+  "bic": "SKSAFR22XXX",
+  "legalEntityIdentifier": "969500WP61NBK098AC47"
 }

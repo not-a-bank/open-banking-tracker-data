@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SPARBANKEN SYD",
+  "description": "SPARBANKEN SYD is a retail bank headquartered in Ystad, Sweden. Its legal form is Sparbank. GLEIF lists 1827 as its creation date. Its SWIFT/BIC code is SPSDSE23 and its Legal Entity Identifier (LEI) is 549300FRBP5L0O1HY885.",
   "legalName": "SPARBANKEN SYD",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SPSDSE23"
+  "bic": "SPSDSE23",
+  "legalEntityIdentifier": "549300FRBP5L0O1HY885"
 }

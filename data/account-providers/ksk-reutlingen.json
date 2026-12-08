@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Reutlingen",
+  "description": "KSK Reutlingen is a universal bank headquartered in Reutlingen, Germany. Its registered legal name is Kreissparkasse Reutlingen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SOLADES1REU and its Legal Entity Identifier (LEI) is 529900WZ5UJMQE5EXE26.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-reutlingen.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1REU"
+  "bic": "SOLADES1REU",
+  "legalEntityIdentifier": "529900WZ5UJMQE5EXE26"
 }

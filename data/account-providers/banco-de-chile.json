@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banco de Chile",
+  "description": "Banco de Chile is a retail bank headquartered in Santiago, Chile. Its legal form is Sociedad por Acciones. GLEIF lists 1992 as its creation date. Its ultimate parent company is QUINENCO S A. Its SWIFT/BIC code is BCHICLRMCUS and its Legal Entity Identifier (LEI) is 8B4EZFY8IHJC44TT2K84.",
   "legalName": "BANCO DE CHILE",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BCHICLRMCUS"
+  "bic": "BCHICLRMCUS",
+  "legalEntityIdentifier": "8B4EZFY8IHJC44TT2K84"
 }

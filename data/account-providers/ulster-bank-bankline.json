@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Ulster Bank Bankline",
+  "description": "Ulster Bank Bankline is a retail bank headquartered in Belfast, the United Kingdom. Its registered legal name is ULSTER BANK, LIMITED. Its legal form is Private Limited Company. GLEIF lists 1867 as its creation date. Its ultimate parent company is NATWEST GROUP PLC. Its SWIFT/BIC code is ULSBGB2BXXX and its Legal Entity Identifier (LEI) is 213800BZ9V4RRA2IRN26.",
   "legalName": "Ulster Bank Bankline",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ULSBGB2BXXX"
+  "bic": "ULSBGB2BXXX",
+  "legalEntityIdentifier": "213800BZ9V4RRA2IRN26"
 }

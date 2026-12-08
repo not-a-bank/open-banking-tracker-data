@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Rhein-Nahe",
+  "description": "SPK Rhein-Nahe is a universal bank headquartered in Bad Kreuznach, Germany. Its registered legal name is Sparkasse Rhein-Nahe. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is MALADE51KRE and its Legal Entity Identifier (LEI) is 529900UZ4WGK38RQ1M84.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-rhein-nahe.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MALADE51KRE"
+  "bic": "MALADE51KRE",
+  "legalEntityIdentifier": "529900UZ4WGK38RQ1M84"
 }

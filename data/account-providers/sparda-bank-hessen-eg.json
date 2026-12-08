@@ -8,6 +8,7 @@
     "private"
   ],
   "name": "SPARDA-BANK HESSEN EG",
+  "description": "Sparda-Bank Hessen eG is a retail bank headquartered in Frankfurt am Main, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2004 as its creation date. Its SWIFT/BIC code is GENODEF1S12 and its Legal Entity Identifier (LEI) is 52990038BWAZCOI75X10.",
   "legalName": "SPARDA-BANK HESSEN EG",
   "verified": false,
   "status": "live",
@@ -41,5 +42,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1S12"
+  "bic": "GENODEF1S12",
+  "legalEntityIdentifier": "52990038BWAZCOI75X10"
 }

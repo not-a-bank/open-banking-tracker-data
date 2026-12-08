@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Zwickau",
+  "description": "Volksbank Zwickau is a retail bank headquartered in Zwickau, Germany. Its registered legal name is Volksbank Zwickau eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GENODEF1Z01 and its Legal Entity Identifier (LEI) is 529900H7I4HX0LU26M70.",
   "legalName": "Volksbank Zwickau",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1Z01"
+  "bic": "GENODEF1Z01",
+  "legalEntityIdentifier": "529900H7I4HX0LU26M70"
 }

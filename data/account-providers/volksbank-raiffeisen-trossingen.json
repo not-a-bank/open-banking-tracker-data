@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Trossingen eG",
+  "description": "Volksbank Trossingen eG is a universal bank headquartered in Trossingen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1874 as its creation date. Its SWIFT/BIC code is GENODES1TRO and its Legal Entity Identifier (LEI) is 529900EME6P6R8GUSG97.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-trossingen.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODES1TRO"
+  "bic": "GENODES1TRO",
+  "legalEntityIdentifier": "529900EME6P6R8GUSG97"
 }

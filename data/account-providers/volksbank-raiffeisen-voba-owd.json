@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Olpe-Wenden-Drolshagen eG",
+  "description": "Volksbank Olpe-Wenden-Drolshagen eG is a universal bank headquartered in Olpe, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1971 as its creation date. Its SWIFT/BIC code is GENODEM1WDD and its Legal Entity Identifier (LEI) is 529900AOIGZIIUZHID69.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-owd.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1WDD"
+  "bic": "GENODEM1WDD",
+  "legalEntityIdentifier": "529900AOIGZIIUZHID69"
 }

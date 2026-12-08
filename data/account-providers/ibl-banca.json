@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "IBL Banca",
+  "description": "IBL Banca is a private bank headquartered in Roma, Italy. Its registered legal name is IBL ISTITUTO BANCARIO DEL LAVORO S.P.A. O IN FORMA ABBREVIATA IBL BANCA. Its legal form is Società Per Azioni. GLEIF lists 1927 as its creation date. Its SWIFT/BIC code is IBLBITRRXXX and its Legal Entity Identifier (LEI) is 815600848DEFE160E913.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_castelli_e_iblei_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.iblbanca.it",
@@ -36,5 +37,6 @@
     "synci",
     "tink"
   ],
-  "bic": "IBLBITRRXXX"
+  "bic": "IBLBITRRXXX",
+  "legalEntityIdentifier": "815600848DEFE160E913"
 }

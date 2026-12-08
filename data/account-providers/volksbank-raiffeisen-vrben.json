@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Ehningen-Nufringen eG",
+  "description": "VR-Bank Ehningen-Nufringen eG is a universal bank headquartered in Ehningen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1912 as its creation date. Its SWIFT/BIC code is GENODES1EHN and its Legal Entity Identifier (LEI) is 529900JQ43BB79J1F649.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrben.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODES1EHN"
+  "bic": "GENODES1EHN",
+  "legalEntityIdentifier": "529900JQ43BB79J1F649"
 }

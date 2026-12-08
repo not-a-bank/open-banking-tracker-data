@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Steyler Bank",
+  "description": "Steyler Bank is a retail bank headquartered in Sankt Augustin, Germany. Its registered legal name is Steyler Bank GmbH. Its legal form is Gesellschaft mit beschränkter Haftung. GLEIF lists 1964 as its creation date. Its SWIFT/BIC code is GENODED1STB and its Legal Entity Identifier (LEI) is 52990085SMO9HN005K47.",
   "legalName": "Steyler Bank",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODED1STB"
+  "bic": "GENODED1STB",
+  "legalEntityIdentifier": "52990085SMO9HN005K47"
 }

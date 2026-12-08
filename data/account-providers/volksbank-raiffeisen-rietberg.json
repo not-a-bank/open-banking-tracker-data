@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Rietberg eG",
+  "description": "Volksbank Rietberg eG is a universal bank headquartered in Delbrück, Germany. Its registered legal name is Volksbank Delbrück-Rietberg eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1898 as its creation date. Its SWIFT/BIC code is GENODEM1RNE and its Legal Entity Identifier (LEI) is 529900VYK0S605HOZH91.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-rietberg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1RNE"
+  "bic": "GENODEM1RNE",
+  "legalEntityIdentifier": "529900VYK0S605HOZH91"
 }

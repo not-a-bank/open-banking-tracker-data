@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Kempen-Grefrath eG",
+  "description": "Volksbank Kempen-Grefrath eG is a universal bank headquartered in Kempen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1894 as its creation date. Its SWIFT/BIC code is GENODED1KMP and its Legal Entity Identifier (LEI) is 529900YUH3RXW5PH6S18.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-kempen.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1KMP"
+  "bic": "GENODED1KMP",
+  "legalEntityIdentifier": "529900YUH3RXW5PH6S18"
 }

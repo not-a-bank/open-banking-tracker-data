@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Müritz-Sparkasse",
+  "description": "Müritz-Sparkasse is a retail bank headquartered in Waren, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1995 as its creation date. Its SWIFT/BIC code is NOLADE21WRN and its Legal Entity Identifier (LEI) is 529900XJ050LKAPHXM52.",
   "legalName": "Müritz-Sparkasse",
   "verified": false,
   "status": "live",
@@ -41,5 +42,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NOLADE21WRN"
+  "bic": "NOLADE21WRN",
+  "legalEntityIdentifier": "529900XJ050LKAPHXM52"
 }

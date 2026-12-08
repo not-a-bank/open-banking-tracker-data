@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Waldeck-Frankenberger Bank",
+  "description": "Waldeck-Frankenberger Bank is a retail bank headquartered in Korbach, Germany. Its registered legal name is Waldeck-Frankenberger Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1898 as its creation date. Its SWIFT/BIC code is GENODEF1KBW and its Legal Entity Identifier (LEI) is 529900ADKUHJUOVJRK71.",
   "legalName": "Waldeck-Frankenberger Bank",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1KBW"
+  "bic": "GENODEF1KBW",
+  "legalEntityIdentifier": "529900ADKUHJUOVJRK71"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Hohenlohekreis",
+  "description": "SPK Hohenlohekreis is a universal bank headquartered in Öhringen, Germany. Its registered legal name is Sparkasse Hohenlohekreis. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SOLADES1KUN and its Legal Entity Identifier (LEI) is 52990089VQI5JDZGY376.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-hohenlohekreis.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1KUN"
+  "bic": "SOLADES1KUN",
+  "legalEntityIdentifier": "52990089VQI5JDZGY376"
 }

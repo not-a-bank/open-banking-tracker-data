@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Erste Bank Retail",
+  "description": "Erste Bank Retail is a retail bank headquartered in Budapest, Hungary. Its registered legal name is ERSTE BANK HUNGARY ZÁRTKÖRŰEN MŰKÖDŐ RÉSZVÉNYTÁRSASÁG. Its legal form is Zártkörűen működő részvénytársaság. GLEIF lists 2010 as its creation date. Its ultimate parent company is ERSTE GROUP BANK AG (Austria). Its SWIFT/BIC code is GIBAHUHB and its Legal Entity Identifier (LEI) is 549300XWJHRKLHU2PS28.",
   "legalName": "Erste Bank Retail",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GIBAHUHB"
+  "bic": "GIBAHUHB",
+  "legalEntityIdentifier": "549300XWJHRKLHU2PS28"
 }

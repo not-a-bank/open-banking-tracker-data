@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Mönchengladbach eG",
+  "description": "Volksbank Mönchengladbach eG is a universal bank headquartered in Mönchengladbach, Germany. Its registered legal name is Volksbank im Rheinland eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1925 as its creation date. Its SWIFT/BIC code is GENODED1MRB and its Legal Entity Identifier (LEI) is 529900OOXYMFGYXESU09.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-mg.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1MRB"
+  "bic": "GENODED1MRB",
+  "legalEntityIdentifier": "529900OOXYMFGYXESU09"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco Cooperativo Español (Caja Rural)",
+  "description": "Banco Cooperativo Español (Caja Rural) is a universal bank headquartered in Madrid, Spain. Its registered legal name is BANCO COOPERATIVO ESPAÑOL SA. Its legal form is Sociedad Anonima. GLEIF lists 1990 as its creation date. Its SWIFT/BIC code is BCOEESMM and its Legal Entity Identifier (LEI) is 549300LYFYVPUCG6SY25.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/bce_es.svg",
   "verified": false,
   "websiteUrl": "https://bancocooperativo.ruralvia.com",
@@ -77,5 +78,6 @@
     "status": "available",
     "sourceUrl": "https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BCE/v1.1"
   },
-  "bic": "BCOEESMM"
+  "bic": "BCOEESMM",
+  "legalEntityIdentifier": "549300LYFYVPUCG6SY25"
 }

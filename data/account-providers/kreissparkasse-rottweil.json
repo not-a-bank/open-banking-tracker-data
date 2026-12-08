@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Kreissparkasse Rottweil",
+  "description": "Kreissparkasse Rottweil is a retail bank headquartered in Rottweil, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SOLADES1RWL and its Legal Entity Identifier (LEI) is 529900E0KDTTAKITHC30.",
   "legalName": "Kreissparkasse Rottweil",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SOLADES1RWL"
+  "bic": "SOLADES1RWL",
+  "legalEntityIdentifier": "529900E0KDTTAKITHC30"
 }

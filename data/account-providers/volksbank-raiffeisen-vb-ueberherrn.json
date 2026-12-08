@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Überherrn eG",
+  "description": "Volksbank Überherrn eG is a universal bank headquartered in Überherrn, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1928 as its creation date. Its SWIFT/BIC code is GENODE51UBH and its Legal Entity Identifier (LEI) is 5299008DVOP2OR0Y6K77.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-ueberherrn.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE51UBH"
+  "bic": "GENODE51UBH",
+  "legalEntityIdentifier": "5299008DVOP2OR0Y6K77"
 }

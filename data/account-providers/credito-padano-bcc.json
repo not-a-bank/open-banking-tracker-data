@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Credito Padano BCC",
+  "description": "Credito Padano BCC is a private bank headquartered in Cremona, Italy. Its registered legal name is \"CREDITO PADANO BANCA DI CREDITO COOPERATIVO - SOCIETA' COOPERATIVA\" IN ABBREVIATO \"CREDITO PADANO - SOCIETA' COOPERATIVA\". Its legal form is Società Cooperativa. GLEIF lists 1993 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRCM0 and its Legal Entity Identifier (LEI) is 8156007809B0C5D5EC30.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/credito_valtellinese_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.creditopadano.it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRCM0"
+  "bic": "ICRAITRRCM0",
+  "legalEntityIdentifier": "8156007809B0C5D5EC30"
 }

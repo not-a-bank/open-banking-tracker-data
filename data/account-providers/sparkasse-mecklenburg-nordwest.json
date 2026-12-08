@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Mecklenburg-Nordwest",
+  "description": "Sparkasse Mecklenburg-Nordwest is a retail bank headquartered in Wismar, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is NOLADE21WIS and its Legal Entity Identifier (LEI) is 529900CIT57QCNF4AZ50.",
   "legalName": "Sparkasse Mecklenburg-Nordwest",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NOLADE21WIS"
+  "bic": "NOLADE21WIS",
+  "legalEntityIdentifier": "529900CIT57QCNF4AZ50"
 }

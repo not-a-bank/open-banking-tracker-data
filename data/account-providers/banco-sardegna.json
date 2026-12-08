@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco di Sardegna Privati",
+  "description": "Banco di Sardegna Privati is a universal bank headquartered in Cagliari, Italy. Its registered legal name is BANCO DI SARDEGNA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1992 as its creation date. Its ultimate parent company is BPER BANCA S.P.A. Its SWIFT/BIC code is SARDIT31 and its Legal Entity Identifier (LEI) is 549300VD62S16PRFF473.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banco_di_sardegna_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancosardegna.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "SARDIT31"
+  "bic": "SARDIT31",
+  "legalEntityIdentifier": "549300VD62S16PRFF473"
 }

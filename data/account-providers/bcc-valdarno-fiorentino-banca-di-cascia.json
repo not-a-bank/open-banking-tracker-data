@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Valdarno Fiorentino Banca di Cascia",
+  "description": "BCC Valdarno Fiorentino Banca di Cascia is a private bank headquartered in Reggello, Italy. Its registered legal name is CREDITO COOPERATIVO VALDARNO FIORENTINO BANCA DI CASCIA - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1902 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRCP0 and its Legal Entity Identifier (LEI) is 8156005B55CF2C496C85.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_valdarno_fiorentino_banca_di_cascia_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccvaldarnofiorentino.it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRCP0"
+  "bic": "ICRAITRRCP0",
+  "legalEntityIdentifier": "8156005B55CF2C496C85"
 }

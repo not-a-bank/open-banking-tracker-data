@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANK 'COSMOS'",
+  "description": "Bank \"COSMOS\" is a retail bank headquartered in Russia. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is CSMMRUMM and its Legal Entity Identifier (LEI) is 253400V2XBNT0R8V8U70.",
   "legalName": "BANK 'COSMOS'",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CSMMRUMM"
+  "bic": "CSMMRUMM",
+  "legalEntityIdentifier": "253400V2XBNT0R8V8U70"
 }

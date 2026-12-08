@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Laboral Kutxa",
+  "description": "Laboral Kutxa is a private bank headquartered in Arrasate/Mondragón, Spain. Its registered legal name is CAJA LABORAL POPULAR COOP DE CREDITO. Its legal form is Cooperativa de Credito. GLEIF lists 1959 as its creation date. Its SWIFT/BIC code is CLPEES2M and its Legal Entity Identifier (LEI) is 549300G3C8M0WXQCWH61.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/laboral_kutxa_es.svg",
   "verified": false,
   "websiteUrl": "https://www.laboralkutxa.com",
@@ -80,5 +81,6 @@
     "status": "available",
     "sourceUrl": "https://market.apis-i.redsys.es/psd2/xs2a/nodos/laboralkutxa"
   },
-  "bic": "CLPEES2M"
+  "bic": "CLPEES2M",
+  "legalEntityIdentifier": "549300G3C8M0WXQCWH61"
 }

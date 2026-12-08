@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Freiburg",
+  "description": "Volksbank Freiburg is a retail bank headquartered in Freiburg im Breisgau, Germany. Its registered legal name is Volksbank Freiburg eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODE61FR1 and its Legal Entity Identifier (LEI) is 529900ZK1S6WC7G7ZL10.",
   "legalName": "Volksbank Freiburg",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61FR1"
+  "bic": "GENODE61FR1",
+  "legalEntityIdentifier": "529900ZK1S6WC7G7ZL10"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CentroMarca Banca",
+  "description": "CentroMarca Banca is a private bank headquartered in Treviso, Italy. Its registered legal name is CENTROMARCA BANCA - CREDITO COOPERATIVO DI TREVISO E VENEZIA, SOCIETA' COOPERATIVA PER AZIONI. Its legal form is Società Cooperativa. GLEIF lists 1958 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRKT0 and its Legal Entity Identifier (LEI) is 529900NQZHRIVDUZTC59.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/centromarca_banca_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/99999.htm",
@@ -33,5 +34,6 @@
     "salt-edge",
     "volt"
   ],
-  "bic": "ICRAITRRKT0"
+  "bic": "ICRAITRRKT0",
+  "legalEntityIdentifier": "529900NQZHRIVDUZTC59"
 }

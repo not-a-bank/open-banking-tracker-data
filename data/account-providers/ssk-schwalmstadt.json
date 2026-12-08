@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Schwalmstadt",
+  "description": "SSK Schwalmstadt is a universal bank headquartered in Borken, Germany. Its registered legal name is Sparkasse Borken-Schwalmstadt. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is HELADEF1SWA and its Legal Entity Identifier (LEI) is 529900GDEQOVMPFW8P55.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.stadtsparkasse-schwalmstadt.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1SWA"
+  "bic": "HELADEF1SWA",
+  "legalEntityIdentifier": "529900GDEQOVMPFW8P55"
 }

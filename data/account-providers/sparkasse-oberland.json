@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Oberland",
+  "description": "Sparkasse Oberland is a retail bank headquartered in Weilheim in Oberbayern, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BYLADEM1WHM and its Legal Entity Identifier (LEI) is 529900ZDHNWPHOLBE586.",
   "legalName": "Sparkasse Oberland",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BYLADEM1WHM"
+  "bic": "BYLADEM1WHM",
+  "legalEntityIdentifier": "529900ZDHNWPHOLBE586"
 }

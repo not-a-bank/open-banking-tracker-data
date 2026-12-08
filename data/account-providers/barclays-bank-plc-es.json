@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BARCLAYS BANK PLC",
+  "description": "BARCLAYS BANK PLC is the Spain office of BARCLAYS EUROPE SE, which is headquartered in Dublin, Ireland. Its SWIFT/BIC code is BPLCESMMXXX. The Legal Entity Identifier (LEI) of BARCLAYS EUROPE SE is 2G5BKIC2CB69PRJH1W31.",
   "legalName": "BARCLAYS BANK PLC",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BPLCESMMXXX"
+  "bic": "BPLCESMMXXX",
+  "legalEntityIdentifier": "2G5BKIC2CB69PRJH1W31"
 }

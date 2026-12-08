@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CRA Borgo S. Giacomo",
+  "description": "CRA Borgo S. Giacomo is a private bank headquartered in Borgo San Giacomo, Italy. Its registered legal name is CASSA RURALE ED ARTIGIANA DI BORGO SAN GIACOMO (BRESCIA) - CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1901 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TBSG and its Legal Entity Identifier (LEI) is 549300MZA4CBXT81MS60.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cra_it.svg",
   "verified": false,
   "websiteUrl": "https://www.cradiborgo.it/",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CCRTIT2TBSG"
+  "bic": "CCRTIT2TBSG",
+  "legalEntityIdentifier": "549300MZA4CBXT81MS60"
 }

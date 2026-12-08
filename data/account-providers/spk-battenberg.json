@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Battenberg",
+  "description": "SPK Battenberg is a universal bank headquartered in Battenberg (Eder), Germany. Its registered legal name is Sparkasse Battenberg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is HELADEF1BAT and its Legal Entity Identifier (LEI) is 529900EOW6D9MPB0XZ26.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-battenberg.de",
@@ -33,5 +34,6 @@
     "banksapi",
     "salt-edge"
   ],
-  "bic": "HELADEF1BAT"
+  "bic": "HELADEF1BAT",
+  "legalEntityIdentifier": "529900EOW6D9MPB0XZ26"
 }

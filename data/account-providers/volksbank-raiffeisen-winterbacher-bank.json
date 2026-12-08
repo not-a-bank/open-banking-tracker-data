@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Winterbacher Bank eG",
+  "description": "Winterbacher Bank eG is a universal bank headquartered in Winterbach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1890 as its creation date. Its SWIFT/BIC code is GENODES1WBB and its Legal Entity Identifier (LEI) is 529900VLJZ8W4WN4IL93.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.winterbacher-bank.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODES1WBB"
+  "bic": "GENODES1WBB",
+  "legalEntityIdentifier": "529900VLJZ8W4WN4IL93"
 }

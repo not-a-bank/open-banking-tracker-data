@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "SWEDBANK",
+  "description": "SWEDBANK is the Cayman Islands office of Swedbank AB, which is headquartered in Stockholm, Sweden. Its SWIFT/BIC code is SWEDKYK1XXX. The Legal Entity Identifier (LEI) of Swedbank AB is M312WZV08Y7LYUC71685.",
   "legalName": "SWEDBANK",
   "verified": false,
   "status": "live",
@@ -141,5 +142,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": "STO:SWED-A",
-  "bic": "SWEDKYK1XXX"
+  "bic": "SWEDKYK1XXX",
+  "legalEntityIdentifier": "M312WZV08Y7LYUC71685"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparebanken Norge",
+  "description": "Sparebanken Norge is a retail bank headquartered in Bergen, Norway. Its legal form is Sparebank. GLEIF lists 1982 as its creation date. Its SWIFT/BIC code is SPAVNOBB and its Legal Entity Identifier (LEI) is 213800M7T3CYVZ3ZRT12.",
   "legalName": "Sparebanken Norge",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SPAVNOBB"
+  "bic": "SPAVNOBB",
+  "legalEntityIdentifier": "213800M7T3CYVZ3ZRT12"
 }

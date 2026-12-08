@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Della Valsassina",
+  "description": "Banca Della Valsassina is a private bank headquartered in Cremeno, Italy. Its registered legal name is BANCA DELLA VALSASSINA CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1910 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRREB0 and its Legal Entity Identifier (LEI) is 815600A08DEE8E5FEF34.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/xf/placeholder_global.svg",
   "verified": false,
   "websiteUrl": "http://www.bancavalsassina.it/it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRREB0"
+  "bic": "ICRAITRREB0",
+  "legalEntityIdentifier": "815600A08DEE8E5FEF34"
 }

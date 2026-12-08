@@ -7,6 +7,7 @@
     "universal"
   ],
   "name": "Santander Brasil",
+  "description": "Santander Brasil is a universal bank headquartered in Sao Paulo, Brazil. Its registered legal name is BANCO SANTANDER (BRASIL) S.A. Its legal form is Sociedade Anônima. GLEIF lists 1985 as its creation date. Its ultimate parent company is BANCO SANTANDER S.A. (Spain). Its SWIFT/BIC code is BSCHBRSPXXX and its Legal Entity Identifier (LEI) is 549300D1H731B30TSI43.",
   "legalName": "BANCO SANTANDER (BRASIL) S.A.",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": "SANB11",
-  "bic": "BSCHBRSPXXX"
+  "bic": "BSCHBRSPXXX",
+  "legalEntityIdentifier": "549300D1H731B30TSI43"
 }

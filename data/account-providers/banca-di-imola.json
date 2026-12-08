@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca di Imola Privati",
+  "description": "Banca di Imola Privati is a private bank headquartered in Imola, Italy. Its registered legal name is BANCA DI IMOLA SPA. Its legal form is Società Per Azioni. GLEIF lists 1901 as its creation date. Its ultimate parent company is LA CASSA DI RAVENNA S.P.A. Its SWIFT/BIC code is IMCOIT2A and its Legal Entity Identifier (LEI) is 815600F8D9C4BCC86943.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_di_imola_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancadiimola.it",
@@ -35,5 +36,6 @@
     "salt-edge",
     "synci"
   ],
-  "bic": "IMCOIT2A"
+  "bic": "IMCOIT2A",
+  "legalEntityIdentifier": "815600F8D9C4BCC86943"
 }

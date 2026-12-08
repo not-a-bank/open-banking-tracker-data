@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Westenholz eG",
+  "description": "Volksbank Westenholz eG is a universal bank headquartered in Delbrück, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1904 as its creation date. Its SWIFT/BIC code is GENODEM1WDE and its Legal Entity Identifier (LEI) is 5299000WKGUA6D1GIX30.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-westenholz.de",
@@ -33,5 +34,6 @@
     "banksapi",
     "salt-edge"
   ],
-  "bic": "GENODEM1WDE"
+  "bic": "GENODEM1WDE",
+  "legalEntityIdentifier": "5299000WKGUA6D1GIX30"
 }

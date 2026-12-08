@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank OF Nova Scotia",
+  "description": "Bank OF Nova Scotia is a retail bank headquartered in Toronto, Canada. Its registered legal name is THE BANK OF NOVA SCOTIA. Its legal form is Bank. GLEIF lists 1832 as its creation date. Its SWIFT/BIC code is NOSCCATTVCR and its Legal Entity Identifier (LEI) is L3I9ZG2KFGXZ61BMYR72.",
   "legalName": "BANK OF NOVA SCOTIA",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NOSCCATTVCR"
+  "bic": "NOSCCATTVCR",
+  "legalEntityIdentifier": "L3I9ZG2KFGXZ61BMYR72"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco Comercial Português S.A",
+  "description": "Banco Comercial Português S.A is a universal bank headquartered in Porto, Portugal. Its legal form is Sociedade Anónima. GLEIF lists 1985 as its creation date. Its SWIFT/BIC code is BCOMPTPL and its Legal Entity Identifier (LEI) is JU1U6S0DG9YLT7N8ZV32.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/banco_comercial_portugues_oauth_client_pt.svg",
   "verified": false,
   "websiteUrl": "https://ind.millenniumbcp.pt",
@@ -34,5 +35,6 @@
     "plaid",
     "salt-edge"
   ],
-  "bic": "BCOMPTPL"
+  "bic": "BCOMPTPL",
+  "legalEntityIdentifier": "JU1U6S0DG9YLT7N8ZV32"
 }

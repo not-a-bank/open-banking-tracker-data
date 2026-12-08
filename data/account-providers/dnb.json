@@ -9,6 +9,7 @@
   "bankingGroup": true,
   "numberOfBanks": 9,
   "name": "DNB",
+  "description": "DNB is a universal bank headquartered in Oslo, Norway. Its registered legal name is DNB BANK ASA. Its legal form is Allmennaksjeselskap. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is DNBANOKK and its Legal Entity Identifier (LEI) is 549300GKFG0RYRRQ1414.",
   "legalName": "DNB ASA",
   "ipoStatus": "public",
   "stockSymbol": null,
@@ -274,5 +275,6 @@
   "platforms": [],
   "awards": [],
   "bic": "DNBANOKK",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/dnb"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/dnb",
+  "legalEntityIdentifier": "549300GKFG0RYRRQ1414"
 }

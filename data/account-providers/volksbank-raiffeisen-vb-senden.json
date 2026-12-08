@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Senden eG",
+  "description": "Volksbank Senden eG is a universal bank headquartered in Senden, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2004 as its creation date. Its SWIFT/BIC code is GENODEM1SDN and its Legal Entity Identifier (LEI) is 529900CBH0KEPWTFCA07.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-senden.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEM1SDN"
+  "bic": "GENODEM1SDN",
+  "legalEntityIdentifier": "529900CBH0KEPWTFCA07"
 }

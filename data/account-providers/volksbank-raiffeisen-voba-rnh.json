@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Rhein-Nahe-Hunsrück eG",
+  "description": "Volksbank Rhein-Nahe-Hunsrück eG is a universal bank headquartered in Bad Kreuznach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1902 as its creation date. Its SWIFT/BIC code is GENODE51KRE and its Legal Entity Identifier (LEI) is 529900BXVKDO9274NA83.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-rnh.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE51KRE"
+  "bic": "GENODE51KRE",
+  "legalEntityIdentifier": "529900BXVKDO9274NA83"
 }

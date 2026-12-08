@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Austrian Anadi Bank",
+  "description": "Austrian Anadi Bank is a universal bank headquartered in Klagenfurt am Wörthersee, Austria. Its registered legal name is Austrian Anadi Bank AG. Its legal form is Aktiengesellschaft. GLEIF lists 2004 as its creation date. Its SWIFT/BIC code is HAABAT2KXXX and its Legal Entity Identifier (LEI) is 529900DADVVDC7X65L89.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/anadi_bank_oauth_client_at.svg",
   "verified": true,
   "websiteUrl": "https://anadibank.com",
@@ -36,5 +37,6 @@
     "tink"
   ],
   "legalName": "Austrian Anadi Bank",
-  "bic": "HAABAT2KXXX"
+  "bic": "HAABAT2KXXX",
+  "legalEntityIdentifier": "529900DADVVDC7X65L89"
 }

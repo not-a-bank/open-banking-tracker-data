@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca di Andria",
+  "description": "Banca di Andria is a private bank headquartered in Andria, Italy. Its registered legal name is BANCA DI ANDRIA DI CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 2003 as its creation date. Its SWIFT/BIC code is ICRAITRRUL0 and its Legal Entity Identifier (LEI) is 8156000E223BCDD9B355.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_di_andria_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bancadiandria.it",
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRUL0"
+  "bic": "ICRAITRRUL0",
+  "legalEntityIdentifier": "8156000E223BCDD9B355"
 }

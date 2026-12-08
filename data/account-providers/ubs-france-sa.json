@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "UBS (FRANCE) SA",
+  "description": "UBS (FRANCE) SA is the France office of UBS Europe SE, which is headquartered in Frankfurt Am Main, Germany. Its SWIFT/BIC code is UBSWFRPPXXX. The Legal Entity Identifier (LEI) of UBS Europe SE is 254900PM3GC91E4J9Q50.",
   "legalName": "UBS (FRANCE) SA",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "UBSWFRPPXXX"
+  "bic": "UBSWFRPPXXX",
+  "legalEntityIdentifier": "254900PM3GC91E4J9Q50"
 }

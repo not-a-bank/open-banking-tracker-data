@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco Mediolanum",
+  "description": "Banco Mediolanum is a universal bank headquartered in Barcelona, Spain. Its registered legal name is BANCO MEDIOLANUM SA. Its legal form is Sociedad Anonima. GLEIF lists 1989 as its creation date. Its ultimate parent company is BANCA MEDIOLANUM SPA (Italy). Its SWIFT/BIC code is BFIVESBB and its Legal Entity Identifier (LEI) is 2138001YBO7CJNQOEE37.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_mediolanum_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancomediolanum.es",
@@ -76,5 +77,6 @@
     "status": "available",
     "sourceUrl": "https://market.apis-i.redsys.es/psd2/xs2a/nodos/mediolanum"
   },
-  "bic": "BFIVESBB"
+  "bic": "BFIVESBB",
+  "legalEntityIdentifier": "2138001YBO7CJNQOEE37"
 }

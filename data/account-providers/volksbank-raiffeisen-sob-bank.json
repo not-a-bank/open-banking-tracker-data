@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Schrobenhausener Bank eG",
+  "description": "Schrobenhausener Bank eG is a universal bank headquartered in Schrobenhausen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1929 as its creation date. Its SWIFT/BIC code is GENODEF1SBN and its Legal Entity Identifier (LEI) is 529900MPMMYCFBVTJ234.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sob-bank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1SBN"
+  "bic": "GENODEF1SBN",
+  "legalEntityIdentifier": "529900MPMMYCFBVTJ234"
 }

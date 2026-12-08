@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Südpfalz eG",
+  "description": "VR Bank Südpfalz eG is a universal bank headquartered in Landau, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1893 as its creation date. Its SWIFT/BIC code is GENODE61SUW and its Legal Entity Identifier (LEI) is 529900MBFU46N7U7MF46.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-suedpfalz.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE61SUW"
+  "bic": "GENODE61SUW",
+  "legalEntityIdentifier": "529900MBFU46N7U7MF46"
 }

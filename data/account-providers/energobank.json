@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ENERGOBANK",
+  "description": "ENERGOBANK is a retail bank headquartered in Russia. Its registered legal name is JSCB \"Energobank\". GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is TRCBRU2KXXX and its Legal Entity Identifier (LEI) is 253400A1C30ARX8W0205.",
   "legalName": "ENERGOBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "TRCBRU2KXXX"
+  "bic": "TRCBRU2KXXX",
+  "legalEntityIdentifier": "253400A1C30ARX8W0205"
 }

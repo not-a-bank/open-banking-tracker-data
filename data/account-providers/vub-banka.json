@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "VUB Banka",
+  "description": "VUB Banka is a retail bank headquartered in Bratislava, Slovakia. Its registered legal name is Všeobecná úverová banka, a.s. Its legal form is Akciová spoločnosť. GLEIF lists 1992 as its creation date. Its ultimate parent company is INTESA SANPAOLO SPA (Italy). Its SWIFT/BIC code is SUBASKBX and its Legal Entity Identifier (LEI) is 549300JB1P61FUTPEZ75.",
   "legalName": "VUB Banka",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SUBASKBX"
+  "bic": "SUBASKBX",
+  "legalEntityIdentifier": "549300JB1P61FUTPEZ75"
 }

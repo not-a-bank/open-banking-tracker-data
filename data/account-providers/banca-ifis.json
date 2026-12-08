@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Ifis",
+  "description": "Banca Ifis is a private bank headquartered in Venezia, Italy. Its registered legal name is BANCA IFIS S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1983 as its creation date. Its SWIFT/BIC code is IFISIT2VXXX and its Legal Entity Identifier (LEI) is 8156005420362AE59184.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_ifis_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancaifis.it",
@@ -36,5 +37,6 @@
     "synci",
     "tink"
   ],
-  "bic": "IFISIT2VXXX"
+  "bic": "IFISIT2VXXX",
+  "legalEntityIdentifier": "8156005420362AE59184"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Hüttenberger Bank eG",
+  "description": "Hüttenberger Bank eG is a universal bank headquartered in Hüttenberg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1907 as its creation date. Its SWIFT/BIC code is GENODE51HUT and its Legal Entity Identifier (LEI) is 529900WVTLE8OTNZY156.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.huettenberger-bank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE51HUT"
+  "bic": "GENODE51HUT",
+  "legalEntityIdentifier": "529900WVTLE8OTNZY156"
 }

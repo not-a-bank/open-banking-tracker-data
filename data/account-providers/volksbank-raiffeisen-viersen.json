@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Viersen eG",
+  "description": "Volksbank Viersen eG is a universal bank headquartered in Viersen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1924 as its creation date. Its SWIFT/BIC code is GENODED1VSN and its Legal Entity Identifier (LEI) is 529900BQ2Y2140F0IC48.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbankviersen.de",
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODED1VSN"
+  "bic": "GENODED1VSN",
+  "legalEntityIdentifier": "529900BQ2Y2140F0IC48"
 }

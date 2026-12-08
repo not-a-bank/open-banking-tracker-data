@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Dessau-Anhalt",
+  "description": "Volksbank Dessau-Anhalt is a retail bank headquartered in Dessau-Roßlau, Germany. Its registered legal name is Volksbank Dessau-Anhalt eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is GENODEF1DS1 and its Legal Entity Identifier (LEI) is 5299007N409BMXFOM141.",
   "legalName": "Volksbank Dessau-Anhalt",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1DS1"
+  "bic": "GENODEF1DS1",
+  "legalEntityIdentifier": "5299007N409BMXFOM141"
 }

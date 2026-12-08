@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Vechta",
+  "description": "Volksbank Vechta is a retail bank headquartered in Vechta, Germany. Its registered legal name is Volksbank Vechta eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1903 as its creation date. Its SWIFT/BIC code is GENODEF1VEC and its Legal Entity Identifier (LEI) is 529900S5P5N8SBXTZG56.",
   "legalName": "Volksbank Vechta",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1VEC"
+  "bic": "GENODEF1VEC",
+  "legalEntityIdentifier": "529900S5P5N8SBXTZG56"
 }

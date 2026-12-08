@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VBU Volksbank im Unterland eG",
+  "description": "VBU Volksbank im Unterland eG is a universal bank headquartered in Brackenheim, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1935 as its creation date. Its SWIFT/BIC code is GENODES1VLS and its Legal Entity Identifier (LEI) is 52990053QE1M1V4P6U87.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vbu-volksbank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1VLS"
+  "bic": "GENODES1VLS",
+  "legalEntityIdentifier": "52990053QE1M1V4P6U87"
 }

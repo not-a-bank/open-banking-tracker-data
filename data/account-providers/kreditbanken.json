@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Kreditbanken",
+  "description": "Kreditbanken is a retail bank headquartered in Aabenraa, Denmark. Its registered legal name is KREDITBANKEN A/S. Its legal form is Aktieselskab. GLEIF lists 1926 as its creation date. Its SWIFT/BIC code is AAKRDK22 and its Legal Entity Identifier (LEI) is 529900AVGYYBVL1VNQ03.",
   "legalName": "Kreditbanken",
   "verified": false,
   "status": "live",
@@ -66,5 +67,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "AAKRDK22"
+  "bic": "AAKRDK22",
+  "legalEntityIdentifier": "529900AVGYYBVL1VNQ03"
 }

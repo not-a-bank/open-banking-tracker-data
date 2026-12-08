@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Bankhaus Gebr. Martin AG",
+  "description": "Bankhaus Gebr. Martin AG is a universal bank headquartered in Göppingen, Germany. Its registered legal name is Bankhaus Gebr. Martin Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 2001 as its creation date. Its SWIFT/BIC code is MARBDE6GXXX and its Legal Entity Identifier (LEI) is 529900984Z5768JBQF32.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/bankhaus_gebr_martin_de.svg",
   "verified": false,
   "websiteUrl": "https://www.martinbank-online.de",
@@ -40,5 +41,6 @@
     "yapily",
     "yaxi"
   ],
-  "bic": "MARBDE6GXXX"
+  "bic": "MARBDE6GXXX",
+  "legalEntityIdentifier": "529900984Z5768JBQF32"
 }

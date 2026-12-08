@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Kreissparkasse Weilburg",
+  "description": "Kreissparkasse Weilburg is a retail bank headquartered in Weilburg, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1WEI and its Legal Entity Identifier (LEI) is 529900QGRCPQ350ZRW03.",
   "legalName": "Kreissparkasse Weilburg",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HELADEF1WEI"
+  "bic": "HELADEF1WEI",
+  "legalEntityIdentifier": "529900QGRCPQ350ZRW03"
 }

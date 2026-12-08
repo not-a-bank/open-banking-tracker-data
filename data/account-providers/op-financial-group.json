@@ -10,7 +10,7 @@
   "bankingGroup": true,
   "numberOfBanks": 183,
   "name": "OP Financial Group",
-  "description": null,
+  "description": "OP Financial Group is a retail bank headquartered in Helsinki, Finland. Its registered legal name is OP Yrityspankki Oyj. Its legal form is Julkinen osakeyhtiö. GLEIF lists 1948 as its creation date. Its ultimate parent company is OP Osuuskunta. Its SWIFT/BIC code is OKOYFIHH and its Legal Entity Identifier (LEI) is 549300NQ588N7RWKBP98.",
   "legalName": "OP Osuuskunta",
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -345,5 +345,6 @@
   "platforms": [],
   "pricingUrl": null,
   "awards": [],
-  "bic": "OKOYFIHH"
+  "bic": "OKOYFIHH",
+  "legalEntityIdentifier": "549300NQ588N7RWKBP98"
 }

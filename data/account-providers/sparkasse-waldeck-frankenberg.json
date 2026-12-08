@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Waldeck-Frankenberg",
+  "description": "Sparkasse Waldeck-Frankenberg is a retail bank headquartered in Korbach, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1KOR and its Legal Entity Identifier (LEI) is 529900YC0TR3UL05I974.",
   "legalName": "Sparkasse Waldeck-Frankenberg",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HELADEF1KOR"
+  "bic": "HELADEF1KOR",
+  "legalEntityIdentifier": "529900YC0TR3UL05I974"
 }

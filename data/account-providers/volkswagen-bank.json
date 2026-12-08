@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volkswagen Bank",
+  "description": "Volkswagen Bank is the Italy office of Volkswagen Bank Gesellschaft mit beschränkter Haftung, which is headquartered in Braunschweig, Germany. Its SWIFT/BIC code is VOWAITMM. The Legal Entity Identifier (LEI) of Volkswagen Bank Gesellschaft mit beschränkter Haftung is 529900GJD3OQLRZCKW37.",
   "legalName": "Volkswagen Bank",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "VOWAITMM"
+  "bic": "VOWAITMM",
+  "legalEntityIdentifier": "529900GJD3OQLRZCKW37"
 }

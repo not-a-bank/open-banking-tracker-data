@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Bensheim",
+  "description": "Sparkasse Bensheim is a retail bank headquartered in Bensheim, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1BEN and its Legal Entity Identifier (LEI) is 529900EUTCQB5DCMA432.",
   "legalName": "Sparkasse Bensheim",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HELADEF1BEN"
+  "bic": "HELADEF1BEN",
+  "legalEntityIdentifier": "529900EUTCQB5DCMA432"
 }

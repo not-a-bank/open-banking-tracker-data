@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Priorbank",
+  "description": "Priorbank is a retail bank headquartered in Minsk, Belarus. Its registered legal name is Priorbank JSC. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is PJCBBY2XXXX and its Legal Entity Identifier (LEI) is 529900MHN9MPSBV5ST85.",
   "legalName": "PRIORBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "PJCBBY2XXXX"
+  "bic": "PJCBBY2XXXX",
+  "legalEntityIdentifier": "529900MHN9MPSBV5ST85"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Ancona e Falconara",
+  "description": "BCC Ancona e Falconara is a private bank headquartered in Ancona, Italy. Its registered legal name is BANCA DI ANCONA E FALCONARA MARITTIMA CREDITO COOPERATIVO - SOCIE TA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1985 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRR2E0 and its Legal Entity Identifier (LEI) is 213800OJ4LG8R54XIX88.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_ancona_e_falconara_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.anconafalconara.bcc.it",
@@ -33,5 +34,6 @@
     "salt-edge",
     "volt"
   ],
-  "bic": "ICRAITRR2E0"
+  "bic": "ICRAITRR2E0",
+  "legalEntityIdentifier": "213800OJ4LG8R54XIX88"
 }

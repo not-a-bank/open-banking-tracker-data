@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "RørosBanken",
+  "description": "RørosBanken is a retail bank headquartered in Røros, Norway. Its registered legal name is RØROSBANKEN RØROS SPAREBANK. Its legal form is Sparebank. GLEIF lists 1842 as its creation date. Its SWIFT/BIC code is RORBNO21 and its Legal Entity Identifier (LEI) is 5967007LIEEXZXF3SO40.",
   "legalName": "RørosBanken",
   "verified": false,
   "status": "live",
@@ -66,5 +67,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "RORBNO21"
+  "bic": "RORBNO21",
+  "legalEntityIdentifier": "5967007LIEEXZXF3SO40"
 }

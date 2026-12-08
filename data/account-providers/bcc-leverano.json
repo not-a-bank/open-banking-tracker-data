@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Leverano",
+  "description": "BCC Leverano is a private bank headquartered in Leverano, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI LEVERANO SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1952 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRGR0 and its Legal Entity Identifier (LEI) is 815600E9E5FC140FBE91.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_leverano_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bccleverano.it",
@@ -37,5 +38,6 @@
     "volt",
     "zenith"
   ],
-  "bic": "ICRAITRRGR0"
+  "bic": "ICRAITRRGR0",
+  "legalEntityIdentifier": "815600E9E5FC140FBE91"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Göppingen eG",
+  "description": "Volksbank Göppingen eG is a universal bank headquartered in Göppingen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1882 as its creation date. Its SWIFT/BIC code is GENODES1VGP and its Legal Entity Identifier (LEI) is 529900K1110GFV3VUM61.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-goeppingen.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1VGP"
+  "bic": "GENODES1VGP",
+  "legalEntityIdentifier": "529900K1110GFV3VUM61"
 }

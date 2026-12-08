@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Albstadt eG",
+  "description": "Volksbank Albstadt eG is a universal bank headquartered in Balingen, Germany. Its registered legal name is Volksbank Zollernalb eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1871 as its creation date. Its SWIFT/BIC code is GENODES1EBI and its Legal Entity Identifier (LEI) is 529900NPL89WYDTGGZ78.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-albstadt.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1EBI"
+  "bic": "GENODES1EBI",
+  "legalEntityIdentifier": "529900NPL89WYDTGGZ78"
 }

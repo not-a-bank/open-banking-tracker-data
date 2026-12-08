@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Heilbronn",
+  "description": "KSK Heilbronn is a universal bank headquartered in Heilbronn, Germany. Its registered legal name is Kreissparkasse Heilbronn. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HEISDE66XXX and its Legal Entity Identifier (LEI) is 529900LG0ZUI1LJU1P46.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-heilbronn.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HEISDE66XXX"
+  "bic": "HEISDE66XXX",
+  "legalEntityIdentifier": "529900LG0ZUI1LJU1P46"
 }

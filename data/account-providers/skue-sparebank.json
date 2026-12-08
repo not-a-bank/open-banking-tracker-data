@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "SKUE SPAREBANK",
+  "description": "SKUE SPAREBANK is a retail bank headquartered in Geilo, Norway. Its legal form is Sparebank. GLEIF lists 1842 as its creation date. Its SWIFT/BIC code is NEPRNO21 and its Legal Entity Identifier (LEI) is 5967007LIEEXZX850W58.",
   "legalName": "SKUE SPAREBANK",
   "verified": false,
   "status": "live",
@@ -65,5 +66,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NEPRNO21"
+  "bic": "NEPRNO21",
+  "legalEntityIdentifier": "5967007LIEEXZX850W58"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank Hirschau",
+  "description": "Raiffeisenbank Hirschau is a retail bank headquartered in Hirschau, Germany. Its registered legal name is Raiffeisenbank Hirschau eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1908 as its creation date. Its SWIFT/BIC code is GENODEF1HSC and its Legal Entity Identifier (LEI) is 529900NFZFYAHTEZA581.",
   "legalName": "Raiffeisenbank Hirschau",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1HSC"
+  "bic": "GENODEF1HSC",
+  "legalEntityIdentifier": "529900NFZFYAHTEZA581"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Wermelskirchen",
+  "description": "SSK Wermelskirchen is a universal bank headquartered in Wermelskirchen, Germany. Its registered legal name is Stadtsparkasse Wermelskirchen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is WELADED1WMK and its Legal Entity Identifier (LEI) is 5299004IRKN0NA0VSL09.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-wermelskirchen.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1WMK"
+  "bic": "WELADED1WMK",
+  "legalEntityIdentifier": "5299004IRKN0NA0VSL09"
 }

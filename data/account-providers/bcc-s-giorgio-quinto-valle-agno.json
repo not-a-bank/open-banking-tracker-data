@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BANCA Di Verona E Vicenza Societa' Cooperativa",
+  "description": "BANCA Di Verona E Vicenza Societa' Cooperativa is a private bank headquartered in Fara Vicentino, Italy. Its registered legal name is BCC VENETA - CREDITO COOPERATIVO - SOCIETA' COOPERATIVA IN FORMA ABBREVIATA \"BCC VENETA\". Its legal form is Società Cooperativa. GLEIF lists 1896 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRBSG and its Legal Entity Identifier (LEI) is 815600D2A535AB310937.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_s_giorgio_quinto_valle_agno_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/08807.htm",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "ICRAITRRBSG"
+  "bic": "ICRAITRRBSG",
+  "legalEntityIdentifier": "815600D2A535AB310937"
 }

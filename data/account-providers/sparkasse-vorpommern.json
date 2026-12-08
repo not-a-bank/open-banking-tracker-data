@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Vorpommern",
+  "description": "Sparkasse Vorpommern is a retail bank headquartered in Greifswald, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is NOLADE21GRW and its Legal Entity Identifier (LEI) is 529900B6FH6DMERJCI37.",
   "legalName": "Sparkasse Vorpommern",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NOLADE21GRW"
+  "bic": "NOLADE21GRW",
+  "legalEntityIdentifier": "529900B6FH6DMERJCI37"
 }

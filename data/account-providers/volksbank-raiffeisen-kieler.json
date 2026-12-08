@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Kieler Volksbank eG",
+  "description": "Kieler Volksbank eG is a universal bank headquartered in Kiel, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1898 as its creation date. Its SWIFT/BIC code is GENODEF1KIL and its Legal Entity Identifier (LEI) is 529900UCQ5HTMTVAY212.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kieler-volksbank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1KIL"
+  "bic": "GENODEF1KIL",
+  "legalEntityIdentifier": "529900UCQ5HTMTVAY212"
 }

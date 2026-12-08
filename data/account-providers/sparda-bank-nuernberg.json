@@ -8,6 +8,7 @@
     "private"
   ],
   "name": "Sparda-Bank Nürnberg",
+  "description": "Sparda-Bank Nürnberg is a retail bank headquartered in Nürnberg, Germany. Its registered legal name is SPARDA-BANK NÜRNBERG eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is GENODEF1S06 and its Legal Entity Identifier (LEI) is 5299008I9KIOJRP9OZ42.",
   "legalName": "Sparda-Bank Nürnberg",
   "verified": false,
   "status": "live",
@@ -38,5 +39,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1S06"
+  "bic": "GENODEF1S06",
+  "legalEntityIdentifier": "5299008I9KIOJRP9OZ42"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Coop Pank",
+  "description": "Coop Pank is a financial institution headquartered in Tallinn, Estonia. Its registered legal name is COOP PANK AS. Its legal form is Aktsiaselts. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is EKRDEE22 and its Legal Entity Identifier (LEI) is 549300EHNXQVOI120S55.",
   "legalName": "Coop Pank",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "EKRDEE22"
+  "bic": "EKRDEE22",
+  "legalEntityIdentifier": "549300EHNXQVOI120S55"
 }

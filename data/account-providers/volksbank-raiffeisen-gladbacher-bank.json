@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Gladbacher Bank AG von 1922",
+  "description": "Gladbacher Bank AG von 1922 is a universal bank headquartered in Mönchengladbach, Germany. Its registered legal name is GLADBACHER BANK Aktiengesellschaft von 1922. Its legal form is Aktiengesellschaft. GLEIF lists 1922 as its creation date. Its SWIFT/BIC code is GENODED1GBM and its Legal Entity Identifier (LEI) is 529900FR98RO8IKX3687.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.gladbacher-bank.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1GBM"
+  "bic": "GENODED1GBM",
+  "legalEntityIdentifier": "529900FR98RO8IKX3687"
 }

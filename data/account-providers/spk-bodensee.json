@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Bodensee",
+  "description": "SPK Bodensee is a universal bank headquartered in Friedrichshafen, Germany. Its registered legal name is Sparkasse Bodensee. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2001 as its creation date. Its SWIFT/BIC code is SOLADES1KNZ and its Legal Entity Identifier (LEI) is 529900ISMO182CWI3610.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-bodensee.de",
@@ -35,5 +36,6 @@
     "yapily",
     "yaxi"
   ],
-  "bic": "SOLADES1KNZ"
+  "bic": "SOLADES1KNZ",
+  "legalEntityIdentifier": "529900ISMO182CWI3610"
 }

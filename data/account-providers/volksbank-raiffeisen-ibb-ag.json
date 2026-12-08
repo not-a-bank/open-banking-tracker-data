@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Internationales Bankhaus Bodensee AG",
+  "description": "Internationales Bankhaus Bodensee AG is a universal bank headquartered in Friedrichshafen, Germany. Its registered legal name is Internationales Bankhaus Bodensee Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1996 as its creation date. Its ultimate parent company is Adolf Würth GmbH & Co. KG. Its SWIFT/BIC code is IBBFDE81XXX and its Legal Entity Identifier (LEI) is 529900088909IB2EAZ74.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.onlinebanking-ibb-ag.com",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "IBBFDE81XXX"
+  "bic": "IBBFDE81XXX",
+  "legalEntityIdentifier": "529900088909IB2EAZ74"
 }

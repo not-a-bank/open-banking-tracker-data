@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank eG, Wyk auf Föhr",
+  "description": "VR Bank eG, Wyk auf Föhr is a universal bank headquartered in Wyk auf Föhr, Germany. Its registered legal name is Vereinigte VR Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1902 as its creation date. Its SWIFT/BIC code is GENODEF1WYK and its Legal Entity Identifier (LEI) is 529900C4BDI11BJKQ590.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vereinigte-vrbk.de",
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1WYK"
+  "bic": "GENODEF1WYK",
+  "legalEntityIdentifier": "529900C4BDI11BJKQ590"
 }
