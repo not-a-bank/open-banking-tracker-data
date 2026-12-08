@@ -1,0 +1,19 @@
+data/account-providers/pko.json
+  s_b5499d704f9d85::t_9c6a9f034b281e 37,49,61,73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fcdaf514af724dc2598365fd42fd64244648bf98",
+  "prompts": {},
+  "sessions": {
+    "s_b5499d704f9d85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6228ba1d-9c5f-43b6-8300-b0ca425d7902",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
