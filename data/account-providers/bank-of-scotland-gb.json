@@ -46,7 +46,7 @@
       ],
       "description": "Gets a list of all Branch objects.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-branches-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -58,7 +58,7 @@
       ],
       "description": "Gets a list of all Personal Current Account objects.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-personal-current-accounts-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -70,7 +70,7 @@
         "locators"
       ],
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-atms-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -82,7 +82,7 @@
       ],
       "description": "Gets a list of all Branch Current Account objects.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-business-current-accounts-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -94,7 +94,7 @@
         "loans"
       ],
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-unsecured-sme-loans-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -106,7 +106,7 @@
         "accounts"
       ],
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-commercial-credit-cards-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     }
@@ -134,8 +134,7 @@
       "shareholderName": "Lloyds Banking Group",
       "shareholderIconUrl": "https://res.cloudinary.com/banq/image/upload/v1552296073/radar/icons/Lloyds_Banking_Group.jpg",
       "providerId": "lloyds",
-      "percentage": 100,
-      "sourceUrl": "https://www.lloydsbankinggroup.com/Our-Group/our-heritage/our-history/bank-of-scotland/bank-of-scotland/"
+      "percentage": 100
     }
   ],
   "stateOwned": false,

@@ -32,8 +32,7 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://sandboxapi.lhv.eu/psd2/v1"
+    "status": "available"
   },
   "mcpServer": {
     "type": "hosted",
@@ -82,7 +81,7 @@
       ],
       "description": null,
       "documentationUrl": "https://partners.lhv.ee/en/open-banking/#account-information-ais",
-      "apiReferenceUrl": "https://sandboxapi.lhv.eu/psd2/swagger-ui.html",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "production"
     },
@@ -94,7 +93,7 @@
       ],
       "description": null,
       "documentationUrl": "https://partners.lhv.ee/en/open-banking/#confirmation-of-funds-piis",
-      "apiReferenceUrl": "https://sandboxapi.lhv.eu/psd2/swagger-ui.html",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "production"
     },
@@ -106,7 +105,7 @@
       ],
       "description": null,
       "documentationUrl": "https://partners.lhv.ee/en/open-banking/#payments-pis",
-      "apiReferenceUrl": "https://sandboxapi.lhv.eu/psd2/swagger-ui.html",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "production"
     }

@@ -34,8 +34,7 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://www.volksbank.at/volksbanken-verbund/psd2-fuer-zahlungsdienstleister"
+    "status": "available"
   },
   "developerPortalUrl": "https://www.volksbank.at/volksbanken-verbund/psd2-fuer-zahlungsdienstleister",
   "developerCommunityUrl": null,
@@ -113,16 +112,7 @@
   ],
   "collections": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/de/app/vr-banking-classic/id477880832"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=de.fiducia.smartphone.android.banking.vr"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "bloomberg": null,
   "alumni": [],
@@ -181,8 +171,7 @@
     {
       "id": "sepa",
       "name": "SEPA",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1599720012/icons/sepa.png",
-      "websiteUrl": "https://ec.europa.eu/info/business-economy-euro/banking-and-finance/consumer-finance-and-payments/payment-services/single-euro-payments-area-sepa_en"
+      "icon": "https://res.cloudinary.com/apideck/image/upload/v1599720012/icons/sepa.png"
     }
   ],
   "platforms": [],

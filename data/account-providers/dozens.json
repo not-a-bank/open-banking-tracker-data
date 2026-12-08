@@ -28,15 +28,14 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://www.dozens.com/dozens-api-documentation"
+    "status": "available"
   },
   "developerPortalUrl": "https://www.dozens.com/dozens-api-documentation",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://www.dozens.com/dozens-api-documentation",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiServerEndpoints": [],
   "apiSpecs": [],
@@ -47,16 +46,7 @@
   "collections": [],
   "sdks": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/gb/app/id1403364204"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.dozens"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "twitter": "wearedozens",
   "bloomberg": null,

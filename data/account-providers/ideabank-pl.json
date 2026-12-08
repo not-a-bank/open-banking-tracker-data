@@ -38,7 +38,7 @@
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://www.ideabank.pl/bfg-wszczal-przymusowa-restrukturyzacje-idea-bank-s-a-ktory-zostanie-przejety-przez-bank-pekao-s-a",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiServerEndpoints": [],
   "apiSpecs": [],
@@ -48,16 +48,7 @@
   "apiAggregators": [],
   "collections": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/pl/app/idea-bank-pl/id1089566005?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=pl.ideabank.mobilebanking&hl=pl"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Idea_Bank",
   "bloomberg": null,

@@ -44,8 +44,8 @@
         "accounts"
       ],
       "description": null,
-      "documentationUrl": "https://api-portal.axabank.be/psd2-account-information-service/apis",
-      "apiReferenceUrl": "https://api-portal.axabank.be/psd2-account-information-service/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "specifications": "BERLIN1.3"
@@ -57,8 +57,8 @@
         "payments"
       ],
       "description": null,
-      "documentationUrl": "https://api-portal.axabank.be/psd2-payment-initiation-service/apis-0",
-      "apiReferenceUrl": "https://api-portal.axabank.be/psd2-payment-initiation-service/apis-0",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "specifications": "BERLIN1.3"
@@ -70,8 +70,8 @@
       "categories": [
         "auth"
       ],
-      "documentationUrl": "https://api-portal.axabank.be/psd2-oauth2-apis/apis-0",
-      "apiReferenceUrl": "https://api-portal.axabank.be/psd2-oauth2-apis/apis-0",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "specifications": "BERLIN1.3"
@@ -83,8 +83,8 @@
       "categories": [
         "funds"
       ],
-      "documentationUrl": "https://api-portal.axabank.be/psd2-funds-confirmation-service/apis-0",
-      "apiReferenceUrl": "https://api-portal.axabank.be/psd2-funds-confirmation-service/apis-0",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "specifications": "BERLIN1.3"
@@ -109,14 +109,10 @@
     {
       "operatingSystem": "ios",
       "storeUrl": "https://itunes.apple.com/be/app/axa-banque/id403678192?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=be.axa.mobilebanking&hl=en"
     }
   ],
   "stockSymbol": "EPA:CS",
-  "investorRelationsUrl": "https://group.axa.com/en/investor",
+  "investorRelationsUrl": null,
   "financialReports": [
     {
       "label": "Q4 2018",

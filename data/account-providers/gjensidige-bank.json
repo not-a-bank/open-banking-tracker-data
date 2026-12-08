@@ -1,7 +1,11 @@
 {
   "id": "gjensidige-bank",
-  "type": ["account"],
-  "bankType": ["universal"],
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "universal"
+  ],
   "name": "Gjensidige Bank",
   "legalName": "Gjensidige Bank ASA",
   "ipoStatus": "private",
@@ -11,7 +15,9 @@
   "ownership": [],
   "stateOwned": false,
   "countryHQ": "NO",
-  "countries": ["NO"],
+  "countries": [
+    "NO"
+  ],
   "compliance": [
     {
       "regulation": "PSD2",
@@ -27,45 +33,55 @@
     {
       "label": "Common",
       "type": "other",
-      "categories": ["products"],
+      "categories": [
+        "products"
+      ],
       "description": null,
-      "documentationUrl": "https://openbanking.gjensidige.no/portal-sandbox/documentation",
-      "apiReferenceUrl": "https://openbanking.gjensidige.no/portal-sandbox/node/165",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
     {
       "label": "Payment Initiation",
       "type": "paymentInitiation",
-      "categories": ["payments"],
+      "categories": [
+        "payments"
+      ],
       "description": null,
-      "documentationUrl": "https://openbanking.gjensidige.no/portal-sandbox/documentation",
-      "apiReferenceUrl": "https://openbanking.gjensidige.no/portal-sandbox/node/159",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
     {
       "label": "Confirmation of Funds",
       "type": "fundsConfirmation",
-      "categories": ["funds"],
+      "categories": [
+        "funds"
+      ],
       "description": null,
-      "documentationUrl": "https://openbanking.gjensidige.no/portal-sandbox/documentation",
-      "apiReferenceUrl": "https://openbanking.gjensidige.no/portal-sandbox/node/160",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
     {
       "label": "Account Information",
       "type": "accountInformation",
-      "categories": ["accounts"],
+      "categories": [
+        "accounts"
+      ],
       "description": null,
-      "documentationUrl": "https://openbanking.gjensidige.no/portal-sandbox/documentation",
-      "apiReferenceUrl": "https://openbanking.gjensidige.no/portal-sandbox/node/155",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     }
   ],
-  "apiStandards": ["BERLIN"],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "apiAggregators": [
     "neonomics"
   ],
@@ -74,10 +90,6 @@
     {
       "operatingSystem": "ios",
       "storeUrl": "https://apps.apple.com/no/app/gjensidige/id374040427"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.evry.mobile.android.smartbankmobile.gjensidige&hl=en_US"
     }
   ],
   "stockSymbol": null,

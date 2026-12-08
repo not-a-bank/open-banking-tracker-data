@@ -20,8 +20,7 @@
       "shareholderName": "Credicorp",
       "shareholderIconUrl": "https://res.cloudinary.com/apideck/image/upload/v1600000000/radar/icons/credicorp.png",
       "providerId": "credicorp-bank-sa",
-      "percentage": null,
-      "sourceUrl": "https://www.credicorp.com/"
+      "percentage": null
     }
   ],
   "stateOwned": false,
@@ -43,16 +42,7 @@
   "apiAggregators": [],
   "collections": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/cl/app/tenpo/id1473221693"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=cl.tenpo.app"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "twitter": "tenpo_cl",
   "wikipediaUrl": null,

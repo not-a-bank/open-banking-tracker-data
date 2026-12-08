@@ -1,7 +1,12 @@
 {
   "id": "ziraat-bankası",
-  "type": ["account"],
-  "bankType": ["retail","corporate"],
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "retail",
+    "corporate"
+  ],
   "name": "Ziraat Bankası",
   "legalName": "T.C. Ziraat Bankası A.Ş.",
   "ipoStatus": "private",
@@ -9,17 +14,19 @@
   "icon": "https://res.cloudinary.com/banq/image/upload/v1552296099/radar/icons/Ziraat_Bankasi.jpg",
   "websiteUrl": "https://www.ziraatbank.com.tr/tr",
   "ownership": [
-    { 
+    {
       "shareholderName": "Treasury of Turkey",
       "shareholderIconUrl": "https://res.cloudinary.com/banq/image/upload/v1552903952/radar/icons/Treasury_of_Turkey.jpg",
       "providerId": "turkish-treasury",
-      "percentage": 100.0,
+      "percentage": 100,
       "sourceUrl": "https://www.ziraatbank.com.tr/en/our-bank/about-us/history-of-our-bank"
     }
   ],
   "stateOwned": true,
   "countryHQ": "TR",
-  "countries": ["TR"],
+  "countries": [
+    "TR"
+  ],
   "compliance": [],
   "sandbox": {
     "status": "available",
@@ -30,34 +37,40 @@
     {
       "label": "Exchange Rates",
       "type": "other",
-      "categories": ["fx"],
+      "categories": [
+        "fx"
+      ],
       "description": "Exchange Rates API is used to list exchange rates info.",
-      "documentationUrl": "https://developers.ziraatbank.com.tr/documentation/exchange-rates",
-      "apiReferenceUrl": "https://developers.ziraatbank.com.tr/documentation/exchange-rates",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
     {
       "label": "Atm List",
       "type": "atmLocator",
-      "categories": ["locators"],
+      "categories": [
+        "locators"
+      ],
       "description": "Atms API is used to list atm info.",
-      "documentationUrl": "https://developers.ziraatbank.com.tr/documentation/atms",
-      "apiReferenceUrl": "https://developers.ziraatbank.com.tr/documentation/atms",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
     {
       "label": "Branch List",
       "type": "branchLocator",
-      "categories": ["locators"],
+      "categories": [
+        "locators"
+      ],
       "description": "Branches API is used to list branch info.",
-      "documentationUrl": "https://developers.ziraatbank.com.tr/documentation/branches",
-      "apiReferenceUrl": "https://developers.ziraatbank.com.tr/documentation/branches",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }
-   ],
+  ],
   "apiStandards": [],
   "webApplication": true,
   "mobileApps": [

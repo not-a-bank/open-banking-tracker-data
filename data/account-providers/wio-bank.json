@@ -1,7 +1,11 @@
 {
   "id": "wio-bank",
-  "type": ["account"],
-  "bankType": ["challenger"],
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "challenger"
+  ],
   "status": "live",
   "name": "Wio Bank",
   "legalName": "Wio Bank PJSC",
@@ -12,7 +16,9 @@
   "ownership": [],
   "stateOwned": false,
   "countryHQ": "AE",
-  "countries": ["AE"],
+  "countries": [
+    "AE"
+  ],
   "compliance": [],
   "sandbox": {
     "status": "unavailable"
@@ -22,16 +28,7 @@
   "apiProducts": [],
   "apiAggregators": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/ae/app/wio/id1594464498"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=io.wio.app"
-    }
-  ],
+  "mobileApps": [],
   "stockSymbol": null,
   "stack": [
     {

@@ -28,14 +28,13 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://openbanking.cynergybank.co.uk/store/"
+    "status": "available"
   },
   "developerPortalUrl": "https://openbanking.cynergybank.co.uk/store/",
   "developerCommunityUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://openbanking.cynergybank.co.uk/store/",
+  "apiReferenceUrl": null,
   "apiAggregators": [
     "finexer",
     "gocardless",
@@ -53,8 +52,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=AccountAndTransactionAPI&version=v3.0&provider=mark%40cynergybank.co.uk#tab0",
-      "apiReferenceUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=AccountAndTransactionAPI&version=v3.0&provider=mark%40cynergybank.co.uk#tab1",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -65,8 +64,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=PaymentInitiationAPI&version=v3.0&provider=mark%40cynergybank.co.uk",
-      "apiReferenceUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=PaymentInitiationAPI&version=v3.0&provider=mark%40cynergybank.co.uk#tab1",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -77,8 +76,8 @@
         "funds"
       ],
       "description": "",
-      "documentationUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=ConfirmationOfFundsAPI&version=v3.0&provider=mark%40cynergybank.co.uk",
-      "apiReferenceUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=ConfirmationOfFundsAPI&version=v3.0&provider=mark%40cynergybank.co.uk#tab1",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }

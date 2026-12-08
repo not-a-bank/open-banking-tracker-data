@@ -1,7 +1,9 @@
 {
   "id": "multis-co",
   "type": "account",
-  "bankType": ["crypto"],
+  "bankType": [
+    "crypto"
+  ],
   "name": "Multis",
   "description": "A simple and powerful interface designed for your team to access, manage, and use your company's crypto. Set up your company account and manage your crypto, like a pro.",
   "legalName": null,
@@ -89,8 +91,7 @@
     {
       "id": "instant-ramp-network",
       "name": "Ramp Network",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1572362550/catalog/instant-ramp-network/icon128x128.jpg",
-      "websiteUrl": "https://instant.ramp.network/"
+      "icon": "https://res.cloudinary.com/apideck/image/upload/v1572362550/catalog/instant-ramp-network/icon128x128.jpg"
     },
     {
       "id": "wyre",

@@ -9,7 +9,7 @@
   "bankingGroup": true,
   "numberOfBanks": 29,
   "name": "Grupo Caja Rural",
-  "description": "The Rural Savings Bank Group is a union of 29 rural savings and other investees entities (Banco Cooperativo Espa\u00f1ol S.A, Rural Grupo Asegurador and Rural Servicios Inform\u00e1ticos) which together make up the only cooperative banking group in Spain.",
+  "description": "The Rural Savings Bank Group is a union of 29 rural savings and other investees entities (Banco Cooperativo Español S.A, Rural Grupo Asegurador and Rural Servicios Informáticos) which together make up the only cooperative banking group in Spain.",
   "legalName": null,
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -109,7 +109,6 @@
   "platforms": [],
   "awards": [],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BCE/v1.1"
+    "status": "available"
   }
 }
