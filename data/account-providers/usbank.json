@@ -248,9 +248,10 @@
   ],
   "apiStatusUrls": [],
   "apiAggregators": [
+    "akoya",
+    "flinks",
     "plaid",
-    "truelayer",
-    "akoya"
+    "truelayer"
   ],
   "collections": [],
   "webApplication": true,
