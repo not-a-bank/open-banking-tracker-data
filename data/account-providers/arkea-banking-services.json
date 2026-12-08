@@ -171,7 +171,44 @@
   "twitter": "ArkeaBS",
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "finastra",
+      "name": "Finastra Fusion Risk",
+      "websiteUrl": "https://www.finastra.com",
+      "category": "data",
+      "sourceUrl": "https://www.finastra.com/press-media/arkea-banking-services-selects-finastras-fusion-risk-support-operational-transformation",
+      "sourceDate": "2021-06",
+      "note": "ABS uses Fusion Risk (ALM, FTP, liquidity reporting) in its hosting and BPO services."
+    },
+    {
+      "id": "sopra-banking-software",
+      "name": "Sopra Banking IPCE",
+      "websiteUrl": "https://www.soprabanking.com",
+      "category": "payments",
+      "sourceUrl": "https://www.mind.eu.com/fintech/article/credit-mutuel-arkea-retient-sopra-banking-software-pour-le-deploiement-dinstant-payment/",
+      "sourceDate": "2018-03",
+      "note": "Crédit Mutuel Arkéa instant payment clearing connection, used for the payment access ABS resells."
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "websiteUrl": "https://www.postman.com",
+      "category": "api-management",
+      "sourceUrl": "https://www.postman.com/customer-stories/credit-mutuel-arkea/",
+      "sourceDate": "2026-03",
+      "note": "Partner workspaces for B2B API products on getarkea.com (Arkéa Technologies and Services division)."
+    },
+    {
+      "id": "google",
+      "name": "Google Cloud Platform",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.lemondeinformatique.fr/it-direction/2024-02-28-banque-credit-mutuel-arkea-joue-le-role-de-consolidateur-de-systemes-d-information",
+      "sourceDate": "2024-02",
+      "note": "Arkéa platform hosting ABS clients (AXA Banque, Allianz Banque, CCF) adds GCP to private cloud."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "debitAccountLicense": null,

@@ -166,7 +166,62 @@
   "financialReports": [],
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "cre-dit-mutuel-arke-a",
+      "name": "Crédit Mutuel Arkéa group IT platform",
+      "websiteUrl": "https://www.cm-arkea.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.lemondeinformatique.fr/it-direction/2024-02-28-banque-credit-mutuel-arkea-joue-le-role-de-consolidateur-de-systemes-d-information",
+      "sourceDate": "2024-02",
+      "note": "Group IT explicitly runs the IT of the Crédit Mutuel de Bretagne and Sud-Ouest federations (in-house mainframe + private cloud)."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud Platform",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.lemondeinformatique.fr/infrastructure-cloud/2023-10-04-credit-mutuel-arkea-mise-sur-un-environnement-data-hybride",
+      "sourceDate": "2023-10",
+      "note": "Group IT data environment on GCP with Thales-managed encryption keys; Starburst for data virtualisation."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure OpenAI (GPT-4o)",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.cm-arkea.com/arkea/banque/upload/docs/application/pdf/2024-09/20240926_-_communique_de_presse_credit_mutuel_arkea_-_chatbot_ia_generative_-_vdef_2024-09-26_11-54-9_255.pdf",
+      "sourceDate": "2024-09",
+      "note": "Crédit Mutuel Arkéa retail network; generative AI chatbot test for personal customers."
+    },
+    {
+      "id": "ibm",
+      "name": "IBM Instana",
+      "websiteUrl": "https://www.ibm.com",
+      "category": "data",
+      "sourceUrl": "https://www.ibm.com/case-studies/credit-mutuel-arkea",
+      "sourceDate": "2024-05",
+      "note": "Group IT; application performance monitoring across 14,000 instances, incl. subsidiaries."
+    },
+    {
+      "id": "crowdsec",
+      "name": "CrowdSec",
+      "websiteUrl": "https://www.crowdsec.net",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.lemondeinformatique.fr/cybersecurite-conformite/2023-02-16-credit-mutuel-arkea-mise-sur-l-intelligence-collective-pour-bloquer-les-ip-malve",
+      "sourceDate": "2023-02",
+      "note": "Group CERT; blocks malicious IPs on authentication services."
+    },
+    {
+      "id": "capgemini",
+      "name": "Capgemini infrastructure services",
+      "websiteUrl": "https://www.capgemini.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.capgemini.com/fr-fr/news/le-groupe-arkea-renouvelle-sa-confiance-a-capgemini/",
+      "sourceDate": "2019-10",
+      "note": "Group IT contract; Sud-Ouest federation named explicitly. Older source."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "debitAccountLicense": null,

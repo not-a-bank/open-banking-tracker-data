@@ -145,7 +145,62 @@
   "fca": "001b000000NMNtpAAH",
   "alumni": [],
   "articles": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "temenos",
+      "name": "Temenos Transact (T24)",
+      "websiteUrl": "https://www.temenos.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.fintechfutures.com/bankingtech/bank-of-ireland-coo-inside-every-bank-there-s-a-tech-company-",
+      "sourceDate": "2021-05",
+      "note": "Bank of Ireland (Ireland): core of the Project Omega modernisation programme."
+    },
+    {
+      "id": "featurespace-visa",
+      "name": "Featurespace",
+      "websiteUrl": "https://www.featurespace.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.bankofireland.com/about-bank-of-ireland/press-releases/2026/ai-technology-sees-customer-payment-fraud-losses-at-bank-of-ireland-drop-25/",
+      "sourceDate": "2026-06",
+      "note": "Bank of Ireland: AI payment fraud detection, live since 2024."
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "websiteUrl": "https://stripe.com",
+      "category": "payments",
+      "sourceUrl": "https://www.bankofireland.com/about-bank-of-ireland/press-releases/2026/bank-of-ireland-deepens-partnership-with-stripe/",
+      "sourceDate": "2026-09",
+      "note": "Bank of Ireland Group: strategic payments partnership; Davy uses Stripe Bank Transfer since 2021."
+    },
+    {
+      "id": "surecomp",
+      "name": "Surecomp DOKA-NG",
+      "websiteUrl": "https://surecomp.com",
+      "category": "payments",
+      "sourceUrl": "https://www.fintechfutures.com/partnerships/bank-of-ireland-taps-canada-s-surecomp-for-trade-finance-as-a-service-solution",
+      "sourceDate": "2025-03",
+      "note": "Bank of Ireland: trade finance back office as SaaS."
+    },
+    {
+      "id": "gimi",
+      "name": "Gimi",
+      "websiteUrl": "https://gimitheapp.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.fintechfutures.com/financial-planning/bank-of-ireland-gimi-financial-literacy",
+      "sourceDate": "2026-12",
+      "note": "Bank of Ireland: financial literacy features for the Smart Start children's account, Ireland and UK."
+    },
+    {
+      "id": "netsol-technologies",
+      "name": "NETSOL Transcend Finance",
+      "websiteUrl": "https://www.netsoltech.com",
+      "category": "core-banking",
+      "sourceUrl": "https://ir.netsoltech.com/press-releases/detail/3253/northridge-finance-a-division-of-the-bank-of-ireland-goes",
+      "sourceDate": "2026-01",
+      "note": "Northridge Finance (Bank of Ireland UK): wholesale finance platform."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

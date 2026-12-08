@@ -5,8 +5,7 @@
   ],
   "bankType": [
     "universal",
-    "retail",
-    "cooperative"
+    "retail"
   ],
   "name": "Banque Populaire",
   "description": "Groupe Banque Populaire is a French group of cooperative banks. The federal union is controlled by 15 independent regional banks and also operates under the CASDEN and the Crédit Coopératif subsidiaries.",
@@ -178,7 +177,53 @@
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Groupe_Banque_Populaire",
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "estreem-bpce-bnp-paribas-jv",
+      "name": "Estreem",
+      "websiteUrl": "https://www.estreem.com",
+      "category": "cards",
+      "sourceUrl": "https://group.bnpparibas/en/press-release/bnp-paribas-and-bpce-create-estreem-new-french-leader-and-major-european-actor-in-payment-processing",
+      "sourceDate": "2025-02",
+      "note": "Groupe BPCE card processing (incl. Banque Populaire) to migrate to Estreem in 2027-2028."
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce",
+      "websiteUrl": "https://www.salesforce.com",
+      "category": "crm",
+      "sourceUrl": "https://www.digitalcmo.fr/la-bpce-assume-avec-diabolocom-sa-souverainete-data-client/",
+      "sourceDate": "2026-02",
+      "note": "BPCE Solutions Informatiques contact centre integrates with Salesforce via Open CTI (Banque Populaire and Caisse d'Epargne)."
+    },
+    {
+      "id": "diabolocom",
+      "name": "Diabolocom",
+      "websiteUrl": "https://www.diabolocom.com",
+      "category": "crm",
+      "sourceUrl": "https://www.digitalcmo.fr/la-bpce-assume-avec-diabolocom-sa-souverainete-data-client/",
+      "sourceDate": "2026-02",
+      "note": "Omnichannel contact centre for ~10,000 Groupe BPCE users, hosted in BPCE datacenters."
+    },
+    {
+      "id": "google",
+      "name": "Google Cloud Platform",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.larevuedudigital.com/ia-generative-chez-bpce-le-groupe-bancaire-partenaire-de-4-fournisseurs-cles-face-aux-enjeux-de-souverainete/",
+      "sourceDate": "2025-11",
+      "note": "Groupe BPCE runs secured tenants on Google Cloud and Azure for data and generative AI."
+    },
+    {
+      "id": "dataiku",
+      "name": "Dataiku",
+      "websiteUrl": "https://www.dataiku.com",
+      "category": "data",
+      "sourceUrl": "https://www.avisia.fr/insights/rex/groupe-bpce-industrialiser-data-science-democratiser-usages-data",
+      "sourceDate": "2026-10",
+      "note": "Groupe BPCE shared data science platform on GCP for the retail scope (Banque Populaire and Caisse d'Epargne)."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

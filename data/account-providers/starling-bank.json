@@ -119,28 +119,78 @@
   ],
   "stack": [
     {
-      "id": "engine-by-starling",
+      "id": "starling-group",
       "name": "Engine by Starling",
       "icon": "https://img.logo.dev/enginebystarling.com",
-      "websiteUrl": "https://enginebystarling.com/"
+      "websiteUrl": "https://www.engine.starlingbank.com",
+      "category": "core-banking",
+      "sourceUrl": "https://fintechmagazine.com/news/starling-bank-powers-ai-banking-revolution-with-google-cloud",
+      "sourceDate": "2025-07",
+      "note": "Starling's own cloud-native core banking platform, also sold as SaaS (Salt Bank, Romania)."
     },
     {
-      "id": "bnkbl",
-      "name": "Bankable",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1565351439/catalog/bnkbl/icon128x128.png",
-      "websiteUrl": "https://bnkbl.com"
+      "id": "google",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.starlingbank.com/news/scam-intelligence-launch/",
+      "sourceDate": "2025-10",
+      "note": "Starling Bank AI tools run in Starling's Google Cloud environment; partnership of about eight years."
     },
     {
-      "id": "transactpaymentsltd",
-      "name": "Transact Payments",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1602235642/icons/transactpaymentsltd.jpg",
-      "websiteUrl": "https://www.transactpaymentsltd.com/"
+      "id": "google",
+      "name": "BigQuery",
+      "websiteUrl": "https://cloud.google.com/bigquery",
+      "category": "data",
+      "sourceUrl": "https://fintechmagazine.com/news/starling-bank-powers-ai-banking-revolution-with-google-cloud",
+      "sourceDate": "2025-07",
+      "note": "Starling's data warehouse runs on BigQuery; ML pipelines on Vertex AI."
+    },
+    {
+      "id": "google",
+      "name": "Gemini / Vertex AI",
+      "websiteUrl": "https://cloud.google.com/vertex-ai",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.starlingbank.com/news/scam-intelligence-launch/",
+      "sourceDate": "2025-10",
+      "note": "Scam Intelligence fraud tool and Spending Intelligence built on Gemini models."
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard Debit",
+      "websiteUrl": "https://www.mastercard.com",
+      "category": "cards",
+      "sourceUrl": "https://www.starlingbank.com/news/starling-debit-card/",
+      "sourceDate": "2016-10",
+      "note": "Starling is a Mastercard principal member issuing its own BIN debit cards."
     },
     {
       "id": "polyai",
       "name": "PolyAI",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1612725331/icons/polyai.jpg",
-      "websiteUrl": "https://www.polyai.com/"
+      "websiteUrl": "https://poly.ai",
+      "category": "digital-banking",
+      "sourceUrl": "https://startups.co.uk/startups-100/2023/polyai/",
+      "sourceDate": "2023-01",
+      "note": "Listed as using PolyAI voice assistants for customer support calls."
+    },
+    {
+      "id": "ozone-api",
+      "name": "Ozone API",
+      "websiteUrl": "https://ozoneapi.com",
+      "category": "api-management",
+      "sourceUrl": "https://thefintechtimes.com/starling-banks-engine-integrates-ozone-api-as-core-banking-system-powers-salt-bank-launch",
+      "sourceDate": "2024-05",
+      "note": "Open banking API platform integrated into Engine by Starling (for Engine clients)."
+    },
+    {
+      "id": "civo",
+      "name": "Civo sovereign cloud",
+      "websiteUrl": "https://www.civo.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.starlingbank.com/news/starling-backs-uk-sovereign-cloud/",
+      "sourceDate": "2026-10",
+      "note": "Starling trains its transactional foundation model with NVIDIA on Civo UK cloud."
     }
   ],
   "thirdPartyBankingLicense": null,

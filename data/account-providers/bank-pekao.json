@@ -134,5 +134,43 @@
   "github": null,
   "fca": null,
   "articles": [],
-  "bic": "PKOPPLPW"
+  "bic": "PKOPPLPW",
+  "stack": [
+    {
+      "id": "google",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://pl.linkedin.com/posts/sduda_peopay-peopay-pekao24-activity-7260401682142953472-EoS2",
+      "sourceDate": "2024-11",
+      "note": "Bank Pekao migrated the PeoPay app and Pekao24 omnichannel platform to hybrid Google Cloud (Pekao director's post)."
+    },
+    {
+      "id": "sas",
+      "name": "SAS (Omnibank CRM)",
+      "websiteUrl": "https://www.sas.com",
+      "category": "crm",
+      "sourceUrl": "https://www.linkedin.com/posts/marek-nowak-29b20220_polishcloud-cloud-crm-activity-6991102638570246144-I4H9",
+      "sourceDate": "2022-10",
+      "note": "Analytical CRM in the public cloud, built with SAS and Microsoft (Pekao team lead's post; launch in Pekao press 24 Oct 2022)."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.linkedin.com/posts/marek-nowak-29b20220_polishcloud-cloud-crm-activity-6991102638570246144-I4H9",
+      "sourceDate": "2022-10",
+      "note": "Public cloud for the Omnibank CRM project."
+    },
+    {
+      "id": "ncr-atleos",
+      "name": "NCR Atleos Authentic",
+      "websiteUrl": "https://www.ncratleos.com",
+      "category": "cards",
+      "sourceUrl": "https://www.businesswire.com/news/home/20260916140094/en/NCR-Atleos-Selected-by-Bank-Pekao-S.A.-to-Modernize-Card-Payment-Processing-Infrastructure-with-Authentic-Switch",
+      "sourceDate": "2026-09",
+      "note": "Bank Pekao selected the Authentic switch to modernise card payment processing."
+    }
+  ]
 }

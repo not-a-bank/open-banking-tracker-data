@@ -274,7 +274,35 @@
   "fca": "001b000000MfISQAA3",
   "alumni": [],
   "articles": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "thought-machine",
+      "name": "Thought Machine Vault Core",
+      "websiteUrl": "https://www.thoughtmachine.net",
+      "category": "core-banking",
+      "sourceUrl": "https://group.intesasanpaolo.com/en/newsroom/all-news/news/2024/proverbio-interview-cloud-technology-isytech",
+      "sourceDate": "2024-05",
+      "note": "Intesa Sanpaolo: core of isytech, live for isybank since June 2023, with the main bank to migrate; Intesa invested GBP 40m in 2022."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://group.intesasanpaolo.com/en/newsroom/press-releases/2026/07/intesa-sanpaolo-cloud-core-banking",
+      "sourceDate": "2026-07",
+      "note": "Intesa Sanpaolo group: core IT systems migrated to the Google Cloud Turin and Milan regions (800+ applications)."
+    },
+    {
+      "id": "tim",
+      "name": "TIM Enterprise",
+      "websiteUrl": "https://www.gruppotim.it",
+      "category": "cloud",
+      "sourceUrl": "https://group.intesasanpaolo.com/en/newsroom/press-releases/2026/07/intesa-sanpaolo-cloud-core-banking",
+      "sourceDate": "2026-07",
+      "note": "Intesa Sanpaolo: TIM hosts the Google Cloud regions in its data centres and governed the migration (Project Skyrocket)."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

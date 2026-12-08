@@ -169,16 +169,69 @@
   ],
   "stack": [
     {
-      "id": "lokalise-co",
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.revolut.com/news/revolut_and_google_cloud_deepen_strategic_partnership_to_power_global_growth_to_100m_customers/",
+      "sourceDate": "2025-09",
+      "note": "Revolut core infrastructure and data platform on Google Cloud (multi-year deal)."
+    },
+    {
+      "id": "lokalise",
       "name": "Lokalise",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1567601597/catalog/lokalise-co/icon128x128.png",
-      "websiteUrl": "https://lokalise.co"
+      "websiteUrl": "https://lokalise.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://lokalise.com/case-studies/revolut/",
+      "sourceDate": "2025-09",
+      "note": "Revolut app and content localisation (30+ languages)."
     },
     {
       "id": "fireblocks",
       "name": "Fireblocks",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1616205760/icons/fireblocks.jpg",
-      "websiteUrl": "https://www.fireblocks.com/"
+      "websiteUrl": "https://www.fireblocks.com",
+      "category": "payments",
+      "sourceUrl": "https://www.fireblocks.com/customers/revolut",
+      "sourceDate": "2021-06",
+      "note": "Revolut crypto custody and wallet infrastructure (MPC)."
+    },
+    {
+      "id": "visa",
+      "name": "Visa Direct",
+      "websiteUrl": "https://www.visa.com",
+      "category": "payments",
+      "sourceUrl": "https://corporate.visa.com/en/sites/visa-perspectives/company-news/visa-and-revolut-sign-global-visa-direct-agreement-to-deliver-real-time-cross-border-transactions-for-business-customers.html",
+      "sourceDate": "2024-08",
+      "note": "Revolut Business instant card transfers (global agreement)."
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "websiteUrl": "https://stripe.com",
+      "category": "payments",
+      "sourceUrl": "https://stripe.com/newsroom/news/revolut-and-stripe",
+      "sourceDate": "2022-07",
+      "note": "Revolut payments in the UK and Europe and new markets."
+    },
+    {
+      "id": "seon",
+      "name": "SEON",
+      "websiteUrl": "https://seon.io",
+      "category": "fraud-aml",
+      "sourceUrl": "https://seon.io/resources/case-study/revolut/",
+      "sourceDate": "2023-03",
+      "note": "Revolut FinCrime: SEON data signals in its fraud ML models."
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce (with Vonage Contact Center)",
+      "websiteUrl": "https://www.salesforce.com",
+      "category": "crm",
+      "sourceUrl": "https://www.streetinsider.com/PRNewswire/Digital+Banking+and+Payments+Start-up+Revolut+Partners+with+Vonage+to+Improve+Customer+Service+Experience/20210689.html",
+      "sourceDate": "2022-06",
+      "note": "Revolut contact centre on Vonage Contact Center for Salesforce; Vonage SMS API for 2FA."
     }
   ],
   "thirdPartyBankingLicense": null,

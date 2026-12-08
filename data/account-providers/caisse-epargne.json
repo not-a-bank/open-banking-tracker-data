@@ -4,8 +4,7 @@
     "account"
   ],
   "bankType": [
-    "retail",
-    "cooperative"
+    "retail"
   ],
   "name": "Caisse d'Epargne",
   "description": "Groupe Caisse d'épargne is a French semi-cooperative[dubious – discuss] banking group, founded in 1818, with around 4700 branches in the country. The group is active in retail and private banking, as well as holding a significant stake in the publicly traded investment bank Natixis.",
@@ -139,7 +138,71 @@
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Groupe_Caisse_d%27%C3%89pargne",
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "bpce-solutions-informatiques",
+      "name": "MySys (BPCE in-house core)",
+      "websiteUrl": "https://www.groupebpce.com",
+      "category": "core-banking",
+      "sourceUrl": "https://newsroom-en.groupebpce.fr/news/groupe-bpce-plans-to-set-up-a-common-technological-platform-for-the-banque-populaire-and-caisse-depargne-banks-8455b-53927.html",
+      "sourceDate": "2025-02",
+      "note": "Groupe BPCE; the Caisse d'Epargne IS (MySys) is the base of the common BP/CE platform, 4-year project."
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce Financial Services Cloud",
+      "websiteUrl": "https://www.salesforce.com",
+      "category": "crm",
+      "sourceUrl": "https://2gezer.fr/2021/04/21/salesforce-live-france-2021/",
+      "sourceDate": "2021-04",
+      "note": "Groupe BPCE retail networks (Contact 360 CRM); source is a partner blog reporting BPCE's Salesforce Live talk."
+    },
+    {
+      "id": "google-cloud-dataiku",
+      "name": "Google Cloud Platform + Dataiku",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "data",
+      "sourceUrl": "https://www.avisia.fr/insights/rex/groupe-bpce-industrialiser-data-science-democratiser-usages-data",
+      "sourceDate": "2026-10",
+      "note": "Groupe BPCE Retail; shared Dataiku data science platform on GCP."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure (OpenAI)",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.larevuedudigital.com/ia-generative-chez-bpce-le-groupe-bancaire-partenaire-de-4-fournisseurs-cles-face-aux-enjeux-de-souverainete/",
+      "sourceDate": "2025-11",
+      "note": "Groupe BPCE; secure Azure and Google tenants for gen AI (OpenAI, Gemini, Anthropic, Mistral)."
+    },
+    {
+      "id": "partecis-bnp-paribas-bpce",
+      "name": "Partecis payment processing",
+      "websiteUrl": "https://www.groupebpce.com",
+      "category": "payments",
+      "sourceUrl": "https://newsroom.groupebpce.fr/actualites/bnp-paribas-et-bpce-annoncent-leur-projet-de-creer-un-partenariat-strategique-dans-les-paiements-ec8c-7b707.html",
+      "sourceDate": "2024-06",
+      "note": "Groupe BPCE; existing Partecis processing software JV, planned common card processor with BNP Paribas."
+    },
+    {
+      "id": "apple",
+      "name": "Apple Tap to Pay on iPhone",
+      "websiteUrl": "https://www.apple.com",
+      "category": "payments",
+      "sourceUrl": "https://newsroom.groupebpce.fr/actualites/le-groupe-bpce-propose-aujourdhui-aux-clients-banque-populaire-caisse-depargne-et-payplug-la-solution-tap-to-pay-sur-iphone-permettant-lencaissement-sans-contact-sans-equipement-supplementaire-271b-7b707.html",
+      "sourceDate": "2023-11",
+      "note": "Caisse d'Epargne merchant acceptance app (Tap to Pay Caisse d'Epargne)."
+    },
+    {
+      "id": "ipaidthat",
+      "name": "iPaidThat",
+      "websiteUrl": "https://www.ipaidthat.io",
+      "category": "digital-banking",
+      "sourceUrl": "https://newsroom.groupebpce.fr/actualites/caisse-depargne-facilite-la-gestion-comptable-et-financiere-ainsi-que-la-facturation-electronique-des-entreprises-avec-ipaidthat-bd65-7b707.html",
+      "sourceDate": "2024-02",
+      "note": "Caisse d'Epargne; accounting and e-invoicing for business clients (BPCE acquired iPaidThat July 2024)."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

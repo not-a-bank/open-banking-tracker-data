@@ -131,10 +131,13 @@
   "articles": [],
   "stack": [
     {
-      "id": "redsys-es",
-      "name": "Redsys",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1607659998/icons/redsys-es.jpg",
-      "websiteUrl": "http://www.redsys.es/"
+      "id": "redsys",
+      "name": "Redsys PSD2 HUB",
+      "websiteUrl": "https://redsys.es",
+      "category": "api-management",
+      "sourceUrl": "https://market.apis-i.redsys.es/psd2/xs2a/releasenotes",
+      "sourceDate": "2025-10",
+      "note": "ActivoBank is a Banco Sabadell brand (Spain); its PSD2 interface ran on Redsys until 24 Oct 2025, when its customers moved to Banco Sabadell systems."
     }
   ],
   "thirdPartyBankingLicense": null,

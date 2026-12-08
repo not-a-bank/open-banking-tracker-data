@@ -88,10 +88,40 @@
   "alumni": [],
   "stack": [
     {
-      "id": "chime",
-      "name": "chime",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1554719419/catalog/chime/icon128x128.jpg",
-      "websiteUrl": "https://chime.me"
+      "id": "aws",
+      "name": "Amazon Web Services",
+      "websiteUrl": "https://aws.amazon.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.businessinsider.com/capital-one-first-us-bank-fully-on-cloud-aws-netflix-2020-11",
+      "sourceDate": "2020-11",
+      "note": "Capital One exited its last data center and runs all-in on AWS."
+    },
+    {
+      "id": "snowflake",
+      "name": "Snowflake",
+      "websiteUrl": "https://www.snowflake.com",
+      "category": "data",
+      "sourceUrl": "https://www.capitalone.com/software/blog/capital-one-software-deepens-collaboration-with-snowflake/",
+      "sourceDate": "2025-06",
+      "note": "Capital One cloud data warehouse since 2017 (45 PB per 2023 post)."
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks",
+      "websiteUrl": "https://www.databricks.com",
+      "category": "data",
+      "sourceUrl": "https://www.capitalone.com/software/blog/capital-one-software-strengthens-partnership-with-databricks/",
+      "sourceDate": "2025-06",
+      "note": "Capital One; 4,000+ internal users for analytics and ML."
+    },
+    {
+      "id": "trovata",
+      "name": "Trovata",
+      "websiteUrl": "https://trovata.io",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.newswire.com/newsroom/en/business-and-professional-services/capital-one-and-trovata-partnering-to-automate-cash-management-for-corp-685722",
+      "sourceDate": "2022-01",
+      "note": "Capital One Commercial Banking; cash management platform referred to corporate clients."
     }
   ],
   "thirdPartyBankingLicense": null,

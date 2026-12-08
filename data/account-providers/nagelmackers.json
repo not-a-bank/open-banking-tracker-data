@@ -130,5 +130,34 @@
   "fca": "001b000000MfLYpAAN",
   "articles": [],
   "bic": "BNAGBEBBXXX",
-  "legalEntityIdentifier": "549300F0CVELHBU9A156"
+  "legalEntityIdentifier": "549300F0CVELHBU9A156",
+  "stack": [
+    {
+      "id": "objectway",
+      "name": "Objectway Suite",
+      "websiteUrl": "https://objectway.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://objectway.com/nagelmackers-partners-with-objectway-to-implement-new-private-client-offering/",
+      "sourceDate": "2023-01",
+      "note": "Private client wealth platform on private cloud, replacing legacy systems."
+    },
+    {
+      "id": "groupe-bpce",
+      "name": "BPCE Payment Services",
+      "websiteUrl": "https://www.groupebpce.com",
+      "category": "payments",
+      "sourceUrl": "https://fr.linkedin.com/posts/nagelmackers_une-%C3%A9tape-majeure-pour-nagelmackers-rendue-activity-7510259222081794048-Dd2y",
+      "sourceDate": "2026-09",
+      "note": "Nagelmackers (BPCE-owned since 2025) moved its SWIFT flows to BPCE Payment Services; further phases in 2027."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft 365",
+      "websiteUrl": "https://www.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://be.insight.com/en_BE/content-and-resources/2024/case-studies/Nagelmackers-case-study.html",
+      "sourceDate": "2024-02",
+      "note": "Move to Microsoft online services and Teams, via integrator Insight."
+    }
+  ]
 }

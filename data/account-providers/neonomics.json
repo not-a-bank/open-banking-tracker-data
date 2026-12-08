@@ -72,7 +72,10 @@
       "stage": "live"
     }
   ],
-  "apiStandards": ["BERLIN", "OBIE"],
+  "apiStandards": [
+    "BERLIN",
+    "OBIE"
+  ],
   "webApplication": true,
   "mobileApps": [],
   "investorRelationsUrl": null,
@@ -101,5 +104,16 @@
   "integrations": [],
   "platforms": [],
   "awards": [],
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/neonomics"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/neonomics",
+  "stack": [
+    {
+      "id": "worldline",
+      "name": "Worldline Open Banking",
+      "websiteUrl": "https://worldline.com",
+      "category": "api-management",
+      "sourceUrl": "https://www.neonomics.io/blog/neonomics-and-worldline-sign-long-term-open-banking-partnership",
+      "sourceDate": "2022-11",
+      "note": "Neonomics AS; long-term partnership, Neonomics uses Worldline's European open banking network to extend its own bank coverage."
+    }
+  ]
 }

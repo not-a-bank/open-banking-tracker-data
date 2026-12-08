@@ -18,7 +18,7 @@
       "shareholderName": "AXA",
       "shareholderIconUrl": "https://res.cloudinary.com/banq/image/upload/v1552296070/radar/icons/Axa_Bank.jpg",
       "providerId": null,
-      "percentage": 100.0
+      "percentage": 100
     }
   ],
   "stateOwned": false,
@@ -128,5 +128,25 @@
   "crunchbase": "axa-bank",
   "github": null,
   "fca": null,
-  "articles": []
+  "articles": [],
+  "stack": [
+    {
+      "id": "sopra-banking-software",
+      "name": "Sopra Banking Software",
+      "websiteUrl": "https://www.soprabanking.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.crelan.be/sites/default/files/documents/Crelan%20EMTN%20-%20Supplement%20N3%20to%20Base%20Prospectus%20-%2016%20April%202024(148899223.10).pdf",
+      "sourceDate": "2024-04",
+      "note": "Crelan (which absorbed AXA Bank Belgium on 10 June 2024) outsources transaction processing software to Sopra Banking."
+    },
+    {
+      "id": "cegeka",
+      "name": "Cegeka",
+      "websiteUrl": "https://www.cegeka.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.cegeka.com/en/news/crelan-extends-partnership-with-cegeka",
+      "sourceDate": "2022-03",
+      "note": "Crelan IT infrastructure and cloud partner, also for the AXA Bank migration."
+    }
+  ]
 }

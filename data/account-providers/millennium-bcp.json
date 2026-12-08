@@ -349,10 +349,32 @@
   "articles": [],
   "stack": [
     {
-      "id": "sibsapimarket",
+      "id": "sibs",
       "name": "SIBS API Market",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1591439762/icons/sibsapimarket.png",
-      "websiteUrl": "https://www.sibsapimarket.com/"
+      "websiteUrl": "https://www.sibs.com",
+      "category": "api-management",
+      "sourceUrl": "https://www.sibs.com/wp-content/uploads/sites/13/2019/09/2019-09-12_SIBS-API-Market.pdf",
+      "sourceDate": "2019-09",
+      "note": "Millennium bcp exposes its PSD2 APIs through the shared SIBS API Market."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://bankingfrontiers.com/millennium-bcp-customized-dashboards-boost-revenue/",
+      "sourceDate": "2024-11",
+      "note": "Banco Comercial Português runs containers on Azure Kubernetes Service with Azure Arc and Azure DevOps."
+    },
+    {
+      "id": "auriga",
+      "name": "Auriga WWS",
+      "websiteUrl": "https://www.aurigaspa.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://finextra.com/pressarticle/76672/millennium-bcp-picks-auriga-for-branch-overhaul",
+      "sourceDate": "2018-12",
+      "note": "Omnichannel branch and ATM platform for Millennium bcp's next-generation branches."
     }
   ],
   "thirdPartyBankingLicense": null,

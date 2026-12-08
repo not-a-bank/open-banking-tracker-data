@@ -262,5 +262,61 @@
     "mobile",
     "web"
   ],
-  "awards": []
+  "awards": [],
+  "stack": [
+    {
+      "id": "amazon",
+      "name": "Amazon Web Services",
+      "websiteUrl": "https://aws.amazon.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.cloudzero.com/customers/wise/",
+      "sourceDate": "2024-10",
+      "note": "Wise plc cloud spend is primarily AWS; services run on AWS with Kubernetes."
+    },
+    {
+      "id": "snowflake",
+      "name": "Snowflake",
+      "websiteUrl": "https://www.snowflake.com",
+      "category": "data",
+      "sourceUrl": "https://medium.com/wise-engineering/wise-tech-stack-2022-edition-a6ac089a382f",
+      "sourceDate": "2022-12",
+      "note": "Wise data warehouse."
+    },
+    {
+      "id": "google",
+      "name": "Looker",
+      "websiteUrl": "https://cloud.google.com/looker",
+      "category": "data",
+      "sourceUrl": "https://medium.com/wise-engineering/wise-tech-stack-2022-edition-a6ac089a382f",
+      "sourceDate": "2022-12",
+      "note": "BI and visualisation alongside Superset."
+    },
+    {
+      "id": "visa",
+      "name": "Visa Cloud Connect",
+      "websiteUrl": "https://www.visa.com",
+      "category": "cards",
+      "sourceUrl": "https://usa.visa.com/content/dam/VCOM/global/products/documents/visa-cloud-connect-wise-case-study.pdf",
+      "sourceDate": "2023-06",
+      "note": "Wise connects directly to VisaNet from the cloud for in-house card processing."
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard (direct scheme connection)",
+      "websiteUrl": "https://www.mastercard.com",
+      "category": "cards",
+      "sourceUrl": "https://medium.com/wise-engineering/how-wise-built-the-worlds-first-cloud-based-card-processing-fd427b7fb92b",
+      "sourceDate": "2022-09",
+      "note": "Wise integrated directly with Mastercard after Visa for its own card processing."
+    },
+    {
+      "id": "credal",
+      "name": "Credal",
+      "websiteUrl": "https://www.credal.ai",
+      "category": "fraud-aml",
+      "sourceUrl": "https://credal.ai/case-studies/wise",
+      "sourceDate": "2024-06",
+      "note": "AI platform at Wise, incl. agents that draft Suspicious Activity Reports."
+    }
+  ]
 }

@@ -175,7 +175,56 @@
       "id": "google-cloud",
       "name": "Google Cloud",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1554327567/catalog/google-cloud/icon128x128.jpg",
-      "websiteUrl": "https://cloud.google.com/"
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.commerzbank.de/group/newsroom/press-releases/partnerships-with-gc-and-ms.html",
+      "sourceDate": "2025-04",
+      "note": "Commerzbank AG strategic cloud and AI partnership (Gemini, DocAI); on Google Cloud since 2017."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.commerzbank.de/group/newsroom/press-releases/partnerships-with-gc-and-ms.html",
+      "sourceDate": "2025-04",
+      "note": "Commerzbank AG strategic partnership; cobaGPT runs on Azure OpenAI Service."
+    },
+    {
+      "id": "visa",
+      "name": "Visa",
+      "websiteUrl": "https://www.visa.com",
+      "category": "cards",
+      "sourceUrl": "https://www.commerzbank.de/group/newsroom/press-releases/results-2024-and-strategy-upgrade.html",
+      "sourceDate": "2025-02",
+      "note": "Commerzbank: Visa becomes strategic partner for debit and credit cards."
+    },
+    {
+      "id": "global-payments",
+      "name": "Global Payments (Commerz Globalpay)",
+      "websiteUrl": "https://www.globalpayments.com",
+      "category": "payments",
+      "sourceUrl": "https://www.fintechfutures.com/bankingtech/germany-s-commerzbank-taps-surecomp-to-revamp-trade-finance-back-office",
+      "sourceDate": "2024-02",
+      "note": "Commerzbank: joint venture Commerz Globalpay for SME card acceptance in Germany."
+    },
+    {
+      "id": "surecomp",
+      "name": "Surecomp DOKA-NG",
+      "websiteUrl": "https://surecomp.com",
+      "category": "payments",
+      "sourceUrl": "https://www.fintechfutures.com/bankingtech/germany-s-commerzbank-taps-surecomp-to-revamp-trade-finance-back-office",
+      "sourceDate": "2024-02",
+      "note": "Commerzbank: trade finance back office processing."
+    },
+    {
+      "id": "genesys",
+      "name": "Genesys",
+      "websiteUrl": "https://www.genesys.com",
+      "category": "crm",
+      "sourceUrl": "https://cloud.google.com/blog/products/ai-machine-learning/commerzbank-shows-how-chatbots-transform-customer-service",
+      "sourceDate": "2022-06",
+      "note": "Commerz Direktservice contact centre, integrated with Google Dialogflow CX."
     }
   ],
   "thirdPartyBankingLicense": null,

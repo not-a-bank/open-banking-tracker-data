@@ -347,10 +347,68 @@
   "articles": [],
   "stack": [
     {
-      "id": "du-co",
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.hsbc.com/news-and-views/news/media-releases/2026/hsbc-and-google-cloud-announce-transformative-ai-banking-partnership",
+      "sourceDate": "2026-06",
+      "note": "HSBC Holdings group: multi-year AI partnership; more than 600 HSBC applications already run on Google Cloud."
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle Exadata Cloud@Customer",
+      "websiteUrl": "https://www.oracle.com",
+      "category": "data",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/hsbc-partners-with-oracle-to-accelerate-technology-transformation-301651840.html",
+      "sourceDate": "2022-10",
+      "note": "HSBC group: database platform in HSBC data centres for mission-critical systems."
+    },
+    {
+      "id": "silent-eight",
+      "name": "Silent Eight",
+      "websiteUrl": "https://www.silenteight.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.silenteight.com/blog/silent-eight-announces-expansion-of-partnership-with-hsbc-to-provide-transaction-screening-solutions",
+      "sourceDate": "2024-02",
+      "note": "HSBC group: name screening, adverse media and automated alert closure for transaction screening."
+    },
+    {
+      "id": "starburst",
+      "name": "Starburst",
+      "websiteUrl": "https://www.starburst.io",
+      "category": "data",
+      "sourceUrl": "https://www.finextra.com/pressarticle/103463/hsbc-accelerates-information-access-with-starburst-data-lakehouse",
+      "sourceDate": "2024-12",
+      "note": "HSBC Group Data Technology: data lakehouse and data virtualisation in the hybrid data platform."
+    },
+    {
+      "id": "token-io",
+      "name": "Token.io",
+      "websiteUrl": "https://token.io",
+      "category": "api-management",
+      "sourceUrl": "https://token.io/press/hsbc-paybybank-strategic-investment",
+      "sourceDate": "2025-06",
+      "note": "HSBC UK: Token.io powers HSBC Open Payments (pay by bank) since 2019; HSBC became an investor in 2025."
+    },
+    {
+      "id": "validifi",
+      "name": "ValidiFI",
+      "websiteUrl": "https://www.validifi.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/hsbc-selects-validifi-to-power-next-generation-bank-account-validation--fraud-monitoring-302594284.html",
+      "sourceDate": "2025-10",
+      "note": "HSBC Bank USA: bank account validation and fraud monitoring for credit card payments."
+    },
+    {
+      "id": "duco",
       "name": "Duco",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1635821105/icons/du-co.jpg",
-      "websiteUrl": "https://du.co/"
+      "websiteUrl": "https://du.co",
+      "category": "data",
+      "sourceUrl": "https://du.co/agentic-operations-cibc-mellon-hsbc-mizuho-discuss/",
+      "sourceDate": "2026-11",
+      "note": "HSBC group operations: HSBC COO on a Duco panel at Sibos 2026 about reconciliation and data automation work with Duco."
     }
   ],
   "thirdPartyBankingLicense": null,

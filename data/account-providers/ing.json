@@ -206,10 +206,58 @@
   ],
   "stack": [
     {
-      "id": "24sessions",
-      "name": "24sessions",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1531304322/catalog/24sessions/icon128x128.png",
-      "websiteUrl": "https://www.24sessions.com/"
+      "id": "kong",
+      "name": "Kong Gateway",
+      "websiteUrl": "https://konghq.com",
+      "category": "api-management",
+      "sourceUrl": "https://konghq.com/customer-stories/ing-constructs-high-velocity-banking-architecture-with-kong",
+      "sourceDate": "2025-12",
+      "note": "ING Private Cloud API management; control plane in Azure, data planes on-prem."
+    },
+    {
+      "id": "broadcom",
+      "name": "VMware Cloud Foundation 9",
+      "websiteUrl": "https://www.vmware.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.broadcom.com/company/news/product-releases/63691",
+      "sourceDate": "2025-12",
+      "note": "ING Group private cloud modernisation."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://news.microsoft.com/es-es/2022/11/07/ing-utiliza-las-soluciones-de-seguridad-de-microsoft-para-redefinir-la-banca-para-un-publico-digital/",
+      "sourceDate": "2022-11",
+      "note": "ING uses Azure, Oracle Cloud and GCP; Microsoft Sentinel and Defender for security."
+    },
+    {
+      "id": "databricks",
+      "name": "Azure Databricks",
+      "websiteUrl": "https://www.databricks.com",
+      "category": "data",
+      "sourceUrl": "https://news.microsoft.com/es-es/2022/11/07/ing-utiliza-las-soluciones-de-seguridad-de-microsoft-para-redefinir-la-banca-para-un-publico-digital/",
+      "sourceDate": "2022-11",
+      "note": "Integration and ML layer for ING security detection."
+    },
+    {
+      "id": "google",
+      "name": "Google Dialogflow CX / Vertex AI",
+      "websiteUrl": "https://cloud.google.com/dialogflow",
+      "category": "digital-banking",
+      "sourceUrl": "https://medium.com/ing-blog/transforming-ings-contact-center-with-generative-ai-02cb4f24c542",
+      "sourceDate": "2025-03",
+      "note": "Conversational and generative AI in ING's Contact Center 2.0 chatbot."
+    },
+    {
+      "id": "twilio",
+      "name": "Twilio",
+      "websiteUrl": "https://www.twilio.com",
+      "category": "crm",
+      "sourceUrl": "https://medium.com/ing-blog/transforming-ings-contact-center-with-generative-ai-02cb4f24c542",
+      "sourceDate": "2025-03",
+      "note": "Voice, chat and video for ING Contact Center 2.0."
     }
   ],
   "thirdPartyBankingLicense": null,
