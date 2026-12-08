@@ -1,0 +1,72 @@
+name: Request a correction
+description: Correct a fact about a bank or provider. A maintainer checks the source, then updates the data.
+title: "Correction: "
+labels: ["correction", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to correct a fact on an Open Banking Tracker provider page, for example a developer portal link, a sandbox, an API product, a regulation or an aggregator.
+        A maintainer checks the source link, then changes the data in a pull request. The Open Banking Readiness Score changes when that pull request is merged.
+        This issue is public. Do not put passwords, API keys or customer data in it.
+  - type: input
+    id: provider
+    attributes:
+      label: Provider id
+      description: The last part of the provider page URL, for example `barclays` in openbankingtracker.com/provider/barclays.
+      placeholder: barclays
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: What is wrong?
+      options:
+        - Developer portal link
+        - Sandbox
+        - API products (account information, payments, other)
+        - API reference or documentation link
+        - API status page or performance reports
+        - API standards (Berlin Group, STET, UK Open Banking, FDX and others)
+        - Regulation or compliance (PSD2, UK Open Banking, CDR, US Section 1033)
+        - Aggregators that connect to the provider
+        - MCP server or machine-readable API specifications
+        - The bank closed or merged
+        - Name, logo, website or headquarters
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What the page shows now
+      placeholder: "Sandbox: not available"
+  - type: textarea
+    id: correct
+    attributes:
+      label: The correct fact
+      placeholder: "Sandbox: available at https://developer.example-bank.com/sandbox"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      description: A public page that shows the correct fact, for example the bank's developer portal, a regulator register or a press release. Facts without a source earn half points or none in the score.
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: relation
+    attributes:
+      label: Do you work for this provider?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Contact email (optional)
+      description: Only if a maintainer may contact you about this request. This issue is public, so the email will be visible.
