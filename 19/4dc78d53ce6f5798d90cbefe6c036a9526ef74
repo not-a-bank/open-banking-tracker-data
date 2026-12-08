@@ -1,0 +1,31 @@
+data/account-providers/mediobanca.json
+  s_073d0c3f5666f9::t_5aff11abb9ae56 7,22
+data/account-providers/novobanco-es.json
+  s_073d0c3f5666f9::t_4abb409906d41d 7,10
+data/account-providers/resurs-bank.json
+  s_b5499d704f9d85::t_971cd8dd13d749 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "194dc78d53ce6f5798d90cbefe6c036a9526ef74",
+  "prompts": {},
+  "sessions": {
+    "s_073d0c3f5666f9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dac89922-5ffe-4339-bc79-9b18376dc88d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    },
+    "s_b5499d704f9d85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6228ba1d-9c5f-43b6-8300-b0ca425d7902",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
