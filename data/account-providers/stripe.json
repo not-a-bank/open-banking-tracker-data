@@ -1,0 +1,63 @@
+{
+  "id": "stripe",
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "retail"
+  ],
+  "name": "Stripe",
+  "legalName": "Stripe",
+  "verified": false,
+  "status": "live",
+  "icon": "https://icons.duckduckgo.com/ip3/www.stripe.com.ico",
+  "websiteUrl": null,
+  "countryHQ": "SK",
+  "countries": [
+    "SK",
+    "GB",
+    "IE",
+    "NO",
+    "EE",
+    "MT",
+    "NL",
+    "PT",
+    "DE",
+    "RO",
+    "HR",
+    "BE",
+    "PL",
+    "AT",
+    "LV",
+    "IS",
+    "BG",
+    "SI",
+    "SE",
+    "CZ",
+    "IT",
+    "DK",
+    "ES",
+    "CY",
+    "FI",
+    "LT",
+    "FR",
+    "HU",
+    "LI",
+    "LU",
+    "GR"
+  ],
+  "webApplication": true,
+  "mobileApps": [],
+  "compliance": [],
+  "developerPortalUrl": null,
+  "apiStandards": [],
+  "apiProducts": [],
+  "apiAggregators": [
+    "gocardless",
+    "lunchflow"
+  ],
+  "ownership": [],
+  "stateOwned": false,
+  "stockSymbol": null,
+  "bic": "STPUIE21"
+}

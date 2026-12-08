@@ -37,6 +37,8 @@
   "stockSymbol": "",
   "apiAggregators": [
     "banksapi",
+    "gocardless",
+    "lunchflow",
     "plaid",
     "salt-edge",
     "tink",

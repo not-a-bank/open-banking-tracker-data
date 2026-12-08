@@ -23,10 +23,13 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "gocardless",
+    "lunchflow",
     "yaxi"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/tomorrow"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/tomorrow",
+  "bic": "SOBKDEB2XXX"
 }

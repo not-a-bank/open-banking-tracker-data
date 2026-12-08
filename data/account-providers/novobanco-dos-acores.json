@@ -6,8 +6,8 @@
   "bankType": [
     "retail"
   ],
-  "name": "Novobanco dos A\u00e7ores",
-  "legalName": "Novobanco dos A\u00e7ores",
+  "name": "Novobanco dos Açores",
+  "legalName": "Novobanco dos Açores",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.novobancodosacores.pt.ico",
@@ -23,7 +23,8 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
-    "plaid"
+    "plaid",
+    "yaxi"
   ],
   "ownership": [],
   "stateOwned": false,

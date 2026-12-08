@@ -37,7 +37,10 @@
   "apiProducts": [],
   "apiStandards": [],
   "apiStatusUrls": [],
-  "apiAggregators": [],
+  "apiAggregators": [
+    "gocardless",
+    "lunchflow"
+  ],
   "collections": [],
   "webApplication": false,
   "mobileApps": [],
@@ -71,5 +74,6 @@
   "integrations": [],
   "platforms": [],
   "awards": [],
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/zopa"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/zopa",
+  "bic": "ZOFSGB2L"
 }
