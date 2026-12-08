@@ -1,0 +1,69 @@
+data/account-providers/abn-amro.json
+  s_b5499d704f9d85::t_ee911d5b40524b 38-39
+data/account-providers/activobank.json
+  s_b5499d704f9d85::t_095770c995363b 39-40,97-99
+data/account-providers/banco-de-sabadell.json
+  s_b5499d704f9d85::t_04cf928ab8afaa 32-33,91-93
+data/account-providers/bank-of-ireland.json
+  s_b5499d704f9d85::t_b4b5ad17388a5d 38-39,96-98
+data/account-providers/bankinter.json
+  s_b5499d704f9d85::t_724e5aeeb3fc27 38-39,92-94
+data/account-providers/barclays.json
+  s_b5499d704f9d85::t_5a85900a8d8c7c 29-30,203-205
+data/account-providers/bbva.json
+  s_b5499d704f9d85::t_4561fb943eb01b 35-36,219-221
+data/account-providers/bnp-paribas-fortis.json
+  s_b5499d704f9d85::t_603eac987ba5a0 33-34,85-87
+data/account-providers/bunq.json
+  s_b5499d704f9d85::t_ad8f66ddc4224b 29-30
+data/account-providers/caixabank.json
+  s_b5499d704f9d85::t_ce7df4a6b0eccb 38-39,93-95
+data/account-providers/credit-mutuel.json
+  s_b5499d704f9d85::t_f35bdc17c57b75 34-35,103-105
+data/account-providers/danske-bank.json
+  s_b5499d704f9d85::t_eef2dff1130fa8 40-41,204-206
+data/account-providers/deutsche-bank.json
+  s_b5499d704f9d85::t_6ff9f1673e1982 29-30,218-220
+data/account-providers/hellobank.json
+  s_b5499d704f9d85::t_7d02ba930a677e 37-38,93-95
+data/account-providers/kbc-bank.json
+  s_b5499d704f9d85::t_766347ba3a6f4a 36-37,152-154
+data/account-providers/lloyds.json
+  s_b5499d704f9d85::t_7a5955a50113a9 38-39,243-245
+data/account-providers/mbna-uk.json
+  s_b5499d704f9d85::t_8392c71a86d399 28-29,126-128
+data/account-providers/millennium-bcp.json
+  s_b5499d704f9d85::t_11216f41a0ff2a 43-44,308-310
+data/account-providers/monzo.json
+  s_b5499d704f9d85::t_bffbdcfd8b4552 27-28,72-74
+data/account-providers/n26.json
+  s_b5499d704f9d85::t_f746d950fa3110 51-52,113-115
+data/account-providers/nagelmackers.json
+  s_b5499d704f9d85::t_0afa7247e852e6 34-35,113-115
+data/account-providers/natwest.json
+  s_b5499d704f9d85::t_c573920b7acd6e 35-36,183-185
+data/account-providers/nordea.json
+  s_b5499d704f9d85::t_ef5b5fb386b279 39-40
+data/account-providers/op-financial-group.json
+  s_b5499d704f9d85::t_53fe01eee32f7c 37-38
+data/account-providers/starling-bank.json
+  s_b5499d704f9d85::t_bbe2c569ee08f5 30-31,75-77
+data/account-providers/transferwise.json
+  s_b5499d704f9d85::t_0319704838f954 54-55,148-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "43f1074b2c689a58f8474dddae03abaf8dab53a0",
+  "prompts": {},
+  "sessions": {
+    "s_b5499d704f9d85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6228ba1d-9c5f-43b6-8300-b0ca425d7902",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
