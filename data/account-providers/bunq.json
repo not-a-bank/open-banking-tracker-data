@@ -312,5 +312,79 @@
   "platforms": [],
   "awards": [],
   "bic": "BUNQNL2A",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/bunq"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/bunq",
+  "stack": [
+    {
+      "id": "amazon",
+      "name": "Amazon Web Services",
+      "websiteUrl": "https://aws.amazon.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.bunq.com/documents/privacy-policy",
+      "sourceDate": "2026-10",
+      "note": "bunq stores most operational data on AWS (Frankfurt)."
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon Bedrock (Anthropic Claude)",
+      "websiteUrl": "https://aws.amazon.com/bedrock",
+      "category": "digital-banking",
+      "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/how-bunq-handles-97-of-support-with-amazon-bedrock/",
+      "sourceDate": "2026-01",
+      "note": "bunq's Finn assistant handles 97% of user support on Bedrock."
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA RAPIDS",
+      "websiteUrl": "https://www.nvidia.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://blogs.nvidia.com/blog/bunq-financial-services-generative-ai/",
+      "sourceDate": "2024-06",
+      "note": "GPU-accelerated training of bunq's transaction-monitoring fraud/AML models."
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard Open Banking",
+      "websiteUrl": "https://www.mastercard.com",
+      "category": "api-management",
+      "sourceUrl": "https://www.mastercard.com/us/en/news-and-trends/press/2024/june/bunq-first-bank-in-europe-to-leverage-ai-in-open-banking-with-mastercard.html",
+      "sourceDate": "2024-06",
+      "note": "Multi-bank account aggregation in the bunq app."
+    },
+    {
+      "id": "sardine",
+      "name": "Sardine",
+      "websiteUrl": "https://www.sardine.ai",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.bunq.com/documents/privacy-policy",
+      "sourceDate": "2026-10",
+      "note": "Device and behaviour fraud and AML risk checks."
+    },
+    {
+      "id": "incode",
+      "name": "Incode",
+      "websiteUrl": "https://incode.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.bunq.com/documents/privacy-policy",
+      "sourceDate": "2026-10",
+      "note": "Biometric identity verification at onboarding."
+    },
+    {
+      "id": "adyen",
+      "name": "Adyen",
+      "websiteUrl": "https://www.adyen.com",
+      "category": "payments",
+      "sourceUrl": "https://www.bunq.com/documents/privacy-policy",
+      "sourceDate": "2026-10",
+      "note": "Payment service provider that processes bunq users' payment transactions."
+    },
+    {
+      "id": "checkout-com",
+      "name": "Checkout.com",
+      "websiteUrl": "https://www.checkout.com",
+      "category": "payments",
+      "sourceUrl": "https://www.bunq.com/documents/privacy-policy",
+      "sourceDate": "2026-10",
+      "note": "Card top-ups to bunq accounts."
+    }
+  ]
 }

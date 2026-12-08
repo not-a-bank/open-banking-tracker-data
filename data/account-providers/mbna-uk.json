@@ -145,10 +145,22 @@
   "bloomberg": null,
   "stack": [
     {
-      "id": "ibm-api-connect",
-      "name": "IBM API Connect",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1568494917/catalog/ibm-api-connect/icon128x128.jpg",
-      "websiteUrl": "https://www.ibm.com/cloud/api-connect"
+      "id": "visa",
+      "name": "Visa",
+      "websiteUrl": "https://www.visa.com",
+      "category": "cards",
+      "sourceUrl": "https://www.lloydsbankinggroup.com/media/press-releases/2024/lloyds-banking-group-2024/lloyds-expands-partnership-with-visa.html",
+      "sourceDate": "2024-06",
+      "note": "Lloyds Banking Group makes Visa preferred scheme for brands incl. MBNA; credit cards migrate to Visa by end 2026."
+    },
+    {
+      "id": "pegasystems",
+      "name": "Pega (fraud and disputes)",
+      "websiteUrl": "https://www.pega.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.pega.com/insights/resources/pegaworld-2025-banking-innovation-how-lloyds-banking-group-transformed-fraud",
+      "sourceDate": "2025-06",
+      "note": "Lloyds Banking Group (MBNA's parent) runs fraud and card dispute servicing on Pega Cloud, incl. credit cards."
     }
   ],
   "thirdPartyBankingLicense": null,

@@ -265,7 +265,80 @@
   "fca": "001b000000MfGHfAAN",
   "alumni": [],
   "articles": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.db.com/news/detail/20260825-deutsche-bank-helps-shape-google-cloud-s-new-ai-solution-for-financial-services?language_id=1",
+      "sourceDate": "2026-08",
+      "note": "Deutsche Bank AG: Google Cloud is its public cloud provider; design partner for Gemini Enterprise Financial Research Agent."
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA AI Enterprise",
+      "websiteUrl": "https://www.nvidia.com",
+      "category": "data",
+      "sourceUrl": "https://www.db.com/news/detail/20221207-deutsche-bank-partners-with-nvidia-to-embed-ai-into-financial-services",
+      "sourceDate": "2022-12",
+      "note": "Deutsche Bank AG: multi-year AI partnership (risk models, fraud detection, LLMs)."
+    },
+    {
+      "id": "kyndryl",
+      "name": "Kyndryl",
+      "websiteUrl": "https://www.kyndryl.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.kyndryl.com/us/en/about-us/news/2022/10/deutsche-bank-extends-partnership-with-kyndryl",
+      "sourceDate": "2022-10",
+      "note": "Deutsche Bank: Kyndryl runs Continental European core banking and mission-critical IT infrastructure."
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle Exadata Cloud@Customer",
+      "websiteUrl": "https://www.oracle.com",
+      "category": "data",
+      "sourceUrl": "https://www.db.com/news/detail/20210624-deutsche-bank-partners-with-oracle-to-accelerate-technology-modernization",
+      "sourceDate": "2021-06",
+      "note": "Deutsche Bank: consolidation of its Oracle database estate for trading, payments and risk systems."
+    },
+    {
+      "id": "visa-cybersource",
+      "name": "Cybersource Decision Manager",
+      "websiteUrl": "https://www.cybersource.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.db.com/news/detail/20220922-deutsche-bank-partners-with-visa-to-prevent-fraud-in-online-retail?language_id=",
+      "sourceDate": "2022-09",
+      "note": "Deutsche Bank Merchant Solutions: e-commerce fraud screening for acquiring clients."
+    },
+    {
+      "id": "silverflow",
+      "name": "Silverflow",
+      "websiteUrl": "https://www.silverflow.com",
+      "category": "payments",
+      "sourceUrl": "https://thefintechtimes.com/silverflow-and-deutsche-bank-launch-cloud-native-payments-platform-for-european-market",
+      "sourceDate": "2025-06",
+      "note": "Deutsche Bank merchant acquiring: cloud-native card processing platform in Europe."
+    },
+    {
+      "id": "ipid",
+      "name": "IPID",
+      "websiteUrl": "https://www.ipid.tech",
+      "category": "payments",
+      "sourceUrl": "https://www.finextra.com/pressarticle/111043/deutsche-bank-to-roll-out-fraud-verification-and-routing-tech-across-global-payments",
+      "sourceDate": "2026-09",
+      "note": "Deutsche Bank Corporate Bank: payment verification, fraud and routing intelligence across global payments."
+    },
+    {
+      "id": "elliptic",
+      "name": "Elliptic",
+      "websiteUrl": "https://www.elliptic.co",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.businesswire.com/news/home/20261130171458/en/Deutsche-Bank-Selects-Elliptic-to-Support-On-Chain-Risk-Management-for-Its-Digital-Asset-Custody-Service",
+      "sourceDate": "2026-11",
+      "note": "Deutsche Bank: on-chain risk intelligence for its digital asset custody service."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

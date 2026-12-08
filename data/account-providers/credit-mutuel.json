@@ -129,5 +129,34 @@
   "fca": "001b000000aS5XoAAK",
   "articles": [],
   "bic": "CMCIFR2AXXX",
-  "legalEntityIdentifier": "969500CXBDY2KMHP0J53"
+  "legalEntityIdentifier": "969500CXBDY2KMHP0J53",
+  "stack": [
+    {
+      "id": "red-hat-ibm",
+      "name": "Red Hat OpenShift",
+      "websiteUrl": "https://www.redhat.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.creditmutuel.fr/fr/alliancefederale/presse/communiques-de-presse/lancement-ambitionS.html",
+      "sourceDate": "2021-10",
+      "note": "Crédit Mutuel Alliance Fédérale / Euro-Information private cloud on OpenShift (AmbitionS contract with IBM)."
+    },
+    {
+      "id": "ibm",
+      "name": "IBM Z",
+      "websiteUrl": "https://www.ibm.com/z",
+      "category": "core-banking",
+      "sourceUrl": "https://www.creditmutuel.fr/fr/alliancefederale/presse/communiques-de-presse/lancement-ambitionS.html",
+      "sourceDate": "2021-10",
+      "note": "Euro-Information mainframe estate runs alongside the OpenShift private cloud in Crédit Mutuel datacenters."
+    },
+    {
+      "id": "ibm",
+      "name": "IBM watsonx",
+      "websiteUrl": "https://www.ibm.com/watsonx",
+      "category": "data",
+      "sourceUrl": "https://www.creditmutuel.fr/fr/alliancefederale/presse/communiques-de-presse/intelligence-artificielle.html",
+      "sourceDate": "2024-06",
+      "note": "Crédit Mutuel Alliance Fédérale and Euro-Information deploy generative AI on watsonx on in-house infrastructure."
+    }
+  ]
 }

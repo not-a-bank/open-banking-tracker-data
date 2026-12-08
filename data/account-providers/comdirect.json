@@ -114,10 +114,40 @@
   "alumni": [],
   "stack": [
     {
-      "id": "apigee",
-      "name": "Apigee",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1594332222/icons/apigee.png",
-      "websiteUrl": "https://cloud.google.com/apigee"
+      "id": "isis-papyrus",
+      "name": "Papyrus CCM",
+      "websiteUrl": "https://www.isis-papyrus.com",
+      "category": "crm",
+      "sourceUrl": "https://isis-papyrus.com/e15/pages/news-center/commerzbank-comdirect-one-year-later.html",
+      "sourceDate": "2025-03",
+      "note": "Shared customer communication platform for Commerzbank and comdirect; replaced DOPiX at comdirect."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Dynamics 365",
+      "websiteUrl": "https://dynamics.microsoft.com",
+      "category": "crm",
+      "sourceUrl": "https://isis-papyrus.com/e15/pages/news-center/commerzbank-comdirect-one-year-later.html",
+      "sourceDate": "2025-03",
+      "note": "CRM integrated with the Commerzbank/comdirect document platform."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://isis-papyrus.com/e15/pages/news-center/commerzbank-comdirect-one-year-later.html",
+      "sourceDate": "2025-03",
+      "note": "Papyrus platform for Commerzbank and comdirect runs in Azure on OpenShift."
+    },
+    {
+      "id": "google",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.commerzbank.de/group/newsroom/press-releases/commerzbank-google-partnership.html",
+      "sourceDate": "2021-03",
+      "note": "Commerzbank group (comdirect's owner since 2020) five-year strategic cloud partnership."
     }
   ],
   "thirdPartyBankingLicense": null,

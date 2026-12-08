@@ -127,10 +127,58 @@
   ],
   "stack": [
     {
-      "id": "huggingface-co",
-      "name": "Hugging Face",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1608292995/icons/huggingface-co.jpg",
-      "websiteUrl": "https://huggingface.co/"
+      "id": "amazon-web-services",
+      "name": "AWS",
+      "websiteUrl": "https://aws.amazon.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.infoq.com/presentations/banking-thousands-microservices-2023/",
+      "sourceDate": "2024-01",
+      "note": "Monzo Bank: primary production stack runs on AWS."
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard",
+      "websiteUrl": "https://www.mastercard.com",
+      "category": "cards",
+      "sourceUrl": "https://www.infoq.com/presentations/banking-thousands-microservices-2023/",
+      "sourceDate": "2024-01",
+      "note": "Monzo card payments integrate with Mastercard."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google BigQuery",
+      "websiteUrl": "https://cloud.google.com/bigquery",
+      "category": "data",
+      "sourceUrl": "https://monzo.com/blog/2022/04/26/monzos-machine-learning-stack",
+      "sourceDate": "2022-04",
+      "note": "Monzo data warehouse and ML training on Google Cloud."
+    },
+    {
+      "id": "dbt-labs",
+      "name": "dbt",
+      "websiteUrl": "https://www.getdbt.com",
+      "category": "data",
+      "sourceUrl": "https://monzo.com/blog/2022/04/26/monzos-machine-learning-stack",
+      "sourceDate": "2022-04",
+      "note": "Monzo data transformations (4,700+ models)."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Looker",
+      "websiteUrl": "https://cloud.google.com/looker",
+      "category": "data",
+      "sourceUrl": "https://monzo.com/blog/2022/04/26/monzos-machine-learning-stack",
+      "sourceDate": "2022-04",
+      "note": "Monzo BI dashboards and model monitoring."
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face Transformers",
+      "websiteUrl": "https://huggingface.co",
+      "category": "data",
+      "sourceUrl": "https://monzo.com/blog/2022/04/26/monzos-machine-learning-stack",
+      "sourceDate": "2022-04",
+      "note": "Monzo ships models built with the open-source transformers library."
     }
   ],
   "thirdPartyBankingLicense": null,

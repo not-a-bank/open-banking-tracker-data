@@ -165,7 +165,35 @@
   "financialReports": [],
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "cre-dit-mutuel-arke-a",
+      "name": "Crédit Mutuel Arkéa group IT platform",
+      "websiteUrl": "https://www.cm-arkea.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.lemondeinformatique.fr/it-direction/2024-02-28-banque-credit-mutuel-arkea-joue-le-role-de-consolidateur-de-systemes-d-information",
+      "sourceDate": "2024-02",
+      "note": "Group IT: Arkéa's in-house IS runs the federations and their subsidiaries; ABP is a group subsidiary (Arkéa Investment Services)."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud Platform",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.lemondeinformatique.fr/it-direction/2024-02-28-banque-credit-mutuel-arkea-joue-le-role-de-consolidateur-de-systemes-d-information",
+      "sourceDate": "2024-02",
+      "note": "Group IT public cloud (GCP); not ABP-specific."
+    },
+    {
+      "id": "capgemini",
+      "name": "Capgemini infrastructure services",
+      "websiteUrl": "https://www.capgemini.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.capgemini.com/fr-fr/news/le-groupe-arkea-renouvelle-sa-confiance-a-capgemini/",
+      "sourceDate": "2019-10",
+      "note": "Group IT contract; Arkéa Investment Services (ABP's parent pole) named among covered entities. Older source."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "debitAccountLicense": null,

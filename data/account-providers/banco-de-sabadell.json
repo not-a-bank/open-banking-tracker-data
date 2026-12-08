@@ -136,16 +136,59 @@
   "articles": [],
   "stack": [
     {
-      "id": "redsys-es",
-      "name": "Redsys",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1607659998/icons/redsys-es.jpg",
-      "websiteUrl": "http://www.redsys.es/"
+      "id": "redsys",
+      "name": "Redsys PSD2 HUB",
+      "websiteUrl": "https://redsys.es",
+      "category": "api-management",
+      "sourceUrl": "https://market.apis-i.redsys.es/psd2/xs2a/releasenotes",
+      "sourceDate": "2023-11",
+      "note": "Banco Sabadell PSD2 (XS2A) interface runs on the Redsys hub; Sabadell is also a Redsys shareholder and board member."
     },
     {
-      "id": "minnatechnologies",
+      "id": "kyndryl",
+      "name": "Kyndryl",
+      "websiteUrl": "https://www.kyndryl.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.expansion.com/empresas/banca/2022/04/12/6254835fe5fdea5b258b45d7.html",
+      "sourceDate": "2022-04",
+      "note": "Banco Sabadell and TSB: infrastructure and data centres, contract (from IBM, 2020) runs to 2030."
+    },
+    {
+      "id": "nexi",
+      "name": "Nexi",
+      "websiteUrl": "https://www.nexigroup.com",
+      "category": "payments",
+      "sourceUrl": "https://www.cnmv.es/webservices/verdocumento/ver?t=%7Baa17d797-247f-4ad0-9df0-49efdc26971a%7D",
+      "sourceDate": "2023-04",
+      "note": "Banco Sabadell: Nexi bought 80% of Sabadell's merchant acquiring business with a 10-year partnership."
+    },
+    {
+      "id": "outsystems",
+      "name": "OutSystems",
+      "websiteUrl": "https://www.outsystems.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://dxc.com/es/newsroom/sabadell-reduce-costes-modernizacion",
+      "sourceDate": "2024-02",
+      "note": "Banco Sabadell: low-code platform for internal application modernisation, delivered by DXC."
+    },
+    {
+      "id": "payten-necomplus",
+      "name": "Necomplus SmartPOS",
+      "websiteUrl": "https://www.payten.com",
+      "category": "payments",
+      "sourceUrl": "https://www.payten.com/en/news-events/news/necomplus-banco-sabadells-technology-partner-smartpos-project/",
+      "sourceDate": "2022-12",
+      "note": "Banco Sabadell: Android SmartPOS terminals for merchants."
+    },
+    {
+      "id": "minna-technologies",
       "name": "Minna Technologies",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1565432662/catalog/minnatechnologies/icon128x128.jpg",
-      "websiteUrl": "https://minnatechnologies.com"
+      "websiteUrl": "https://www.minnatechnologies.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.fintechfutures.com/fintech-innovation/minna-technologies-powers-subscription-services-at-banco-sabadell-and-ing",
+      "sourceDate": "2021-03",
+      "note": "Banco Sabadell (Spain): subscription management in the mobile app, built via InnoCells."
     }
   ],
   "thirdPartyBankingLicense": null,

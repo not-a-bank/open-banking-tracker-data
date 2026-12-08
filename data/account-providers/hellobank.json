@@ -119,7 +119,24 @@
   "fca": null,
   "articles": [],
   "stack": [
-    "swagger"
+    {
+      "id": "bancontact-payconiq-company",
+      "name": "Payconiq (Bancontact)",
+      "websiteUrl": "https://www.payconiq.be",
+      "category": "payments",
+      "sourceUrl": "https://www.bancontact.com/en/news/payconiq-now-integrated-in-the-banking-app-of-bnp-paribas-fortis-fintro-and-hello-bank",
+      "sourceDate": "2024-03",
+      "note": "Payconiq QR payments integrated in the Hello bank! (Belgium) app."
+    },
+    {
+      "id": "tink-visa",
+      "name": "Tink",
+      "websiteUrl": "https://tink.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://newsroom.bnpparibasfortis.be/bnp-paribas-fortis-and-tink-announce-partnership",
+      "sourceDate": "2018-03",
+      "note": "Account aggregation and PFM for the Hello bank! multi-banking app (BNP Paribas Fortis deal)."
+    }
   ],
   "bic": "BNLIITRRXXX"
 }

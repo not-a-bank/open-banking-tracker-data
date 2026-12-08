@@ -296,10 +296,67 @@
   "articles": [],
   "stack": [
     {
-      "id": "mastercard-open-banking-connect",
-      "name": "Open Banking Connect",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1614175156/icons/mastercard-open-banking-connect.png",
-      "websiteUrl": "https://openbanking.mastercard.com/connect/"
+      "id": "thought-machine",
+      "name": "Thought Machine Vault Core",
+      "websiteUrl": "https://www.thoughtmachine.net",
+      "category": "core-banking",
+      "sourceUrl": "https://www.varindia.com/news/thought-machine-bags-160m-in-series-d-funding-doubles-its-valuation",
+      "sourceDate": "2022-05",
+      "note": "Lloyds Banking Group extended its Vault Core licence to 2029."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud (Vertex AI)",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/lloyds-banking-group-accelerates-ai-innovation-with-google-cloud-302424543.html",
+      "sourceDate": "2025-04",
+      "note": "Lloyds Banking Group ML and GenAI platform on Vertex AI; BigQuery and GKE also in use."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Apigee X",
+      "websiteUrl": "https://cloud.google.com/apigee",
+      "category": "api-management",
+      "sourceUrl": "https://www.publicissapient.com/resources/blog/propelling-financial-institutions-into-the-digital-age",
+      "sourceDate": "2024-05",
+      "note": "Lloyds Banking Group API management platform on GCP, built with Publicis Sapient."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.oracle.com/news/announcement/lloyds-banking-group-expands-collaboration-with-oracle-to-support-tech-transformation-2025-03-20/",
+      "sourceDate": "2025-03",
+      "note": "Lloyds Banking Group multicloud: Oracle databases move to Oracle Database@Azure."
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle Database@Azure / Exadata Cloud@Customer",
+      "websiteUrl": "https://www.oracle.com",
+      "category": "data",
+      "sourceUrl": "https://www.oracle.com/news/announcement/lloyds-banking-group-expands-collaboration-with-oracle-to-support-tech-transformation-2025-03-20/",
+      "sourceDate": "2025-03",
+      "note": "Lloyds Banking Group: database platform for banking services (multi-year agreement)."
+    },
+    {
+      "id": "fico",
+      "name": "FICO Platform",
+      "websiteUrl": "https://www.fico.com",
+      "category": "data",
+      "sourceUrl": "https://thefintechtimes.com/lloyds-banking-group-leverages-fico-platform-to-move-lending-infrastructure-to-the-cloud",
+      "sourceDate": "2025-04",
+      "note": "Lloyds Banking Group: cloud lending decisioning for loans and credit cards."
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard Open Banking Connect",
+      "websiteUrl": "https://www.mastercard.com",
+      "category": "api-management",
+      "sourceUrl": "https://www.mastercard.com/news/europe/en-uk/newsroom/press-releases/en-gb/2021/february/mastercard-s-open-banking-connect-is-now-available-to-lloyds-credit-card-customers/",
+      "sourceDate": "2021-02",
+      "note": "Lloyds, Halifax and Bank of Scotland credit card bill payment by open banking (PISP); also behind Lloyds PayFrom Bank (Jul 2021)."
     }
   ],
   "thirdPartyBankingLicense": null,

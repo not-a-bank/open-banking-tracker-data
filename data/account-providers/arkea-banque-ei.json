@@ -164,7 +164,44 @@
   "financialReports": [],
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "cre-dit-mutuel-arke-a",
+      "name": "Crédit Mutuel Arkéa group IT platform",
+      "websiteUrl": "https://www.cm-arkea.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.lemondeinformatique.fr/it-direction/2024-02-28-banque-credit-mutuel-arkea-joue-le-role-de-consolidateur-de-systemes-d-information",
+      "sourceDate": "2024-02",
+      "note": "Group IT: Arkéa's in-house IS (mainframe + private cloud) runs the federations and their subsidiaries, ABEI is a group subsidiary."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud Platform",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.lemondeinformatique.fr/it-direction/2024-02-28-banque-credit-mutuel-arkea-joue-le-role-de-consolidateur-de-systemes-d-information",
+      "sourceDate": "2024-02",
+      "note": "Group IT: Arkéa's public cloud choice is GCP, used prudently alongside private cloud."
+    },
+    {
+      "id": "capgemini",
+      "name": "Capgemini infrastructure services",
+      "websiteUrl": "https://www.capgemini.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.capgemini.com/fr-fr/news/le-groupe-arkea-renouvelle-sa-confiance-a-capgemini/",
+      "sourceDate": "2019-10",
+      "note": "Group IT contract, five years; ABEI named explicitly among covered entities. Older source."
+    },
+    {
+      "id": "pythe-as-capital-advisors",
+      "name": "TRESO2 (Pythéas Capital Advisors)",
+      "websiteUrl": "https://www.treso2.com",
+      "category": "payments",
+      "sourceUrl": "https://www.treso2.com/wp-content/uploads/2022/09/Communique-de-presse-Credit-Mutuel-Arkea-Pytheas-Capital-Advisors-ARKEA-EXTEND.pdf",
+      "sourceDate": "2022-09",
+      "note": "ABEI; invoice management and payment platform distributed by ABEI, with ARKEA EXTEND supplier financing."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "debitAccountLicense": null,

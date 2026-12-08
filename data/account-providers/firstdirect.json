@@ -208,7 +208,35 @@
   "wikipediaUrl": "https://en.wikipedia.org/wiki/First_Direct",
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "mastercard",
+      "name": "Mastercard Debit",
+      "websiteUrl": "https://www.mastercard.com",
+      "category": "cards",
+      "sourceUrl": "https://www.finextra.com/pressarticle/83703/first-direct-selects-mastercard-as-partner-for-debit-cards",
+      "sourceDate": "2020-08",
+      "note": "first direct (HSBC UK division) moved its 1.6m debit cards to Mastercard from 2021."
+    },
+    {
+      "id": "bud-financial",
+      "name": "Bud",
+      "websiteUrl": "https://www.thisisbud.com",
+      "category": "data",
+      "sourceUrl": "https://www.fstech.co.uk/fst/First_Direct_Enables_In_App_Transaction_Data_With_Bud.php",
+      "sourceDate": "2021-05",
+      "note": "Transaction enrichment and categorisation in the first direct app."
+    },
+    {
+      "id": "apple",
+      "name": "Apple Messages for Business",
+      "websiteUrl": "https://www.apple.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.about.hsbc.co.uk/news-and-media/hsbc-uk-introduces-apple-business-chat-to-customers",
+      "sourceDate": "2020-07",
+      "note": "HSBC UK and first direct launched Apple Business Chat as a support channel."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

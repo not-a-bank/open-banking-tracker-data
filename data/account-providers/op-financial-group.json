@@ -313,7 +313,53 @@
   "github": null,
   "alumni": [],
   "articles": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://news.microsoft.com/fi-fi/2023/08/22/op-ryhma-aloittaa-kattavan-pilvisiirtyman-ja-hyodyntaa-microsoftin-suomeen-rakentuvia-pilvipalveluja/",
+      "sourceDate": "2023-08",
+      "note": "OP Financial Group; broad cloud migration, new digital services and data platform built on Azure in Finland."
+    },
+    {
+      "id": "worldline",
+      "name": "Worldline card back-office platform",
+      "websiteUrl": "https://worldline.com",
+      "category": "cards",
+      "sourceUrl": "https://worldline.com/en/home/top-navigation/media-relations/press-release/worldline-and-op-financial-group-strengthen-partnership-with-a-new-12-year-agreement",
+      "sourceDate": "2025-02",
+      "note": "OP Financial Group; 12-year renewal, card payment infrastructure and migration to Worldline's strategic back-office platform."
+    },
+    {
+      "id": "tuum",
+      "name": "Tuum core platform",
+      "websiteUrl": "https://tuum.com",
+      "category": "core-banking",
+      "sourceUrl": "https://tuum.com/customers/op-financial-group-transforms-lending/",
+      "sourceDate": "2025-05",
+      "note": "OP Financial Group; core for unsecured consumer lending (Celent Model Bank 2024)."
+    },
+    {
+      "id": "pegasystems",
+      "name": "Pega Customer Decision Hub",
+      "websiteUrl": "https://www.pega.com",
+      "category": "crm",
+      "sourceUrl": "https://www.pega.com/customers/op-financial-customer-decision-hub",
+      "sourceDate": "2024-09",
+      "note": "OP Financial Group; real-time next-best-action across 7 channels incl. OP Mobile app."
+    },
+    {
+      "id": "accenture",
+      "name": "Accenture myWizard",
+      "websiteUrl": "https://www.accenture.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://newsroom.accenture.com/news/2021/op-collaborates-with-accenture-to-transform-its-digital-banking-operations",
+      "sourceDate": "2021-12",
+      "note": "OP; automation platform for digital banking operations."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

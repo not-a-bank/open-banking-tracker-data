@@ -121,7 +121,15 @@
   "fca": "001b000000MfcwLAAR",
   "articles": [],
   "stack": [
-    "bankdata-dk"
+    {
+      "id": "bankdata",
+      "name": "Bankdata",
+      "websiteUrl": "https://www.bankdata.dk",
+      "category": "core-banking",
+      "sourceUrl": "https://www.bankdata.dk/about/news/bankdata-selected-as-software-provider-for-al-sydbank",
+      "sourceDate": "2025-12",
+      "note": "Sydbank (now AL Sydbank) is co-owner and long-time user; Bankdata chosen as sole IT provider for the merged bank, migration by 2027. Covers core, cards, digital banking."
+    }
   ],
   "bic": "SYBKDE22XXX",
   "legalEntityIdentifier": "GP5DT10VX1QRQUKVBK64"

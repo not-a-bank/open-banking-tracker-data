@@ -165,21 +165,86 @@
   ],
   "stack": [
     {
-      "id": "redoc",
-      "name": "ReDoc",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1569892359/catalog/redoc/icon128x128.png",
-      "websiteUrl": "https://redocly.github.io/redoc/"
+      "id": "amazon",
+      "name": "Amazon Web Services",
+      "websiteUrl": "https://aws.amazon.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.dynatrace.com/news/press-release/tsb-bank-accelerates-innovation-with-dynatrace-to-become-an-all-digital-bank/",
+      "sourceDate": "2022-03",
+      "note": "TSB Bank's multicloud banking platform runs on AWS, IBM Cloud and BT Cloud."
     },
     {
-      "id": "swagger2",
-      "name": "Swagger",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1569892348/catalog/swagger2/icon128x128.png"
+      "id": "ibm",
+      "name": "IBM Cloud",
+      "websiteUrl": "https://www.ibm.com/cloud",
+      "category": "cloud",
+      "sourceUrl": "https://www.dynatrace.com/news/press-release/tsb-bank-accelerates-innovation-with-dynatrace-to-become-an-all-digital-bank/",
+      "sourceDate": "2022-03",
+      "note": "IBM builds and runs TSB's private cloud (deal signed Jan 2020)."
     },
     {
-      "id": "aptapapp-uk",
+      "id": "dynatrace",
+      "name": "Dynatrace",
+      "websiteUrl": "https://www.dynatrace.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.dynatrace.com/news/press-release/tsb-bank-accelerates-innovation-with-dynatrace-to-become-an-all-digital-bank/",
+      "sourceDate": "2022-03",
+      "note": "Observability and AIOps for TSB's digital channels."
+    },
+    {
+      "id": "entrust-onfido",
+      "name": "Onfido",
+      "websiteUrl": "https://onfido.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.tsb.co.uk/news-releases/tsb-new-customer-onboarding-journey.html",
+      "sourceDate": "2022-02",
+      "note": "Biometric ID verification in the TSB app onboarding journey."
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard Consumer Fraud Risk",
+      "websiteUrl": "https://www.mastercard.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.mastercard.com/news/press/2023/july/mastercard-leverages-its-ai-capabilities-to-fight-real-time-payment-scams",
+      "sourceDate": "2023-07",
+      "note": "TSB was one of the first banks to use the AI scam-payment scoring tool."
+    },
+    {
+      "id": "obconnect",
+      "name": "Obconnect Confirmation of Payee",
+      "websiteUrl": "https://www.obconnect.io",
+      "category": "payments",
+      "sourceUrl": "https://www.openbankingexpo.com/news/obconnect-supporting-tsb-in-second-phase-of-cop/",
+      "sourceDate": "2022-02",
+      "note": "Obconnect implements TSB's Confirmation of Payee phase 2."
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce Commerce Cloud",
+      "websiteUrl": "https://www.salesforce.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.finextra.com/newsarticle/40907/tsb-connects-consumers-to-fintechs-with-marketplace-app",
+      "sourceDate": "2022-09",
+      "note": "TSB Marketplace in the app runs on Salesforce commerce cloud technology."
+    },
+    {
+      "id": "aptap",
       "name": "ApTap",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1594660807/icons/aptapapp-uk.png",
-      "websiteUrl": "https://www.aptapapp.co.uk/"
+      "websiteUrl": "https://www.aptap.co.uk",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.finextra.com/newsarticle/40907/tsb-connects-consumers-to-fintechs-with-marketplace-app",
+      "sourceDate": "2022-09",
+      "note": "Bill management and switching partner in TSB Marketplace (live since Apr 2021)."
+    },
+    {
+      "id": "bankifi",
+      "name": "BankiFi Revenu",
+      "websiteUrl": "https://www.bankifi.com",
+      "category": "payments",
+      "sourceUrl": "https://www.tsb.co.uk/news-releases/tsb-launches-new-bankifi-app.html",
+      "sourceDate": "2022-02",
+      "note": "Open-banking payment request app for TSB business customers."
     }
   ],
   "thirdPartyBankingLicense": null,
