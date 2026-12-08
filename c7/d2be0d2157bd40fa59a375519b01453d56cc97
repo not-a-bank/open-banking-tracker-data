@@ -1,0 +1,39 @@
+api-aggregators-schema.json
+  s_b5499d704f9d85::t_e19e60fbdd200c 121-140
+data/api-aggregators/akahu.json
+  s_b5499d704f9d85::t_16a44f7bd0a68a 17
+data/api-aggregators/figo.json
+  s_b5499d704f9d85::t_b495bfaad372a1 7-10
+data/api-aggregators/finverse.json
+  s_b5499d704f9d85::t_16ae6fd979a17f 22
+data/api-aggregators/klarna.json
+  s_b5499d704f9d85::t_78ff90cd7cf941 4
+data/api-aggregators/openwrks.json
+  s_b5499d704f9d85::t_5551c11dbaeaf4 9-12
+data/api-aggregators/pluggy.json
+  s_b5499d704f9d85::t_c76bc6dd85948f 18
+data/api-aggregators/powens.json
+  s_b5499d704f9d85::t_34768ef06866bc 28
+data/api-aggregators/quan-to.json
+  s_b5499d704f9d85::t_73f5cf9d962fb7 7-10
+data/api-aggregators/snaptrade.json
+  s_b5499d704f9d85::t_0c8eea06681fc8 19
+data/api-aggregators/yolt.json
+  s_b5499d704f9d85::t_9b90a41856d4b8 3,8-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c7d2be0d2157bd40fa59a375519b01453d56cc97",
+  "prompts": {},
+  "sessions": {
+    "s_b5499d704f9d85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6228ba1d-9c5f-43b6-8300-b0ca425d7902",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
