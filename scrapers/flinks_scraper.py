@@ -2,22 +2,25 @@
 """
 Flinks Bank Coverage Scraper
 
-This script scrapes the Flinks status page to extract:
+This script reads the Flinks "Supported Financial Institutions" docs page to extract:
 1. The list of countries where Flinks has bank coverage
-2. Individual bank information from the status page
+2. The major institutions that Flinks lists for each country
 
 It updates:
 - flinks.json with market coverage
 - Creates/updates account provider entries for banks with 'flinks' in apiAggregators
 
-Source: https://status.flinks.com/
+Source: https://docs.flinks.com/guides/connect/supported-institutions (Markdown copy at
+the same URL with .md). Until late 2026 the source was status.flinks.com, which listed
+one component per bank. The new status page lists only 7 product components, so the
+old parser found 0 banks and exited 0 without notice. The scraper now exits 1 when it
+finds no banks.
 
 REQUIREMENTS:
 - requests (pip install requests)
-- beautifulsoup4 (pip install beautifulsoup4)
 
 Usage:
-    # Scrape from status page
+    # Scrape from the docs page
     python scrapers/flinks_scraper.py
     
     # Only update market coverage (quick mode)
@@ -36,18 +39,17 @@ from datetime import datetime
 from pathlib import Path
 from typing import Optional
 
-# Try to import requests and BeautifulSoup
+# requests is optional: fetch_url falls back to curl
 DEPS_AVAILABLE = False
 try:
     import requests
-    from bs4 import BeautifulSoup
     DEPS_AVAILABLE = True
 except ImportError:
     pass
 
 
 # URLs
-FLINKS_STATUS_URL = "https://status.flinks.com/"
+FLINKS_INSTITUTIONS_URL = "https://docs.flinks.com/guides/connect/supported-institutions.md"
 FLINKS_DOCS_URL = "https://docs.flinks.com/guides/connect/connect-bank-accounts"
 
 # Paths relative to this script's location
@@ -76,6 +78,7 @@ BANK_NAME_MAPPINGS = {
     "BMO": "Bank of Montreal",
     "CIBC": "CIBC",
     "CoastCapital": "Coast Capital Savings",
+    "Coast Capital": "Coast Capital Savings",
     "Desjardins": "Desjardins",
     "EQBank": "EQ Bank",
     "FlinksCapital": None,  # Test bank - skip
@@ -246,54 +249,100 @@ def get_existing_provider_ids() -> set[str]:
     return provider_ids
 
 
-def find_matching_provider(bank_id: str, existing_ids: set[str]) -> Optional[str]:
+# The provider record for each bank on the Flinks page. Name matching tagged the
+# wrong country before (chase is Chase UK, citibank is Citibank Colombia, bbva is
+# BBVA Spain), so the major banks are pinned here. A bank not in this map falls
+# back to find_matching_provider.
+PROVIDER_IDS = {
+    ("CA", "ATB Financial"): "atb-financial",
+    ("CA", "Bank of Montreal"): "bank-of-montreal",
+    ("CA", "CIBC"): "cibc",
+    ("CA", "Coast Capital Savings"): "coast-capital-savings",
+    ("CA", "Desjardins"): "desjardins",
+    ("CA", "EQ Bank"): "eqbank-ca",
+    ("CA", "Laurentian Bank"): "laurentian-bank",
+    ("CA", "Meridian Credit Union"): "meridian-credit-union-limited",
+    ("CA", "National Bank of Canada"): "banque-nationale-du-canada",
+    ("CA", "Royal Bank of Canada"): "royal-bank-of-canada",
+    ("CA", "Scotiabank"): "scotiabank",
+    ("CA", "Simplii Financial"): "simplii-financial",
+    ("CA", "Tangerine"): "tangerine",
+    ("CA", "TD Canada Trust"): "td-canada-trust",
+    ("US", "Ally Bank"): "ally-bank",
+    ("US", "Bank of America"): "bankofamerica",
+    ("US", "Bank of the West"): "bankofthewest",
+    ("US", "BBVA USA"): "bbvausa",
+    ("US", "Capital One"): "capitalone",
+    ("US", "Chase"): "chase-us",
+    ("US", "Citibank"): "citi",
+    ("US", "Citizens Bank"): "citizensbank",
+    ("US", "Fifth Third Bank"): "fifth-third-bank-us",
+    ("US", "KeyBank"): "keybank",
+    ("US", "Navy Federal Credit Union"): "navy-federal-credit-union",
+    ("US", "PNC Bank"): "pnc",
+    ("US", "SunTrust Bank"): "suntrust-bank",
+    ("US", "TD Bank"): "td-bank-na",
+    ("US", "U.S. Bank"): "usbank",
+    ("US", "USAA"): "usaa",
+    ("US", "Wells Fargo"): "wellsfargo",
+}
+
+
+def provider_country(provider_id: str) -> Optional[str]:
+    """Return the countryHQ of an existing provider, or None."""
+    try:
+        return load_json(ACCOUNT_PROVIDERS_PATH / f"{provider_id}.json").get("countryHQ")
+    except Exception:
+        return None
+
+
+def find_matching_provider(bank_id: str, existing_ids: set[str], country: Optional[str] = None) -> Optional[str]:
     """
     Find an existing provider ID that matches the given bank ID.
-    
+
+    A short id can belong to another country: `chase` is Chase UK, `td-bank`
+    is TD Canada. So when the bank's country is known, a candidate whose
+    countryHQ is a different country is skipped.
+
     Args:
         bank_id: The slugified bank ID
         existing_ids: Set of existing provider IDs
-        
+        country: The bank's country code (CA or US)
+
     Returns:
         The matching existing provider ID, or None if no match
     """
-    # Exact match
-    if bank_id in existing_ids:
-        return bank_id
-    
-    # Common suffixes to try removing/adding
+    candidates = [bank_id]
+
+    # The record for the bank's own country, with or without dashes
+    if country:
+        cc = country.lower()
+        candidates += [f"{bank_id}-{cc}", f"{bank_id.replace('-', '')}-{cc}"]
+
     suffixes = ['-bank', '-financial', '-credit-union', '-savings', '-trust', '-usa', '-canada']
-    country_suffixes = ['-ca', '-us']
-    
-    # Try removing country suffixes first
-    for suffix in country_suffixes:
+    for suffix in ['-ca', '-us'] + suffixes:
         if bank_id.endswith(suffix):
-            base_id = bank_id[:-len(suffix)]
-            if base_id in existing_ids:
-                return base_id
-    
-    # Try removing common suffixes
+            candidates.append(bank_id[:-len(suffix)])
     for suffix in suffixes:
-        if bank_id.endswith(suffix):
-            base_id = bank_id[:-len(suffix)]
-            if base_id in existing_ids:
-                return base_id
-    
-    # Try adding suffixes
-    for suffix in suffixes:
-        if f"{bank_id}{suffix}" in existing_ids:
-            return f"{bank_id}{suffix}"
-    
-    # Try common name variations
-    variations = [
+        candidates.append(f"{bank_id}{suffix}")
+    if country:
+        candidates += [f"{bank_id}-na", f"{bank_id}-bank-na"]
+    candidates += [
         bank_id.replace('-and-', '-'),
         bank_id.replace('-', ''),
         bank_id.replace('bank-of-', ''),
     ]
-    for var in variations:
-        if var in existing_ids:
-            return var
-    
+
+    seen = set()
+    for candidate in candidates:
+        if candidate in seen or candidate not in existing_ids:
+            continue
+        seen.add(candidate)
+        hq = provider_country(candidate)
+        if country and hq and hq != country:
+            continue
+        return candidate
+
     return None
 
 
@@ -307,7 +356,7 @@ def create_account_provider(bank: dict) -> dict:
     Returns:
         A dictionary representing the account provider
     """
-    bank_id = slugify(bank["name"])
+    bank_id = bank.get("id") or slugify(bank["name"])
     country = bank.get("country", "CA")
     
     provider = {
@@ -348,6 +397,10 @@ def add_flinks_to_existing_provider(provider_path: Path) -> bool:
         True if the file was modified, False otherwise
     """
     provider = load_json(provider_path)
+
+    # A discontinued bank keeps its old tags but gets no new one
+    if provider.get("status") == "discontinued":
+        return False
     
     aggregators = provider.get("apiAggregators", [])
     if aggregators is None:
@@ -363,200 +416,89 @@ def add_flinks_to_existing_provider(provider_path: Path) -> bool:
     return False
 
 
-def parse_status_page(html: str) -> dict[str, list[dict]]:
+SECTION_COUNTRIES = {"canada": "CA", "usa": "US", "united states": "US"}
+
+
+def parse_institutions_page(markdown: str) -> dict[str, list[dict]]:
     """
-    Parse the Flinks status page to extract bank information.
-    
-    The status page has sections for:
-    - Major Financial Institutions - Canada
-    - Major Financial Institutions - USA
-    - Wealth Financial Institutions
-    
+    Parse the Markdown copy of the Flinks "Supported Financial Institutions" page.
+
+    The page has one section per country, each a bullet list:
+
+        ## Major Financial Institutions: Canada
+        * ATB
+        * RBC / *HSBC*
+
+    A name in italics is a legacy brand that another bank absorbed (HSBC Canada
+    became part of RBC in 2024). It is skipped, so the scraper does not tag a
+    closed bank.
+
     Args:
-        html: The HTML content of the status page
-        
+        markdown: The Markdown text of the page
+
     Returns:
         A dictionary mapping country codes to lists of bank data
     """
-    if not DEPS_AVAILABLE:
-        print("  Warning: beautifulsoup4 not available, using regex parsing")
-        return parse_status_page_regex(html)
-    
-    soup = BeautifulSoup(html, 'html.parser')
     all_banks = {"CA": [], "US": []}
-    seen_names = set()
-    
-    # Find all component groups (sections)
-    sections = soup.find_all('div', class_='component-group')
-    
-    for section in sections:
-        # Get section title
-        title_elem = section.find('h2') or section.find('h3')
-        if not title_elem:
+    seen = set()
+    country = None
+
+    for raw in markdown.splitlines():
+        line = raw.strip()
+        heading = re.match(r"^#{2,3}\s+(.*)$", line)
+        if heading:
+            title = heading.group(1).lower()
+            country = None
+            if "financial institutions" in title:
+                for key, code in SECTION_COUNTRIES.items():
+                    if key in title:
+                        country = code
+                        break
             continue
-        
-        title = title_elem.get_text(strip=True)
-        
-        # Determine country from section title
-        if "Canada" in title:
-            country = "CA"
-        elif "USA" in title or "US" in title:
-            country = "US"
-        elif "Wealth" in title:
-            # Wealth institutions are typically Canadian
-            country = "CA"
-        elif "FlinksPay" in title or "Pay" in title:
-            # Skip payment services section (EFT, Interac, etc.)
+
+        if not country:
             continue
-        else:
+        bullet = re.match(r"^[*-]\s+(.*)$", line)
+        if not bullet:
             continue
-        
-        # Find all bank links in this section
-        links = section.find_all('a', href=True)
-        
-        for link in links:
-            href = link.get('href', '')
-            # Only process component links (not issue links)
-            if '/components/' not in href:
+
+        for part in bullet.group(1).split("/"):
+            part = part.strip()
+            # Skip legacy brands in italics, such as *HSBC*
+            if re.fullmatch(r"\*[^*]+\*|_[^_]+_", part):
                 continue
-            
-            bank_name = link.get_text(strip=True)
-            
-            # Skip empty or already seen
-            if not bank_name or bank_name in seen_names:
+            name = part.strip("*_ ").strip()
+            if not name or (country, name) in seen:
                 continue
-            
-            # Apply name mapping
-            mapped_name = BANK_NAME_MAPPINGS.get(bank_name, bank_name)
-            
-            # Skip if mapping returns None (e.g., test banks)
+            mapped_name = BANK_NAME_MAPPINGS.get(name, name)
             if mapped_name is None:
                 continue
-            
-            seen_names.add(bank_name)
-            
+            seen.add((country, name))
             all_banks[country].append({
                 "name": mapped_name,
                 "country": country,
-                "status_page_name": bank_name,
+                "source_name": name,
             })
-    
-    # If BeautifulSoup didn't find anything, try regex
-    if not all_banks["CA"] and not all_banks["US"]:
-        return parse_status_page_regex(html)
-    
-    return all_banks
 
-
-def parse_status_page_regex(html: str) -> dict[str, list[dict]]:
-    """
-    Parse the Flinks status page using regex (fallback method).
-    
-    Args:
-        html: The HTML content of the status page
-        
-    Returns:
-        A dictionary mapping country codes to lists of bank data
-    """
-    all_banks = {"CA": [], "US": []}
-    seen_names = set()
-    
-    # Find bank links with pattern: <a href="/components/...">Bank Name</a>
-    # The sections are marked with headers like "Major Financial Institutions - Canada"
-    
-    # Split by section headers
-    canada_section = ""
-    usa_section = ""
-    wealth_section = ""
-    
-    # Find Canada section
-    canada_match = re.search(
-        r'Major Financial Institutions - Canada.*?(?=Major Financial Institutions - USA|Wealth Financial|$)',
-        html, re.DOTALL | re.IGNORECASE
-    )
-    if canada_match:
-        canada_section = canada_match.group(0)
-    
-    # Find USA section  
-    usa_match = re.search(
-        r'Major Financial Institutions - USA.*?(?=Wealth Financial|FlinksPay|Recent History|$)',
-        html, re.DOTALL | re.IGNORECASE
-    )
-    if usa_match:
-        usa_section = usa_match.group(0)
-    
-    # Note: We skip the FlinksPay section as it contains payment services (EFT, Interac)
-    # not financial institutions
-    
-    # Find Wealth section
-    wealth_match = re.search(
-        r'Wealth Financial Institutions.*?(?=FlinksPay|Recent History|$)',
-        html, re.DOTALL | re.IGNORECASE
-    )
-    if wealth_match:
-        wealth_section = wealth_match.group(0)
-    
-    # Extract bank names from each section
-    link_pattern = re.compile(r'href="[^"]*?/components/[^"]*?"[^>]*>([^<]+)</a>', re.IGNORECASE)
-    
-    # Process Canada section
-    for match in link_pattern.finditer(canada_section):
-        bank_name = match.group(1).strip()
-        if bank_name and bank_name not in seen_names:
-            mapped_name = BANK_NAME_MAPPINGS.get(bank_name, bank_name)
-            if mapped_name is not None:
-                seen_names.add(bank_name)
-                all_banks["CA"].append({
-                    "name": mapped_name,
-                    "country": "CA",
-                    "status_page_name": bank_name,
-                })
-    
-    # Process USA section
-    for match in link_pattern.finditer(usa_section):
-        bank_name = match.group(1).strip()
-        if bank_name and bank_name not in seen_names:
-            mapped_name = BANK_NAME_MAPPINGS.get(bank_name, bank_name)
-            if mapped_name is not None:
-                seen_names.add(bank_name)
-                all_banks["US"].append({
-                    "name": mapped_name,
-                    "country": "US",
-                    "status_page_name": bank_name,
-                })
-    
-    # Process Wealth section (add to Canada)
-    for match in link_pattern.finditer(wealth_section):
-        bank_name = match.group(1).strip()
-        if bank_name and bank_name not in seen_names:
-            mapped_name = BANK_NAME_MAPPINGS.get(bank_name, bank_name)
-            if mapped_name is not None:
-                seen_names.add(bank_name)
-                all_banks["CA"].append({
-                    "name": mapped_name,
-                    "country": "CA",
-                    "status_page_name": bank_name,
-                })
-    
     return all_banks
 
 
 def scrape_flinks_coverage() -> dict[str, list[dict]]:
     """
-    Scrape Flinks status page for bank coverage.
+    Read the Flinks supported institutions page for bank coverage.
     
     Returns:
         A dictionary mapping country codes to lists of bank data
     """
-    print("\n=== Scraping Flinks Status Page ===\n")
+    print("\n=== Reading Flinks Supported Institutions ===\n")
     
-    html = fetch_url(FLINKS_STATUS_URL)
+    markdown = fetch_url(FLINKS_INSTITUTIONS_URL)
     
-    if not html:
-        print("  Error: Failed to fetch status page")
+    if not markdown:
+        print("  Error: Failed to fetch the supported institutions page")
         return {}
     
-    all_banks = parse_status_page(html)
+    all_banks = parse_institutions_page(markdown)
     
     # Print summary
     for country, banks in all_banks.items():
@@ -627,8 +569,13 @@ def update_bank_providers(all_banks: dict[str, list[dict]]) -> None:
             if not bank_id:
                 continue
             
-            # Try to find a matching existing provider
-            matching_id = find_matching_provider(bank_id, existing_ids)
+            # Pinned id first, then name matching
+            matching_id = PROVIDER_IDS.get((bank.get("country"), bank["name"]))
+            if matching_id and matching_id not in existing_ids:
+                print(f"  Warning: pinned id {matching_id} for {bank['name']} does not exist")
+                matching_id = None
+            if not matching_id:
+                matching_id = find_matching_provider(bank_id, existing_ids, bank.get("country"))
             
             if matching_id:
                 # Add Flinks to existing provider's aggregators
@@ -642,7 +589,15 @@ def update_bank_providers(all_banks: dict[str, list[dict]]) -> None:
                 else:
                     skipped_count += 1
             else:
-                # Create new provider
+                # Create new provider. Never overwrite a record of another
+                # country that has the same id: add the country code instead.
+                if bank_id in existing_ids:
+                    bank_id = f"{bank_id}-{bank['country'].lower()}"
+                    if bank_id in existing_ids:
+                        print(f"  Skipped: {bank['name']} ({bank_id}.json exists in another form; add it by hand)")
+                        skipped_count += 1
+                        continue
+                    bank = {**bank, "id": bank_id}
                 provider_path = ACCOUNT_PROVIDERS_PATH / f"{bank_id}.json"
                 provider = create_account_provider(bank)
                 save_json(provider_path, provider)
@@ -663,7 +618,7 @@ def save_scraped_data(all_banks: dict[str, list[dict]]) -> None:
     SCRAPED_DATA_PATH.mkdir(parents=True, exist_ok=True)
     
     output = {
-        "source": FLINKS_STATUS_URL,
+        "source": FLINKS_INSTITUTIONS_URL,
         "scraped_at": datetime.now().isoformat(),
         "markets": {}
     }
@@ -686,7 +641,7 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
-    # Full scrape (status page + update providers)
+    # Full scrape (docs page + update providers)
     python flinks_scraper.py
     
     # Only update market coverage (no provider updates)
@@ -720,8 +675,7 @@ Examples:
     
     # Check for dependencies
     if not DEPS_AVAILABLE:
-        print("\nNote: requests/beautifulsoup4 not available, using fallback methods.")
-        print("Install for better parsing: pip install requests beautifulsoup4")
+        print("\nNote: requests not available, using curl.")
     
     all_banks = {}
     
@@ -738,14 +692,15 @@ Examples:
         print("=" * 60)
         return
     
-    # Scrape the status page
+    # Read the supported institutions page
     all_banks = scrape_flinks_coverage()
     
     if not all_banks or all(len(banks) == 0 for banks in all_banks.values()):
-        print("\nNo bank data obtained. Using known markets for coverage only.")
-        country_codes = list(FLINKS_MARKETS.keys())
-    else:
-        country_codes = [code for code, banks in all_banks.items() if banks]
+        # Fail loudly: a silent 0 hid a broken source for months.
+        print("\nError: no banks found on " + FLINKS_INSTITUTIONS_URL)
+        print("The page format probably changed. Fix parse_institutions_page.")
+        sys.exit(1)
+    country_codes = [code for code, banks in all_banks.items() if banks]
     
     # Update flinks.json with market coverage
     if not args.dry_run:
