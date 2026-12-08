@@ -12,7 +12,7 @@
   "ipoStatus": "private",
   "stockSymbol": null,
   "verified": false,
-  "status": "live",
+  "status": "discontinued",
   "icon": "https://res.cloudinary.com/apideck/image/upload/v1623529068/icons/cajasur-banco.png",
   "websiteUrl": "https://cajasur.es/",
   "ownership": [
@@ -33,7 +33,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://market.apis-i.redsys.es/psd2/xs2a/nodos/cajasur",
+  "developerPortalUrl": null,
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,

@@ -27,7 +27,7 @@
     "status": "available",
     "sourceUrl": null
   },
-  "developerPortalUrl": "https://open.privatbank.lv/",
+  "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [
     {
@@ -72,5 +72,6 @@
   ],
   "webApplication": true,
   "mobileApps": [],
-  "stockSymbol": null
+  "stockSymbol": null,
+  "status": "discontinued"
 }

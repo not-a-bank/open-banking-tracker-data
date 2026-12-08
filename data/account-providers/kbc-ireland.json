@@ -36,7 +36,7 @@
     "status": "available",
     "sourceUrl": null
   },
-  "developerPortalUrl": "https://kbcireland.dev.ca.com/admin/login?to-default-config=true&zone=topnav",
+  "developerPortalUrl": null,
   "apiAggregators": [
     "banqup",
     "planky"
@@ -102,5 +102,6 @@
   "crunchbase": null,
   "github": null,
   "fca": "001b000000MfJyeAAF",
-  "articles": []
+  "articles": [],
+  "status": "discontinued"
 }

@@ -27,7 +27,7 @@
     "status": "available",
     "sourceUrl": null
   },
-  "developerPortalUrl": "https://developers.bankdata.dk/",
+  "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [
     {
@@ -60,5 +60,6 @@
   ],
   "webApplication": true,
   "mobileApps": [],
-  "stockSymbol": null
+  "stockSymbol": null,
+  "status": "discontinued"
 }
