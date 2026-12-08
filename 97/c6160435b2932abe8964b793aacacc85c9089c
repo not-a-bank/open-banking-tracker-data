@@ -1,0 +1,51 @@
+data/api-aggregators/akahu.json
+  s_b5499d704f9d85::t_68331ce25e3868 5
+data/api-aggregators/banked.json
+  s_b5499d704f9d85::t_fc61ee9a8276f8 5
+data/api-aggregators/bizcuit.json
+  s_b5499d704f9d85::t_c41c5f050488f0 5
+data/api-aggregators/equensworldline.json
+  s_b5499d704f9d85::t_4e9c24ae6bfcf8 5
+data/api-aggregators/finverse.json
+  s_b5499d704f9d85::t_3ac024feae2116 5
+data/api-aggregators/flinks.json
+  s_b5499d704f9d85::t_c98af6dca1d5ae 5
+data/api-aggregators/floid-io.json
+  s_b5499d704f9d85::t_4bff5b770a28a0 5
+data/api-aggregators/klavi.json
+  s_b5499d704f9d85::t_f6f79fc1ab6f46 5
+data/api-aggregators/leantech.json
+  s_b5499d704f9d85::t_5e1b87f4fb7c8c 5
+data/api-aggregators/lunchflow.json
+  s_b5499d704f9d85::t_474ed135b5b01c 5
+data/api-aggregators/pluggy.json
+  s_b5499d704f9d85::t_264308f1d85ec8 5
+data/api-aggregators/powens.json
+  s_b5499d704f9d85::t_61aacb40200764 5
+data/api-aggregators/six-group-b-link.json
+  s_b5499d704f9d85::t_665337bfbedd84 5
+data/api-aggregators/skript.json
+  s_b5499d704f9d85::t_5773294fcb67c2 5
+data/api-aggregators/snaptrade.json
+  s_b5499d704f9d85::t_0e2e9578dcbc79 5
+data/api-aggregators/trio-br.json
+  s_b5499d704f9d85::t_4240203458a7fb 5
+data/api-aggregators/volt.json
+  s_b5499d704f9d85::t_83bfc085acb26a 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "97c6160435b2932abe8964b793aacacc85c9089c",
+  "prompts": {},
+  "sessions": {
+    "s_b5499d704f9d85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6228ba1d-9c5f-43b6-8300-b0ca425d7902",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
