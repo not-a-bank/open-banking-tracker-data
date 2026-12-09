@@ -1,0 +1,19 @@
+data/account-providers/efi-bank.json
+  s_9666878aca059e::t_4c3c9a159a04aa 19,32-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b72ded2cee85ecde19d2845f25dbb1b47dee3737",
+  "prompts": {},
+  "sessions": {
+    "s_9666878aca059e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ef55182f-01b9-443e-adc8-36e2384b6318",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
