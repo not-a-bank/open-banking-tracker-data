@@ -32,6 +32,7 @@
   "stateOwned": false,
   "stockSymbol": "",
   "apiAggregators": [
+    "banksync",
     "salt-edge",
     "tink",
     "zenith"
