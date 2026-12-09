@@ -1,0 +1,53 @@
+data/account-providers/agrial-finances.json
+  s_b5499d704f9d85::t_6cb309d4af9630 15
+data/account-providers/aurora-federal-credit-union.json
+  s_b5499d704f9d85::t_6335f236bc1af7 15
+data/account-providers/banco-san-vicente-inc-a-rural-bank.json
+  s_b5499d704f9d85::t_02a7936749de2c 15
+data/account-providers/china-everbright-bank-company-limited-luxembourg-b.json
+  s_b5499d704f9d85::t_26377946a56b1b 15
+data/account-providers/china-everbright-bank-company-limited-luxembourg-branch-lu.json
+  s_b5499d704f9d85::t_89e04be852d6fc 15
+data/account-providers/china-everbright-bank-europe-sa.json
+  s_b5499d704f9d85::t_df073703b9220b 15
+data/account-providers/core-credit-union.json
+  s_b5499d704f9d85::t_611a32f67f943e 15
+data/account-providers/first-national-bank-southwest.json
+  s_b5499d704f9d85::t_e2757c8d531692 14
+data/account-providers/headway-workforce-solutions.json
+  s_b5499d704f9d85::t_d2b72d467e5715 12
+data/account-providers/longevity-bank.json
+  s_b5499d704f9d85::t_41b78b782e1173 20
+data/account-providers/natixis-bail.json
+  s_b5499d704f9d85::t_9a02461c5ae2ce 15
+data/account-providers/santander-securities.json
+  s_b5499d704f9d85::t_e17b67aa595b8d 12
+data/account-providers/series-financial.json
+  s_b5499d704f9d85::t_0551bdce999a30 14
+data/account-providers/true-hr.json
+  s_b5499d704f9d85::t_93f786402ff109 12
+data/account-providers/trust-co.json
+  s_b5499d704f9d85::t_7f3f3926bd66b8 15
+data/account-providers/uwfs.json
+  s_b5499d704f9d85::t_bbb9ad44c7f313 14
+data/account-providers/withpurple.json
+  s_b5499d704f9d85::t_1bd02e00ca44f4 17
+data/account-providers/yodaa-club.json
+  s_b5499d704f9d85::t_af532710ba8d9e 17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3b8596a0b6ff1aa341ce4e608e1f07d454c22448",
+  "prompts": {},
+  "sessions": {
+    "s_b5499d704f9d85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6228ba1d-9c5f-43b6-8300-b0ca425d7902",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
