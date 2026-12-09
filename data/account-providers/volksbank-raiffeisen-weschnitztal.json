@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Weschnitztal eG",
+  "description": "Volksbank Weschnitztal eG is a universal bank headquartered in Rimbach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1906 as its creation date. Its SWIFT/BIC code is GENODE51FHO and its Legal Entity Identifier (LEI) is 529900D8WKMEWASPLJ90.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-weschnitztal.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE51FHO"
+  "bic": "GENODE51FHO",
+  "legalEntityIdentifier": "529900D8WKMEWASPLJ90"
 }

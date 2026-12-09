@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SpareBank 1 SR-BANK",
+  "description": "SpareBank 1 SR-BANK is a retail bank headquartered in Stavanger, Norway. Its registered legal name is SPAREBANK 1 SØR-NORGE ASA. Its legal form is Allmennaksjeselskap. GLEIF lists 1976 as its creation date. Its SWIFT/BIC code is SPRONO22 and its Legal Entity Identifier (LEI) is 549300Q3OIWRHQUQM052.",
   "legalName": "SpareBank 1 SR-BANK",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SPRONO22"
+  "bic": "SPRONO22",
+  "legalEntityIdentifier": "549300Q3OIWRHQUQM052"
 }

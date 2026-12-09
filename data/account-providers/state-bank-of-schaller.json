@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "State Bank of Schaller",
+  "description": "State Bank of Schaller is a state-chartered commercial bank headquartered in Schaller, Iowa. FDIC records date its establishment to 1898. Its holding company is Century Bancshares Inc. It reported total assets of about $38 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #13931).",
   "legalName": "State Bank of Schaller",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

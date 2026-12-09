@@ -7,6 +7,7 @@
     "central"
   ],
   "name": "First Central Bank (NE)",
+  "description": "First Central Bank (NE) is a state-chartered commercial bank headquartered in Cambridge, Nebraska. FDIC records date its establishment to 1907. Its holding company is Central Bancshares Inc. It reported total assets of about $145 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10637).",
   "legalName": "First Central Bank (NE)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

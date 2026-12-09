@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Hometown National Bank",
+  "description": "Hometown National Bank is a nationally chartered commercial bank headquartered in La Salle, Illinois. FDIC records date its establishment to 1880. Its holding company is Lasalle Bancorp Inc. It reported total assets of about $313 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3691).",
   "legalName": "Hometown National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

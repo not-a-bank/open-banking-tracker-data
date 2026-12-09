@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Qside FCU",
+  "description": "Qside FCU is a federally chartered credit union headquartered in Queens Village, New York. It was organized in 1940. It reported total assets of about $53 million, 6,829 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #3947).",
   "legalName": "Qside FCU",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "West Texas National Bank",
+  "description": "West Texas National Bank is a nationally chartered commercial bank headquartered in Midland, Texas. FDIC records date its establishment to 1979. Its holding company is First West TX Bancshares Inc. It reported total assets of about $2.9 billion and 13 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #22957).",
   "legalName": "West Texas National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

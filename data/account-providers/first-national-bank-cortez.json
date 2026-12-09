@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First National Bank Cortez",
+  "description": "First National Bank Cortez is a nationally chartered commercial bank headquartered in Cortez, Colorado. FDIC records date its establishment to 1958. It reported total assets of about $153 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #17872).",
   "legalName": "First National Bank Cortez",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

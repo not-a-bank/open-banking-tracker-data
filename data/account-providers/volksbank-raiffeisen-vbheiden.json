@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Heiden eG",
+  "description": "Volksbank Heiden eG is a universal bank headquartered in Heiden, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1884 as its creation date. Its SWIFT/BIC code is GENODEM1HEI and its Legal Entity Identifier (LEI) is 391200CC11KVFA4HGG45.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vbheiden.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1HEI"
+  "bic": "GENODEM1HEI",
+  "legalEntityIdentifier": "391200CC11KVFA4HGG45"
 }

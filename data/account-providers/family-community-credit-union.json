@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Family Community Credit Union",
+  "description": "Family Community Credit Union is a state-chartered, federally insured credit union headquartered in Charles City, Iowa. It was organized in 1960. It reported total assets of about $26 million, 2,025 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #64067).",
   "legalName": null,
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

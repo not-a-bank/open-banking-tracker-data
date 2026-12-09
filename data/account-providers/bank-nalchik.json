@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANK NALCHIK",
+  "description": "BANK \"NALCHIK\" (Limited Liability Company) is a retail bank headquartered in Russia. GLEIF lists 1990 as its creation date. Its SWIFT/BIC code is NALCRU21XXX and its Legal Entity Identifier (LEI) is 253400X5QVHG00BMYJ83.",
   "legalName": "BANK NALCHIK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NALCRU21XXX"
+  "bic": "NALCRU21XXX",
+  "legalEntityIdentifier": "253400X5QVHG00BMYJ83"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Oberhausen",
+  "description": "SSK Oberhausen is a universal bank headquartered in Oberhausen, Germany. Its registered legal name is Stadtsparkasse Oberhausen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADED1OBH and its Legal Entity Identifier (LEI) is 529900A6WAJVRHA90G98.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.stadtsparkasse-oberhausen.de",
@@ -36,5 +37,6 @@
     "yapily",
     "yaxi"
   ],
-  "bic": "WELADED1OBH"
+  "bic": "WELADED1OBH",
+  "legalEntityIdentifier": "529900A6WAJVRHA90G98"
 }

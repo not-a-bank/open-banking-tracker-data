@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CRA Castellana Grotte C.C.",
+  "description": "CRA Castellana Grotte C.C. is a private bank headquartered in Castellana Grotte, Italy. Its registered legal name is CASSA RURALE ED ARTIGIANA DI CASTELLANA GROTTE - CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1957 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRD10 and its Legal Entity Identifier (LEI) is 8156009F4602B5E67F66.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cra_it.svg",
   "verified": false,
   "websiteUrl": "https://www.cracastellana.it",
@@ -34,5 +35,6 @@
     "salt-edge",
     "zenith"
   ],
-  "bic": "ICRAITRRD10"
+  "bic": "ICRAITRRD10",
+  "legalEntityIdentifier": "8156009F4602B5E67F66"
 }

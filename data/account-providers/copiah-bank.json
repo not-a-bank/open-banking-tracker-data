@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Copiah Bank",
+  "description": "Copiah Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Hazlehurst, Mississippi. FDIC records date its establishment to 1891. Its holding company is Copiah Bancshares Inc. It reported total assets of about $343 million and 9 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8231).",
   "legalName": "Copiah Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

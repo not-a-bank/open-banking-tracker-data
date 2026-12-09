@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Forte Bank",
+  "description": "Forte Bank is a state-chartered commercial bank headquartered in Hartford, Wisconsin. FDIC records date its establishment to 1907. Its holding company is FNB Hartford Bancorp Inc. It reported total assets of about $425 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5297).",
   "legalName": "Forte Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

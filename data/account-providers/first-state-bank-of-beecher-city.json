@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First State Bank of Beecher City",
+  "description": "First State Bank of Beecher City is a state-chartered commercial bank headquartered in Beecher City, Illinois. FDIC records date its establishment to 1910. Its holding company is Tri-County Bancshares Inc. It reported total assets of about $114 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #10871).",
   "legalName": "First State Bank of Beecher City",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

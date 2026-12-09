@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Worms-Alzey-Ried",
+  "description": "SPK Worms-Alzey-Ried is a universal bank headquartered in Mainz, Germany. Its registered legal name is Rheinhessen Sparkasse. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is MALADE51WOR and its Legal Entity Identifier (LEI) is 5299007CKOPKK8KX5129.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-worms-alzey-ried.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MALADE51WOR"
+  "bic": "MALADE51WOR",
+  "legalEntityIdentifier": "5299007CKOPKK8KX5129"
 }

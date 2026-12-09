@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First National Bank of Dryden",
+  "description": "First National Bank of Dryden is a nationally chartered commercial bank headquartered in Dryden, New York. FDIC records date its establishment to 1902. It reported total assets of about $207 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #7031).",
   "legalName": "First National Bank of Dryden",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

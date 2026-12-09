@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Peru Federal Savings Bank",
+  "description": "Peru Federal Savings Bank is a state-chartered savings bank headquartered in Peru, Illinois. FDIC records date its establishment to 1887. Its holding company is PFS Bancorp Inc. It reported total assets of about $205 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #29384).",
   "legalName": "Peru Federal Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

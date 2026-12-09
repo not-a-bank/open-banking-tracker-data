@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Ibercaja Banco",
+  "description": "Ibercaja Banco is a retail bank headquartered in Zaragoza, Spain. Its registered legal name is IBERCAJA BANCO S.A. Its legal form is Sociedad Anonima. GLEIF lists 2011 as its creation date. Its SWIFT/BIC code is CAZRES2ZXXX and its Legal Entity Identifier (LEI) is 549300OLBL49CW8CT155.",
   "legalName": "Ibercaja Banco",
   "verified": false,
   "status": "live",
@@ -75,5 +76,6 @@
   "stateOwned": false,
   "stockSymbol": null,
   "bic": "CAZRES2ZXXX",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/ibercaja-banco"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/ibercaja-banco",
+  "legalEntityIdentifier": "549300OLBL49CW8CT155"
 }

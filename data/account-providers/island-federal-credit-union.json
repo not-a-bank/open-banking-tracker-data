@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Island Federal Credit Union",
+  "description": "Island Federal Credit Union is a federally chartered credit union headquartered in Hauppauge, New York. It was organized in 1955. It reported total assets of about $1.3 billion, 50,004 members and 8 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #10023).",
   "legalName": "Island Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

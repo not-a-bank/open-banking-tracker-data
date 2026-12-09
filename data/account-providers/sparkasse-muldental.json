@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Muldental",
+  "description": "Sparkasse Muldental is a retail bank headquartered in Grimma, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SOLADES1GRM and its Legal Entity Identifier (LEI) is 529900FHK3F82N7LV938.",
   "legalName": "Sparkasse Muldental",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SOLADES1GRM"
+  "bic": "SOLADES1GRM",
+  "legalEntityIdentifier": "529900FHK3F82N7LV938"
 }

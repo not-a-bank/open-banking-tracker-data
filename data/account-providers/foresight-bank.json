@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Foresight Bank",
+  "description": "Foresight Bank is a state-chartered commercial bank headquartered in Plainview, Minnesota. FDIC records date its establishment to 1902. Its holding company is Plainview Bankshares Inc. It reported total assets of about $430 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5229).",
   "legalName": "Foresight Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

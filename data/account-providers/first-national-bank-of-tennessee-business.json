@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First National Bank of Tennessee - Business",
+  "description": "First National Bank of Tennessee is a nationally chartered commercial bank headquartered in Livingston, Tennessee. FDIC records date its establishment to 1965. It reported total assets of about $1.4 billion and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #19502).",
   "legalName": "First National Bank of Tennessee - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

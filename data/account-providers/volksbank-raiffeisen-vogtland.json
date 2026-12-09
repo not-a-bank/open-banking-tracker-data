@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Vogtland-Saale-Orla eG",
+  "description": "Volksbank Vogtland-Saale-Orla eG is a universal bank headquartered in Plauen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is GENODEF1PL1 and its Legal Entity Identifier (LEI) is 529900YO3K11I2M6IA23.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-vso.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1PL1"
+  "bic": "GENODEF1PL1",
+  "legalEntityIdentifier": "529900YO3K11I2M6IA23"
 }

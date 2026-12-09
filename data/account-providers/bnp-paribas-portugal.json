@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BNP PARIBAS PORTUGAL",
+  "description": "BNP PARIBAS PORTUGAL is the Portugal office of BNP PARIBAS, which is headquartered in Paris, France. Its SWIFT/BIC code is BNPAPTPLXXX. The Legal Entity Identifier (LEI) of BNP PARIBAS is R0MUWSFPU8MPRO8K5P83.",
   "legalName": "BNP PARIBAS PORTUGAL",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BNPAPTPLXXX"
+  "bic": "BNPAPTPLXXX",
+  "legalEntityIdentifier": "R0MUWSFPU8MPRO8K5P83"
 }

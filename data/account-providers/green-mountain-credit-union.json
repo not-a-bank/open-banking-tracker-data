@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Green Mountain Credit Union",
+  "description": "Green Mountain Credit Union is a state-chartered, federally insured credit union headquartered in South Burlingto, Vermont. It was organized in 1959. It reported total assets of about $152 million, 9,140 members and 5 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #63859).",
   "legalName": "Green Mountain Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Uecker-Randow",
+  "description": "Sparkasse Uecker-Randow is a retail bank headquartered in Pasewalk, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is NOLADE21PSW and its Legal Entity Identifier (LEI) is 529900RBW46HVH9PTH47.",
   "legalName": "Sparkasse Uecker-Randow",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NOLADE21PSW"
+  "bic": "NOLADE21PSW",
+  "legalEntityIdentifier": "529900RBW46HVH9PTH47"
 }

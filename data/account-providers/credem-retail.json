@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CREDEM Retail",
+  "description": "CREDEM Retail is a retail bank headquartered in Reggio Emilia, Italy. Its registered legal name is CREDITO EMILIANO S.P.A. ABBREVIABILE IN CREDEMBANCA E IN CREDEM. Its legal form is Società Per Azioni. GLEIF lists 1973 as its creation date. Its ultimate parent company is \"CREDITO EMILIANO HOLDING SOCIETA' PER AZIONI\". Its SWIFT/BIC code is BACRIT22 and its Legal Entity Identifier (LEI) is 8156004B244AA70DE787.",
   "legalName": "CREDEM Retail",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BACRIT22"
+  "bic": "BACRIT22",
+  "legalEntityIdentifier": "8156004B244AA70DE787"
 }

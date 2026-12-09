@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Central Wisconsin Credit Union",
+  "description": "Central Wisconsin Credit Union is a state-chartered, federally insured credit union headquartered in Plover, Wisconsin. It was organized in 1948. It reported total assets of about $56 million, 3,587 members and 2 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #66513).",
   "legalName": null,
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

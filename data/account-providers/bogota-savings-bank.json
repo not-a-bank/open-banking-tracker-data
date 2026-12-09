@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bogota Savings Bank",
+  "description": "Bogota Savings Bank is a state-chartered savings institution headquartered in Teaneck, New Jersey. FDIC records date its establishment to 1893. Its holding company is Bogota Financial MHC. It reported total assets of about $878 million and 9 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #29941).",
   "legalName": "Bogota Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Stillman Bank",
+  "description": "Stillman Bank is part of Stillman BancCorp N.A., a nationally chartered commercial bank headquartered in Stillman Valley, Illinois. FDIC records date its establishment to 1882. Its holding company is Stillman Banccorp Inc. It reported total assets of about $638 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #9263).",
   "legalName": "Stillman Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

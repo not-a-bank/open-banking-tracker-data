@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Walsrode",
+  "description": "KSK Walsrode is a universal bank headquartered in Walsrode, Germany. Its registered legal name is Kreissparkasse Fallingbostel in Walsrode. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is NOLADE21WAL and its Legal Entity Identifier (LEI) is 529900NEY2D8BD532C51.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-walsrode.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21WAL"
+  "bic": "NOLADE21WAL",
+  "legalEntityIdentifier": "529900NEY2D8BD532C51"
 }

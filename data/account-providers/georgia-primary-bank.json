@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Georgia Primary Bank",
+  "description": "Georgia Primary Bank is part of Georgia Banking Company, a state-chartered commercial bank headquartered in Atlanta, Georgia. FDIC records date its establishment to 2001. Its holding company is Georgia Banking Co. Inc. It reported total assets of about $3.1 billion and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57071).",
   "legalName": "Georgia Primary Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

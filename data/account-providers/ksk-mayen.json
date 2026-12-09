@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Mayen",
+  "description": "KSK Mayen is a universal bank headquartered in Mayen, Germany. Its registered legal name is Kreissparkasse Mayen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is MALADE51MYN and its Legal Entity Identifier (LEI) is 5299006Y97HSE7B5WB50.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kskmayen.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MALADE51MYN"
+  "bic": "MALADE51MYN",
+  "legalEntityIdentifier": "5299006Y97HSE7B5WB50"
 }

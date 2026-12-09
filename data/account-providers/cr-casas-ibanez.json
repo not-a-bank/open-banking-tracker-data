@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Caja Rural Casas Ibañez",
+  "description": "Caja Rural Casas Ibañez is a universal bank headquartered in Casas-Ibáñez, Spain. Its registered legal name is CAJA RURAL DE CASAS IBANEZ SOCIEDAD COOPERATIVA DE CREDITO. Its legal form is Cooperativa de Credito. GLEIF lists 1962 as its creation date. Its SWIFT/BIC code is BCOEESMM127 and its Legal Entity Identifier (LEI) is 95980020140005993904.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/cr_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bde.es",
@@ -72,8 +73,8 @@
     "salt-edge"
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BCE/v1.1"
+    "status": "available"
   },
-  "bic": "BCOEESMM127"
+  "bic": "BCOEESMM127",
+  "legalEntityIdentifier": "95980020140005993904"
 }

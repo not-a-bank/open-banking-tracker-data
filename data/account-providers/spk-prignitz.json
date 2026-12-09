@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Prignitz",
+  "description": "SPK Prignitz is a universal bank headquartered in Pritzwalk, Germany. Its registered legal name is Sparkasse Prignitz. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is WELADED1PRP and its Legal Entity Identifier (LEI) is 52990047L72LJ1Y6U753.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-prignitz.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1PRP"
+  "bic": "WELADED1PRP",
+  "legalEntityIdentifier": "52990047L72LJ1Y6U753"
 }

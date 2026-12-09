@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Ives Bank",
+  "description": "Ives Bank is a state-chartered savings institution headquartered in Danbury, Connecticut. FDIC records date its establishment to 1849. Its holding company is Ives Mutual Holding Co. Inc. It reported total assets of about $1.8 billion and 16 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15912).",
   "legalName": "Ives Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

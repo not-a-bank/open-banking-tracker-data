@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank Grainet",
+  "description": "Raiffeisenbank Grainet is a retail bank headquartered in Grainet, Germany. Its registered legal name is Raiffeisenbank Grainet eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1892 as its creation date. Its SWIFT/BIC code is GENODEF1GRT and its Legal Entity Identifier (LEI) is 5299002YPOCI02FI9X11.",
   "legalName": "Raiffeisenbank Grainet",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1GRT"
+  "bic": "GENODEF1GRT",
+  "legalEntityIdentifier": "5299002YPOCI02FI9X11"
 }

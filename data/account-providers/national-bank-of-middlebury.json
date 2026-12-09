@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "National Bank of Middlebury",
+  "description": "National Bank of Middlebury is a nationally chartered commercial bank headquartered in Middlebury, Vermont. FDIC records date its establishment to 1831. Its holding company is Middlebury National Corp. It reported total assets of about $550 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #6275).",
   "legalName": "National Bank of Middlebury",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

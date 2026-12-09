@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Steiermark",
+  "description": "Volksbank Steiermark is a universal bank headquartered in Graz, Austria. Its registered legal name is Volksbank Steiermark AG. Its legal form is Aktiengesellschaft. GLEIF lists 2014 as its creation date. Its SWIFT/BIC code is VBOEATWWGRA and its Legal Entity Identifier (LEI) is 529900AB1TM69EG83E75.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/volksbank_at.svg",
   "verified": true,
   "websiteUrl": "https://www.volksbank-stmk.at",
@@ -35,7 +36,9 @@
     "gocardless",
     "lunchflow",
     "salt-edge",
-    "volt"
+    "volt",
+    "yaxi"
   ],
-  "bic": "VBOEATWWGRA"
+  "bic": "VBOEATWWGRA",
+  "legalEntityIdentifier": "529900AB1TM69EG83E75"
 }

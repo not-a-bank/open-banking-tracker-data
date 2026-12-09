@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Mascoma Savings Bank",
+  "description": "Mascoma Savings Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Lebanon, New Hampshire. FDIC records date its establishment to 1899. Its holding company is Mascoma Mutual Financial Services. It reported total assets of about $3.0 billion and 26 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #18013).",
   "legalName": "Mascoma Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

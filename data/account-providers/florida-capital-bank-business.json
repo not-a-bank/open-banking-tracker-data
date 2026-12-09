@@ -7,11 +7,12 @@
     "retail"
   ],
   "name": "Florida Capital Bank - Business",
+  "description": "Florida Capital Bank is a nationally chartered commercial bank headquartered in Jacksonville, Florida. FDIC records date its establishment to 1985. Its holding company is Florida Capital Group Inc. It reported total assets of about $609 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #26323).",
   "legalName": "Florida Capital Bank - Business",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.floridacapitalbank.com.ico",
-  "websiteUrl": "https://www.floridacapitalbank.com/",
+  "websiteUrl": "https://www.flcb.com/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

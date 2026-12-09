@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "New Jersey State PBA FCU",
+  "description": "New Jersey State PBA FCU is a federally chartered credit union headquartered in Woodbridge, New Jersey. It was organized in 2024. It reported total assets of about $7 million, 1,177 members and 2 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #24958).",
   "legalName": "New Jersey State PBA FCU",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First National Bank North",
+  "description": "First National Bank North is a nationally chartered commercial bank headquartered in Walker, Minnesota. FDIC records date its establishment to 1902. Its holding company is Walker BAN Co. It reported total assets of about $890 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5269).",
   "legalName": "First National Bank North",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

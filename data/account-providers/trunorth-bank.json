@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "TruNorth Bank",
+  "description": "TruNorth Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Easthampton, Massachusetts. FDIC records date its establishment to 1869. Its holding company is Hometown Financial Group MHC. It reported total assets of about $6.8 billion and 56 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #90188).",
   "legalName": "TruNorth Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

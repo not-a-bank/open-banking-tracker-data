@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Community 1st Bank Las Vegas",
+  "description": "Community 1st Bank Las Vegas is a state-chartered commercial bank headquartered in Las Vegas, New Mexico. FDIC records date its establishment to 1949. Its holding company is FNB Financial Corp. It reported total assets of about $288 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16854).",
   "legalName": "Community 1st Bank Las Vegas",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

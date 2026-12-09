@@ -8,6 +8,7 @@
     "private"
   ],
   "name": "NATIONAL-BANK AG",
+  "description": "National-Bank Aktiengesellschaft is a retail bank headquartered in Essen, Germany. Its legal form is Aktiengesellschaft. GLEIF lists 1922 as its creation date. Its SWIFT/BIC code is NBAGDE3EXXX and its Legal Entity Identifier (LEI) is 529900B91AUH0YTEXN10.",
   "legalName": "NATIONAL-BANK AG",
   "verified": false,
   "status": "live",
@@ -25,7 +26,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.bank-verlag.de/psd2-degussabank",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -39,5 +40,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NBAGDE3EXXX"
+  "bic": "NBAGDE3EXXX",
+  "legalEntityIdentifier": "529900B91AUH0YTEXN10"
 }

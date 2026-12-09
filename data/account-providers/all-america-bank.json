@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "All America Bank",
+  "description": "All America Bank is a state-chartered commercial bank headquartered in Oklahoma City, Oklahoma. FDIC records date its establishment to 1969. It reported total assets of about $608 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #20093).",
   "legalName": "All America Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

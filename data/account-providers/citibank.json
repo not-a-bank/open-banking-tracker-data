@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CITIBANK",
+  "description": "CITIBANK is a retail bank headquartered in Bogota, Colombia. Its registered legal name is CITIBANK-COLOMBIA SA. Its legal form is Sociedad Anónima. GLEIF lists 1976 as its creation date. Its ultimate parent company is CITIGROUP INC. (United States). Its SWIFT/BIC code is CITICO21XXX and its Legal Entity Identifier (LEI) is SSER7O0CV66FF0PRYK94.",
   "legalName": "CITIBANK",
   "verified": false,
   "status": "live",
@@ -25,12 +26,12 @@
   "apiAggregators": [
     "banksync",
     "finverse",
-    "flinks",
     "lunchflow"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
   "bic": "CITICO21XXX",
-  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/citibank"
+  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/citibank",
+  "legalEntityIdentifier": "SSER7O0CV66FF0PRYK94"
 }

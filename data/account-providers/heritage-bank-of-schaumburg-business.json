@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Heritage Bank of Schaumburg - Business",
+  "description": "Heritage Bank of Schaumburg is a state-chartered commercial bank headquartered in Schaumburg, Illinois. FDIC records date its establishment to 1974. Its holding company is Schaumburg Bancshares Inc. It reported total assets of about $150 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #21721).",
   "legalName": "Heritage Bank of Schaumburg - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

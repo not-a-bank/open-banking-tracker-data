@@ -37,11 +37,13 @@
   "stockSymbol": "",
   "apiAggregators": [
     "banksapi",
-    "banksync",
+    "gocardless",
+    "lunchflow",
     "plaid",
     "salt-edge",
     "tink",
-    "yaxi"
+    "yaxi",
+    "banksync"
   ],
   "bic": "SOBKDEB2XXX"
 }

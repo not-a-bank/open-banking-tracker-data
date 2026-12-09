@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Gambatesa",
+  "description": "BCC di Gambatesa is a private bank headquartered in Gambatesa, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI GAMBATESA - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1909 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRFW0 and its Legal Entity Identifier (LEI) is 815600F7E20E33D4B595.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_gambatesa_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccgambatesa.it",
@@ -37,5 +38,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRFW0"
+  "bic": "ICRAITRRFW0",
+  "legalEntityIdentifier": "815600F7E20E33D4B595"
 }

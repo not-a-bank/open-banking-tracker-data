@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Sibillini",
+  "description": "BCC Sibillini is a private bank headquartered in Pieve Torina, Italy. Its registered legal name is BANCA DEI SIBILLINI-CREDITO COOPERATIVO DI CASAVECCHIA-SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1921 as its creation date. Its SWIFT/BIC code is ICRAITRRCO0 and its Legal Entity Identifier (LEI) is 213800HX3NN1E7FQEQ06.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_sibillini_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.sibillini.bcc.it",
@@ -34,5 +35,6 @@
     "salt-edge",
     "volt"
   ],
-  "bic": "ICRAITRRCO0"
+  "bic": "ICRAITRRCO0",
+  "legalEntityIdentifier": "213800HX3NN1E7FQEQ06"
 }

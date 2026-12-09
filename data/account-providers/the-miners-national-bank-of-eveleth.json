@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Miners National Bank of Eveleth",
+  "description": "The Miners National Bank of Eveleth is a nationally chartered commercial bank headquartered in Eveleth, Minnesota. FDIC records date its establishment to 1903. It reported total assets of about $99 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #5141).",
   "legalName": "The Miners National Bank of Eveleth",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

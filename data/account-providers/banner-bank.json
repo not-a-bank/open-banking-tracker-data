@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANNER BANK",
+  "description": "Banner Bank is a state-chartered commercial bank headquartered in Walla Walla, Washington. FDIC records date its establishment to 1890. Its holding company is Banner Corp. It reported total assets of about $18.1 billion and 167 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #28489).",
   "legalName": "BANNER BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

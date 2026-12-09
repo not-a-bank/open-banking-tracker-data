@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Salzburg",
+  "description": "Volksbank Salzburg is a universal bank headquartered in Salzburg, Austria. Its registered legal name is Volksbank Salzburg eG. Its legal form is Erwerbs- und Wirtschaftsgenossenschaft. GLEIF lists 1938 as its creation date. Its SWIFT/BIC code is VBOEATWWSAL and its Legal Entity Identifier (LEI) is 529900P1U3D3OR1TG879.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/volksbank_at.svg",
   "verified": true,
   "websiteUrl": "https://www.volksbanksalzburg.at",
@@ -35,7 +36,9 @@
     "gocardless",
     "lunchflow",
     "salt-edge",
-    "volt"
+    "volt",
+    "yaxi"
   ],
-  "bic": "VBOEATWWSAL"
+  "bic": "VBOEATWWSAL",
+  "legalEntityIdentifier": "529900P1U3D3OR1TG879"
 }

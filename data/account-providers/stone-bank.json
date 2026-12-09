@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Stone Bank",
+  "description": "Stone Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Mountain View, Arkansas. FDIC records date its establishment to 1955. Its holding company is Mo ARK Bancshares Inc. It reported total assets of about $948 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17431).",
   "legalName": "Stone Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

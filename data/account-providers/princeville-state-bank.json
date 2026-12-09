@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Princeville State Bank",
+  "description": "Princeville State Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Princeville, Illinois. FDIC records date its establishment to 1950. Its holding company is 1870 Holdings Inc. It reported total assets of about $132 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16900).",
   "legalName": "Princeville State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

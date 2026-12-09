@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Tirol",
+  "description": "Volksbank Tirol is a universal bank headquartered in Innsbruck, Austria. Its registered legal name is Volksbank Tirol AG. Its legal form is Aktiengesellschaft. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is VBOEATWWINN and its Legal Entity Identifier (LEI) is 529900CYHTDIZTXAFW51.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/volksbank_at.svg",
   "verified": true,
   "websiteUrl": "https://www.volksbank.tirol",
@@ -35,7 +36,9 @@
     "gocardless",
     "lunchflow",
     "salt-edge",
-    "volt"
+    "volt",
+    "yaxi"
   ],
-  "bic": "VBOEATWWINN"
+  "bic": "VBOEATWWINN",
+  "legalEntityIdentifier": "529900CYHTDIZTXAFW51"
 }

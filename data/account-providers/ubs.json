@@ -31,7 +31,7 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "active"
+      "status": "ready"
     }
   ],
   "sandbox": {
@@ -136,5 +136,43 @@
   "platforms": [],
   "pricingUrl": null,
   "awards": [],
-  "bic": "UBSWGB2L"
+  "bic": "UBSWGB2L",
+  "stack": [
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.ubs.com/global/en/media/display-page-ndp/en-20221020-cloud-partnership.html",
+      "sourceDate": "2022-10",
+      "note": "UBS primary cloud; plan for more than 50% of applications on Azure."
+    },
+    {
+      "id": "microsoft",
+      "name": "Azure OpenAI Service",
+      "websiteUrl": "https://azure.microsoft.com/products/ai-services/openai-service",
+      "category": "data",
+      "sourceUrl": "https://www.microsoft.com/en/customers/story/19796-ubs-azure",
+      "sourceDate": "2025-01",
+      "note": "UBS Red assistants for client advisors built on Azure OpenAI and Azure AI Search."
+    },
+    {
+      "id": "microsoft",
+      "name": "Azure SQL Database Hyperscale",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "data",
+      "sourceUrl": "https://www.microsoft.com/en/customers/story/23674-ubs-ag-microsoft-entra-id",
+      "sourceDate": "2025-05",
+      "note": "Ex-Credit Suisse ELAR archive moved from mainframe Db2 to Azure."
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "websiteUrl": "https://about.gitlab.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.ubs.com/global/en/our-firm/what-we-do/technology/2021/cloud.html",
+      "sourceDate": "2021-02",
+      "note": "DevCloud developer platform with GitLab."
+    }
+  ]
 }

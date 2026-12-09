@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "VOLOGDABANK",
+  "description": "VOLOGDABANK is a retail bank headquartered in Russia. Its registered legal name is Joint Stock Company \"Vologdabank\". GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is VOLBRUM1XXX and its Legal Entity Identifier (LEI) is 253400EQ2YNXZQ7V3R40.",
   "legalName": "VOLOGDABANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "VOLBRUM1XXX"
+  "bic": "VOLBRUM1XXX",
+  "legalEntityIdentifier": "253400EQ2YNXZQ7V3R40"
 }

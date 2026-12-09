@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Harburg-Buxtehude",
+  "description": "Sparkasse Harburg-Buxtehude is a retail bank headquartered in Hamburg, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is NOLADE21HAM and its Legal Entity Identifier (LEI) is 529900QSMH3HXBJ9SL46.",
   "legalName": "Sparkasse Harburg-Buxtehude",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NOLADE21HAM"
+  "bic": "NOLADE21HAM",
+  "legalEntityIdentifier": "529900QSMH3HXBJ9SL46"
 }

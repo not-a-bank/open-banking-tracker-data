@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Fineco",
+  "description": "Fineco is a private bank headquartered in Milan, Italy. Its registered legal name is FINECOBANK BANCA FINECO S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is FEBIITM2 and its Legal Entity Identifier (LEI) is 549300L7YCATGO57ZE10.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/fineco_it.svg",
   "verified": false,
   "websiteUrl": "https://finecobank.com/it/online",
@@ -40,5 +41,6 @@
     "tink",
     "yapily"
   ],
-  "bic": "FEBIITM2"
+  "bic": "FEBIITM2",
+  "legalEntityIdentifier": "549300L7YCATGO57ZE10"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Peoples State Bank of Newton",
+  "description": "Peoples State Bank of Newton is a state-chartered commercial bank headquartered in Newton, Illinois. FDIC records date its establishment to 1875. Its holding company is Peoples Bancorp Inc. It reported total assets of about $734 million and 9 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11722).",
   "legalName": "Peoples State Bank of Newton",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

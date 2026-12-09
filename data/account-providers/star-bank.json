@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Star Bank",
+  "description": "Star Bank is a state-chartered commercial bank headquartered in Maple Lake, Minnesota. FDIC records date its establishment to 1904. Its holding company is Midwest Bancorp Inc. It reported total assets of about $438 million and 11 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5095).",
   "legalName": "Star Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

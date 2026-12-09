@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ABN AMRO BANK N.V. (BELGIAN BRANCH)",
+  "description": "ABN AMRO BANK N.V. (BELGIAN BRANCH) is the Belgium office of ABN AMRO Bank N.V., which is headquartered in Amsterdam, the Netherlands. Its SWIFT/BIC code is ABNABE2A. The Legal Entity Identifier (LEI) of ABN AMRO Bank N.V. is BFXS5XCH7N0Y05NIXW11.",
   "legalName": "ABN AMRO BANK N.V. (BELGIAN BRANCH)",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ABNABE2A"
+  "bic": "ABNABE2A",
+  "legalEntityIdentifier": "BFXS5XCH7N0Y05NIXW11"
 }

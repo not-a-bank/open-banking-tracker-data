@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Panhandle First Bank",
+  "description": "Panhandle First Bank is a state-chartered commercial bank headquartered in Guymon, Oklahoma. FDIC records date its establishment to 1976. Its holding company is Panhandle Bancshares Inc. It reported total assets of about $560 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #22340).",
   "legalName": "Panhandle First Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

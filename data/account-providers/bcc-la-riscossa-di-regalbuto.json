@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC La Riscossa di Regalbuto",
+  "description": "BCC La Riscossa di Regalbuto is a private bank headquartered in Regalbuto, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO LA RISCOSSA DI REGALBUTO SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1922 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TO00 and its Legal Entity Identifier (LEI) is 81560080DE68CD0F6B78.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_la_riscossa_di_regalbuto_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/99999.htm",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2TO00"
+  "bic": "CCRTIT2TO00",
+  "legalEntityIdentifier": "81560080DE68CD0F6B78"
 }

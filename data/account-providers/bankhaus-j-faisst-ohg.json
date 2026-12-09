@@ -8,6 +8,7 @@
     "private"
   ],
   "name": "BANKHAUS J. FAISST OHG",
+  "description": "BANKHAUS J. FAISST OHG is a retail bank headquartered in Wolfach, Germany. Its registered legal name is Yapi Kredi Bank Deutschland GmbH & Co. OHG. Its legal form is Offene Handelsgesellschaft. GLEIF lists 1926 as its creation date. Its SWIFT/BIC code is FAITDE66XXX and its Legal Entity Identifier (LEI) is 391200VXBQK0HAAE7G94.",
   "legalName": "BANKHAUS J. FAISST OHG",
   "verified": false,
   "status": "live",
@@ -25,7 +26,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.bank-verlag.de/psd2-degussabank",
+  "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -39,5 +40,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "FAITDE66XXX"
+  "bic": "FAITDE66XXX",
+  "legalEntityIdentifier": "391200VXBQK0HAAE7G94"
 }

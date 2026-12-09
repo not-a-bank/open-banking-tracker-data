@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Pendleton Community Bank",
+  "description": "Pendleton Community Bank is a state-chartered commercial bank headquartered in Franklin, West Virginia. FDIC records date its establishment to 1925. Its holding company is Allegheny Bancshares Inc. It reported total assets of about $858 million and 17 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #6176).",
   "legalName": "Pendleton Community Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

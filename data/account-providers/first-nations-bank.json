@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FIRST NATIONS BANK",
+  "description": "First Nations Bank is a state-chartered commercial bank headquartered in Chicago, Illinois. FDIC records date its establishment to 1976. Its holding company is Illinois State Bancorp Inc. It reported total assets of about $530 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #22282).",
   "legalName": "FIRST NATIONS BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

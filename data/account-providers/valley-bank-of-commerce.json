@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Valley Bank of Commerce",
+  "description": "Valley Bank of Commerce is a state-chartered commercial bank headquartered in Roswell, New Mexico. FDIC records date its establishment to 1978. Its holding company is Commerce Bancshares Roswell Employee Stock Ownership Plan. It reported total assets of about $294 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #22600).",
   "legalName": "Valley Bank of Commerce",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

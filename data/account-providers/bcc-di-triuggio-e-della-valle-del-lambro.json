@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Triuggio e Della Valle del Lambro",
+  "description": "BCC di Triuggio e Della Valle del Lambro is a private bank headquartered in Triuggio, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI TRIUGGIO E DELLA VALLE DEL LAMB RO SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1954 as its creation date. Its SWIFT/BIC code is ICRAITRRP10 and its Legal Entity Identifier (LEI) is 549300Z8WO0USJ2GJL93.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_triuggio_e_della_valle_del_lambro_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bccvallelambro.it",
@@ -37,5 +38,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRP10"
+  "bic": "ICRAITRRP10",
+  "legalEntityIdentifier": "549300Z8WO0USJ2GJL93"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Community Bank Owatonna",
+  "description": "Community Bank Owatonna is a state-chartered commercial bank headquartered in Owatonna, Minnesota. FDIC records date its establishment to 2003. Its holding company is Community Financial Corp. It reported total assets of about $104 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #57468).",
   "legalName": "Community Bank Owatonna",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

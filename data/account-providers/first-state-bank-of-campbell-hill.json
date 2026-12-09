@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First State Bank of Campbell Hill",
+  "description": "First State Bank of Campbell Hill is a state-chartered commercial bank headquartered in Campbell Hill, Illinois. FDIC records date its establishment to 1921. Its holding company is Campbell Hill Bancshares Inc. It reported total assets of about $163 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10799).",
   "legalName": "First State Bank of Campbell Hill",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

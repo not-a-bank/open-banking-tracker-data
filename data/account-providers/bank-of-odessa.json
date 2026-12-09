@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank Of Odessa",
+  "description": "Bank Of Odessa is a state-chartered commercial bank headquartered in Odessa, Missouri. FDIC records date its establishment to 1880. Its holding company is Country Agencies & Investments. It reported total assets of about $661 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #9803).",
   "legalName": "Bank Of Odessa",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

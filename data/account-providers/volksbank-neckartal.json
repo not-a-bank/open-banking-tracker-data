@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Neckartal",
+  "description": "Volksbank Neckartal is a retail bank headquartered in Heidelberg, Germany. Its registered legal name is Volksbank Heidelberg-Neckartal eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1874 as its creation date. Its SWIFT/BIC code is GENODE61NGD and its Legal Entity Identifier (LEI) is 529900KTP4LDLQ7MIR59.",
   "legalName": "Volksbank Neckartal",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61NGD"
+  "bic": "GENODE61NGD",
+  "legalEntityIdentifier": "529900KTP4LDLQ7MIR59"
 }

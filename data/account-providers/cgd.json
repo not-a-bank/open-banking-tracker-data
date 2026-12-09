@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Caixa Geral de Depósitos S.A",
+  "description": "Caixa Geral de Depósitos S.A is a universal bank headquartered in Lisbon, Portugal. Its legal form is Sociedade Anónima. GLEIF lists 2012 as its creation date. Its SWIFT/BIC code is CGDIPTPL and its Legal Entity Identifier (LEI) is TO822O0VT80V06K0FH57.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/cgd_oauth_client_pt.svg",
   "verified": false,
   "websiteUrl": "https://www.cgd.pt",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.sibsapimarket.com",
+  "developerPortalUrl": "https://developer.sibsapimarket.com/",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yapily"
   ],
-  "bic": "CGDIPTPL"
+  "bic": "CGDIPTPL",
+  "legalEntityIdentifier": "TO822O0VT80V06K0FH57"
 }

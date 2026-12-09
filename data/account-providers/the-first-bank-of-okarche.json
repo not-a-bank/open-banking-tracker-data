@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The First Bank of Okarche",
+  "description": "The First Bank of Okarche is a state-chartered commercial bank headquartered in Okarche, Oklahoma. FDIC records date its establishment to 1892. It reported total assets of about $143 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #1165).",
   "legalName": "The First Bank of Okarche",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

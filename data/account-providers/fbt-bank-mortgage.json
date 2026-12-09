@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FBT Bank & Mortgage",
+  "description": "FBT Bank & Mortgage is a state-chartered commercial bank and Federal Reserve member headquartered in Fordyce, Arkansas. FDIC records date its establishment to 1931. Its holding company is FBT Bancshares Inc. It reported total assets of about $267 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1028).",
   "legalName": "FBT Bank & Mortgage",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

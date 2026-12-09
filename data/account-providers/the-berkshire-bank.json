@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Berkshire Bank",
+  "description": "The Berkshire Bank is a state-chartered commercial bank headquartered in New York, New York. FDIC records date its establishment to 1989. Its holding company is Berkshire Bancorp Inc. It reported total assets of about $484 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #27503).",
   "legalName": "The Berkshire Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

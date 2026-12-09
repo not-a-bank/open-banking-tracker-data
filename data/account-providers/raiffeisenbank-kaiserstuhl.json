@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank Kaiserstuhl",
+  "description": "Raiffeisenbank Kaiserstuhl is a retail bank headquartered in Vogtsburg im Kaiserstuhl, Germany. Its registered legal name is Raiffeisenbank Kaiserstuhl eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1901 as its creation date. Its SWIFT/BIC code is GENODE61VOK and its Legal Entity Identifier (LEI) is 529900Z3O84HYIJF5E21.",
   "legalName": "Raiffeisenbank Kaiserstuhl",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61VOK"
+  "bic": "GENODE61VOK",
+  "legalEntityIdentifier": "529900Z3O84HYIJF5E21"
 }

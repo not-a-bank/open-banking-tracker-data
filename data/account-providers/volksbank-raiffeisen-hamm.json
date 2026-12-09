@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Hamm / Sieg eG",
+  "description": "Volksbank Hamm / Sieg eG is a universal bank headquartered in Hamm (Sieg), Germany. Its registered legal name is Volksbank Hamm/Sieg eingetragene Genossenschaft. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1920 as its creation date. Its SWIFT/BIC code is GENODE51HAM and its Legal Entity Identifier (LEI) is 529900XGLFK91I5ARA15.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-hamm.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE51HAM"
+  "bic": "GENODE51HAM",
+  "legalEntityIdentifier": "529900XGLFK91I5ARA15"
 }

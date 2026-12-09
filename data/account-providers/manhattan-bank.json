@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Manhattan Bank",
+  "description": "Manhattan Bank is a state-chartered commercial bank headquartered in Manhattan, Montana. FDIC records date its establishment to 1905. Its holding company is MSB Financial Inc. It reported total assets of about $285 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11823).",
   "legalName": "Manhattan Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

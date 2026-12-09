@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BBBank eG",
+  "description": "BBBank eG is a universal bank headquartered in Karlsruhe, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1921 as its creation date. Its SWIFT/BIC code is GENODE61BBB and its Legal Entity Identifier (LEI) is 529900LIZVBUANJ20E31.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_raiffeisen_bbbank_client_de.svg",
   "verified": false,
   "websiteUrl": "https://www.bbbank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61BBB"
+  "bic": "GENODE61BBB",
+  "legalEntityIdentifier": "529900LIZVBUANJ20E31"
 }

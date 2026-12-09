@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Associated Bank",
+  "description": "Associated Bank is a nationally chartered commercial bank headquartered in Green Bay, Wisconsin. FDIC records date its establishment to 1874. Its holding company is Associated Banc-Corp. It reported total assets of about $51.3 billion and 217 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5296).",
   "legalName": "Associated Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

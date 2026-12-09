@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "PSD Bank Nord Hamburg",
+  "description": "PSD Bank Nord Hamburg is a retail bank headquartered in Hamburg, Germany. Its registered legal name is PSD Bank Nord eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is GENODEF1P08 and its Legal Entity Identifier (LEI) is 529900WCSH33UUPXPH12.",
   "legalName": "PSD Bank Nord Hamburg",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1P08"
+  "bic": "GENODEF1P08",
+  "legalEntityIdentifier": "529900WCSH33UUPXPH12"
 }

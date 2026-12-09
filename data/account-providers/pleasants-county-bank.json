@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Pleasants County Bank",
+  "description": "Pleasants County Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Saint Marys, West Virginia. FDIC records date its establishment to 1896. Its holding company is Pleasants County Bankshares Inc. It reported total assets of about $84 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #847).",
   "legalName": "Pleasants County Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

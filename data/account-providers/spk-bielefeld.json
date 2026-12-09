@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Bielefeld",
+  "description": "SPK Bielefeld is a universal bank headquartered in Bielefeld, Germany. Its registered legal name is Sparkasse Bielefeld. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SPBIDE3BXXX and its Legal Entity Identifier (LEI) is 529900D0GBT27T9NB551.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-bielefeld.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SPBIDE3BXXX"
+  "bic": "SPBIDE3BXXX",
+  "legalEntityIdentifier": "529900D0GBT27T9NB551"
 }

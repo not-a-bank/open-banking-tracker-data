@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Manasquan Bank",
+  "description": "Manasquan Bank is a state-chartered savings institution headquartered in Manasquan, New Jersey. FDIC records date its establishment to 1874. Its holding company is MB Mutual Holding Co. It reported total assets of about $3.7 billion and 15 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #30470).",
   "legalName": "Manasquan Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

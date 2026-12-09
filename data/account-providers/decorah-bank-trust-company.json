@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Decorah Bank & Trust Company",
+  "description": "Decorah Bank & Trust Company is a state-chartered commercial bank headquartered in Decorah, Iowa. FDIC records date its establishment to 1935. Its holding company is Security Agency Inc. It reported total assets of about $782 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15200).",
   "legalName": "Decorah Bank & Trust Company",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

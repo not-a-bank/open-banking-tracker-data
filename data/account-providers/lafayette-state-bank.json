@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Lafayette State Bank",
+  "description": "Lafayette State Bank is a state-chartered commercial bank headquartered in Mayo, Florida. FDIC records date its establishment to 1946. Its holding company is Lafayette Banking Co. It reported total assets of about $264 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16396).",
   "legalName": "Lafayette State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

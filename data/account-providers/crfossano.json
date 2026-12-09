@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cassa di Risparmio di Fossano",
+  "description": "Cassa di Risparmio di Fossano is a private bank headquartered in Fossano, Italy. Its registered legal name is CASSA DI RISPARMIO DI FOSSANO S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is CRIFIT2FXXX and its Legal Entity Identifier (LEI) is 815600B1404758062D36.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/crfossano_it.svg",
   "verified": false,
   "websiteUrl": "http://www.crfossano.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CRIFIT2FXXX"
+  "bic": "CRIFIT2FXXX",
+  "legalEntityIdentifier": "815600B1404758062D36"
 }

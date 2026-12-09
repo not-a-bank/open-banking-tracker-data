@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Sella Personal Credit",
+  "description": "Sella Personal Credit is a private bank headquartered in Biella, Italy. Its registered legal name is BANCA SELLA HOLDING S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1991 as its creation date. Its ultimate parent company is MAURIZIO SELLA - SOCIETA' IN ACCOMANDITA PER AZIONI. Its SWIFT/BIC code is SELBIT22 and its Legal Entity Identifier (LEI) is 549300ABE4K96QOCEH37.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/sella_it.svg",
   "verified": false,
   "websiteUrl": "https://www.sellapersonalcredit.it/public/entry/main",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fabrick.com",
+  "developerPortalUrl": "https://docs.fabrick.com/",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -37,5 +38,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "SELBIT22"
+  "bic": "SELBIT22",
+  "legalEntityIdentifier": "549300ABE4K96QOCEH37"
 }

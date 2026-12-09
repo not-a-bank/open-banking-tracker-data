@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First PREMIER Bank",
+  "description": "First PREMIER Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Sioux Falls, South Dakota. FDIC records date its establishment to 1914. Its holding company is United National Corp. It reported total assets of about $3.9 billion and 13 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #6085).",
   "legalName": "First PREMIER Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

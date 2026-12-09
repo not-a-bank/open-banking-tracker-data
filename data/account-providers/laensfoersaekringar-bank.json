@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Länsförsäkringar Bank",
+  "description": "Länsförsäkringar Bank is a retail bank headquartered in Stockholm, Sweden. Its registered legal name is Länsförsäkringar Bank Aktiebolag. Its legal form is Bankaktiebolag. GLEIF lists 1996 as its creation date. Its ultimate parent company is Länsförsäkringar AB (publ). Its SWIFT/BIC code is ELLFSESS and its Legal Entity Identifier (LEI) is 549300C6TUMDXNOVXS82.",
   "legalName": "Länsförsäkringar Bank",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ELLFSESS"
+  "bic": "ELLFSESS",
+  "legalEntityIdentifier": "549300C6TUMDXNOVXS82"
 }

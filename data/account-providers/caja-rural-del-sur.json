@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Caja Rural del Sur",
+  "description": "Caja Rural del Sur is a retail bank headquartered in Sevilla, Spain. Its registered legal name is CAJA RURAL DEL SUR SOCIEDAD COOPERATIVA DE CREDITO. Its legal form is Cooperativa de Credito. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BCOEESMM187 and its Legal Entity Identifier (LEI) is 95980020140005375335.",
   "legalName": "Caja Rural del Sur",
   "verified": false,
   "status": "live",
@@ -74,10 +75,12 @@
     "synci",
     "volt",
     "wealthreader",
+    "yaxi",
     "zenith"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BCOEESMM187"
+  "bic": "BCOEESMM187",
+  "legalEntityIdentifier": "95980020140005375335"
 }

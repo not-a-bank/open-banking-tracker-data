@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Feliciana Bank & Trust Company",
+  "description": "Feliciana Bank & Trust Company is a state-chartered commercial bank headquartered in Clinton, Louisiana. FDIC records date its establishment to 1904. Its holding company is Feliciana Bancshares Inc. It reported total assets of about $194 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1380).",
   "legalName": "Feliciana Bank & Trust Company",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

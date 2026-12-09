@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Virginia National Bank",
+  "description": "Virginia National Bank is a nationally chartered commercial bank headquartered in Charlottesville, Virginia. FDIC records date its establishment to 1998. Its holding company is Virginia National Bankshares Corp. It reported total assets of about $1.6 billion and 16 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #34755).",
   "legalName": "Virginia National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

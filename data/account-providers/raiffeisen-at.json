@@ -4,7 +4,6 @@
     "account"
   ],
   "bankType": [
-    "cooperative",
     "retail"
   ],
   "name": "Raiffeisen Austria",
@@ -25,24 +24,56 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://developer.raiffeisen.at/"
     }
   ],
-  "developerPortalUrl": null,
+  "developerPortalUrl": "https://developer.raiffeisen.at/",
   "apiStandards": [],
-  "apiProducts": [],
+  "apiProducts": [
+    {
+      "label": "Account Information Service (Kontoinformation)",
+      "type": "accountInformation",
+      "categories": [
+        "accounts"
+      ],
+      "description": "",
+      "documentationUrl": "https://developer.raiffeisen.at/",
+      "apiReferenceUrl": null,
+      "premium": false,
+      "stage": "live",
+      "apiSpecs": []
+    },
+    {
+      "label": "Payment Initiation Service (Zahlungsauslösung)",
+      "type": "paymentInitiation",
+      "categories": [
+        "payments"
+      ],
+      "description": "",
+      "documentationUrl": "https://developer.raiffeisen.at/",
+      "apiReferenceUrl": null,
+      "premium": false,
+      "stage": "live",
+      "apiSpecs": []
+    },
+    {
+      "label": "Confirmation of Funds (Deckungsanfrage)",
+      "type": "fundsConfirmation",
+      "categories": [
+        "accounts"
+      ],
+      "description": "",
+      "documentationUrl": "https://developer.raiffeisen.at/",
+      "apiReferenceUrl": null,
+      "premium": false,
+      "stage": "live",
+      "apiSpecs": []
+    }
+  ],
   "apiAggregators": [
     "powens"
   ],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/at/app/mein-elba/id409889668"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=at.raiffeisen.elba"
-    }
-  ]
+  "mobileApps": []
 }

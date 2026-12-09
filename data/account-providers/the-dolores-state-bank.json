@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Dolores State Bank",
+  "description": "The Dolores State Bank is a state-chartered commercial bank headquartered in Dolores, Colorado. FDIC records date its establishment to 1959. It reported total assets of about $466 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17959).",
   "legalName": "The Dolores State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

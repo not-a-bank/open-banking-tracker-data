@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Swedbank Corporate",
+  "description": "Swedbank Corporate is a retail bank headquartered in Stockholm, Sweden. Its registered legal name is Swedbank AB. Its legal form is Bankaktiebolag. GLEIF lists 1942 as its creation date. Its SWIFT/BIC code is SWEDSESS and its Legal Entity Identifier (LEI) is M312WZV08Y7LYUC71685.",
   "legalName": "Swedbank Corporate",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SWEDSESS"
+  "bic": "SWEDSESS",
+  "legalEntityIdentifier": "M312WZV08Y7LYUC71685"
 }

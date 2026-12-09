@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANCFIRST",
+  "description": "Bancfirst is a state-chartered commercial bank and Federal Reserve member headquartered in Oklahoma City, Oklahoma. FDIC records date its establishment to 1989. Its holding company is Bancfirst Corp. It reported total assets of about $12.7 billion and 120 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #27476).",
   "legalName": "BANCFIRST",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

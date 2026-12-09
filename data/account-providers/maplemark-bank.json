@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "MapleMark Bank",
+  "description": "MapleMark Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Tulsa, Oklahoma. FDIC records date its establishment to 1909. Its holding company is Maple Financial Holdings Inc. It reported total assets of about $1.1 billion and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3182).",
   "legalName": "MapleMark Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

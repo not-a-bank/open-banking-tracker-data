@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Community Financial Services Bank",
+  "description": "Community Financial Services Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Benton, Kentucky. FDIC records date its establishment to 1890. Its holding company is Community Financial Services Employee Stock Ownership Plan. It reported total assets of about $1.4 billion and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #287).",
   "legalName": "Community Financial Services Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

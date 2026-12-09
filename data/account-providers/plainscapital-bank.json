@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "PLAINSCAPITAL BANK",
+  "description": "Plainscapital Bank is a state-chartered commercial bank and Federal Reserve member headquartered in University Park, Texas. FDIC records date its establishment to 1955. Its holding company is Diamond HTH Stock Co. GP LLC. It reported total assets of about $12.9 billion and 57 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17491).",
   "legalName": "PLAINSCAPITAL BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

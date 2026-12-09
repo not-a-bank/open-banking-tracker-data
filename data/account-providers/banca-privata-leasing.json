@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Privata Leasing",
+  "description": "Banca Privata Leasing is a private bank headquartered in Reggio Emilia, Italy. Its registered legal name is BANCA PIU' S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1987 as its creation date. Its SWIFT/BIC code is PRLEIT23XXX and its Legal Entity Identifier (LEI) is 815600715D60D46ED444.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_privata_leasing_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancaprivataleasing.it",
@@ -36,5 +37,6 @@
     "salt-edge",
     "synci"
   ],
-  "bic": "PRLEIT23XXX"
+  "bic": "PRLEIT23XXX",
+  "legalEntityIdentifier": "815600715D60D46ED444"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Dakota Western Bank",
+  "description": "Dakota Western Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Bowman, North Dakota. FDIC records date its establishment to 1910. Its holding company is Dakota Western Bankshares Inc. It reported total assets of about $434 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8637).",
   "legalName": "Dakota Western Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

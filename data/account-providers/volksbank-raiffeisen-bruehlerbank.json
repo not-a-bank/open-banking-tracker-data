@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Brühler Bank eG",
+  "description": "Brühler Bank eG is a universal bank headquartered in Brühl, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1971 as its creation date. Its SWIFT/BIC code is GENODED1BRL and its Legal Entity Identifier (LEI) is 529900SU9499SQ6N8G87.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.bruehlerbank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1BRL"
+  "bic": "GENODED1BRL",
+  "legalEntityIdentifier": "529900SU9499SQ6N8G87"
 }

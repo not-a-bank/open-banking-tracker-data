@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of O'Fallon",
+  "description": "Bank of O'Fallon is a state-chartered commercial bank headquartered in O'Fallon, Illinois. FDIC records date its establishment to 1960. Its holding company is Security First Bancshares Inc. It reported total assets of about $384 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #18171).",
   "legalName": "Bank of O'Fallon",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

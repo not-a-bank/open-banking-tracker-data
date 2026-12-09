@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "United Bank & Trust (KS)",
+  "description": "United Bank & Trust (KS) is a state-chartered commercial bank and Federal Reserve member headquartered in Marysville, Kansas. FDIC records date its establishment to 1890. Its holding company is UBT Bancshares Inc. It reported total assets of about $878 million and 16 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17477).",
   "legalName": "United Bank & Trust (KS)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

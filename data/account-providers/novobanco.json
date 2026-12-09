@@ -18,16 +18,7 @@
     "PT"
   ],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/pt/app/nb-smart/id1031870999"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=novobanco.android.smartbanking"
-    }
-  ],
+  "mobileApps": [],
   "compliance": [
     {
       "regulation": "PSD2",
@@ -42,7 +33,8 @@
     "powens",
     "volt",
     "wealthreader",
-    "yapily"
+    "yapily",
+    "yaxi"
   ],
   "ownership": [],
   "stateOwned": false,

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Citizens State Bank of La Crosse",
+  "description": "Citizens State Bank of La Crosse is a state-chartered commercial bank headquartered in La Crosse, Wisconsin. FDIC records date its establishment to 1907. Its holding company is Clayton Bankshares Inc. It reported total assets of about $683 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1513).",
   "legalName": "Citizens State Bank of La Crosse",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

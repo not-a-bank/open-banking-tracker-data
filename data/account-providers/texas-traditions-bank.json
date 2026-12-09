@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Texas Traditions Bank",
+  "description": "Texas Traditions Bank is a state-chartered commercial bank headquartered in Katy, Texas. FDIC records date its establishment to 2022. Its holding company is Texas Traditions Bancshares. It reported total assets of about $578 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #59304).",
   "legalName": "Texas Traditions Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

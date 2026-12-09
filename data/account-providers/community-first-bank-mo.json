@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Community First Bank (MO)",
+  "description": "Community First Bank (MO) is a state-chartered commercial bank headquartered in Butler, Missouri. FDIC records date its establishment to 1932. Its holding company is Community First Bancshares Inc. It reported total assets of about $260 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10595).",
   "legalName": "Community First Bank (MO)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Mid Bank & Trust",
+  "description": "First Mid Bank & Trust is a nationally chartered commercial bank headquartered in Mattoon, Illinois. FDIC records date its establishment to 1865. Its holding company is First MID Bancshares Inc. It reported total assets of about $9.3 billion and 87 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3705).",
   "legalName": "First Mid Bank & Trust",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

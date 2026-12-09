@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Citizens Bank of Swainsboro",
+  "description": "Citizens Bank of Swainsboro is a state-chartered commercial bank headquartered in Swainsboro, Georgia. FDIC records date its establishment to 1900. Its holding company is Swainsboro Bankshares Inc. It reported total assets of about $424 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11295).",
   "legalName": "Citizens Bank of Swainsboro",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

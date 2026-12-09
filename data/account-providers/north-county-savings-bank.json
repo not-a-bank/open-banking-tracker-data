@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "North County Savings Bank",
+  "description": "North County Savings Bank is a state-chartered savings institution headquartered in Red Bud, Illinois. FDIC records date its establishment to 1887. It reported total assets of about $61 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #30656).",
   "legalName": "North County Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

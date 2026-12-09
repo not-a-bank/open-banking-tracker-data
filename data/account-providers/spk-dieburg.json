@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Dieburg",
+  "description": "SPK Dieburg is a universal bank headquartered in Groß-Umstadt, Germany. Its registered legal name is Sparkasse Dieburg - Zweckverbandssparkasse -. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1DIE and its Legal Entity Identifier (LEI) is 52990016MHL8VVZAG187.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-dieburg.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1DIE"
+  "bic": "HELADEF1DIE",
+  "legalEntityIdentifier": "52990016MHL8VVZAG187"
 }

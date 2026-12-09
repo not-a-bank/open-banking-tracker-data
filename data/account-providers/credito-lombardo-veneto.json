@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Credito Lombardo Veneto",
+  "description": "Credito Lombardo Veneto is a private bank headquartered in Brescia, Italy. Its registered legal name is CREDITO LOMBARDO VENETO S.P.A. IN FORMA ABBREVIATA CRE.LO-VE S.P.A. Its legal form is Società Per Azioni. GLEIF lists 2008 as its creation date. Its SWIFT/BIC code is CRLVIT21XXX and its Legal Entity Identifier (LEI) is 8156007C053DC07AC307.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/credito_valtellinese_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.crelove.it",
@@ -36,5 +37,6 @@
     "salt-edge",
     "synci"
   ],
-  "bic": "CRLVIT21XXX"
+  "bic": "CRLVIT21XXX",
+  "legalEntityIdentifier": "8156007C053DC07AC307"
 }

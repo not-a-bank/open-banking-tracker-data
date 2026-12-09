@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Citizens Independent Bank",
+  "description": "Citizens Independent Bank is a state-chartered commercial bank headquartered in Saint Louis Park, Minnesota. FDIC records date its establishment to 1950. Its holding company is Bakken Securities Inc. It reported total assets of about $303 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16863).",
   "legalName": "Citizens Independent Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

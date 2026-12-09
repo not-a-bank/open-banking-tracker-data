@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Pfullendorf-Meßkirch",
+  "description": "SPK Pfullendorf-Meßkirch is a universal bank headquartered in Pfullendorf, Germany. Its registered legal name is Sparkasse Pfullendorf-Meßkirch. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SOLADES1PFD and its Legal Entity Identifier (LEI) is 5299006OIW9QJSRKHQ34.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-pm.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1PFD"
+  "bic": "SOLADES1PFD",
+  "legalEntityIdentifier": "5299006OIW9QJSRKHQ34"
 }

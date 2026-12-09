@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volunteer Federal Savings Bank",
+  "description": "Volunteer Federal Savings Bank is a state-chartered savings institution headquartered in Madisonville, Tennessee. FDIC records date its establishment to 1973. It reported total assets of about $397 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #31694).",
   "legalName": "Volunteer Federal Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

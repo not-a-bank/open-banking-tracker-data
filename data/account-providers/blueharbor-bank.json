@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BlueHarbor Bank",
+  "description": "BlueHarbor Bank is a state-chartered commercial bank headquartered in Mooresville, North Carolina. FDIC records date its establishment to 2008. It reported total assets of about $636 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58691).",
   "legalName": "BlueHarbor Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

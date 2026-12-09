@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Armeconombank",
+  "description": "Armeconombank is a retail bank headquartered in Yerevan, Armenia. Its registered legal name is \"ARMECONOMBANK\" OJSC. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is ARECAM22XXX and its Legal Entity Identifier (LEI) is 549300V275C7ETUJVM61.",
   "legalName": "ARMECONOMBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ARECAM22XXX"
+  "bic": "ARECAM22XXX",
+  "legalEntityIdentifier": "549300V275C7ETUJVM61"
 }

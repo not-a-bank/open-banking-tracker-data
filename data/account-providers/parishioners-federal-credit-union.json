@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Parishioners Federal Credit Union",
+  "description": "Parishioners Federal Credit Union is a federally chartered credit union headquartered in Torrance, California. It was organized in 1961. It reported total assets of about $70 million, 3,417 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #14650).",
   "legalName": "Parishioners Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

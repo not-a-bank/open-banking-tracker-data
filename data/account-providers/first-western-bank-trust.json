@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Western Bank & Trust",
+  "description": "First Western Bank & Trust is a state-chartered commercial bank and Federal Reserve member headquartered in Minot, North Dakota. FDIC records date its establishment to 1964. Its holding company is Westbrand Inc. It reported total assets of about $2.4 billion and 20 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #19123).",
   "legalName": "First Western Bank & Trust",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

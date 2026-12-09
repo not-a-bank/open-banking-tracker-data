@@ -7,6 +7,7 @@
     "development"
   ],
   "name": "KFW IPEX BANK GMBH",
+  "description": "KfW IPEX-Bank GmbH is a development bank headquartered in Frankfurt am Main, Germany. Its legal form is Gesellschaft mit beschränkter Haftung. GLEIF lists 2007 as its creation date. Its ultimate parent company is Kreditanstalt für Wiederaufbau. Its SWIFT/BIC code is IPEXDEFFXXX and its Legal Entity Identifier (LEI) is 529900Q1M1F4M8KMTM64.",
   "legalName": "KFW IPEX BANK GMBH",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "IPEXDEFFXXX"
+  "bic": "IPEXDEFFXXX",
+  "legalEntityIdentifier": "529900Q1M1F4M8KMTM64"
 }

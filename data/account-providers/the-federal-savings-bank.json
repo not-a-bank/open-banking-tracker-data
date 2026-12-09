@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Federal Savings Bank",
+  "description": "The Federal Savings Bank is a state-chartered savings bank headquartered in Chicago, Illinois. FDIC records date its establishment to 2000. Its holding company is Stephen M Calk 2025 Trust the. It reported total assets of about $1.3 billion and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #35518).",
   "legalName": "The Federal Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

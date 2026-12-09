@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Göppingen",
+  "description": "KSK Göppingen is a universal bank headquartered in Göppingen, Germany. Its registered legal name is Kreissparkasse Göppingen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is GOPSDE6GXXX and its Legal Entity Identifier (LEI) is 52990051JDPDRCH81306.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-gp.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GOPSDE6GXXX"
+  "bic": "GOPSDE6GXXX",
+  "legalEntityIdentifier": "52990051JDPDRCH81306"
 }

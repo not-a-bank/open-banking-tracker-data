@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Facit bank",
+  "description": "Facit bank is a retail bank headquartered in Odense C, Denmark. Its registered legal name is Facit Bank A/S. Its legal form is Aktieselskab. GLEIF lists 2019 as its creation date. Its SWIFT/BIC code is FATIDK22 and its Legal Entity Identifier (LEI) is 8945000GGOWDIMA4XE72.",
   "legalName": "Facit bank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "FATIDK22"
+  "bic": "FATIDK22",
+  "legalEntityIdentifier": "8945000GGOWDIMA4XE72"
 }

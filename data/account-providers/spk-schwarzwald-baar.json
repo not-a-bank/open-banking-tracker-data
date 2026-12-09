@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Schwarzwald-Baar",
+  "description": "SPK Schwarzwald-Baar is a universal bank headquartered in Villingen-Schwenningen, Germany. Its registered legal name is Sparkasse Schwarzwald-Baar. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SOLADES1VSS and its Legal Entity Identifier (LEI) is 529900NDGXZ3LYLNJ560.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-swb.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1VSS"
+  "bic": "SOLADES1VSS",
+  "legalEntityIdentifier": "529900NDGXZ3LYLNJ560"
 }

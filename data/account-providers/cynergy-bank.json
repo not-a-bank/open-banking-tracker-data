@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Cynergy Bank",
+  "description": "Cynergy Bank is a retail bank headquartered in London, the United Kingdom. Its registered legal name is CYNERGY BANK PLC. Its legal form is Public Limited Company. GLEIF lists 2003 as its creation date. Its SWIFT/BIC code is BCYPGB2LXXX and its Legal Entity Identifier (LEI) is 2138008LEZ3ZLF8HJ541.",
   "legalName": "Cynergy Bank Ltd",
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -27,14 +28,13 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://openbanking.cynergybank.co.uk/store/"
+    "status": "available"
   },
-  "developerPortalUrl": "https://openbanking.cynergybank.co.uk/store/",
+  "developerPortalUrl": "https://developer.openbanking.cynergybank.co.uk/",
   "developerCommunityUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://openbanking.cynergybank.co.uk/store/",
+  "apiReferenceUrl": null,
   "apiAggregators": [
     "finexer",
     "gocardless",
@@ -52,8 +52,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=AccountAndTransactionAPI&version=v3.0&provider=mark%40cynergybank.co.uk#tab0",
-      "apiReferenceUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=AccountAndTransactionAPI&version=v3.0&provider=mark%40cynergybank.co.uk#tab1",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -64,8 +64,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=PaymentInitiationAPI&version=v3.0&provider=mark%40cynergybank.co.uk",
-      "apiReferenceUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=PaymentInitiationAPI&version=v3.0&provider=mark%40cynergybank.co.uk#tab1",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -76,8 +76,8 @@
         "funds"
       ],
       "description": "",
-      "documentationUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=ConfirmationOfFundsAPI&version=v3.0&provider=mark%40cynergybank.co.uk",
-      "apiReferenceUrl": "https://openbanking.cynergybank.co.uk/store/apis/info?name=ConfirmationOfFundsAPI&version=v3.0&provider=mark%40cynergybank.co.uk#tab1",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }
@@ -96,5 +96,6 @@
   "stack": [
     "swagger"
   ],
-  "bic": "BCYPGB2LXXX"
+  "bic": "BCYPGB2LXXX",
+  "legalEntityIdentifier": "2138008LEZ3ZLF8HJ541"
 }

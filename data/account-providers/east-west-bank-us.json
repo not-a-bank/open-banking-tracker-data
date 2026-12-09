@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "EAST-WEST BANK",
+  "description": "East-West Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Pasadena, California. FDIC records date its establishment to 1972. Its holding company is East West Bancorp Inc. It reported total assets of about $85.6 billion and 97 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #31628).",
   "legalName": "EAST-WEST BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

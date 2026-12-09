@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Prima Banka",
+  "description": "Prima Banka is a retail bank headquartered in Žilina, Slovakia. Its registered legal name is Prima banka Slovensko, a.s. Its legal form is Akciová spoločnosť. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is KOMASK2X and its Legal Entity Identifier (LEI) is 315700K45LRKNGMUIW27.",
   "legalName": "Prima Banka",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "KOMASK2X"
+  "bic": "KOMASK2X",
+  "legalEntityIdentifier": "315700K45LRKNGMUIW27"
 }

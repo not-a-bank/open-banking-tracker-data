@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Greenfield Banking Co.",
+  "description": "Greenfield Banking Co. is a state-chartered commercial bank headquartered in Greenfield, Tennessee. FDIC records date its establishment to 1935. Its holding company is Greenfield Bancshares Inc. It reported total assets of about $152 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15255).",
   "legalName": "Greenfield Banking Co.",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

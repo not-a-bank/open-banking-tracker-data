@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Grebenstein",
+  "description": "SSK Grebenstein is a universal bank headquartered in Grebenstein, Germany. Its registered legal name is Stadtsparkasse Grebenstein. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1GRE and its Legal Entity Identifier (LEI) is 5299003TZAODBIABJG85.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.stadtsparkasse-grebenstein.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1GRE"
+  "bic": "HELADEF1GRE",
+  "legalEntityIdentifier": "5299003TZAODBIABJG85"
 }

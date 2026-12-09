@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Harvard State Bank",
+  "description": "The Harvard State Bank is a state-chartered commercial bank headquartered in Harvard, Illinois. FDIC records date its establishment to 1866. Its holding company is Harvard Bancshares Inc. It reported total assets of about $328 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #9079).",
   "legalName": "The Harvard State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

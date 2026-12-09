@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Solingen",
+  "description": "SSK Solingen is a universal bank headquartered in Solingen, Germany. Its registered legal name is Stadt-Sparkasse Solingen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SOLSDE33XXX and its Legal Entity Identifier (LEI) is 529900T8TBRUEQGZCE67.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-solingen.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLSDE33XXX"
+  "bic": "SOLSDE33XXX",
+  "legalEntityIdentifier": "529900T8TBRUEQGZCE67"
 }

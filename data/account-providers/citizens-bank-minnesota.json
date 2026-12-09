@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Citizens Bank Minnesota",
+  "description": "Citizens Bank Minnesota is a state-chartered commercial bank headquartered in New Ulm, Minnesota. FDIC records date its establishment to 1875. Its holding company is Citizens Bancorp of New ULM Inc. It reported total assets of about $579 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8200).",
   "legalName": "Citizens Bank Minnesota",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

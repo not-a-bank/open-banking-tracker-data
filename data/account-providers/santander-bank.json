@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Santander Bank",
+  "description": "Santander Bank is a nationally chartered commercial bank headquartered in Wilmington, Delaware. FDIC records date its establishment to 1907. Its holding company is Banco Santander Sa. It reported total assets of about $204 billion and 558 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #29950).",
   "legalName": "Santander Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

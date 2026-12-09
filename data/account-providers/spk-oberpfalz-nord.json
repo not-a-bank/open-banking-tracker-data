@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Oberpfalz Nord",
+  "description": "SPK Oberpfalz Nord is a universal bank headquartered in Weiden in der Oberpfalz, Germany. Its registered legal name is Sparkasse Nördliche Oberpfalz. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1WEN and its Legal Entity Identifier (LEI) is 529900OJUMG5RXV5MM55.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-oberpfalz-nord.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1WEN"
+  "bic": "BYLADEM1WEN",
+  "legalEntityIdentifier": "529900OJUMG5RXV5MM55"
 }

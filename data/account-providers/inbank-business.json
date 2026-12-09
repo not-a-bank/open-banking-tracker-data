@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "InBank - Business",
+  "description": "InBank is a state-chartered commercial bank headquartered in Raton, New Mexico. FDIC records date its establishment to 1918. Its holding company is Inbankshares Corp. It reported total assets of about $1.3 billion and 16 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11492).",
   "legalName": "InBank - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

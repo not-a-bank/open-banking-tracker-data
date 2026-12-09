@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Castagneto Carducci",
+  "description": "BCC Castagneto Carducci is a private bank headquartered in Castagneto Carducci, Italy. Its registered legal name is CASTAGNETO BANCA 1910 - CREDITO COOPERATIVO - S.C. Its legal form is Società Cooperativa. GLEIF lists 1910 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TCAS and its Legal Entity Identifier (LEI) is 815600185B3DB18DA514.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_castagneto_carducci_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bcccastagneto.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2TCAS"
+  "bic": "CCRTIT2TCAS",
+  "legalEntityIdentifier": "815600185B3DB18DA514"
 }

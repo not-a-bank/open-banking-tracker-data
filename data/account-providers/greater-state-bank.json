@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Greater State Bank",
+  "description": "Greater State Bank is a state-chartered commercial bank headquartered in Mcallen, Texas. FDIC records date its establishment to 1974. Its holding company is Greater State Bancshares Corp. It reported total assets of about $193 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #31762).",
   "legalName": "Greater State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

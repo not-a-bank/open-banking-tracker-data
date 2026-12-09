@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Volksbank Dresden-Bautzen eG",
+  "description": "Volksbank Dresden-Bautzen eG is a retail bank headquartered in Dresden, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GENODEF1DRS and its Legal Entity Identifier (LEI) is 5299004234B3JPGKG462.",
   "legalName": "Volksbank Dresden-Bautzen eG",
   "verified": false,
   "status": "live",
@@ -25,7 +26,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -39,5 +40,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1DRS"
+  "bic": "GENODEF1DRS",
+  "legalEntityIdentifier": "5299004234B3JPGKG462"
 }

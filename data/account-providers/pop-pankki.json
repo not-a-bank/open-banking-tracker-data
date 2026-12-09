@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "POP Pankki",
+  "description": "POP Pankki is a retail bank headquartered in Espoo, Finland. Its registered legal name is Bonum Pankki Oyj. Its legal form is Julkinen osakeyhtiö. GLEIF lists 2008 as its creation date. Its ultimate parent company is POP Pankkikeskus osk. Its SWIFT/BIC code is POPFFI22 and its Legal Entity Identifier (LEI) is 743700RFAN8QA5JFA150.",
   "legalName": "POP Pankki",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "POPFFI22"
+  "bic": "POPFFI22",
+  "legalEntityIdentifier": "743700RFAN8QA5JFA150"
 }

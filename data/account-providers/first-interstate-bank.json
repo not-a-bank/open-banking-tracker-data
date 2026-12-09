@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FIRST INTERSTATE BANK",
+  "description": "First Interstate Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Billings, Montana. FDIC records date its establishment to 1916. Its holding company is First Intrst Bancsystem. It reported total assets of about $25.7 billion and 274 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1105).",
   "legalName": "FIRST INTERSTATE BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

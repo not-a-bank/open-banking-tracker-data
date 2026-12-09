@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Rheinböllen eG",
+  "description": "Volksbank Rheinböllen eG is a universal bank headquartered in Rheinböllen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1968 as its creation date. Its SWIFT/BIC code is GENODED1RBO and its Legal Entity Identifier (LEI) is 529900MOXBJMGOMICQ55.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-rheinboellen.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODED1RBO"
+  "bic": "GENODED1RBO",
+  "legalEntityIdentifier": "529900MOXBJMGOMICQ55"
 }

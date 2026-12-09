@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Elmshorn",
+  "description": "SPK Elmshorn is a universal bank headquartered in Elmshorn, Germany. Its registered legal name is Sparkasse Elmshorn. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is NOLADE21ELH and its Legal Entity Identifier (LEI) is 529900DRQG5K51MKI862.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-elmshorn.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21ELH"
+  "bic": "NOLADE21ELH",
+  "legalEntityIdentifier": "529900DRQG5K51MKI862"
 }

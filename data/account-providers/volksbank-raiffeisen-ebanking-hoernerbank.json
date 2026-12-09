@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Hoerner Bank AG",
+  "description": "Hoerner Bank AG is a universal bank headquartered in Heilbronn, Germany. Its registered legal name is Hoerner-Bank Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1934 as its creation date. Its SWIFT/BIC code is HOEBDE61XXX and its Legal Entity Identifier (LEI) is 529900P108QSOO21EE97.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ebanking-hoernerbank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HOEBDE61XXX"
+  "bic": "HOEBDE61XXX",
+  "legalEntityIdentifier": "529900P108QSOO21EE97"
 }

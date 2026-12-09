@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Promos",
+  "description": "Banca Promos is a private bank headquartered in Napoli, Italy. Its registered legal name is BANCA PROMOS S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1980 as its creation date. Its SWIFT/BIC code is PROSITNN and its Legal Entity Identifier (LEI) is 815600B43BECA3919584.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_promos_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancapromos.it",
@@ -36,5 +37,6 @@
     "salt-edge",
     "synci"
   ],
-  "bic": "PROSITNN"
+  "bic": "PROSITNN",
+  "legalEntityIdentifier": "815600B43BECA3919584"
 }

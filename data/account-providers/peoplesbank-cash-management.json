@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "PeoplesBank - Cash Management",
+  "description": "PeoplesBank is a state-chartered savings institution headquartered in Holyoke, Massachusetts. FDIC records date its establishment to 1885. Its holding company is Peoplesbancorp MHC. It reported total assets of about $4.7 billion and 21 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #90213).",
   "legalName": "PeoplesBank - Cash Management",
   "verified": false,
   "status": "live",
@@ -27,5 +28,13 @@
   ],
   "ownership": [],
   "stateOwned": false,
-  "stockSymbol": null
+  "stockSymbol": null,
+  "stack": [
+    {
+      "id": "nymbus",
+      "name": "Nymbus",
+      "icon": "https://res.cloudinary.com/apideck/image/upload/v1621699308/icons/nymbus.jpg",
+      "websiteUrl": "https://www.nymbus.com/"
+    }
+  ]
 }

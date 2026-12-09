@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Oak Valley Community Bank",
+  "description": "Oak Valley Community Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Oakdale, California. FDIC records date its establishment to 1991. Its holding company is Oak Valley Bancorp. It reported total assets of about $2.0 billion and 20 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #33457).",
   "legalName": "Oak Valley Community Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

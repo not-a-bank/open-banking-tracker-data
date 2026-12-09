@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Falcon National Bank",
+  "description": "Falcon National Bank is a nationally chartered commercial bank headquartered in Foley, Minnesota. FDIC records date its establishment to 2003. Its holding company is Centra Ventures Inc. It reported total assets of about $896 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57603).",
   "legalName": "Falcon National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

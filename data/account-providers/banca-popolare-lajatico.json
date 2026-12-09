@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Popolare Lajatico",
+  "description": "Banca Popolare Lajatico is a private bank headquartered in Lajatico, Italy. Its registered legal name is BANCA POPOLARE DI LAJATICO SOCIETA' COOPERATIVA PER AZIONI. Its legal form is Società Cooperativa. GLEIF lists 1884 as its creation date. Its SWIFT/BIC code is BLJAIT3LXXX and its Legal Entity Identifier (LEI) is 815600767C6E914C7139.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_popolare_lajatico_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bplajatico.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "BLJAIT3LXXX"
+  "bic": "BLJAIT3LXXX",
+  "legalEntityIdentifier": "815600767C6E914C7139"
 }

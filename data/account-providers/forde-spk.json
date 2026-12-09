@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Förde SPK",
+  "description": "Förde SPK is a universal bank headquartered in Kiel, Germany. Its registered legal name is Förde Sparkasse. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is NOLADE21KIE and its Legal Entity Identifier (LEI) is 529900RA3M7K4CI4JZ35.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/forde_spk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.foerde-sparkasse.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21KIE"
+  "bic": "NOLADE21KIE",
+  "legalEntityIdentifier": "529900RA3M7K4CI4JZ35"
 }

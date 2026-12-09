@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca di Credito Peloritano Privati",
+  "description": "Banca di Credito Peloritano Privati is a private bank headquartered in Bologna, Italy. Its registered legal name is TYCHE BANK S.P.A. Its legal form is Società Per Azioni. GLEIF lists 2010 as its creation date. Its SWIFT/BIC code is CEEPIT21 and its Legal Entity Identifier (LEI) is 8156006B076490FF6509.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcpme_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bcpme.it",
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "CEEPIT21"
+  "bic": "CEEPIT21",
+  "legalEntityIdentifier": "8156006B076490FF6509"
 }

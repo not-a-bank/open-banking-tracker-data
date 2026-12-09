@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Farmers State Bank of Hoffman",
+  "description": "Farmers State Bank of Hoffman is a state-chartered commercial bank headquartered in Hoffman, Illinois. FDIC records date its establishment to 1911. Its holding company is Farmers State Bancorp Inc. It reported total assets of about $231 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #9259).",
   "legalName": "Farmers State Bank of Hoffman",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

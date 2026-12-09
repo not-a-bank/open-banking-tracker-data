@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The National Bank of Indianapolis",
+  "description": "The National Bank of Indianapolis is a nationally chartered commercial bank headquartered in Indianapolis, Indiana. FDIC records date its establishment to 1993. Its holding company is National Bank Inpolis Corp. It reported total assets of about $3.0 billion and 13 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #33860).",
   "legalName": "The National Bank of Indianapolis",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

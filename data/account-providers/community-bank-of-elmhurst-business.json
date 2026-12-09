@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Community Bank of Elmhurst - Business",
+  "description": "Community Bank of Elmhurst is a state-chartered commercial bank and Federal Reserve member headquartered in Elmhurst, Illinois. FDIC records date its establishment to 1993. Its holding company is Community Bancshares Elmhurst. It reported total assets of about $194 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #33805).",
   "legalName": "Community Bank of Elmhurst - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

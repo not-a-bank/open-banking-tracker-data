@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bridgewater Bank",
+  "description": "Bridgewater Bank is a state-chartered commercial bank headquartered in Saint Louis Park, Minnesota. FDIC records date its establishment to 2005. Its holding company is Bridgewater Bancshares Inc. It reported total assets of about $5.6 billion and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58210).",
   "legalName": "Bridgewater Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

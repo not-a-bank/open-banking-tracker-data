@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Hawaii County Employees Federal Credit Union",
+  "description": "Hawaii County Employees Federal Credit Union is a federally chartered credit union headquartered in Hilo, Hawaii. It was organized in 1936. It reported total assets of about $148 million, 5,947 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #1784).",
   "legalName": null,
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

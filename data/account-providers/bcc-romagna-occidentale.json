@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Romagna Occidentale",
+  "description": "BCC Romagna Occidentale is a private bank headquartered in Castel Bolognese, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DELLA ROMAGNA OCCIDENTALE - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1904 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TROC and its Legal Entity Identifier (LEI) is 5493006DF3CJAPW64Z40.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_romagna_occidentale_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bccro.it/privati",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2TROC"
+  "bic": "CCRTIT2TROC",
+  "legalEntityIdentifier": "5493006DF3CJAPW64Z40"
 }

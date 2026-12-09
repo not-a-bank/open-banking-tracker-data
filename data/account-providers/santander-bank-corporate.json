@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Santander Bank Corporate",
+  "description": "Santander Bank Corporate is a retail bank headquartered in Warszawa, Poland. Its registered legal name is ERSTE BANK POLSKA SPÓŁKA AKCYJNA. Its legal form is Spółka akcyjna. GLEIF lists 2001 as its creation date. Its ultimate parent company is ERSTE GROUP BANK AG (Austria). Its SWIFT/BIC code is WBKPPLPP and its Legal Entity Identifier (LEI) is 259400LGXW3K0GDAG361.",
   "legalName": "Santander Bank Corporate",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "WBKPPLPP"
+  "bic": "WBKPPLPP",
+  "legalEntityIdentifier": "259400LGXW3K0GDAG361"
 }

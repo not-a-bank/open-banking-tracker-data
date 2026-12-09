@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Wilson & Muir Bank & Trust Company",
+  "description": "Wilson & Muir Bank & Trust Company is a state-chartered commercial bank headquartered in Bardstown, Kentucky. FDIC records date its establishment to 1865. Its holding company is Wilson & Muir Bancorp Inc. It reported total assets of about $814 million and 12 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17040).",
   "legalName": "Wilson & Muir Bank & Trust Company",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

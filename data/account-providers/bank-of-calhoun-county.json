@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Calhoun County",
+  "description": "Bank of Calhoun County is a state-chartered commercial bank headquartered in Hardin, Illinois. FDIC records date its establishment to 1898. Its holding company is BCC Bancshares Inc. It reported total assets of about $95 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #12549).",
   "legalName": "Bank of Calhoun County",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

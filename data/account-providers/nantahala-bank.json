@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Nantahala Bank",
+  "description": "Nantahala Bank is a state-chartered commercial bank headquartered in Franklin, North Carolina. FDIC records date its establishment to 2004. It reported total assets of about $293 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57784).",
   "legalName": "Nantahala Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

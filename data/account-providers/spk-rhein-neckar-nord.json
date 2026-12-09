@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Rhein Neckar Nord",
+  "description": "SPK Rhein Neckar Nord is a universal bank headquartered in Mannheim, Germany. Its registered legal name is Sparkasse Rhein Neckar Nord. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is MANSDE66XXX and its Legal Entity Identifier (LEI) is 5299003MY56ID5EB4A55.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-rhein-neckar-nord.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MANSDE66XXX"
+  "bic": "MANSDE66XXX",
+  "legalEntityIdentifier": "5299003MY56ID5EB4A55"
 }

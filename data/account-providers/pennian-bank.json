@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Pennian Bank",
+  "description": "Pennian Bank is a state-chartered commercial bank headquartered in Mifflintown, Pennsylvania. FDIC records date its establishment to 1889. Its holding company is First Community Financial Corp. It reported total assets of about $653 million and 13 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #7613).",
   "legalName": "Pennian Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

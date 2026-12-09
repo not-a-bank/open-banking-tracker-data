@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Scafati e Cetara",
+  "description": "BCC Scafati e Cetara is a private bank headquartered in Scafati, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI SCAFATI E CETARA SOCIETA' COOPERA TIVA. Its legal form is Società Cooperativa. GLEIF lists 1914 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRNR0 and its Legal Entity Identifier (LEI) is 81560072DB4C69D19464.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_scafati_e_cetara_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/99999.htm",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "ICRAITRRNR0"
+  "bic": "ICRAITRRNR0",
+  "legalEntityIdentifier": "81560072DB4C69D19464"
 }

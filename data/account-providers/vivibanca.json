@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "ViViBanca SpA",
+  "description": "ViViBanca SpA is a private bank headquartered in Torino, Italy. Its registered legal name is VIVIBANCA SOCIETA' PER AZIONI. Its legal form is Società Per Azioni. GLEIF lists 2005 as its creation date. Its SWIFT/BIC code is CRSNIT31XXX and its Legal Entity Identifier (LEI) is 815600C6F7496F9B4023.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/vivibanca_it.svg",
   "verified": false,
   "websiteUrl": "https://vivibanca.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CRSNIT31XXX"
+  "bic": "CRSNIT31XXX",
+  "legalEntityIdentifier": "815600C6F7496F9B4023"
 }

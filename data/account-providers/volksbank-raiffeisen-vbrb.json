@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Bad Orb-Gelnhausen eG",
+  "description": "VR Bank Bad Orb-Gelnhausen eG is a universal bank headquartered in Gelnhausen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1870 as its creation date. Its SWIFT/BIC code is GENODE51GEL and its Legal Entity Identifier (LEI) is 5299003M87KP6JTOHO27.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vbrb.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE51GEL"
+  "bic": "GENODE51GEL",
+  "legalEntityIdentifier": "5299003M87KP6JTOHO27"
 }

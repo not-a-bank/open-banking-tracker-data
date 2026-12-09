@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bluff View Bank - Retail",
+  "description": "Bluff View Bank is a state-chartered commercial bank headquartered in Galesville, Wisconsin. FDIC records date its establishment to 1883. Its holding company is Gale Bank Holding Co. Inc. It reported total assets of about $151 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8693).",
   "legalName": "Bluff View Bank - Retail",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

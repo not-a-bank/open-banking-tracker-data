@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Main Bank",
+  "description": "Main Bank is a state-chartered commercial bank headquartered in Albuquerque, New Mexico. FDIC records date its establishment to 1975. Its holding company is Main Banc Inc. It reported total assets of about $257 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #22086).",
   "legalName": "Main Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

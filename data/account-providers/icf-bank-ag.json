@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ICF BANK AG",
+  "description": "ICF BANK AG Wertpapierhandelsbank is a retail bank headquartered in Frankfurt am Main, Germany. Its legal form is Aktiengesellschaft. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is ICFFDEF1XXX and its Legal Entity Identifier (LEI) is 529900E89HA1I45HB613.",
   "legalName": "ICF BANK AG",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ICFFDEF1XXX"
+  "bic": "ICFFDEF1XXX",
+  "legalEntityIdentifier": "529900E89HA1I45HB613"
 }

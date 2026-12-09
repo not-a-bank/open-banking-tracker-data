@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Bitburg-Prüm",
+  "description": "KSK Bitburg-Prüm is a universal bank headquartered in Bitburg, Germany. Its registered legal name is Kreissparkasse Bitburg-Prüm. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is MALADE51BIT and its Legal Entity Identifier (LEI) is 529900KO4FARHCMXNJ85.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kskbitburg-pruem.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MALADE51BIT"
+  "bic": "MALADE51BIT",
+  "legalEntityIdentifier": "529900KO4FARHCMXNJ85"
 }

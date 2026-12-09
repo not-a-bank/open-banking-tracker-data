@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Kensington Bank",
+  "description": "Kensington Bank is a state-chartered commercial bank headquartered in Kensington, Minnesota. FDIC records date its establishment to 1898. Its holding company is Kensington Bancorp Inc. It reported total assets of about $456 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1409).",
   "legalName": "Kensington Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

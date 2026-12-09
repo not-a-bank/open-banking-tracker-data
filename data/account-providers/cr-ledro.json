@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CR Ledro",
+  "description": "CR Ledro is a private bank headquartered in Ledro, Italy. Its registered legal name is CASSA RURALE DI LEDRO - BANCA DI CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1903 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2T06A and its Legal Entity Identifier (LEI) is 54930051952BDB4UR393.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cr_bologna_it.svg",
   "verified": false,
   "websiteUrl": "https://www.cr-ledro.net/",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2T06A"
+  "bic": "CCRTIT2T06A",
+  "legalEntityIdentifier": "54930051952BDB4UR393"
 }

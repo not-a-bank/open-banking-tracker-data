@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ALLY BANK",
+  "description": "Ally Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Sandy, Utah. FDIC records date its establishment to 2004. Its holding company is Ally Financial Inc. It reported total assets of about $192 billion and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #57803).",
   "legalName": "ALLY BANK",
   "verified": false,
   "status": "live",
@@ -23,8 +24,9 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
-    "mastercard-open-banking",
     "flinks",
+    "lunchflow",
+    "mastercard-open-banking",
     "plaid"
   ],
   "ownership": [],

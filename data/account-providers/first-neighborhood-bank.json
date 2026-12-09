@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Neighborhood Bank",
+  "description": "First Neighborhood Bank is a state-chartered commercial bank headquartered in Spencer, West Virginia. FDIC records date its establishment to 1912. Its holding company is West-Central Bancorp Inc. It reported total assets of about $161 million and 5 domestic offices as of March 2026. Deposits are insured by the FDIC (certificate #6800).",
   "legalName": "First Neighborhood Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

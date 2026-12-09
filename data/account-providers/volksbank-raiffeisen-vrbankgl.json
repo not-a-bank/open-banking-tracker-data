@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank eG Bergisch Gladbach-Leverkusen",
+  "description": "VR Bank eG Bergisch Gladbach-Leverkusen is a universal bank headquartered in Bergisch Gladbach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1901 as its creation date. Its SWIFT/BIC code is GENODED1PAF and its Legal Entity Identifier (LEI) is 529900HKH7RM4NL4MF34.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbankgl.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1PAF"
+  "bic": "GENODED1PAF",
+  "legalEntityIdentifier": "529900HKH7RM4NL4MF34"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Exchange Bank and Trust Company, Natchitoches, Louisiana",
+  "description": "Exchange Bank and Trust Company, Natchitoches, Louisiana is a state-chartered commercial bank headquartered in Natchitoches, Louisiana. FDIC records date its establishment to 1892. Its holding company is Exchange Bancshares Inc. It reported total assets of about $206 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10528).",
   "legalName": "Exchange Bank and Trust Company, Natchitoches, Louisiana",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank Anger",
+  "description": "Raiffeisenbank Anger is a retail bank headquartered in Anger, Germany. Its registered legal name is Raiffeisenbank Anger eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1895 as its creation date. Its SWIFT/BIC code is GENODEF1AGE and its Legal Entity Identifier (LEI) is 5299009OMCNAWE2WTC71.",
   "legalName": "Raiffeisenbank Anger",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1AGE"
+  "bic": "GENODEF1AGE",
+  "legalEntityIdentifier": "5299009OMCNAWE2WTC71"
 }

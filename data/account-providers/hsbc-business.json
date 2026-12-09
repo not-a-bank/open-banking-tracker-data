@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "HSBC Business",
+  "description": "HSBC Business is a retail bank headquartered in Birmingham, the United Kingdom. Its registered legal name is HSBC UK BANK PLC. Its legal form is Public Limited Company. GLEIF lists 2015 as its creation date. Its ultimate parent company is HSBC HOLDINGS PLC. Its SWIFT/BIC code is HBUKGB4B and its Legal Entity Identifier (LEI) is 21380081EP12LC86CB82.",
   "legalName": "HSBC Business",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HBUKGB4B"
+  "bic": "HBUKGB4B",
+  "legalEntityIdentifier": "21380081EP12LC86CB82"
 }

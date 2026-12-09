@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Bank of Clarendon",
+  "description": "The Bank of Clarendon is a state-chartered commercial bank headquartered in Manning, South Carolina. FDIC records date its establishment to 1939. Its holding company is Bancshares of Carolina Inc. It reported total assets of about $436 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15671).",
   "legalName": "The Bank of Clarendon",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

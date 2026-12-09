@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The First National Bank of Peterstown",
+  "description": "The First National Bank of Peterstown is a nationally chartered commercial bank headquartered in Peterstown, West Virginia. FDIC records date its establishment to 1910. Its holding company is Peterstown Bancorp Inc. It reported total assets of about $84 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #6787).",
   "legalName": "The First National Bank of Peterstown",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

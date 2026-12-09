@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Security Bank of Pulaski County",
+  "description": "Security Bank of Pulaski County is a state-chartered commercial bank headquartered in Saint Robert, Missouri. FDIC records date its establishment to 1936. Its holding company is Security Bancshares Pulaski County. It reported total assets of about $161 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15347).",
   "legalName": "Security Bank of Pulaski County",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

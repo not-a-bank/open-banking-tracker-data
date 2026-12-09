@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Sabadell",
+  "description": "Sabadell is a universal bank headquartered in Sabadell, Spain. Its registered legal name is BANCO DE SABADELL S.A. Its legal form is Sociedad Anonima. GLEIF lists 1881 as its creation date. Its SWIFT/BIC code is BSABESBB and its Legal Entity Identifier (LEI) is SI5RG2M0WQQLZCXKRM20.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/sabadell_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bancsabadell.com",
@@ -78,5 +79,6 @@
     "status": "available",
     "sourceUrl": "https://market.apis-i.redsys.es/psd2/xs2a/nodos/sabadell"
   },
-  "bic": "BSABESBB"
+  "bic": "BSABESBB",
+  "legalEntityIdentifier": "SI5RG2M0WQQLZCXKRM20"
 }

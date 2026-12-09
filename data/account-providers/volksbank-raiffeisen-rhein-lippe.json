@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Rhein-Lippe eG",
+  "description": "Volksbank Rhein-Lippe eG is a universal bank headquartered in Wesel, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1902 as its creation date. Its SWIFT/BIC code is GENODED1RLW and its Legal Entity Identifier (LEI) is 529900306OMJF3XB1F61.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-rhein-lippe.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODED1RLW"
+  "bic": "GENODED1RLW",
+  "legalEntityIdentifier": "529900306OMJF3XB1F61"
 }

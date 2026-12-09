@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Des Moines Metro Credit Union",
+  "description": "Des Moines Metro Credit Union is a state-chartered, federally insured credit union headquartered in Des Moines, Iowa. It was organized in 1938. It reported total assets of about $78 million, 7,053 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #64380).",
   "legalName": null,
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

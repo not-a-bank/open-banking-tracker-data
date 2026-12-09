@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Santander",
+  "description": "Santander is a financial institution headquartered in London, the United Kingdom. Its registered legal name is SANTANDER UK PLC. Its legal form is Public Limited Company. GLEIF lists 1988 as its creation date. Its ultimate parent company is BANCO SANTANDER S.A. (Spain). Its SWIFT/BIC code is ABBYGB2L and its Legal Entity Identifier (LEI) is PTCQB104N23FMNK2RZ28.",
   "legalName": "Santander",
   "verified": false,
   "status": "live",
@@ -121,5 +122,6 @@
   "stockSymbol": "BME:SAN",
   "bic": "ABBYGB2L",
   "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/santander",
-  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/santander"
+  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/santander",
+  "legalEntityIdentifier": "PTCQB104N23FMNK2RZ28"
 }

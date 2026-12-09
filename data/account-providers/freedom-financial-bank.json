@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Freedom Financial Bank",
+  "description": "Freedom Financial Bank is a state-chartered commercial bank and Federal Reserve member headquartered in West Des Moines, Iowa. FDIC records date its establishment to 1999. Its holding company is Freedom Holdings Co. It reported total assets of about $262 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #35031).",
   "legalName": "Freedom Financial Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

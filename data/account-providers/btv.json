@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BTV",
+  "description": "BTV Vier Länder Bank AG is a universal bank headquartered in Innsbruck, Austria. Its legal form is Aktiengesellschaft. GLEIF lists 1904 as its creation date. Its SWIFT/BIC code is BTVAAT22 and its Legal Entity Identifier (LEI) is 5299003ATVTQVPTW4735.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/btv_at.svg",
   "verified": true,
   "websiteUrl": "https://www.meinebtv.at/web/btv/login#",
@@ -23,7 +24,7 @@
       "status": "inProgress"
     }
   ],
-  "developerPortalUrl": "https://www.btv.at/en/contact/psd2-for-tpps-xs2a-id93564.html",
+  "developerPortalUrl": "https://btv.at/psd2-tpp-xs2a/",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -39,5 +40,6 @@
     "tink",
     "volt"
   ],
-  "bic": "BTVAAT22"
+  "bic": "BTVAAT22",
+  "legalEntityIdentifier": "5299003ATVTQVPTW4735"
 }

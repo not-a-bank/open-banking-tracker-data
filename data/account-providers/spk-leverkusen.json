@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Leverkusen",
+  "description": "SPK Leverkusen is a universal bank headquartered in Leverkusen, Germany. Its registered legal name is Sparkasse Leverkusen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2003 as its creation date. Its SWIFT/BIC code is WELADEDLLEV and its Legal Entity Identifier (LEI) is 529900MQJ666K7NYLW12.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-lev.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADEDLLEV"
+  "bic": "WELADEDLLEV",
+  "legalEntityIdentifier": "529900MQJ666K7NYLW12"
 }

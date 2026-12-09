@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Sacramento Deposit Bank",
+  "description": "The Sacramento Deposit Bank is a state-chartered commercial bank headquartered in Sacramento, Kentucky. FDIC records date its establishment to 1895. Its holding company is Sacramento Bancorp. It reported total assets of about $151 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8762).",
   "legalName": "The Sacramento Deposit Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

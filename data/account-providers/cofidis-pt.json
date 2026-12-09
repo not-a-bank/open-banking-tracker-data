@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "COFIDIS",
+  "description": "COFIDIS is the Portugal office of COFIDIS, which is headquartered in Villeneuve D'ascq, France. Its SWIFT/BIC code is CFFIPTP1XXX. The Legal Entity Identifier (LEI) of COFIDIS is 984500ECA704DEB08695.",
   "legalName": "COFIDIS",
   "verified": false,
   "status": "live",
@@ -25,7 +26,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.sibsapimarket.com",
+  "developerPortalUrl": "https://developer.sibsapimarket.com/",
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -40,5 +41,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CFFIPTP1XXX"
+  "bic": "CFFIPTP1XXX",
+  "legalEntityIdentifier": "984500ECA704DEB08695"
 }

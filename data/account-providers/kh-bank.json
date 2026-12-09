@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "K&H Bank",
+  "description": "K&H Bank is a retail bank headquartered in Budapest, Hungary. Its registered legal name is KERESKEDELMI ÉS HITELBANK ZÁRTKÖRŰEN MŰKÖDŐ RÉSZVÉNYTÁRSASÁG. Its legal form is Zártkörűen működő részvénytársaság. GLEIF lists 1989 as its creation date. Its SWIFT/BIC code is OKHBHUHB and its Legal Entity Identifier (LEI) is KFUXYFTU2LHQFQZDQG45.",
   "legalName": "K&H Bank",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "OKHBHUHB"
+  "bic": "OKHBHUHB",
+  "legalEntityIdentifier": "KFUXYFTU2LHQFQZDQG45"
 }

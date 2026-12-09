@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Hilden-Ratingen-Velbert",
+  "description": "SPK Hilden-Ratingen-Velbert is a universal bank headquartered in Velbert, Germany. Its registered legal name is Sparkasse Hilden Ratingen Velbert. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2003 as its creation date. Its SWIFT/BIC code is WELADED1VEL and its Legal Entity Identifier (LEI) is 529900XPRCSXWOJB9J74.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-hrv.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1VEL"
+  "bic": "WELADED1VEL",
+  "legalEntityIdentifier": "529900XPRCSXWOJB9J74"
 }

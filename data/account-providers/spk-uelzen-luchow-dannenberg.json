@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Uelzen Lüchow-Dannenberg",
+  "description": "SPK Uelzen Lüchow-Dannenberg is a universal bank headquartered in Uelzen, Germany. Its registered legal name is Sparkasse Uelzen/Lüchow-Dannenberg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1861 as its creation date. Its SWIFT/BIC code is NOLADE21UEL and its Legal Entity Identifier (LEI) is 529900NW66QSDX238D24.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-uelzen-luechow-dannenberg.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21UEL"
+  "bic": "NOLADE21UEL",
+  "legalEntityIdentifier": "529900NW66QSDX238D24"
 }

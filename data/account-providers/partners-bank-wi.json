@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Partners Bank (WI)",
+  "description": "Partners Bank (WI) is a state-chartered commercial bank headquartered in Marshfield, Wisconsin. FDIC records date its establishment to 1908. Its holding company is Stratford Bancshares Inc. It reported total assets of about $290 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #12513).",
   "legalName": "Partners Bank (WI)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

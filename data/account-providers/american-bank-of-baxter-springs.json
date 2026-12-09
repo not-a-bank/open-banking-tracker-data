@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "American Bank of Baxter Springs",
+  "description": "American Bank of Baxter Springs is a state-chartered commercial bank and Federal Reserve member headquartered in Baxter Springs, Kansas. FDIC records date its establishment to 1917. Its holding company is American Bancshares Inc. It reported total assets of about $169 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4624).",
   "legalName": "American Bank of Baxter Springs",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

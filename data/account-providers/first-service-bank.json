@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Service Bank",
+  "description": "First Service Bank is a state-chartered commercial bank headquartered in Greenbrier, Arkansas. FDIC records date its establishment to 1962. Its holding company is First Service Bancshares Inc. It reported total assets of about $1.1 billion and 11 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #18519).",
   "legalName": "First Service Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

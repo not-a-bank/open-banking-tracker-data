@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK St.Blasien",
+  "description": "SPK St.Blasien is a universal bank headquartered in Sankt Blasien, Germany. Its registered legal name is Sparkasse St. Blasien. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SOLADES1STB and its Legal Entity Identifier (LEI) is 529900XWPESFARJQCP22.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-st-blasien.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1STB"
+  "bic": "SOLADES1STB",
+  "legalEntityIdentifier": "529900XWPESFARJQCP22"
 }

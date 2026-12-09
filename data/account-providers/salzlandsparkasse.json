@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Salzlandsparkasse",
+  "description": "Salzlandsparkasse is a universal bank headquartered in Staßfurt, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1996 as its creation date. Its SWIFT/BIC code is NOLADE21SES and its Legal Entity Identifier (LEI) is 529900WRZWJ739DBZ203.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/salzlandsparkasse_de.svg",
   "verified": false,
   "websiteUrl": "https://www.salzlandsparkasse.de",
@@ -42,5 +43,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "NOLADE21SES"
+  "bic": "NOLADE21SES",
+  "legalEntityIdentifier": "529900WRZWJ739DBZ203"
 }

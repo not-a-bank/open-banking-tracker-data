@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Mozzanica",
+  "description": "BCC di Mozzanica is a private bank headquartered in Mozzanica, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI MOZZANICA - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1920 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRIV0 and its Legal Entity Identifier (LEI) is 549300Y3SYD3R07LYS08.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_mozzanica_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccmozzanica.it",
@@ -37,5 +38,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRIV0"
+  "bic": "ICRAITRRIV0",
+  "legalEntityIdentifier": "549300Y3SYD3R07LYS08"
 }

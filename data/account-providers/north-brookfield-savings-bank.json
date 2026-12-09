@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "North Brookfield Savings Bank",
+  "description": "North Brookfield Savings Bank is a state-chartered commercial bank and Federal Reserve member headquartered in North Brookfield, Massachusetts. FDIC records date its establishment to 1854. Its holding company is Trunorth Bancorp MHC. It reported total assets of about $440 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #90258).",
   "legalName": "North Brookfield Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

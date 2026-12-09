@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Ciera Bank",
+  "description": "Ciera Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Graham, Texas. FDIC records date its establishment to 1889. Its holding company is First Graham Bancorp Inc. It reported total assets of about $1.0 billion and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3226).",
   "legalName": "Ciera Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Columbia Bank - Business",
+  "description": "Columbia Bank is a state-chartered savings bank headquartered in Fair Lawn, New Jersey. FDIC records date its establishment to 1926. Its holding company is Columbia Financial Inc. It reported total assets of about $17.6 billion and 107 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #28834).",
   "legalName": "Columbia Bank - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

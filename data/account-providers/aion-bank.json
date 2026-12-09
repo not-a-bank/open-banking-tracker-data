@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Aion bank",
+  "description": "Aion bank is a retail bank headquartered in Brussels, Belgium. Its registered legal name is UNICREDIT NV/SA. Its legal form is Naamloze vennootschap. GLEIF lists 1947 as its creation date. Its ultimate parent company is UNICREDIT, SOCIETA' PER AZIONI (Italy). Its SWIFT/BIC code is BMPBBEBBXXX and its Legal Entity Identifier (LEI) is 549300U1YXDFKMDU7D20.",
   "legalName": "Aion bank",
   "verified": false,
   "status": "live",
@@ -32,5 +33,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BMPBBEBBXXX"
+  "bic": "BMPBBEBBXXX",
+  "legalEntityIdentifier": "549300U1YXDFKMDU7D20"
 }

@@ -7,6 +7,7 @@
     "challenger"
   ],
   "name": "Aion",
+  "description": "Aion is a challenger bank headquartered in Brussels, Belgium. Its registered legal name is UNICREDIT NV/SA. Its legal form is Naamloze vennootschap. GLEIF lists 1947 as its creation date. Its ultimate parent company is UNICREDIT, SOCIETA' PER AZIONI (Italy). Its SWIFT/BIC code is BMPBBEBBTGT and its Legal Entity Identifier (LEI) is 549300U1YXDFKMDU7D20.",
   "legalName": null,
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -33,10 +34,9 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://devportal.psd2.aion.be/content/howto/sandbox"
+    "status": "available"
   },
-  "developerPortalUrl": "https://devportal.psd2.aion.be/",
+  "developerPortalUrl": "https://unicredit.be/devportal/",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
@@ -53,7 +53,7 @@
       ],
       "description": "",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://devportal.psd2.aion.be/psd2-ais-v5/apis",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -65,7 +65,7 @@
       ],
       "description": "",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://devportal.psd2.aion.be/psd2-pis-v5/apis",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }
@@ -140,5 +140,6 @@
   "integrations": [],
   "platforms": [],
   "awards": [],
-  "bic": "BMPBBEBBTGT"
+  "bic": "BMPBBEBBTGT",
+  "legalEntityIdentifier": "549300U1YXDFKMDU7D20"
 }

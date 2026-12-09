@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bravera Bank",
+  "description": "Bravera Bank is a state-chartered commercial bank headquartered in Dickinson, North Dakota. FDIC records date its establishment to 1977. Its holding company is Bravera Holdings Corp. It reported total assets of about $3.8 billion and 35 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #22559).",
   "legalName": "Bravera Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

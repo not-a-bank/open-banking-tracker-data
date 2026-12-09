@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cassa di Risparmio di Bolzano",
+  "description": "Cassa di Risparmio di Bolzano is a private bank headquartered in Bolzano, Italy. Its registered legal name is CASSA DI RISPARMIO DI BOLZANO S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1853 as its creation date. Its SWIFT/BIC code is CRBZIT2BXXX and its Legal Entity Identifier (LEI) is 8156003A4FB445454553.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cassa_di_risparmio_di_bolzano_it.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse.it",
@@ -37,5 +38,6 @@
     "salt-edge",
     "synci"
   ],
-  "bic": "CRBZIT2BXXX"
+  "bic": "CRBZIT2BXXX",
+  "legalEntityIdentifier": "8156003A4FB445454553"
 }

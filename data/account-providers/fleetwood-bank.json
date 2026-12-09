@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Fleetwood Bank",
+  "description": "Fleetwood Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Fleetwood, Pennsylvania. FDIC records date its establishment to 1934. Its holding company is Fleetwood Bank Corp. It reported total assets of about $413 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #13561).",
   "legalName": "Fleetwood Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

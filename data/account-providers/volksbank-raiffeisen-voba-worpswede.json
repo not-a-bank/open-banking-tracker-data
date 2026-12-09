@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Worpswede eG",
+  "description": "Volksbank Worpswede eG is a universal bank headquartered in Worpswede, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1934 as its creation date. Its SWIFT/BIC code is GENODEF1WOP and its Legal Entity Identifier (LEI) is 529900F6N5IVIGSR0O47.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-worpswede.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1WOP"
+  "bic": "GENODEF1WOP",
+  "legalEntityIdentifier": "529900F6N5IVIGSR0O47"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Dairy State Bank",
+  "description": "Dairy State Bank is a state-chartered commercial bank headquartered in Rice Lake, Wisconsin. FDIC records date its establishment to 1953. Its holding company is Dairy State Bancorp Inc. It reported total assets of about $709 million and 12 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17162).",
   "legalName": "Dairy State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

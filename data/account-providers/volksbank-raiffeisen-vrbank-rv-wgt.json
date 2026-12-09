@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Ravensburg-Weingarten eG",
+  "description": "VR Bank Ravensburg-Weingarten eG is a universal bank headquartered in Ravensburg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2003 as its creation date. Its SWIFT/BIC code is GENODES1RRV and its Legal Entity Identifier (LEI) is 529900PMGZ04WH7GU821.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-rv-wgt.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -32,5 +33,6 @@
   "apiAggregators": [
     "salt-edge"
   ],
-  "bic": "GENODES1RRV"
+  "bic": "GENODES1RRV",
+  "legalEntityIdentifier": "529900PMGZ04WH7GU821"
 }

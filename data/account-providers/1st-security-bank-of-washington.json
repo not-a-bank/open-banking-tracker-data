@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "1st Security Bank of Washington",
+  "description": "1st Security Bank of Washington is a state-chartered savings institution headquartered in Mountlake Terrace, Washington. FDIC records date its establishment to 2004. Its holding company is FS Bancorp Inc. It reported total assets of about $3.7 billion and 34 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57633).",
   "legalName": "1st Security Bank of Washington",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

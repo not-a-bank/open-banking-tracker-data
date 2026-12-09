@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Mittelfranken West eG",
+  "description": "VR-Bank Mittelfranken West eG is a universal bank headquartered in Ansbach, Germany. Its registered legal name is VR-Bank Mittelfranken Mitte eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1913 as its creation date. Its SWIFT/BIC code is GENODEF1ANS and its Legal Entity Identifier (LEI) is 5299009RFJSJRM1FIW34.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-mfr.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1ANS"
+  "bic": "GENODEF1ANS",
+  "legalEntityIdentifier": "5299009RFJSJRM1FIW34"
 }

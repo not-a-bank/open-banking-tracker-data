@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Northern State Bank",
+  "description": "Northern State Bank is a state-chartered commercial bank headquartered in Ashland, Wisconsin. FDIC records date its establishment to 1933. Its holding company is Bay Area Banking Shares Inc. It reported total assets of about $336 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15242).",
   "legalName": "Northern State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

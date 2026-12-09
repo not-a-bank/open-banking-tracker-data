@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SYDBANK A/S",
+  "description": "SYDBANK A/S is the Germany office of AL Sydbank A/S, which is headquartered in Aabenraa, Denmark. Its SWIFT/BIC code is SYBKDE22XXX. The Legal Entity Identifier (LEI) of AL Sydbank A/S is GP5DT10VX1QRQUKVBK64.",
   "legalName": "SYDBANK A/S",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SYBKDE22XXX"
+  "bic": "SYBKDE22XXX",
+  "legalEntityIdentifier": "GP5DT10VX1QRQUKVBK64"
 }

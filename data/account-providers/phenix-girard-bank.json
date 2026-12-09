@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Phenix-Girard Bank",
+  "description": "Phenix-Girard Bank is a state-chartered commercial bank headquartered in Phenix City, Alabama. FDIC records date its establishment to 1904. Its holding company is Phenix-Girard Bancshares Inc. It reported total assets of about $322 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #41).",
   "legalName": "Phenix-Girard Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

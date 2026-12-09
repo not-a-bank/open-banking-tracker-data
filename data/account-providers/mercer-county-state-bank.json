@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Mercer County State Bank",
+  "description": "Mercer County State Bank is a state-chartered commercial bank headquartered in Sandy Lake, Pennsylvania. FDIC records date its establishment to 1911. Its holding company is Mercer County State Bancorp Inc. It reported total assets of about $609 million and 12 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #445).",
   "legalName": "Mercer County State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

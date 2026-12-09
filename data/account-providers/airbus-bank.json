@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Airbus Bank",
+  "description": "Airbus Bank is a retail bank headquartered in München, Germany. Its registered legal name is Airbus Bank GmbH. Its legal form is Gesellschaft mit beschränkter Haftung. GLEIF lists 2014 as its creation date. Its ultimate parent company is AIRBUS SE (Netherlands). Its SWIFT/BIC code is AGBMDEMMXXX and its Legal Entity Identifier (LEI) is 529900E1WHT64CB20277.",
   "legalName": "Airbus Bank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "AGBMDEMMXXX"
+  "bic": "AGBMDEMMXXX",
+  "legalEntityIdentifier": "529900E1WHT64CB20277"
 }

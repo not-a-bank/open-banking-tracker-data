@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Belleville",
+  "description": "Bank of Belleville is a state-chartered commercial bank headquartered in Belleville, Illinois. FDIC records date its establishment to 2005. Its holding company is Belleville Bancorp Inc. It reported total assets of about $571 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58114).",
   "legalName": "Bank of Belleville",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

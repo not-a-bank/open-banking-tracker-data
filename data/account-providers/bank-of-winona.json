@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Winona",
+  "description": "Bank of Winona is a state-chartered commercial bank and Federal Reserve member headquartered in Winona, Mississippi. FDIC records date its establishment to 1885. Its holding company is Bancorp of Winona Inc. It reported total assets of about $137 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #12207).",
   "legalName": "Bank of Winona",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Caixa Popular",
+  "description": "Caixa Popular is a retail bank headquartered in Paterna, Spain. Its registered legal name is CAIXA POPULAR CAIXA RURAL COOP DE CREDITO V. Its legal form is Cooperativa de Credito. GLEIF lists 1975 as its creation date. Its SWIFT/BIC code is BCOEESMM159 and its Legal Entity Identifier (LEI) is 95980020140005480677.",
   "legalName": "Caixa Popular",
   "verified": false,
   "status": "live",
@@ -75,10 +76,12 @@
     "tink",
     "volt",
     "wealthreader",
+    "yaxi",
     "zenith"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BCOEESMM159"
+  "bic": "BCOEESMM159",
+  "legalEntityIdentifier": "95980020140005480677"
 }

@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "OK Members First Federal Credit Union",
+  "description": "OK Members First Federal Credit Union is a federally chartered credit union headquartered in Tulsa, Oklahoma. It was organized in 1951. It reported total assets of about $24 million, 3,263 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #7154).",
   "legalName": null,
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

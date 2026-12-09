@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Fürth",
+  "description": "SPK Fürth is a universal bank headquartered in Fürth, Germany. Its registered legal name is Sparkasse Fürth. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1SFU and its Legal Entity Identifier (LEI) is 52990094TGOJNBK96L42.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-fuerth.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1SFU"
+  "bic": "BYLADEM1SFU",
+  "legalEntityIdentifier": "52990094TGOJNBK96L42"
 }

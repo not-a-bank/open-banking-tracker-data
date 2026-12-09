@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Arion Bank",
+  "description": "Arion Bank is a retail bank headquartered in Reykjavík, Iceland. Its registered legal name is Arion banki hf. Its legal form is Hlutafélag. GLEIF lists 2008 as its creation date. Its SWIFT/BIC code is ESJAISRE and its Legal Entity Identifier (LEI) is RIL4VBPDB0M7Z3KXSF19.",
   "legalName": "ARION BANK",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ESJAISRE"
+  "bic": "ESJAISRE",
+  "legalEntityIdentifier": "RIL4VBPDB0M7Z3KXSF19"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banca di Cividale",
+  "description": "Banca di Cividale is a retail bank headquartered in Cividale Del Friuli, Italy. Its registered legal name is BANCA DI CIVIDALE SOCIETA' PER AZIONI, IN FORMA ABBREVIATA \"CIVIBANK S.P.A.\". Its legal form is Società Per Azioni. GLEIF lists 2013 as its creation date. Its ultimate parent company is CASSA DI RISPARMIO DI BOLZANO S.P.A. Its SWIFT/BIC code is CIVIIT2C and its Legal Entity Identifier (LEI) is 549300B0FLNFTFYQDJ30.",
   "legalName": "Banca di Cividale",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CIVIIT2C"
+  "bic": "CIVIIT2C",
+  "legalEntityIdentifier": "549300B0FLNFTFYQDJ30"
 }

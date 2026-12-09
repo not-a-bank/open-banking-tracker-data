@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Caja Rural El Salvador Vinaroz",
+  "description": "Caja Rural El Salvador Vinaroz is a universal bank headquartered in Vinaròs, Spain. Its registered legal name is CAIXA RURAL VINAROS, S. COOP DE CREDIT. V. Its legal form is Cooperativa de Credito. GLEIF lists 1970 as its creation date. Its SWIFT/BIC code is BCOEESMM174 and its Legal Entity Identifier (LEI) is 95980020140005382222.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/cr_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bde.es",
@@ -71,8 +72,8 @@
     "salt-edge"
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BCE/v1.1"
+    "status": "available"
   },
-  "bic": "BCOEESMM174"
+  "bic": "BCOEESMM174",
+  "legalEntityIdentifier": "95980020140005382222"
 }

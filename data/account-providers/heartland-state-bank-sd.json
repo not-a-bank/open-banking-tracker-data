@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Heartland State Bank (SD)",
+  "description": "Heartland State Bank (SD) is a state-chartered commercial bank headquartered in Redfield, South Dakota. FDIC records date its establishment to 1909. Its holding company is Wessington Bankshares Inc. It reported total assets of about $155 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #9007).",
   "legalName": "Heartland State Bank (SD)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

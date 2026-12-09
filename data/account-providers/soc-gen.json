@@ -130,5 +130,69 @@
   "creditCards": [],
   "platforms": [],
   "awards": [],
-  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/soci-t-g-n-rale"
+  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/soci-t-g-n-rale",
+  "stack": [
+    {
+      "id": "temenos",
+      "name": "Temenos Transact + Temenos Payments",
+      "websiteUrl": "https://www.temenos.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.temenos.com/press_release/temenos-to-accelerate-the-modernization-of-top-global-bank-societe-generales-transaction-banking-platform-in-europe-and-asia/",
+      "sourceDate": "2021-06",
+      "note": "Société Générale Global Transaction Banking; accounts and payments in 13 countries (Europe, Asia)."
+    },
+    {
+      "id": "aws-microsoft",
+      "name": "AWS and Microsoft Azure",
+      "websiteUrl": "https://aws.amazon.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.devoteam.com/success-story/sg-societe-generale-takes-on-the-challenge-of-cloud-transformation/",
+      "sourceDate": "2024-02",
+      "note": "Société Générale group IT; public cloud shared between AWS and Azure plus 2nd-gen private cloud."
+    },
+    {
+      "id": "palantir",
+      "name": "Palantir Foundry (Anti Financial Crime)",
+      "websiteUrl": "https://www.palantir.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.mind.eu.com/fintech/article/lcb-ft-societe-generale-a-deploye-les-solutions-de-lamericain-palantir/",
+      "sourceDate": "2025-03",
+      "note": "Société Générale international retail banking; AML and fraud."
+    },
+    {
+      "id": "intellect-design-arena",
+      "name": "iGTB Corporate Treasury eXchange (CTX)",
+      "websiteUrl": "https://www.intellectdesign.com",
+      "category": "payments",
+      "sourceDate": "2024-02",
+      "note": "Société Générale France; cash pooling and liquidity management for large corporates."
+    },
+    {
+      "id": "fis",
+      "name": "FIS Cleared Derivatives Suite",
+      "websiteUrl": "https://www.fisglobal.com",
+      "category": "payments",
+      "sourceUrl": "https://www.businesswire.com/news/home/20220607005094/en/FIS-Delivers-Derivatives-Solution-to-Societe-Generale-to-Power-Technology-Transformation",
+      "sourceDate": "2022-06",
+      "note": "Société Générale GBIS; derivatives clearing and settlement back-office."
+    },
+    {
+      "id": "surecomp",
+      "name": "Surecomp IMEX",
+      "websiteUrl": "https://surecomp.com",
+      "category": "payments",
+      "sourceUrl": "https://surecomp.com/news/societe-generale-extends-its-partnership-with-surecomp-to-accelerate-digital-trade-transformation/",
+      "sourceDate": "2022-03",
+      "note": "Société Générale; trade finance back-office in Europe and Asia."
+    },
+    {
+      "id": "kyriba",
+      "name": "Kyriba",
+      "websiteUrl": "https://www.kyriba.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.societegenerale.com/en/news/press-release/societe-generale-kyriba-partnership-treasury-cloud",
+      "sourceDate": "2021-06",
+      "note": "Société Générale; cloud treasury management offer for corporate clients on SG Markets."
+    }
+  ]
 }

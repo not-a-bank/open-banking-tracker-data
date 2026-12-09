@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SouthTrust Bank",
+  "description": "SouthTrust Bank is a nationally chartered commercial bank headquartered in George West, Texas. FDIC records date its establishment to 1934. Its holding company is Live Oak Bancshares Corp. It reported total assets of about $585 million and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #13919).",
   "legalName": "SouthTrust Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

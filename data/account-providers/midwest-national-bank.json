@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Midwest National Bank",
+  "description": "Midwest National Bank is a nationally chartered commercial bank headquartered in Sandoval, Illinois. FDIC records date its establishment to 1910. Its holding company is First Sandoval Bancorp Inc. It reported total assets of about $126 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3834).",
   "legalName": "Midwest National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

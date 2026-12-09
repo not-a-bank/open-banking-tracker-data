@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Caixa de Crédito Agrícola Mútuo de Leiria CRL",
+  "description": "Caixa de Crédito Agrícola Mútuo de Leiria CRL is a universal bank headquartered in Leiria, Portugal. Its legal form is Cooperativa. GLEIF lists 2014 as its creation date. Its SWIFT/BIC code is CDCTPTP2XXX and its Legal Entity Identifier (LEI) is 5493003UL33RMW6J3449.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/credito_agricola_leiria_oauth_client_pt.svg",
   "verified": false,
   "websiteUrl": "http://www.caixacreditoleiria.pt",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.sibsapimarket.com",
+  "developerPortalUrl": "https://developer.sibsapimarket.com/",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CDCTPTP2XXX"
+  "bic": "CDCTPTP2XXX",
+  "legalEntityIdentifier": "5493003UL33RMW6J3449"
 }

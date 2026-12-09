@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ROSDORBANK",
+  "description": "\"RosDorBank\" is a retail bank headquartered in Russia. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is ROSORUMMXXX and its Legal Entity Identifier (LEI) is 253400D214P5D31NSL16.",
   "legalName": "ROSDORBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ROSORUMMXXX"
+  "bic": "ROSORUMMXXX",
+  "legalEntityIdentifier": "253400D214P5D31NSL16"
 }

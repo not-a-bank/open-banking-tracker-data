@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Coburg eG",
+  "description": "VR-Bank Coburg eG is a universal bank headquartered in Coburg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1976 as its creation date. Its SWIFT/BIC code is GENODEF1COS and its Legal Entity Identifier (LEI) is 529900S7OKURHO4GME90.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-coburg.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1COS"
+  "bic": "GENODEF1COS",
+  "legalEntityIdentifier": "529900S7OKURHO4GME90"
 }

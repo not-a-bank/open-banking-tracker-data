@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banca del Piemonte Corporate",
+  "description": "Banca del Piemonte Corporate is a retail bank headquartered in Torino, Italy. Its registered legal name is BANCA DEL PIEMONTE S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1912 as its creation date. Its SWIFT/BIC code is BDCPITTT and its Legal Entity Identifier (LEI) is 8156009D703BF86C6880.",
   "legalName": "Banca del Piemonte Corporate",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BDCPITTT"
+  "bic": "BDCPITTT",
+  "legalEntityIdentifier": "8156009D703BF86C6880"
 }

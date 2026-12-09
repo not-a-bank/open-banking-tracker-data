@@ -35,14 +35,13 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://developer.sainsburysbank.co.uk/overview/"
+    "status": "available"
   },
-  "developerPortalUrl": "https://developer.sainsburysbank.co.uk/overview/",
+  "developerPortalUrl": null,
   "developerCommunityUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://developer.sainsburysbank.co.uk/api",
+  "apiReferenceUrl": null,
   "apiChangelogUrl": null,
   "apiAggregators": [
     "finexer",
@@ -58,8 +57,8 @@
         "accounts"
       ],
       "description": "Securely retrieve real-time Account Information for Sainsbury's Bank personal credit card customers",
-      "documentationUrl": "https://developer.sainsburysbank.co.uk/api",
-      "apiReferenceUrl": "https://developer.sainsburysbank.co.uk/account-api",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox",
       "specification": "OBIE-AISP"
@@ -71,8 +70,8 @@
         "accounts"
       ],
       "description": "Securely retrieve real-time Account Information for Sainsbury's Bank personal credit card customers",
-      "documentationUrl": "https://developer.sainsburysbank.co.uk/api",
-      "apiReferenceUrl": "https://developer.sainsburysbank.co.uk/account-api",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "specification": "OBIE-AISP"

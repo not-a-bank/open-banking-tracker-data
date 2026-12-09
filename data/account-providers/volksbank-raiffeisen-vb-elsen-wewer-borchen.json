@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Elsen-Wewer-Borchen eG",
+  "description": "Volksbank Elsen-Wewer-Borchen eG is a universal bank headquartered in Paderborn, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1903 as its creation date. Its SWIFT/BIC code is GENODEM1EWB and its Legal Entity Identifier (LEI) is 529900Y6T2Z7YM1O0K61.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-elsen-wewer-borchen.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1EWB"
+  "bic": "GENODEM1EWB",
+  "legalEntityIdentifier": "529900Y6T2Z7YM1O0K61"
 }

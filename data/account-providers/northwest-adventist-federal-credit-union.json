@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Northwest Adventist Federal Credit Union",
+  "description": "Northwest Adventist Federal Credit Union is a federally chartered credit union headquartered in Portland, Oregon. It was organized in 1962. It reported total assets of about $34 million, 3,146 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #14786).",
   "legalName": "Northwest Adventist Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

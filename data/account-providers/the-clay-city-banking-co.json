@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Clay City Banking Co.",
+  "description": "The Clay City Banking Co. is a state-chartered commercial bank headquartered in Clay City, Illinois. FDIC records date its establishment to 1892. Its holding company is Clay City Bank Shares Inc. It reported total assets of about $251 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10845).",
   "legalName": "The Clay City Banking Co.",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

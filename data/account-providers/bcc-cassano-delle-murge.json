@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Cassano delle Murge",
+  "description": "BCC Cassano delle Murge is a private bank headquartered in Cassano Delle Murge, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI CASSANO DELLE MURGE E TOLVE - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1940 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TCSM and its Legal Entity Identifier (LEI) is 8156005F89D8A2777026.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_cassano_delle_murge_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bcccassanomurge.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2TCSM"
+  "bic": "CCRTIT2TCSM",
+  "legalEntityIdentifier": "8156005F89D8A2777026"
 }

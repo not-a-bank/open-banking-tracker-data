@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Malvern National Bank",
+  "description": "Malvern National Bank is a nationally chartered commercial bank headquartered in Malvern, Arkansas. FDIC records date its establishment to 1934. Its holding company is MNB Bancshares Inc. It reported total assets of about $727 million and 15 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #14644).",
   "legalName": "Malvern National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

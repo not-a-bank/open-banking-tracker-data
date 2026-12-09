@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Kerndt Brothers Savings Bank",
+  "description": "Kerndt Brothers Savings Bank is a state-chartered commercial bank headquartered in Lansing, Iowa. FDIC records date its establishment to 1908. Its holding company is Kerndt Bank Services Inc. It reported total assets of about $344 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8761).",
   "legalName": "Kerndt Brothers Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

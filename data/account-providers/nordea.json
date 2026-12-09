@@ -9,7 +9,7 @@
   "bankingGroup": true,
   "numberOfBanks": 15,
   "name": "Nordea",
-  "description": null,
+  "description": "Nordea Bank Abp is a Nordic financial services group headquartered in Helsinki, Finland, with banking operations in Denmark, Finland, Norway and Sweden.",
   "legalName": "Nordea Bank Abp",
   "ipoStatus": "public",
   "stockSymbol": "HEL:NDA-FI",
@@ -36,7 +36,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://openapi.portal.nordea.com/support"
     }
   ],
   "sandbox": {
@@ -268,7 +269,70 @@
       "date": "2018-09-18"
     }
   ],
-  "stack": [],
+  "stack": [
+    {
+      "id": "temenos",
+      "name": "Temenos T24 (Transact)",
+      "websiteUrl": "https://www.temenos.com",
+      "category": "core-banking",
+      "sourceUrl": "https://newsroom.accenture.com/news/2015/nordea-selects-accenture-and-temenos-to-transform-its-core-banking-technology-and-enhance-its-digital-banking-capabilities",
+      "sourceDate": "2015-09",
+      "note": "Nordea group; Nordic core banking replacement with Accenture as integrator. Old source; no newer vendor-named confirmation found."
+    },
+    {
+      "id": "tietoevry",
+      "name": "Tietoevry Card Services (SaaS)",
+      "websiteUrl": "https://www.tietoevry.com",
+      "category": "cards",
+      "sourceUrl": "https://news.cision.com/tieto/r/tietoevry-partners-with-nordea-to-deliver-card-services,c3246527",
+      "sourceDate": "2020-12",
+      "note": "Nordea Norway and Sweden; card issuing, processing and disputes, five-year term."
+    },
+    {
+      "id": "kong",
+      "name": "Kong API Gateway",
+      "websiteUrl": "https://konghq.com",
+      "category": "api-management",
+      "sourceUrl": "https://www.nordea.com/en/news/beyond-a-bank-a-deep-dive-into-the-complex-tech-landscape-of-nordea",
+      "sourceDate": "2025-03",
+      "note": "Nordea group IT names Kong as an integration platform."
+    },
+    {
+      "id": "confluent",
+      "name": "Confluent Kafka",
+      "websiteUrl": "https://www.confluent.io",
+      "category": "data",
+      "sourceUrl": "https://www.nordea.com/en/news/beyond-a-bank-a-deep-dive-into-the-complex-tech-landscape-of-nordea",
+      "sourceDate": "2025-03",
+      "note": "Nordea group IT; data streaming and integration."
+    },
+    {
+      "id": "ibm",
+      "name": "IBM Db2",
+      "category": "data",
+      "sourceUrl": "https://www.ibm.com/case-studies/nordea-bank-cloud",
+      "sourceDate": "2024-05",
+      "note": "Nordea Bank; core banking, payments and AML systems run on Db2; master data on IBM InfoSphere MDM."
+    },
+    {
+      "id": "axiomsl-adenza",
+      "name": "AxiomSL RegCloud",
+      "websiteUrl": "https://adenza.com",
+      "category": "data",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/nordea-selects-axiomsl-to-automate-risk-and-regulatory-reporting-in-nordic-countries-301249421.html",
+      "sourceDate": "2021-03",
+      "note": "Nordea Bank; risk and regulatory reporting in FI, SE, DK, NO."
+    },
+    {
+      "id": "mynt",
+      "name": "Mynt spend management",
+      "websiteUrl": "https://www.mynt.com",
+      "category": "cards",
+      "sourceUrl": "https://www.mynt.com/en/press-and-media/mynt-partners-with-nordea",
+      "sourceDate": "2025-07",
+      "note": "Nordea; white-label SME business card and spend management, go-live planned 2026."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

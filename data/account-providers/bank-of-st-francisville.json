@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of St. Francisville",
+  "description": "Bank of St. Francisville is a state-chartered commercial bank headquartered in Saint Francisville, Louisiana. FDIC records date its establishment to 1978. Its holding company is Saint Francisville Bancshares. It reported total assets of about $407 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #22739).",
   "legalName": "Bank of St. Francisville",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

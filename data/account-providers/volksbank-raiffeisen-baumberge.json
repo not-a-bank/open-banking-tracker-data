@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Baumberge eG",
+  "description": "Volksbank Baumberge eG is a universal bank headquartered in Billerbeck, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1895 as its creation date. Its SWIFT/BIC code is GENODEM1BAU and its Legal Entity Identifier (LEI) is 52990051OUSIGVLQ2082.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-baumberge.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1BAU"
+  "bic": "GENODEM1BAU",
+  "legalEntityIdentifier": "52990051OUSIGVLQ2082"
 }

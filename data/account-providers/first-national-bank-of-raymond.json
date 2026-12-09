@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First National Bank of Raymond",
+  "description": "First National Bank of Raymond is a nationally chartered commercial bank headquartered in Raymond, Illinois. FDIC records date its establishment to 1903. Its holding company is Raymond Bancorp Inc. It reported total assets of about $186 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3830).",
   "legalName": "First National Bank of Raymond",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SEB Pank",
+  "description": "SEB Pank is a financial institution headquartered in Tallinn, Estonia. Its registered legal name is AS SEB PANK. Its legal form is Aktsiaselts. GLEIF lists 1995 as its creation date. Its ultimate parent company is Skandinaviska Enskilda Banken AB (Sweden). Its SWIFT/BIC code is EEUHEE2XXXX and its Legal Entity Identifier (LEI) is 549300ND1MQ8SNNYMJ22.",
   "legalName": "SEB Pank",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "EEUHEE2XXXX"
+  "bic": "EEUHEE2XXXX",
+  "legalEntityIdentifier": "549300ND1MQ8SNNYMJ22"
 }

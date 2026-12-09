@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Campania Centro CRA",
+  "description": "BCC Campania Centro CRA is a private bank headquartered in Battipaglia, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO CAMPANIA CENTRO - CASSA RURALE ED ARTIGIANA - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1914 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRAI0 and its Legal Entity Identifier (LEI) is 815600359CB8809F3B57.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_campania_centro_cra_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bancacampaniacentro.it",
@@ -37,5 +38,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRAI0"
+  "bic": "ICRAITRRAI0",
+  "legalEntityIdentifier": "815600359CB8809F3B57"
 }

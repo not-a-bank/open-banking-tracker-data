@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Hindman",
+  "description": "Bank of Hindman is a state-chartered commercial bank headquartered in Hindman, Kentucky. FDIC records date its establishment to 1903. Its holding company is Community EXC Bancshares Inc. It reported total assets of about $253 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #289).",
   "legalName": "Bank of Hindman",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

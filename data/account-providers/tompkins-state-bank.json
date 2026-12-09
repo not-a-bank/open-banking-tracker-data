@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Tompkins State Bank",
+  "description": "Tompkins State Bank is a state-chartered commercial bank headquartered in Avon, Illinois. FDIC records date its establishment to 1913. Its holding company is Tompkins Bancorp Inc. It reported total assets of about $305 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10849).",
   "legalName": "Tompkins State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

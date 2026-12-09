@@ -148,7 +148,7 @@
       "categories": [
         "payments"
       ],
-      "description": "Enable your app to accept Citi customers’ Citi rewards points to pay for their purchases.",
+      "description": "Enable your app to accept Citi customers\u2019 Citi rewards points to pay for their purchases.",
       "documentationUrl": "https://sandbox.developerhub.citi.com/api/russia/pay-with-points/overview",
       "apiReferenceUrl": "https://sandbox.developerhub.citi.com/api/russia/pay-with-points/documentation",
       "premium": false,
@@ -344,13 +344,14 @@
   ],
   "apiStatusUrls": [],
   "apiAggregators": [
+    "akoya",
+    "flinks",
     "klarna",
     "leantech",
     "lunchflow",
     "moneyhub-enterprise",
     "pluggy",
-    "salt-edge",
-    "akoya"
+    "salt-edge"
   ],
   "collections": [],
   "webApplication": true,
@@ -383,7 +384,44 @@
       "url": "https://akoya.com/financial-institutions"
     }
   ],
-  "stack": [],
+  "stack": [
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.citigroup.com/global/news/press-release/2024/citi-and-google-cloud-announce-strategic-agreement",
+      "sourceDate": "2024-10",
+      "note": "Citigroup: multi-year workload migration, HPC for Markets and Vertex AI."
+    },
+    {
+      "id": "pismo-visa",
+      "name": "Pismo",
+      "websiteUrl": "https://www.pismo.io",
+      "category": "core-banking",
+      "sourceUrl": "https://www.citigroup.com/global/news/press-release/2023/citi-tts-selects-pismo-to-enrich-global-demand-deposit-account-solutions-",
+      "sourceDate": "2023-06",
+      "note": "Citi Treasury and Trade Solutions: cloud core for corporate demand deposit accounts, starting in the US."
+    },
+    {
+      "id": "icon-solutions",
+      "name": "Icon Payments Framework",
+      "websiteUrl": "https://iconsolutions.com",
+      "category": "payments",
+      "sourceUrl": "https://www.citigroup.com/global/news/press-release/2023/citi-expands-its-payments-innovation-toolkit-with-investment-in-icon-solutions",
+      "sourceDate": "2023-12",
+      "note": "Citi TTS: payments orchestration in its payments modernisation; Citi also invested in Icon."
+    },
+    {
+      "id": "marqeta",
+      "name": "Marqeta tokenization",
+      "websiteUrl": "https://www.marqeta.com",
+      "category": "cards",
+      "sourceUrl": "https://investors.marqeta.com/news-releases/news-release-details/marqeta-and-citi-commercial-cards-announce-new-partnership-power/",
+      "sourceDate": "2022-03",
+      "note": "Citi Commercial Cards: card provisioning into mobile wallets in 40+ markets."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

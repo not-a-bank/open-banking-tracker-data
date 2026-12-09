@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Paderborn-Detmold",
+  "description": "SPK Paderborn-Detmold is a universal bank headquartered in Paderborn, Germany. Its registered legal name is Sparkasse Paderborn-Detmold-Höxter (Lippische Spar- und Leihekasse), Zweckverbandssparkasse der Kreise Höxter, Lippe und Paderborn und der Städte Barntrup, Blomberg, Delbrück, Detmold, Höxter, Horn-Bad Meinberg, Lage, Marsberg, Paderborn und Warburg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADE3LXXX and its Legal Entity Identifier (LEI) is 529900FRN5DSYOGHK121.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_paderborn_detmold_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-paderborn-detmold.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADE3LXXX"
+  "bic": "WELADE3LXXX",
+  "legalEntityIdentifier": "529900FRN5DSYOGHK121"
 }

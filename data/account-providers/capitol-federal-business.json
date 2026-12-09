@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Capitol Federal - Business",
+  "description": "Capitol Federal is a state-chartered savings bank headquartered in Topeka, Kansas. FDIC records date its establishment to 1893. Its holding company is Capitol Federal Financial Inc. It reported total assets of about $9.7 billion and 45 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #27981).",
   "legalName": "Capitol Federal - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

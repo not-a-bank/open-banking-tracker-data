@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Weilburg",
+  "description": "KSK Weilburg is a universal bank headquartered in Weilburg, Germany. Its registered legal name is Kreissparkasse Weilburg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1WEI and its Legal Entity Identifier (LEI) is 529900QGRCPQ350ZRW03.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-weilburg.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1WEI"
+  "bic": "HELADEF1WEI",
+  "legalEntityIdentifier": "529900QGRCPQ350ZRW03"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FirstOak Bank",
+  "description": "FirstOak Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Independence, Kansas. FDIC records date its establishment to 1881. Its holding company is FNB Bancshares Inc. It reported total assets of about $248 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4660).",
   "legalName": "FirstOak Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

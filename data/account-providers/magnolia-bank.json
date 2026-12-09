@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Magnolia Bank",
+  "description": "Magnolia Bank is a state-chartered commercial bank headquartered in Elizabethtown, Kentucky. FDIC records date its establishment to 1919. Its holding company is Magnolia Bancshares Inc. It reported total assets of about $515 million and 15 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8120).",
   "legalName": "Magnolia Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

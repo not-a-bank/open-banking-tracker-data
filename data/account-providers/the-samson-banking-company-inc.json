@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Samson Banking Company, Inc.",
+  "description": "The Samson Banking Company, Inc. is a state-chartered commercial bank headquartered in Samson, Alabama. FDIC records date its establishment to 1930. It reported total assets of about $125 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16185).",
   "legalName": "The Samson Banking Company, Inc.",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

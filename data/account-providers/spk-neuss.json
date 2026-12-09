@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Neuss",
+  "description": "SPK Neuss is a universal bank headquartered in Neuss, Germany. Its registered legal name is Sparkasse Neuss - Zweckverbandssparkasse des Rhein-Kreises Neuss, der Stadt Neuss, der Stadt Korschenbroich und der Stadt Kaarst. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is WELADEDNXXX and its Legal Entity Identifier (LEI) is 529900XIT3EBXWROPR19.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-neuss.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADEDNXXX"
+  "bic": "WELADEDNXXX",
+  "legalEntityIdentifier": "529900XIT3EBXWROPR19"
 }

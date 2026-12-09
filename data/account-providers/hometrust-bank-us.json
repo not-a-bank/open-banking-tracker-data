@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "HOMETRUST BANK",
+  "description": "Hometrust Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Asheville, North Carolina. FDIC records date its establishment to 1926. Its holding company is Hometrust Bancshares Inc. It reported total assets of about $4.4 billion and 33 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #27677).",
   "legalName": "HOMETRUST BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Offenburg/Ortenau",
+  "description": "SPK Offenburg/Ortenau is a universal bank headquartered in Offenburg, Germany. Its registered legal name is Sparkasse Offenburg/Ortenau. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SOLADES1OFG and its Legal Entity Identifier (LEI) is 529900JFTHKPTK4YNL22.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-offenburg.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1OFG"
+  "bic": "SOLADES1OFG",
+  "legalEntityIdentifier": "529900JFTHKPTK4YNL22"
 }

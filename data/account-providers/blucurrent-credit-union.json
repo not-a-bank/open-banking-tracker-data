@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "BluCurrent Credit Union",
+  "description": "BluCurrent Credit Union is a state-chartered, federally insured credit union headquartered in Springfield, Missouri. It was organized in 1929. It reported total assets of about $406 million, 24,479 members and 5 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #61790).",
   "legalName": "BluCurrent Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

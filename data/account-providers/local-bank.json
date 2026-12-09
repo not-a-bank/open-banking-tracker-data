@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Local Bank",
+  "description": "Local Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Hulbert, Oklahoma. FDIC records date its establishment to 1908. Its holding company is Grandview Bankshares Inc. It reported total assets of about $475 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #2327).",
   "legalName": "Local Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

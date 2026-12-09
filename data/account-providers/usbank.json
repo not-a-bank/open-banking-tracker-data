@@ -22,7 +22,13 @@
   "countries": [
     "US"
   ],
-  "compliance": [],
+  "compliance": [
+    {
+      "regulation": "CFPB1033",
+      "status": "ready",
+      "sourceUrl": "https://developer.usbank.com/case-studies-library/akoya"
+    }
+  ],
   "developerPortalUrl": "https://developer.usbank.com/",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
@@ -242,9 +248,10 @@
   ],
   "apiStatusUrls": [],
   "apiAggregators": [
+    "akoya",
+    "flinks",
     "plaid",
-    "truelayer",
-    "akoya"
+    "truelayer"
   ],
   "collections": [],
   "webApplication": true,
@@ -303,8 +310,7 @@
     {
       "id": "filethis",
       "name": "FileThis",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1573360771/catalog/filethis/icon128x128.png",
-      "websiteUrl": "https://filethis.com/"
+      "icon": "https://res.cloudinary.com/apideck/image/upload/v1573360771/catalog/filethis/icon128x128.png"
     }
   ],
   "rewardPartners": [],

@@ -26,7 +26,8 @@
   "compliance": [
     {
       "regulation": "OB",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://openbanking.atlassian.net/wiki/spaces/AD/pages/110133829/Implementation+Guide+Barclays"
     }
   ],
   "sandbox": {
@@ -199,7 +200,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "OBIE"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "banked",
@@ -208,7 +211,7 @@
     "budget-insight",
     "equensworldline",
     "finexer",
-    "friendlyscore",
+    "planky",
     "gocardless",
     "klarna",
     "lunchflow",
@@ -255,7 +258,62 @@
   "fca": "001b000000MfF1EAAV",
   "alumni": [],
   "articles": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "hewlett-packard-enterprise",
+      "name": "HPE GreenLake",
+      "websiteUrl": "https://www.hpe.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.iotinsider.com/news/barclays-enters-into-private-cloud-agreement-with-hpe/",
+      "sourceDate": "2024-09",
+      "note": "Barclays group private cloud; more than 50,000 workloads migrated since 2021."
+    },
+    {
+      "id": "aerospike",
+      "name": "Aerospike",
+      "websiteUrl": "https://aerospike.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://aerospike.com/resources/customer-stories/barclays-aerospike-customer-story/",
+      "sourceDate": "2024-09",
+      "note": "Barclays: real-time database under its unified card fraud detection platform."
+    },
+    {
+      "id": "fis",
+      "name": "FIS Profile",
+      "websiteUrl": "https://www.fisglobal.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.fisglobal.com/about-us/media-room/press-release/2026/barclays-and-fis-extend-partnership-supporting-bank-online-deposits-growth",
+      "sourceDate": "2026-04",
+      "note": "Barclays US Consumer Bank: core banking for online deposits (multi-year extension)."
+    },
+    {
+      "id": "visa",
+      "name": "Visa",
+      "websiteUrl": "https://www.visa.com",
+      "category": "cards",
+      "sourceUrl": "https://www.mynewsdesk.com/uk/visa/pressreleases/barclays-and-visa-extend-partnership-to-bring-customers-next-gen-payment-experiences-and-shape-the-future-of-payments-3413006",
+      "sourceDate": "2025-10",
+      "note": "Barclays group: card issuing and acquiring network partner in the UK and US (multi-year agreement)."
+    },
+    {
+      "id": "transfermate",
+      "name": "TransferMate",
+      "websiteUrl": "https://www.transfermate.com",
+      "category": "payments",
+      "sourceUrl": "https://home.barclays/news/press-releases/2023/05/barclays-partners-with-transfermate-to-provide-an-international-/",
+      "sourceDate": "2023-05",
+      "note": "Barclays UK business clients: international receivables in 60+ currencies."
+    },
+    {
+      "id": "trade-ledger",
+      "name": "Trade Ledger",
+      "websiteUrl": "https://www.tradeledger.io",
+      "category": "digital-banking",
+      "sourceUrl": "https://home.barclays/news/press-releases/2023/05/barclays-invests-in-brand-new-working-capital-technology-for-cor/",
+      "sourceDate": "2023-05",
+      "note": "Barclays Corporate: working capital lending platform (three-year deal plus investment)."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ALFA-BANK",
+  "description": "ALFA-BANK is a retail bank headquartered in Russia. Its registered legal name is AO \"ALFA-BANK\". GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is ALFARUMMXXX and its Legal Entity Identifier (LEI) is 253400QWEQNERA6RJS29.",
   "legalName": "ALFA-BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ALFARUMMXXX"
+  "bic": "ALFARUMMXXX",
+  "legalEntityIdentifier": "253400QWEQNERA6RJS29"
 }

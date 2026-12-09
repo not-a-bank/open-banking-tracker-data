@@ -9,6 +9,7 @@
   "bankingGroup": true,
   "numberOfBanks": 9,
   "name": "DNB",
+  "description": "DNB is a universal bank headquartered in Oslo, Norway. Its registered legal name is DNB BANK ASA. Its legal form is Allmennaksjeselskap. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is DNBANOKK and its Legal Entity Identifier (LEI) is 549300GKFG0RYRRQ1414.",
   "legalName": "DNB ASA",
   "ipoStatus": "public",
   "stockSymbol": null,
@@ -258,7 +259,71 @@
   "fca": "001b000000MfJO3AAN",
   "alumni": [],
   "articles": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "tietoevry",
+      "name": "Tietoevry Banking Payment Initiation (PIN) platform",
+      "websiteUrl": "https://www.tietoevry.com",
+      "category": "payments",
+      "sourceUrl": "https://www.tieto.com/en/newsroom/press-releases/2025/dnb-extends-partnership-with-tietoevry-banking-to-modernise-its-payment-infrastructure/",
+      "sourceDate": "2025-11",
+      "note": "DNB Bank ASA; domestic payments moving from RBS to PIN 2026-2027; Tietoevry also runs core bank infrastructure (2021-06 agreement)."
+    },
+    {
+      "id": "ncino",
+      "name": "nCino Commercial Lending",
+      "websiteUrl": "https://www.ncino.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.ncino.com/news/dnb-selects-ncino-modernise-corporate-lending-nordics",
+      "sourceDate": "2026-07",
+      "note": "DNB; corporate lending live, SME lending next; Deloitte implemented."
+    },
+    {
+      "id": "nice-actimize",
+      "name": "NICE Actimize X-Sight",
+      "websiteUrl": "https://www.niceactimize.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.nice.com/press-releases/nice-actimize-x-sight-enterprise-cloud-solutions-selected-by-dnb-norway",
+      "sourceDate": "2026-06",
+      "note": "DNB Bank ASA; SAM, IFM, screening and case management, Infosys as integrator."
+    },
+    {
+      "id": "fenergo",
+      "name": "Fenergo CLM",
+      "websiteUrl": "https://www.fenergo.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.fenergo.com/newsroom/dnb-bank-asa-selects-fenergo-to-streamline-group-wide-kyc-and-client-onboarding",
+      "sourceDate": "2021-10",
+      "note": "DNB Bank ASA; group-wide KYC/AML and client onboarding."
+    },
+    {
+      "id": "stacc",
+      "name": "Stacc mortgage platform",
+      "websiteUrl": "https://www.stacc.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.stacc.com/news/dnb-set-to-revolutionize-mortgages-in-norway-powered-by-stacc",
+      "sourceDate": "2025-12",
+      "note": "DNB and Sbanken; new digital mortgage platform."
+    },
+    {
+      "id": "worldline",
+      "name": "Worldline Swift Service Bureau (TIPS connectivity)",
+      "websiteUrl": "https://worldline.com",
+      "category": "payments",
+      "sourceUrl": "https://worldline.com/en/home/top-navigation/media-relations/press-release/worldline-partners-with-dnb-bank-asa-to-enable-swift-connectivity-to-target-instant-payment-settlement",
+      "sourceDate": "2025-02",
+      "note": "DNB Bank ASA; Swift connectivity to TARGET Instant Payment Settlement."
+    },
+    {
+      "id": "infosys",
+      "name": "Infosys Finacle",
+      "websiteUrl": "https://www.finacle.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.infosys.com/newsroom/press-releases/2025/collaboration-accelerate-digital-transformation.html",
+      "sourceDate": "2025-05",
+      "note": "DNB; extended collaboration citing Finacle platform for phased legacy and lending modernisation (scope not detailed)."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,
@@ -275,5 +340,6 @@
   "platforms": [],
   "awards": [],
   "bic": "DNBANOKK",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/dnb"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/dnb",
+  "legalEntityIdentifier": "549300GKFG0RYRRQ1414"
 }

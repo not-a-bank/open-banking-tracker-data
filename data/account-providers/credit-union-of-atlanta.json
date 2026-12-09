@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "CREDIT UNION OF ATLANTA",
+  "description": "Credit Union of Atlanta is a state-chartered, federally insured credit union headquartered in Atlanta, Georgia. It was organized in 1928. It reported total assets of about $79 million, 14,371 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #67383).",
   "legalName": "CREDIT UNION OF ATLANTA",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

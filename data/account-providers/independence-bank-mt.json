@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Independence Bank (MT)",
+  "description": "Independence Bank (MT) is a state-chartered commercial bank headquartered in Havre, Montana. FDIC records date its establishment to 1973. Its holding company is Montana Security Inc. It reported total assets of about $1.5 billion and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #20989).",
   "legalName": "Independence Bank (MT)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

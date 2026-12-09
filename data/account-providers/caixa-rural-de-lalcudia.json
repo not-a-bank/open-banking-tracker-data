@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Caixa Rural de L'Alcudia",
+  "description": "Caixa Rural de L'Alcudia is a retail bank headquartered in Alcúdia, l', Spain. Its registered legal name is CAIXA RURAL DE L ALCUDIA S COOP V DE CREDITO. Its legal form is Cooperativa de Credito. GLEIF lists 1985 as its creation date. Its SWIFT/BIC code is BCOEESMM096 and its Legal Entity Identifier (LEI) is 95980020140005551293.",
   "legalName": "Caixa Rural de L'Alcudia",
   "verified": false,
   "status": "live",
@@ -27,10 +28,12 @@
     "lunchflow",
     "synci",
     "wealthreader",
+    "yaxi",
     "zenith"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BCOEESMM096"
+  "bic": "BCOEESMM096",
+  "legalEntityIdentifier": "95980020140005551293"
 }

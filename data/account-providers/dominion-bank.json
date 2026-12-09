@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Dominion Bank",
+  "description": "Dominion Bank is a state-chartered commercial bank headquartered in Dallas, Texas. FDIC records date its establishment to 1911. Its holding company is Dominion Bancshares Inc. It reported total assets of about $644 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11934).",
   "legalName": "Dominion Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

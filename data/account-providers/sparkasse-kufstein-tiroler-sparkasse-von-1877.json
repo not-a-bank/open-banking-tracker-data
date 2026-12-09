@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SPARKASSE KUFSTEIN TIROLER SPARKASSE VON 1877",
+  "description": "Sparkasse Kufstein Tiroler Sparkasse von 1877 is a retail bank headquartered in Kufstein, Austria. Its legal form is Sparkasse. GLEIF lists 1980 as its creation date. Its ultimate parent company is ERSTE GROUP BANK AG. Its SWIFT/BIC code is SPKUAT22 and its Legal Entity Identifier (LEI) is 529900PMGP6HWEDQW939.",
   "legalName": "SPARKASSE KUFSTEIN TIROLER SPARKASSE VON 1877",
   "verified": false,
   "status": "live",
@@ -27,10 +28,12 @@
     "gocardless",
     "lunchflow",
     "synci",
+    "yaxi",
     "zenith"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SPKUAT22"
+  "bic": "SPKUAT22",
+  "legalEntityIdentifier": "529900PMGP6HWEDQW939"
 }

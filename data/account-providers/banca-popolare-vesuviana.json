@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banca Popolare Vesuviana",
+  "description": "Banca Popolare Vesuviana is a retail bank headquartered in Napoli, Italy. Its registered legal name is BANCA POPOLARE COMMERCIALE S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is POVEIT33 and its Legal Entity Identifier (LEI) is 815600CD21E818779138.",
   "legalName": "Banca Popolare Vesuviana",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "POVEIT33"
+  "bic": "POVEIT33",
+  "legalEntityIdentifier": "815600CD21E818779138"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Locorotondo",
+  "description": "BCC Locorotondo is a private bank headquartered in Locorotondo, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI LOCOROTONDO - CASSA RURALE ED ARTIGIANA - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1953 as its creation date. Its SWIFT/BIC code is CCRTIT2TLND and its Legal Entity Identifier (LEI) is 815600E5D92770C58275.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_locorotondo_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/99999.htm",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2TLND"
+  "bic": "CCRTIT2TLND",
+  "legalEntityIdentifier": "815600E5D92770C58275"
 }

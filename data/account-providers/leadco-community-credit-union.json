@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Leadco Community Credit Union",
+  "description": "Leadco Community Credit Union is a state-chartered, federally insured credit union headquartered in Farmington, Missouri. It was organized in 1953. It reported total assets of about $24 million, 3,086 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #67936).",
   "legalName": "Leadco Community Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

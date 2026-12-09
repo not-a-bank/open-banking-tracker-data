@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Washington County Bank",
+  "description": "Washington County Bank is a state-chartered commercial bank headquartered in Blair, Nebraska. FDIC records date its establishment to 1915. Its holding company is Blair Holdings Inc. It reported total assets of about $676 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #12241).",
   "legalName": "Washington County Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

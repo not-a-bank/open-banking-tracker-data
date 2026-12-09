@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Option Bank",
+  "description": "First Option Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Osawatomie, Kansas. FDIC records date its establishment to 1923. Its holding company is Osawatomie Agency Inc. the. It reported total assets of about $812 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4746).",
   "legalName": "First Option Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

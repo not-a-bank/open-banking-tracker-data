@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "TRUSTMARK NATIONAL BANK",
+  "description": "Trustmark National Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Jackson, Mississippi. FDIC records date its establishment to 1889. Its holding company is Trustmark Corp. It reported total assets of about $19.1 billion and 181 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4988).",
   "legalName": "TRUSTMARK NATIONAL BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

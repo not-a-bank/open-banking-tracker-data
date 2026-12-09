@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Eagle Bank",
+  "description": "Eagle Bank is a state-chartered savings institution headquartered in Everett, Massachusetts. FDIC records date its establishment to 1889. Its holding company is Eagle Bancorp MHC. It reported total assets of about $750 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #90191).",
   "legalName": "Eagle Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

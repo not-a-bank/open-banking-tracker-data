@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Oberberg eG",
+  "description": "Volksbank Oberberg eG is a universal bank headquartered in Wiehl, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1969 as its creation date. Its SWIFT/BIC code is GENODED1WIL and its Legal Entity Identifier (LEI) is 529900OSV01JOCMF4Z23.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-oberberg.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1WIL"
+  "bic": "GENODED1WIL",
+  "legalEntityIdentifier": "529900OSV01JOCMF4Z23"
 }

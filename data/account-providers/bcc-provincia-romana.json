@@ -8,9 +8,10 @@
   ],
   "status": "live",
   "name": "BCC Provincia Romana",
+  "description": "BCC Provincia Romana is a private bank headquartered in Riano, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DELLA PROVINCIA ROMANA - SOCIETA' CO OPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1966 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRLV0 and its Legal Entity Identifier (LEI) is 81560024665B1D101E77.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_provincia_romana_oauth_client_it.svg",
   "verified": false,
-  "websiteUrl": "http://www.bccformello.com",
+  "websiteUrl": "https://www.bccprovinciaromana.it/",
   "countryHQ": "IT",
   "countries": [
     "IT"
@@ -37,5 +38,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRLV0"
+  "bic": "ICRAITRRLV0",
+  "legalEntityIdentifier": "81560024665B1D101E77"
 }

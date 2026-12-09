@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Llano National Bank",
+  "description": "Llano National Bank is a nationally chartered commercial bank headquartered in Llano, Texas. FDIC records date its establishment to 1983. Its holding company is Hill Country Bancshares Inc. It reported total assets of about $294 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #24305).",
   "legalName": "Llano National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

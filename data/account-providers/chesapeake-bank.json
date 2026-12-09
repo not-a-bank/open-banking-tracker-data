@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Chesapeake Bank",
+  "description": "Chesapeake Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Kilmarnock, Virginia. FDIC records date its establishment to 1900. Its holding company is Chesapeake Financial Shares Inc. It reported total assets of about $1.7 billion and 19 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #6862).",
   "legalName": "Chesapeake Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "McCurtain County National Bank",
+  "description": "McCurtain County National Bank is a nationally chartered commercial bank headquartered in Broken Bow, Oklahoma. FDIC records date its establishment to 1982. Its holding company is Mccurtain County Bancshares Inc. It reported total assets of about $399 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #23798).",
   "legalName": "McCurtain County National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

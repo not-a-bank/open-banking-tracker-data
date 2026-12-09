@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Allianz Bank Financial Advisors",
+  "description": "Allianz Bank Financial Advisors is a universal bank headquartered in Milano, Italy. Its registered legal name is ALLIANZ BANK FINANCIAL ADVISORS S.P.A. Its legal form is Società per Azioni con Socio Unico. GLEIF lists 1989 as its creation date. Its ultimate parent company is Allianz SE (Germany). Its SWIFT/BIC code is BKRAITMM and its Legal Entity Identifier (LEI) is 529900T32UL0CP1FZA06.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/bg/allianz_bg.svg",
   "verified": false,
   "websiteUrl": "https://www.allianzbank.it",
@@ -34,5 +35,6 @@
     "salt-edge",
     "tink"
   ],
-  "bic": "BKRAITMM"
+  "bic": "BKRAITMM",
+  "legalEntityIdentifier": "529900T32UL0CP1FZA06"
 }

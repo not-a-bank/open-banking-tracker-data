@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "South Georgia Banking Company",
+  "description": "South Georgia Banking Company is a state-chartered commercial bank headquartered in Omega, Georgia. FDIC records date its establishment to 1937. Its holding company is South Georgia Bank Holding Co. It reported total assets of about $580 million and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #20198).",
   "legalName": "South Georgia Banking Company",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

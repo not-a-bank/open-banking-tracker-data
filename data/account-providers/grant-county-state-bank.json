@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Grant County State Bank",
+  "description": "Grant County State Bank is a state-chartered commercial bank headquartered in Swayzee, Indiana. FDIC records date its establishment to 1939. Its holding company is Grant County ST Bancshares EMP Stock Ownership Plan. It reported total assets of about $395 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15687).",
   "legalName": "Grant County State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

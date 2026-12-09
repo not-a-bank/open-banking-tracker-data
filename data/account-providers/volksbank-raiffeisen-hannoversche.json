@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Hannoversche Volksbank eG",
+  "description": "Hannoversche Volksbank eG is a universal bank headquartered in Hannover, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2006 as its creation date. Its SWIFT/BIC code is VOHADE2HXXX and its Legal Entity Identifier (LEI) is 529900MQJIQGD8N3YV53.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.hannoversche-volksbank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "VOHADE2HXXX"
+  "bic": "VOHADE2HXXX",
+  "legalEntityIdentifier": "529900MQJIQGD8N3YV53"
 }

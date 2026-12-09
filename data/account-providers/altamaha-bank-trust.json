@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Altamaha Bank & Trust",
+  "description": "Altamaha Bank & Trust is a state-chartered commercial bank headquartered in Vidalia, Georgia. FDIC records date its establishment to 1966. Its holding company is Altamaha Bancshares Inc. It reported total assets of about $340 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #19590).",
   "legalName": "Altamaha Bank & Trust",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

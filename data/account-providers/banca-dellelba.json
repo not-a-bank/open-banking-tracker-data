@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Dell'Elba",
+  "description": "Banca Dell'Elba is a private bank headquartered in Portoferraio, Italy. Its registered legal name is BANCA DELL'ELBA CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is ICRAITRRT40 and its Legal Entity Identifier (LEI) is 8156003073EAF2280026.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_dellelba_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bancaelba.it",
@@ -38,5 +39,6 @@
     "volt",
     "zenith"
   ],
-  "bic": "ICRAITRRT40"
+  "bic": "ICRAITRRT40",
+  "legalEntityIdentifier": "8156003073EAF2280026"
 }

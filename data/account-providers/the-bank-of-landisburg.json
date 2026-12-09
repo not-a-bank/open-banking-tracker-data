@@ -7,11 +7,12 @@
     "retail"
   ],
   "name": "The Bank of Landisburg",
+  "description": "The Bank of Landisburg is a state-chartered commercial bank and Federal Reserve member headquartered in Landisburg, Pennsylvania. FDIC records date its establishment to 1903. It reported total assets of about $429 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #90384).",
   "legalName": "The Bank of Landisburg",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/bankoflandisburg.com.ico",
-  "websiteUrl": "http://bankoflandisburg.com/default.aspx",
+  "websiteUrl": "https://bankoflandisburg.com/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

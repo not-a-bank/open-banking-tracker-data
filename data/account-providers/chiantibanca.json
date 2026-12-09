@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "ChiantiBanca",
+  "description": "ChiantiBanca is a private bank headquartered in Monteriggioni, Italy. Its registered legal name is CHIANTIBANCA - CREDITO COOPERATIVO - S.C. Its legal form is Società Cooperativa. GLEIF lists 2010 as its creation date. Its SWIFT/BIC code is ICRAITRRIP0 and its Legal Entity Identifier (LEI) is 5493001TFWOL7W94IZ53.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/chiantibanca_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/08673.htm",
@@ -37,5 +38,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRIP0"
+  "bic": "ICRAITRRIP0",
+  "legalEntityIdentifier": "5493001TFWOL7W94IZ53"
 }

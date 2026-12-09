@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Ober-Mörlen eG",
+  "description": "Volksbank Ober-Mörlen eG is a universal bank headquartered in Ober-Mörlen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1935 as its creation date. Its SWIFT/BIC code is GENODE51OBM and its Legal Entity Identifier (LEI) is 529900Z0C5X4H61UBM90.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-ober-moerlen.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE51OBM"
+  "bic": "GENODE51OBM",
+  "legalEntityIdentifier": "529900Z0C5X4H61UBM90"
 }

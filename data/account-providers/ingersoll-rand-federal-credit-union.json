@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Ingersoll-Rand Federal Credit Union",
+  "description": "Ingersoll-Rand Federal Credit Union is a federally chartered credit union headquartered in Sayre, Pennsylvania. It was organized in 1961. It reported total assets of about $124 million, 8,266 members and 2 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #14425).",
   "legalName": "Ingersoll-Rand Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

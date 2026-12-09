@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Watermark Bank",
+  "description": "Watermark Bank is a state-chartered commercial bank headquartered in Oklahoma City, Oklahoma. FDIC records date its establishment to 2019. It reported total assets of about $504 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #59148).",
   "legalName": "Watermark Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

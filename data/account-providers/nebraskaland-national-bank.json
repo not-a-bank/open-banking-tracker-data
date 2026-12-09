@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "NebraskaLand National Bank",
+  "description": "NebraskaLand National Bank is a state-chartered commercial bank and Federal Reserve member headquartered in North Platte, Nebraska. FDIC records date its establishment to 1998. Its holding company is Nebraskaland Financial Services Inc. It reported total assets of about $1.0 billion and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #34811).",
   "legalName": "NebraskaLand National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

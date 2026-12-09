@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Poppy Bank",
+  "description": "Poppy Bank is a state-chartered commercial bank headquartered in Santa Rosa, California. FDIC records date its establishment to 2005. Its holding company is Big Poppy Holdings Inc. It reported total assets of about $8.3 billion and 45 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57903).",
   "legalName": "Poppy Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

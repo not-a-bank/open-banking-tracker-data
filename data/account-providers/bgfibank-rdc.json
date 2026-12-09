@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BGFIBANK RDC",
+  "description": "BGFIBankRDC is a retail bank headquartered in Congo - Kinshasa. Its legal form is Public Limited Company. GLEIF lists 2014 as its creation date. Its SWIFT/BIC code is BGFICDKIXXX and its Legal Entity Identifier (LEI) is 2549003DQM32MSKUQD91.",
   "legalName": "BGFIBANK RDC",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BGFICDKIXXX"
+  "bic": "BGFICDKIXXX",
+  "legalEntityIdentifier": "2549003DQM32MSKUQD91"
 }

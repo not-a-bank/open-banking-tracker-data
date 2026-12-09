@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Credem - Credito Emiliano Privati e Famiglie",
+  "description": "Credem - Credito Emiliano Privati e Famiglie is a private bank headquartered in Reggio Emilia, Italy. Its registered legal name is CREDITO EMILIANO S.P.A. ABBREVIABILE IN CREDEMBANCA E IN CREDEM. Its legal form is Società Per Azioni. GLEIF lists 1973 as its creation date. Its ultimate parent company is \"CREDITO EMILIANO HOLDING SOCIETA' PER AZIONI\". Its SWIFT/BIC code is BACRIT22 and its Legal Entity Identifier (LEI) is 8156004B244AA70DE787.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/credito_valtellinese_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.credem.it",
@@ -34,5 +35,6 @@
     "plaid",
     "salt-edge"
   ],
-  "bic": "BACRIT22"
+  "bic": "BACRIT22",
+  "legalEntityIdentifier": "8156004B244AA70DE787"
 }

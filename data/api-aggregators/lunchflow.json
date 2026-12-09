@@ -2,21 +2,26 @@
   "id": "lunchflow",
   "label": "Lunch Flow",
   "website": "https://www.lunchflow.app/",
-  "iconUrl": "https://res.cloudinary.com/apideck/icons/lunchflow",
+  "iconUrl": "https://res.cloudinary.com/apideck/image/upload/icons/lunchflow.png",
   "twitter": null,
-  "developerPortalUrl": "https://docs.lunchflow.app/introduction",
+  "developerPortalUrl": "https://www.lunchflow.app/docs/guides/get-started/welcome",
   "countryHQ": "GB",
   "mcpServer": {
     "type": "local",
     "transport": "stdio",
     "npmPackage": "@lunchflow/mcp",
     "command": "npx",
-    "args": ["-y", "@lunchflow/mcp"],
-    "env": ["LUNCHFLOW_API_KEY"],
+    "args": [
+      "-y",
+      "@lunchflow/mcp"
+    ],
+    "env": [
+      "LUNCHFLOW_API_KEY"
+    ],
     "authType": "api_key",
-    "repositoryUrl": "https://github.com/lunchflow/mcp",
-    "documentationUrl": "https://docs.lunchflow.app/destinations/mcp",
-    "smitheryUrl": "https://smithery.ai/server/@lunchflow/mcp",
+    "repositoryUrl": null,
+    "documentationUrl": "https://www.lunchflow.app/docs/guides/destinations/mcp",
+    "smitheryUrl": null,
     "tools": [
       "lunchflow_list_accounts",
       "lunchflow_get_account_transactions",
@@ -81,13 +86,13 @@
       "VN"
     ]
   },
-  "lastUpdated": "2026-02-02T16:59:19.388Z",
+  "lastUpdated": "2026-12-08T21:12:16.752Z",
   "coverage": {
     "total": 43,
     "byUpstream": {
       "gocardless": 31,
       "mx": 0,
-      "mastercard-open-banking": 0,
+      "mastercard-open-banking": 3,
       "pluggy": 2,
       "akahu": 1,
       "finverse": 6,

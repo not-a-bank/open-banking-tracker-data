@@ -7,11 +7,12 @@
     "credit-union"
   ],
   "name": "Long Beach Firemen's Credit Union",
+  "description": "Long Beach Firemen's Credit Union is a state-chartered, federally insured credit union headquartered in Long Beach, California. It was organized in 1936. It reported total assets of about $201 million, 3,221 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #67921).",
   "legalName": "Long Beach Firemen's Credit Union",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.netit.financial-net.com.ico",
-  "websiteUrl": "https://www.netit.financial-net.com/lbfcu/cgi-bin/ebs",
+  "websiteUrl": "https://www.lbfcu.org/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

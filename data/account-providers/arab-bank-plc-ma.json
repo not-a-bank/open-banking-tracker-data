@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ARAB BANK PLC",
+  "description": "ARAB BANK PLC is the Morocco office of ARAB BANK, which is headquartered in Amman, Jordan. Its SWIFT/BIC code is ARABMAMCXXX. The Legal Entity Identifier (LEI) of ARAB BANK is 5493001JH4LYPQTBQP79.",
   "legalName": "ARAB BANK PLC",
   "verified": false,
   "status": "live",
@@ -22,9 +23,12 @@
   "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [],
-  "apiAggregators": ["sahl"],
+  "apiAggregators": [
+    "sahl"
+  ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ARABMAMCXXX"
+  "bic": "ARABMAMCXXX",
+  "legalEntityIdentifier": "5493001JH4LYPQTBQP79"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sallie Mae",
+  "description": "Sallie Mae is a state-chartered commercial bank headquartered in Salt Lake City, Utah. FDIC records date its establishment to 2005. It reported total assets of about $28.9 billion and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #58177).",
   "legalName": "Sallie Mae",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

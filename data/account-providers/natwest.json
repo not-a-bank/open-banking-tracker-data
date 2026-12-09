@@ -32,7 +32,8 @@
   "compliance": [
     {
       "regulation": "OB",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://openbanking.atlassian.net/wiki/spaces/AD/pages/1189478874/Natwest+Group+PLC+NatWest+RBS+Ulster+Bank"
     }
   ],
   "sandbox": {
@@ -179,7 +180,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "OBIE"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "banked",
@@ -188,7 +191,7 @@
     "equensworldline",
     "fena",
     "finexer",
-    "friendlyscore",
+    "planky",
     "gocardless",
     "klarna",
     "lunchflow",
@@ -236,10 +239,58 @@
   "articles": [],
   "stack": [
     {
-      "id": "cogo-co",
+      "id": "amazon-web-services",
+      "name": "AWS",
+      "websiteUrl": "https://aws.amazon.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/ai-and-data/2025/jul/natwest-group-to-accelerate-bank-wide-data-and-ai-transformation.html",
+      "sourceDate": "2025-07",
+      "note": "NatWest Group five-year data and AI programme with AWS and Accenture; AWS relationship since at least 2022."
+    },
+    {
+      "id": "icon-solutions",
+      "name": "Icon Payments Framework",
+      "websiteUrl": "https://iconsolutions.com",
+      "category": "payments",
+      "sourceUrl": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/enterprise/2023/sep/natwest-adopts-low-code-approach-for-payments-modernisation.html",
+      "sourceDate": "2023-09",
+      "note": "NatWest: SEPA and SEPA Instant processing engine, ISO 20022 payments modernisation."
+    },
+    {
+      "id": "ibm",
+      "name": "IBM watsonx",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/innovation-and-partnerships/2023/nov/natwest-and-ibm-collaborateon-generative-ai-initiative-to-enhanc.html",
+      "sourceDate": "2023-11",
+      "note": "NatWest: generative AI for the Cora+ virtual assistant."
+    },
+    {
+      "id": "surepay",
+      "name": "SurePay Confirmation of Payee",
+      "websiteUrl": "https://surepay.nl",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.finextra.com/pressarticle/103838/surepay-and-natwest-group-extend-agreement-for-confirmation-of-payee",
+      "sourceDate": "2025-01",
+      "note": "NatWest Group: Confirmation of Payee name checking, renewed in 2025."
+    },
+    {
+      "id": "bottomline",
+      "name": "Bottomline Confirmation of Payee",
+      "websiteUrl": "https://www.bottomline.com",
+      "category": "payments",
+      "sourceUrl": "https://www.globenewswire.com/news-release/2022/04/05/2416262/28640/en/NatWest-Group-partners-with-Bottomline-to-reduce-payment-fraud.html",
+      "sourceDate": "2022-04",
+      "note": "NatWest Group: CoP SaaS for its agency bank customers."
+    },
+    {
+      "id": "cogo",
       "name": "CoGo",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1633578163/icons/cogo-co.jpg",
-      "websiteUrl": "https://cogo.co/"
+      "websiteUrl": "https://www.cogo.co",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.natwestgroup.com/news-and-insights/news-room/press-releases/climate/2021/jul/natwest-to-launch-free-carbon-footprint-tracker-to-app-users.html",
+      "sourceDate": "2021-07",
+      "note": "NatWest mobile app carbon footprint tracker; CoGo is still named in the NatWest mobile banking terms."
     }
   ],
   "thirdPartyBankingLicense": null,

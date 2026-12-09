@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Caja Rural de Villamalea",
+  "description": "Caja Rural de Villamalea is a retail bank headquartered in Villamalea, Spain. Its registered legal name is CAJA RURAL DE VILLAMALEA SOCIEDAD COOPERATIVA DE CREDITO AGRARIO DE CASTILLA LA MANCHA. Its legal form is Cooperativa de Credito. GLEIF lists 1960 as its creation date. Its SWIFT/BIC code is BCOEESMM144 and its Legal Entity Identifier (LEI) is 95980020140005977802.",
   "legalName": "Caja Rural de Villamalea",
   "verified": false,
   "status": "live",
@@ -24,10 +25,12 @@
   "apiProducts": [],
   "apiAggregators": [
     "volt",
-    "wealthreader"
+    "wealthreader",
+    "yaxi"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BCOEESMM144"
+  "bic": "BCOEESMM144",
+  "legalEntityIdentifier": "95980020140005977802"
 }

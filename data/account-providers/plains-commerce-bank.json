@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Plains Commerce Bank",
+  "description": "Plains Commerce Bank is a state-chartered commercial bank headquartered in Sioux Falls, South Dakota. FDIC records date its establishment to 1931. Its holding company is Plains Commerce Financial Inc. It reported total assets of about $1.3 billion and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1678).",
   "legalName": "Plains Commerce Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

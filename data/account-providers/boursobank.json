@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BoursoBank",
+  "description": "BoursoBank is a retail bank headquartered in Boulogne-Billancourt, France. Its registered legal name is BOURSORAMA. Its legal form is SA à conseil d'administration (s.a.i.). GLEIF lists 1989 as its creation date. Its ultimate parent company is SOCIETE GENERALE. Its SWIFT/BIC code is BOUSFRPP and its Legal Entity Identifier (LEI) is 9695003SJ7Z9C9HIGV14.",
   "legalName": "BoursoBank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BOUSFRPP"
+  "bic": "BOUSFRPP",
+  "legalEntityIdentifier": "9695003SJ7Z9C9HIGV14"
 }

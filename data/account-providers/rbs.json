@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Royal Bank of Scotland",
+  "description": "Royal Bank of Scotland is a private bank headquartered in Edinburgh, the United Kingdom. Its registered legal name is THE ROYAL BANK OF SCOTLAND PUBLIC LIMITED COMPANY. Its legal form is Public Limited Company. GLEIF lists 1983 as its creation date. Its ultimate parent company is NATWEST GROUP PLC. Its SWIFT/BIC code is RBOSGB2L and its Legal Entity Identifier (LEI) is 549300WHU4EIHRP28H10.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/gb/rbs_oauth_client_gb.svg",
   "verified": false,
   "websiteUrl": "https://personal.rbs.co.uk",
@@ -37,5 +38,6 @@
     "salt-edge",
     "volt"
   ],
-  "bic": "RBOSGB2L"
+  "bic": "RBOSGB2L",
+  "legalEntityIdentifier": "549300WHU4EIHRP28H10"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "New Era Bank",
+  "description": "New Era Bank is a state-chartered commercial bank headquartered in Fredericktown, Missouri. FDIC records date its establishment to 1934. Its holding company is New ERA Bancorp Inc. It reported total assets of about $449 million and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #14546).",
   "legalName": "New Era Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

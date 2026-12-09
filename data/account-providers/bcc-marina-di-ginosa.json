@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Marina di Ginosa",
+  "description": "BCC Marina di Ginosa is a private bank headquartered in Ginosa, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI MARINA DI GINOSA (TA) SOCIETA' CO PERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1966 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRJ40 and its Legal Entity Identifier (LEI) is 8156007B86A3EABEF937.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_marina_di_ginosa_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/99999.htm",
@@ -34,5 +35,6 @@
     "salt-edge",
     "volt"
   ],
-  "bic": "ICRAITRRJ40"
+  "bic": "ICRAITRRJ40",
+  "legalEntityIdentifier": "8156007B86A3EABEF937"
 }

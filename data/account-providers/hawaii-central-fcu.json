@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Hawaii Central FCU",
+  "description": "Hawaii Central FCU is a federally chartered credit union headquartered in Honolulu, Hawaii. It was organized in 1937. It reported total assets of about $308 million, 16,211 members and 3 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #24839).",
   "legalName": "Hawaii Central FCU",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

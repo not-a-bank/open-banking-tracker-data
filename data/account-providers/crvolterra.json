@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cassa di Risparmio di Volterra",
+  "description": "Cassa di Risparmio di Volterra is a private bank headquartered in Volterra, Italy. Its registered legal name is CASSA DI RISPARMIO DI VOLTERRA - S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is CRVOIT3VXXX and its Legal Entity Identifier (LEI) is 815600B6B356EC776E54.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/crvolterra_it.svg",
   "verified": false,
   "websiteUrl": "https://www.crvolterra.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CRVOIT3VXXX"
+  "bic": "CRVOIT3VXXX",
+  "legalEntityIdentifier": "815600B6B356EC776E54"
 }

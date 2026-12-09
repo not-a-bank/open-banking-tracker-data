@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Magnetiq Bank",
+  "description": "Magnetiq Bank is a retail bank headquartered in Riga, Latvia. Its registered legal name is MAGNETIQ BANK, AS. Its legal form is Akciju sabiedrība. GLEIF lists 2008 as its creation date. Its ultimate parent company is Signet Bank AS. Its SWIFT/BIC code is LAPBLV2X and its Legal Entity Identifier (LEI) is 259400YE9CCQBVY41L71.",
   "legalName": "Magnetiq Bank",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "LAPBLV2X"
+  "bic": "LAPBLV2X",
+  "legalEntityIdentifier": "259400YE9CCQBVY41L71"
 }

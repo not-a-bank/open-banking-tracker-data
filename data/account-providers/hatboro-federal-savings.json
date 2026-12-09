@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Hatboro Federal Savings",
+  "description": "Hatboro Federal Savings is a state-chartered savings bank headquartered in Hatboro, Pennsylvania. FDIC records date its establishment to 1941. It reported total assets of about $596 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #30155).",
   "legalName": "Hatboro Federal Savings",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

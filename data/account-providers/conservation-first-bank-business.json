@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Conservation First Bank - Business",
+  "description": "Conservation First Bank is a state-chartered commercial bank headquartered in Benton, Wisconsin. FDIC records date its establishment to 1894. Its holding company is BSB Community Bancorp Inc. It reported total assets of about $139 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #14316).",
   "legalName": "Conservation First Bank - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

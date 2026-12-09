@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Investment Savings Bank - Internet Banking",
+  "description": "Investment Savings Bank is a state-chartered savings institution headquartered in Altoona, Pennsylvania. FDIC records date its establishment to 1939. It reported total assets of about $105 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #30121).",
   "legalName": "Investment Savings Bank - Internet Banking",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

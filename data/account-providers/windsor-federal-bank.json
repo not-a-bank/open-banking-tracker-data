@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Windsor Federal Bank",
+  "description": "Windsor Federal Bank is a state-chartered savings and loan association headquartered in Windsor, Connecticut. FDIC records date its establishment to 1935. Its holding company is Windsor Federal MHC. It reported total assets of about $905 million and 11 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #29632).",
   "legalName": "Windsor Federal Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

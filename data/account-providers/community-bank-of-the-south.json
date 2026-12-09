@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Community Bank of the South",
+  "description": "Community Bank of the South is a state-chartered commercial bank headquartered in Merritt Island, Florida. FDIC records date its establishment to 1999. Its holding company is Cbos Bankshares Inc. It reported total assets of about $256 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #35212).",
   "legalName": "Community Bank of the South",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

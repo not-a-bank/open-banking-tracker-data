@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Atlantic Union Bank",
+  "description": "Atlantic Union Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Richmond, Virginia. FDIC records date its establishment to 1997. Its holding company is Atlantic Union Bankshares Corp. It reported total assets of about $38.3 billion and 185 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #34589).",
   "legalName": "Atlantic Union Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

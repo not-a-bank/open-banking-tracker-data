@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Louisiana Catholic Federal Credit Union",
+  "description": "Louisiana Catholic Federal Credit Union is a federally chartered credit union headquartered in Shreveport, Louisiana. It was organized in 1951. It reported total assets of about $26 million, 2,296 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #7331).",
   "legalName": "Louisiana Catholic Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

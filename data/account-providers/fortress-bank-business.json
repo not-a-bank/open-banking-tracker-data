@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Fortress Bank - Business",
+  "description": "Fortress Bank is a state-chartered commercial bank headquartered in Peoria, Illinois. FDIC records date its establishment to 1904. Its holding company is Fortress Bancorp Inc. It reported total assets of about $867 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #9632).",
   "legalName": "Fortress Bank - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

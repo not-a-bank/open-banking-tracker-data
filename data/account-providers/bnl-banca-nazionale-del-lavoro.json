@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BNL (Banca Nazionale del Lavoro)",
+  "description": "BNL (Banca Nazionale del Lavoro) is a retail bank headquartered in Roma, Italy. Its registered legal name is BANCA NAZIONALE DEL LAVORO S.P.A. O IN FORMA CONTRATTA BNL S.P.A. Its legal form is Società Per Azioni. GLEIF lists 2007 as its creation date. Its ultimate parent company is BNP PARIBAS (France). Its SWIFT/BIC code is BNLIITRRXXX and its Legal Entity Identifier (LEI) is UI802FYJ52XDB7N4KN18.",
   "legalName": "BNL (Banca Nazionale del Lavoro)",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BNLIITRRXXX"
+  "bic": "BNLIITRRXXX",
+  "legalEntityIdentifier": "UI802FYJ52XDB7N4KN18"
 }

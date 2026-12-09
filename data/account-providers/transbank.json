@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "TRANSBANK",
+  "description": "TRANSBANK is a retail bank headquartered in Ulaanbaatar, Mongolia. Its registered legal name is TRANSPORT AND DEVELOPMENT BANK. GLEIF lists 2006 as its creation date. Its SWIFT/BIC code is TBOMMNUBXXX and its Legal Entity Identifier (LEI) is 549300YUNM20D1LAQX96.",
   "legalName": "TRANSBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "TBOMMNUBXXX"
+  "bic": "TBOMMNUBXXX",
+  "legalEntityIdentifier": "549300YUNM20D1LAQX96"
 }

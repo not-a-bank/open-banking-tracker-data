@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Frontier Bank of Texas",
+  "description": "Frontier Bank of Texas is a state-chartered commercial bank headquartered in Elgin, Texas. FDIC records date its establishment to 2007. Its holding company is Frontier Community Bancshares Inc. It reported total assets of about $1.1 billion and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58509).",
   "legalName": "Frontier Bank of Texas",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

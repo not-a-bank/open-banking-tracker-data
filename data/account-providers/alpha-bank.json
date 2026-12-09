@@ -9,6 +9,7 @@
   "bankingGroup": true,
   "numberOfBanks": 5,
   "name": "Alpha Bank",
+  "description": "Alpha Bank is a universal bank headquartered in Athens, Greece. Its registered legal name is ALPHA BANK S.A. GLEIF lists 2021 as its creation date. Its SWIFT/BIC code is CRBAGRAA and its Legal Entity Identifier (LEI) is 213800DBQIB6VBNU5C64.",
   "legalName": "Alpha Bank S.A.",
   "ipoStatus": "public",
   "stockSymbol": "Athens:ALPHA",
@@ -123,7 +124,71 @@
   "fca": "001b000000MfFTuAAN",
   "alumni": [],
   "articles": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "red-hat",
+      "name": "Red Hat OpenShift private cloud",
+      "websiteUrl": "https://www.redhat.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.dynatrace.com/partners/stories/performance-technologies/",
+      "sourceDate": "2024-03",
+      "note": "Alpha Bank Greece; core banking system migrated to an OpenShift private cloud in 2022, monitored with Dynatrace."
+    },
+    {
+      "id": "nexi",
+      "name": "Nexi Payments Greece",
+      "websiteUrl": "https://www.nexigroup.com",
+      "category": "payments",
+      "sourceUrl": "https://www.nexigroup.com/content/dam/corp/downloads/investors/financial-press-releases/2022/2022-07-04-pr-nexi-alpha-bank.pdf",
+      "sourceDate": "2022-07",
+      "note": "Alpha Bank carved out merchant acquiring into Nexi Payments Greece (Nexi 51%); Alpha distributes."
+    },
+    {
+      "id": "visa",
+      "name": "Visa",
+      "websiteUrl": "https://www.visa.com",
+      "category": "cards",
+      "sourceUrl": "https://www.alpha.gr/-/media/AlphaGr/Files/Group/Press-Releases/2025/20250522-deltio-typou-en.pdf",
+      "sourceDate": "2025-05",
+      "note": "Alpha Bank; multi-year exclusive strategic card partnership (seen in search result, PDF blocked direct fetch)."
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs ElevenAgents",
+      "websiteUrl": "https://elevenlabs.io",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.alpha.gr/-/media/AlphaGr/Files/Group/Press-Releases/2026/20260709-deltio-typou-en.pdf",
+      "sourceDate": "2026-07",
+      "note": "Alpha Bank Greece; AI voice assistant in call centre, rolling out to digital channels."
+    },
+    {
+      "id": "moveo-ai",
+      "name": "Moveo.ai chatbot",
+      "websiteUrl": "https://moveo.ai",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.alpha.gr/-/media/AlphaGr/Files/Group/Press-Releases/2026/20260709-deltio-typou-en.pdf",
+      "sourceDate": "2026-07",
+      "note": "Alpha Bank Greece; chatbot in e-banking and mobile banking."
+    },
+    {
+      "id": "antelop-now-entrust",
+      "name": "Antelop issuer wallet / TSP hub",
+      "websiteUrl": "https://www.entrust.com",
+      "category": "cards",
+      "sourceUrl": "https://thepaypers.com/payments/news/alpha-bank-upgrades-nfc-mobile-wallet",
+      "sourceDate": "2021-03",
+      "note": "Alpha Bank Greece; myAlpha Wallet NFC tokenisation (VTS/MDES)."
+    },
+    {
+      "id": "fico-via-printec",
+      "name": "FICO Siron Embargo",
+      "websiteUrl": "https://www.fico.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://blog.printecgroup.com/printec-and-alpha-bank-implement-instant-payments-ensuring-money-transfer-and-availability-in-0.7-seconds",
+      "sourceDate": "2021-03",
+      "note": "Alpha Bank Greece; real-time sanctions screening for SEPA instant payments, implemented by Printec."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,
@@ -140,5 +205,6 @@
   "platforms": [],
   "awards": [],
   "bic": "CRBAGRAA",
-  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/alpha-bank"
+  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/alpha-bank",
+  "legalEntityIdentifier": "213800DBQIB6VBNU5C64"
 }

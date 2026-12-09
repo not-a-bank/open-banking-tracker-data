@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Peoples National Bank of Checotah",
+  "description": "Peoples National Bank of Checotah is a nationally chartered commercial bank headquartered in Checotah, Oklahoma. FDIC records date its establishment to 1911. Its holding company is Peoples National Bancshares Checotah. It reported total assets of about $168 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4059).",
   "legalName": "Peoples National Bank of Checotah",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

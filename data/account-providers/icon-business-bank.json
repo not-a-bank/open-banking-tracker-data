@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Icon Business Bank",
+  "description": "Icon Business Bank is a state-chartered commercial bank headquartered in Riverside, California. FDIC records date its establishment to 2023. Its holding company is Icon Bancorp. It reported total assets of about $178 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #59314).",
   "legalName": "Icon Business Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

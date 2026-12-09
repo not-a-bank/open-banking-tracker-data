@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Century Heritage Federal Credit Union",
+  "description": "Century Heritage Federal Credit Union is a federally chartered credit union headquartered in Pittsburgh, Pennsylvania. It was organized in 1936. It reported total assets of about $289 million, 19,041 members and 6 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #1352).",
   "legalName": "Century Heritage Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

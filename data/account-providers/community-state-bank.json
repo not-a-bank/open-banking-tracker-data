@@ -7,11 +7,12 @@
     "retail"
   ],
   "name": "Community State Bank",
+  "description": "Community State Bank is a state-chartered commercial bank headquartered in Brook, Indiana. FDIC records date its establishment to 1931. It reported total assets of about $164 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8067).",
   "legalName": "Community State Bank",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.communitystatebank.com.ico",
-  "websiteUrl": "http://www.communitystatebank.com/index.htm",
+  "websiteUrl": "https://www.communitystatebank.com",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

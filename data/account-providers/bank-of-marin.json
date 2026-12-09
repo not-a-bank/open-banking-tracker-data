@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANK OF MARIN",
+  "description": "Bank of Marin is a state-chartered commercial bank headquartered in Novato, California. FDIC records date its establishment to 1990. Its holding company is Bank of Marin Bancorp. It reported total assets of about $3.9 billion and 29 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #32779).",
   "legalName": "BANK OF MARIN",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

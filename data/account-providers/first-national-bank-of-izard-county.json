@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First National Bank of Izard County",
+  "description": "First National Bank of Izard County is a nationally chartered commercial bank headquartered in Calico Rock, Arkansas. FDIC records date its establishment to 1914. Its holding company is Wyatt Bancshares Inc. It reported total assets of about $236 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11252).",
   "legalName": "First National Bank of Izard County",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

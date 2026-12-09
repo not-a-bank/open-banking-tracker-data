@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Juniata Valley Bank",
+  "description": "Juniata Valley Bank is a state-chartered commercial bank headquartered in Mifflintown, Pennsylvania. FDIC records date its establishment to 1867. Its holding company is Juniata Valley Financial Corp. It reported total assets of about $912 million and 15 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #7614).",
   "legalName": "Juniata Valley Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

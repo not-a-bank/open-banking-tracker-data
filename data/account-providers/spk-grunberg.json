@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Grünberg",
+  "description": "SPK Grünberg is a universal bank headquartered in Grünberg, Germany. Its registered legal name is Sparkasse Grünberg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1GRU and its Legal Entity Identifier (LEI) is 529900VHCXYMDIQIM016.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-gruenberg.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1GRU"
+  "bic": "HELADEF1GRU",
+  "legalEntityIdentifier": "529900VHCXYMDIQIM016"
 }

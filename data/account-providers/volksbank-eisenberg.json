@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Eisenberg",
+  "description": "Volksbank Eisenberg is a retail bank headquartered in Eisenberg, Germany. Its registered legal name is Volksbank Eisenberg eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GENODEF1ESN and its Legal Entity Identifier (LEI) is 529900533THA1UQ2HY63.",
   "legalName": "Volksbank Eisenberg",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1ESN"
+  "bic": "GENODEF1ESN",
+  "legalEntityIdentifier": "529900533THA1UQ2HY63"
 }

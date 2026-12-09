@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Mittleres Erzgebirge eG",
+  "description": "Volksbank Mittleres Erzgebirge eG is a universal bank headquartered in Olbernhau, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is GENODEF1MBG and its Legal Entity Identifier (LEI) is 529900Z3LP6QDJ130952.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-mittleres-erzgebirge.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1MBG"
+  "bic": "GENODEF1MBG",
+  "legalEntityIdentifier": "529900Z3LP6QDJ130952"
 }

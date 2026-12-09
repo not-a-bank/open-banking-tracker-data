@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First National Bank of Quitaque",
+  "description": "First National Bank of Quitaque is a nationally chartered commercial bank headquartered in Quitaque, Texas. FDIC records date its establishment to 1920. Its holding company is Quitaque National Corp. It reported total assets of about $162 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3401).",
   "legalName": "First National Bank of Quitaque",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SPARKASSE DORTMUND",
+  "description": "Sparkasse Dortmund is a retail bank headquartered in Dortmund, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1953 as its creation date. Its SWIFT/BIC code is DORTDE33XXX and its Legal Entity Identifier (LEI) is 5299007TYCG4X9DYNJ21.",
   "legalName": "SPARKASSE DORTMUND",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "DORTDE33XXX"
+  "bic": "DORTDE33XXX",
+  "legalEntityIdentifier": "5299007TYCG4X9DYNJ21"
 }

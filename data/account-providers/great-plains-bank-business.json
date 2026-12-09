@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Great Plains Bank - Business",
+  "description": "Great Plains Bank is a state-chartered commercial bank headquartered in Eureka, South Dakota. FDIC records date its establishment to 1920. Its holding company is Great Plains Bank Corp. It reported total assets of about $149 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #505).",
   "legalName": "Great Plains Bank - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

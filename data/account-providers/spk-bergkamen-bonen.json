@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Bergkamen-Bönen",
+  "description": "SPK Bergkamen-Bönen is a universal bank headquartered in Bergkamen, Germany. Its registered legal name is Zweckverbandssparkasse der Stadt Bergkamen und der Gemeinde Bönen (Sparkasse Bergkamen-Bönen). Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADED1BGK and its Legal Entity Identifier (LEI) is 3912006M0FGCBALA4U22.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-bergkamen-boenen.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1BGK"
+  "bic": "WELADED1BGK",
+  "legalEntityIdentifier": "3912006M0FGCBALA4U22"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "VIKING",
+  "description": "\"Vikingbank\" is a retail bank headquartered in Russia. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is VKNGRU2PXXX and its Legal Entity Identifier (LEI) is 253400FBCYVAJS5W8Q06.",
   "legalName": "VIKING",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "VKNGRU2PXXX"
+  "bic": "VKNGRU2PXXX",
+  "legalEntityIdentifier": "253400FBCYVAJS5W8Q06"
 }

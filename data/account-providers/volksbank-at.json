@@ -5,7 +5,6 @@
   ],
   "bankType": [
     "universal",
-    "cooperative",
     "retail"
   ],
   "name": "Volksbank",
@@ -35,10 +34,9 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://www.volksbank.at/volksbanken-verbund/psd2-fuer-zahlungsdienstleister"
+    "status": "available"
   },
-  "developerPortalUrl": "https://www.volksbank.at/volksbanken-verbund/psd2-fuer-zahlungsdienstleister",
+  "developerPortalUrl": "https://www.volksbank.at/psd2",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
@@ -114,20 +112,39 @@
   ],
   "collections": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/de/app/vr-banking-classic/id477880832"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=de.fiducia.smartphone.android.banking.vr"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "accenture",
+      "name": "Accenture TiGital (ex-ARZ) banking platform and data centre",
+      "websiteUrl": "https://www.accenture.com",
+      "category": "core-banking",
+      "sourceUrl": "https://newsroom.accenture.com/news/2022/accenture-agrees-to-acquire-arz-in-austria-to-expand-banking-platform-as-a-service-capabilities-across-europe",
+      "sourceDate": "2022-06",
+      "note": "Volksbanken-Verbund; ARZ (core banking, data centre) moved to Accenture TiGital Dec 2022. 2025 annual report confirms Accenture as IT partner."
+    },
+    {
+      "id": "finangel",
+      "name": "finAngel financeManager",
+      "websiteUrl": "https://www.finangel.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.volksbank.at/zib/presse/2025/250911_finangel.page?vbbranch=verbund",
+      "sourceDate": "2025-09",
+      "note": "Volksbanken-Verbund; end-to-end digital securities advisory and processing."
+    },
+    {
+      "id": "psa-payment-service-austria",
+      "name": "PSA Payment Service Austria",
+      "websiteUrl": "https://www.psa.at",
+      "category": "payments",
+      "sourceUrl": "https://volksbankwien.at/ressourcen/zib/downloads/geschaeftsberichte/2026/20260818_Verbund_Halbjahresbericht_2026_Engl_bf_gesperrt.pdf",
+      "sourceDate": "2026-08",
+      "note": "Association of Volksbanks half-year report; clearing business with PSA."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,
@@ -154,8 +171,7 @@
     {
       "id": "sepa",
       "name": "SEPA",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1599720012/icons/sepa.png",
-      "websiteUrl": "https://ec.europa.eu/info/business-economy-euro/banking-and-finance/consumer-finance-and-payments/payment-services/single-euro-payments-area-sepa_en"
+      "icon": "https://res.cloudinary.com/apideck/image/upload/v1599720012/icons/sepa.png"
     }
   ],
   "platforms": [],

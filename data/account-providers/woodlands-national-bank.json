@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Woodlands National Bank",
+  "description": "Woodlands National Bank is a nationally chartered commercial bank headquartered in Hinckley, Minnesota. FDIC records date its establishment to 1908. Its holding company is Mille Lacs Bancorp Inc. It reported total assets of about $354 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1417).",
   "legalName": "Woodlands National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

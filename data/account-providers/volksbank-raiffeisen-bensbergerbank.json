@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Bensberger Bank eG",
+  "description": "Bensberger Bank eG is a universal bank headquartered in Bergisch Gladbach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1971 as its creation date. Its SWIFT/BIC code is GENODED1BGL and its Legal Entity Identifier (LEI) is 529900H4JD9LEALS6S16.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.bensbergerbank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1BGL"
+  "bic": "GENODED1BGL",
+  "legalEntityIdentifier": "529900H4JD9LEALS6S16"
 }

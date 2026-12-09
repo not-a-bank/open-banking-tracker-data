@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "PPF Banka",
+  "description": "PPF Banka is a retail bank headquartered in Praha 6, Czechia. Its registered legal name is PPF banka a.s. Its legal form is Akciová společnost. GLEIF lists 1992 as its creation date. Its ultimate parent company is AMALAR HOLDING s.r.o. Its SWIFT/BIC code is PMBPCZPPXXX and its Legal Entity Identifier (LEI) is 31570010000000036567.",
   "legalName": "PPF Banka",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "PMBPCZPPXXX"
+  "bic": "PMBPCZPPXXX",
+  "legalEntityIdentifier": "31570010000000036567"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Pilot Grove Savings Bank",
+  "description": "Pilot Grove Savings Bank is a state-chartered commercial bank headquartered in Pilot Grove, Iowa. FDIC records date its establishment to 1911. Its holding company is Pilot Grove SB Employee Stock Ownership Plan. It reported total assets of about $1.2 billion and 17 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #9100).",
   "legalName": "Pilot Grove Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -8,6 +8,7 @@
     "corporate"
   ],
   "name": "BNP Paribas Fortis",
+  "description": "BNP Paribas Fortis is a financial institution headquartered in Brussel, Belgium. Its legal form is Naamloze vennootschap. GLEIF lists 1934 as its creation date. Its ultimate parent company is BNP PARIBAS (France). Its SWIFT/BIC code is GEBABEBB and its Legal Entity Identifier (LEI) is KGCEPHLVVKVRZYO1T647.",
   "legalName": "BNP Paribas Fortis NV/SA",
   "ipoStatus": "private",
   "verified": false,
@@ -29,12 +30,12 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://www.hellobank.be/legal-notice/psd2-stats"
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://fr.community.bnpparibasfortis.be/discuzone-23/lancement-du-portail-open-banking-pour-les-fintechs-et-les-innovateurs-2092"
+    "status": "available"
   },
   "developerPortalUrl": "https://developer.bnpparibasfortis.com/",
   "openBankProjectUrl": null,
@@ -80,7 +81,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "STET"
+  ],
   "apiAggregators": [
     "bankingsdk",
     "banksync",
@@ -123,11 +126,54 @@
   "crunchbase": null,
   "github": null,
   "fca": null,
-  "articles": [
+  "articles": [],
+  "bic": "GEBABEBB",
+  "legalEntityIdentifier": "KGCEPHLVVKVRZYO1T647",
+  "stack": [
     {
-      "url": "https://fr.community.bnpparibasfortis.be/discuzone-23/lancement-du-portail-open-banking-pour-les-fintechs-et-les-innovateurs-2092",
-      "date": "2019-03-08"
+      "id": "worldline",
+      "name": "Worldline Issuing",
+      "websiteUrl": "https://worldline.com",
+      "category": "cards",
+      "sourceUrl": "https://worldline.com/en/home/top-navigation/media-relations/press-release/worldline-extends-partnership-with-bnp-paribas-fortis-to-deliver-best-in-class-and-customer-centric-issuing-solutions",
+      "sourceDate": "2024-02",
+      "note": "Card issuing processing, fraud management and disputes for BNP Paribas Fortis, extended at least five years."
+    },
+    {
+      "id": "bancontact-payconiq-company",
+      "name": "Payconiq (Bancontact)",
+      "websiteUrl": "https://www.payconiq.be",
+      "category": "payments",
+      "sourceUrl": "https://www.bancontact.com/en/news/payconiq-now-integrated-in-the-banking-app-of-bnp-paribas-fortis-fintro-and-hello-bank",
+      "sourceDate": "2024-03",
+      "note": "Payconiq QR payments integrated in the Easy Banking App."
+    },
+    {
+      "id": "accenture",
+      "name": "Accenture (Client Service Center platform)",
+      "websiteUrl": "https://www.accenture.com",
+      "category": "crm",
+      "sourceUrl": "https://newsroom.bnpparibasfortis.be/bnp-paribas-fortis-wil-de-dienstverlening-aan-klanten-versterken-door-een-strategische-samenwerking-op-te-zetten-met-technologiepartner-accenture",
+      "sourceDate": "2025-01",
+      "note": "Intended transfer of Client Service Center activities onto an Accenture technology platform from 2026."
+    },
+    {
+      "id": "epi-company",
+      "name": "Wero",
+      "websiteUrl": "https://wero-wallet.eu",
+      "category": "payments",
+      "sourceUrl": "https://newsroom.bnpparibasfortis.be/category/technology",
+      "sourceDate": "2026-02",
+      "note": "Easy Banking App integrates Wero for e-commerce payments."
+    },
+    {
+      "id": "proximus-nxt",
+      "name": "Proximus NXT / RingRing SMS platform",
+      "websiteUrl": "https://www.proximus.be",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.proximus.be/en/id_b_cl_sms_platform_cloud/companies-and-public-sector/news/news-blog/customer-talks/new-sms-platform-bnp-paribas-fortis.html",
+      "sourceDate": "2026-06",
+      "note": "Cloud A2P SMS platform for over one million customer messages per month."
     }
-  ],
-  "bic": "GEBABEBB"
+  ]
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Woodruff Federal Savings and Loan Association",
+  "description": "Woodruff Federal Savings and Loan Association is a state-chartered savings bank headquartered in Woodruff, South Carolina. FDIC records date its establishment to 1934. It reported total assets of about $103 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #29238).",
   "legalName": "Woodruff Federal Savings and Loan Association",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

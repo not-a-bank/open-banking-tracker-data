@@ -28,15 +28,14 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://developer.mebank.com.au/"
+    "status": "available"
   },
-  "developerPortalUrl": "https://developer.mebank.com.au/",
+  "developerPortalUrl": null,
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://developer.mebank.com.au/",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiServerEndpoints": [],
   "apiSpecs": [],
@@ -48,8 +47,8 @@
       "categories": [
         "products"
       ],
-      "documentationUrl": "https://developer.mebank.com.au/docs/open-banking-products/1/overview",
-      "apiReferenceUrl": "https://developer.mebank.com.au/docs/open-banking-products/1/overview",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [],
       "regulation": "CDR",
       "premium": false,

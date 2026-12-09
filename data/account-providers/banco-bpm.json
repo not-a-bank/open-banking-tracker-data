@@ -7,6 +7,7 @@
     "universal"
   ],
   "name": "Banco BPM",
+  "description": "Banco BPM is a universal bank headquartered in Milano, Italy. Its registered legal name is BANCO BPM SOCIETA' PER AZIONI. Its legal form is Società Per Azioni. GLEIF lists 2016 as its creation date. Its SWIFT/BIC code is BAPPIT22XXX and its Legal Entity Identifier (LEI) is 815600E4E6DCD2D25E30.",
   "legalName": "Banco BPM S.p.A.",
   "ipoStatus": "public",
   "stockSymbol": "BIT: BAMI",
@@ -114,5 +115,6 @@
   "stack": [
     "cbiglobe"
   ],
-  "bic": "BAPPIT22XXX"
+  "bic": "BAPPIT22XXX",
+  "legalEntityIdentifier": "815600E4E6DCD2D25E30"
 }

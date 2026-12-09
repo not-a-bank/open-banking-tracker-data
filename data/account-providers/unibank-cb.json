@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Unibank CB",
+  "description": "Unibank CB is a retail bank headquartered in Baku, Azerbaijan. Its registered legal name is “UNIBANK Kommersiya Bankı” Açıq Səhmdar Cəmiyyəti. Its legal form is Açıq səhmdar cəmiyyəti. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is UBAZAZ22XXX and its Legal Entity Identifier (LEI) is 2549004CVHPXSF0QQA30.",
   "legalName": "UNIBANK CB",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "UBAZAZ22XXX"
+  "bic": "UBAZAZ22XXX",
+  "legalEntityIdentifier": "2549004CVHPXSF0QQA30"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SOCREDO",
+  "description": "SOCREDO is a retail bank headquartered in Papeete, French Polynesia. Its registered legal name is Banque Socredo. GLEIF lists 1959 as its creation date. Its SWIFT/BIC code is SOCBPFTXXXX and its Legal Entity Identifier (LEI) is 549300M4RJ55T8T60N04.",
   "legalName": "SOCREDO",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SOCBPFTXXXX"
+  "bic": "SOCBPFTXXXX",
+  "legalEntityIdentifier": "549300M4RJ55T8T60N04"
 }

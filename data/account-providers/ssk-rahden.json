@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Rahden",
+  "description": "SSK Rahden is a universal bank headquartered in Rahden, Germany. Its registered legal name is Stadtsparkasse Rahden. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is WELADED1RHD and its Legal Entity Identifier (LEI) is 529900W5OZHQU1X13A22.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.stadtsparkasse-rahden.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1RHD"
+  "bic": "WELADED1RHD",
+  "legalEntityIdentifier": "529900W5OZHQU1X13A22"
 }

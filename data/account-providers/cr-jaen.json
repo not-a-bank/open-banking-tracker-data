@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Caja Rural Jaen",
+  "description": "Caja Rural Jaen is a universal bank headquartered in Mengíbar, Spain. Its registered legal name is CAJA RURAL DE JAÉN, BARCELONA Y MADRID, S.C.C. Its legal form is Cooperativa de Credito. GLEIF lists 1957 as its creation date. Its SWIFT/BIC code is BCOEESMM067 and its Legal Entity Identifier (LEI) is 95980020140005418403.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/cr_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bde.es",
@@ -78,9 +79,9 @@
     "zenith"
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BCE/v1.1"
+    "status": "available"
   },
   "bic": "BCOEESMM067",
-  "legalName": "Caja Rural Jaen"
+  "legalName": "Caja Rural Jaen",
+  "legalEntityIdentifier": "95980020140005418403"
 }

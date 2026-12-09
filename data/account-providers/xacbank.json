@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "XACBANK",
+  "description": "XacBank LLC is a retail bank headquartered in Ulaanbaatar, Mongolia. Its legal form is Limited liability company. GLEIF lists 2001 as its creation date. Its SWIFT/BIC code is CAXBMNUBXXX and its Legal Entity Identifier (LEI) is 2549004C59GTS57KNX52.",
   "legalName": "XACBANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CAXBMNUBXXX"
+  "bic": "CAXBMNUBXXX",
+  "legalEntityIdentifier": "2549004C59GTS57KNX52"
 }

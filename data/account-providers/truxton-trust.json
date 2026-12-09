@@ -5,6 +5,7 @@
   ],
   "bankType": [],
   "name": "Truxton Trust",
+  "description": "Truxton Trust is a state-chartered commercial bank and Federal Reserve member headquartered in Nashville, Tennessee. FDIC records date its establishment to 2004. Its holding company is Truxton Corp. It reported total assets of about $1.3 billion and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #57825).",
   "legalName": "Truxton Trust",
   "verified": false,
   "status": "live",
@@ -21,6 +22,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

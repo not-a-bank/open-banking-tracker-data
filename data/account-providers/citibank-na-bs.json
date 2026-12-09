@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CITIBANK NA",
+  "description": "CITIBANK NA is the Bahamas office of Citibank, National Association, which is headquartered in Sioux Falls, United States. Its SWIFT/BIC code is CITIBSNAXXX. The Legal Entity Identifier (LEI) of Citibank, National Association is E57ODZWZ7FF32TWEFA76.",
   "legalName": "CITIBANK NA",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CITIBSNAXXX"
+  "bic": "CITIBSNAXXX",
+  "legalEntityIdentifier": "E57ODZWZ7FF32TWEFA76"
 }

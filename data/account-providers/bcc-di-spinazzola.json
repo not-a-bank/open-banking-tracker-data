@@ -8,9 +8,10 @@
   ],
   "status": "live",
   "name": "BCC di Spinazzola",
+  "description": "BCC di Spinazzola is a private bank headquartered in Spinazzola, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO APPULO LUCANA - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1956 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRO90 and its Legal Entity Identifier (LEI) is 81560027F4E51C4FBF71.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_spinazzola_oauth_client_it.svg",
   "verified": false,
-  "websiteUrl": "https://www.bccspinazzola.it",
+  "websiteUrl": "https://www.bccappulolucana.it/",
   "countryHQ": "IT",
   "countries": [
     "IT"
@@ -36,5 +37,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRO90"
+  "bic": "ICRAITRRO90",
+  "legalEntityIdentifier": "81560027F4E51C4FBF71"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Euskirchen",
+  "description": "KSK Euskirchen is a universal bank headquartered in Euskirchen, Germany. Its registered legal name is Kreissparkasse Euskirchen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is WELADED1EUS and its Legal Entity Identifier (LEI) is 529900ZUL2DDJ2C57W97.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kreissparkasse-euskirchen.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1EUS"
+  "bic": "WELADED1EUS",
+  "legalEntityIdentifier": "529900ZUL2DDJ2C57W97"
 }

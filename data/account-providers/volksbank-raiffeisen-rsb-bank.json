@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "RSB Retail+Service Bank GmbH",
+  "description": "RSB Retail+Service Bank GmbH is a universal bank headquartered in Kornwestheim, Germany. Its legal form is Gesellschaft mit beschränkter Haftung. GLEIF lists 1952 as its creation date. Its SWIFT/BIC code is SABUDES1XXX and its Legal Entity Identifier (LEI) is 529900IZQVARX18TFQ50.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.onlinebanking-rsb-bank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SABUDES1XXX"
+  "bic": "SABUDES1XXX",
+  "legalEntityIdentifier": "529900IZQVARX18TFQ50"
 }

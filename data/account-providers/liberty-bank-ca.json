@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Liberty Bank (CA)",
+  "description": "Liberty Bank (CA) is a nationally chartered commercial bank headquartered in Irvine, California. FDIC records date its establishment to 2001. Its holding company is DMG Bancshares Inc. It reported total assets of about $375 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #35331).",
   "legalName": "Liberty Bank (CA)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

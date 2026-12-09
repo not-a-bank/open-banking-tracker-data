@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Kodabank",
+  "description": "Kodabank is a state-chartered commercial bank headquartered in Drayton, North Dakota. FDIC records date its establishment to 1916. Its holding company is Koda Bancor Inc. It reported total assets of about $546 million and 12 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8386).",
   "legalName": "Kodabank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

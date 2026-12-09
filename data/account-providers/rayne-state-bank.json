@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Rayne State Bank",
+  "description": "Rayne State Bank is a state-chartered commercial bank headquartered in Rayne, Louisiana. FDIC records date its establishment to 1943. Its holding company is Financial Corp. of Louisiana. It reported total assets of about $551 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16075).",
   "legalName": "Rayne State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

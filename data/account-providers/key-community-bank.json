@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Key Community Bank",
+  "description": "Key Community Bank is a state-chartered commercial bank headquartered in Inver Grove Heights, Minnesota. FDIC records date its establishment to 1998. Its holding company is Inver Grove Bancshares Inc. It reported total assets of about $129 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #34644).",
   "legalName": "Key Community Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

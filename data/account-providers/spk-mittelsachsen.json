@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Mittelsachsen",
+  "description": "SPK Mittelsachsen is a universal bank headquartered in Freiberg, Germany. Its registered legal name is Sparkasse Mittelsachsen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADED1FGX and its Legal Entity Identifier (LEI) is 529900QVDW4I1A1NMG51.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-mittelsachsen.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1FGX"
+  "bic": "WELADED1FGX",
+  "legalEntityIdentifier": "529900QVDW4I1A1NMG51"
 }

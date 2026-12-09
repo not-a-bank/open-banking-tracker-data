@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Vulkaneifel",
+  "description": "KSK Vulkaneifel is a universal bank headquartered in Daun, Germany. Its registered legal name is Kreissparkasse Vulkaneifel. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is MALADE51DAU and its Legal Entity Identifier (LEI) is 529900P12WJ5WU3W9566.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-vulkaneifel.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MALADE51DAU"
+  "bic": "MALADE51DAU",
+  "legalEntityIdentifier": "529900P12WJ5WU3W9566"
 }

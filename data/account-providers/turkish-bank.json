@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Turkish Bank",
+  "description": "Turkish Bank is a universal bank headquartered in London, the United Kingdom. Its registered legal name is TURKISH BANK (UK) LIMITED. Its legal form is Private Limited Company. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is TUBAGB2L and its Legal Entity Identifier (LEI) is 213800UHJUCFNA7KY464.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/gb/turkish_bank_gb.svg",
   "verified": false,
   "websiteUrl": "https://www.turkishbank.co.uk",
@@ -36,5 +37,6 @@
     "volt"
   ],
   "legalName": "TurkishBank",
-  "bic": "TUBAGB2L"
+  "bic": "TUBAGB2L",
+  "legalEntityIdentifier": "213800UHJUCFNA7KY464"
 }

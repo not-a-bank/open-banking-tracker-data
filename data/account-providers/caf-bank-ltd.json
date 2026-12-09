@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CAF BANK LTD",
+  "description": "CAF BANK LTD is a retail bank headquartered in West Malling, the United Kingdom. Its registered legal name is CAF BANK LIMITED. Its legal form is Private Limited Company. GLEIF lists 1984 as its creation date. Its ultimate parent company is THE CHARITIES AID FOUNDATION. Its SWIFT/BIC code is CAFBGB21XXX and its Legal Entity Identifier (LEI) is 213800EUD395AUZB1G21.",
   "legalName": "CAF BANK LTD",
   "verified": false,
   "status": "live",
@@ -22,9 +23,13 @@
   "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [],
-  "apiAggregators": [],
+  "apiAggregators": [
+    "gocardless",
+    "lunchflow"
+  ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CAFBGB21XXX"
+  "bic": "CAFBGB21XXX",
+  "legalEntityIdentifier": "213800EUD395AUZB1G21"
 }

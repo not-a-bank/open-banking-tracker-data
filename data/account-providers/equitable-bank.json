@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Equitable Bank",
+  "description": "Equitable Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Grand Island, Nebraska. FDIC records date its establishment to 1890. Its holding company is Equitable Financial Corp. It reported total assets of about $547 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #31485).",
   "legalName": "Equitable Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

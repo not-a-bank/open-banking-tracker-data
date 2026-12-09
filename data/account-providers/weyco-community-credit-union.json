@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Weyco Community Credit Union",
+  "description": "Weyco Community Credit Union is a state-chartered, federally insured credit union headquartered in Plymouth, North Carolina. It was organized in 1959. It reported total assets of about $115 million, 5,591 members and 5 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #66324).",
   "legalName": null,
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

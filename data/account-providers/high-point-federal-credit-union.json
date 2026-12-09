@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "High Point Federal Credit Union",
+  "description": "High Point Federal Credit Union is a federally chartered credit union headquartered in Olean, New York. It was organized in 1972. It reported total assets of about $430 million, 22,734 members and 6 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #21083).",
   "legalName": "High Point Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

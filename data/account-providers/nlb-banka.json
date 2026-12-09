@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "NLB Banka",
+  "description": "NLB Banka is a retail bank headquartered in Ljubljana, Slovenia. Its registered legal name is NOVA LJUBLJANSKA BANKA d.d., Ljubljana. Its legal form is Delniška družba. GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is LJBASI2X and its Legal Entity Identifier (LEI) is 5493001BABFV7P27OW30.",
   "legalName": "NLB Banka",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "LJBASI2X"
+  "bic": "LJBASI2X",
+  "legalEntityIdentifier": "5493001BABFV7P27OW30"
 }

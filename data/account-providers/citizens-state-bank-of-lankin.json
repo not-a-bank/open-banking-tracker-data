@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Citizens State Bank of Lankin",
+  "description": "Citizens State Bank of Lankin is a state-chartered commercial bank headquartered in Lankin, North Dakota. FDIC records date its establishment to 1905. Its holding company is Citizens State Bancshares Inc. It reported total assets of about $74 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #9422).",
   "legalName": "Citizens State Bank of Lankin",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

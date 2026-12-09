@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Jonah Bank of Wyoming",
+  "description": "Jonah Bank of Wyoming is a state-chartered commercial bank and Federal Reserve member headquartered in Casper, Wyoming. FDIC records date its establishment to 2006. Its holding company is Jonah Bankshares. It reported total assets of about $553 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58396).",
   "legalName": "Jonah Bank of Wyoming",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

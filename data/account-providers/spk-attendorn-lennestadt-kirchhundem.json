@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Attendorn-Lennestadt-Kirchhundem",
+  "description": "SPK Attendorn-Lennestadt-Kirchhundem is a universal bank headquartered in Attendorn, Germany. Its registered legal name is Sparkasse Attendorn-Lennestadt-Kirchhundem Zweckverbandssparkasse der Städte Attendorn und Lennestadt sowie der Gemeinde Kirchhundem. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is WELADED1ALK and its Legal Entity Identifier (LEI) is 529900A4ZODYE4V0Q494.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-alk.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1ALK"
+  "bic": "WELADED1ALK",
+  "legalEntityIdentifier": "529900A4ZODYE4V0Q494"
 }

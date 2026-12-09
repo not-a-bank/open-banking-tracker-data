@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ISRAEL DISCOUNT BANK OF NEW YORK",
+  "description": "Israel Discount Bank of New York is a state-chartered commercial bank headquartered in New York, New York. FDIC records date its establishment to 1922. Its holding company is Israel Discount Bank Ltd. It reported total assets of about $14.5 billion and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #19977).",
   "legalName": "ISRAEL DISCOUNT BANK OF NEW YORK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

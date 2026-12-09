@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Popolare del Lazio Privati e Famiglie",
+  "description": "Banca Popolare del Lazio Privati e Famiglie is a private bank headquartered in Velletri, Italy. Its registered legal name is BANCA POPOLARE DEL LAZIO - SOCIETA' COOPERATIVA PER AZIONI. Its legal form is Società Cooperativa. GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is BPLZIT3VXXX and its Legal Entity Identifier (LEI) is 815600FDD3EB3EA03194.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bp_lazio_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bplazio.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "BPLZIT3VXXX"
+  "bic": "BPLZIT3VXXX",
+  "legalEntityIdentifier": "815600FDD3EB3EA03194"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Citizens First Bank (IA)",
+  "description": "Citizens First Bank (IA) is a state-chartered commercial bank headquartered in Clinton, Iowa. FDIC records date its establishment to 2000. Its holding company is CFB Holding Co. It reported total assets of about $361 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #35477).",
   "legalName": "Citizens First Bank (IA)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

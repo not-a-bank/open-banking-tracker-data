@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Louisiana",
+  "description": "Bank of Louisiana is a state-chartered commercial bank headquartered in New Orleans, Louisiana. FDIC records date its establishment to 1958. Its holding company is BOL Bancshares Inc. It reported total assets of about $111 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17878).",
   "legalName": "Bank of Louisiana",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Mittelholstein AG",
+  "description": "SPK Mittelholstein AG is a universal bank headquartered in Rendsburg, Germany. Its registered legal name is Sparkasse Mittelholstein Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is NOLADE21RDB and its Legal Entity Identifier (LEI) is 529900WJ04VKKBLPQH25.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-mittelholstein.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21RDB"
+  "bic": "NOLADE21RDB",
+  "legalEntityIdentifier": "529900WJ04VKKBLPQH25"
 }

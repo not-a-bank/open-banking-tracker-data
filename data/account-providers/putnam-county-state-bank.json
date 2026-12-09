@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Putnam County State Bank",
+  "description": "Putnam County State Bank is a state-chartered commercial bank headquartered in Unionville, Missouri. FDIC records date its establishment to 1979. Its holding company is Putnam County Bancshares Inc. It reported total assets of about $310 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #22895).",
   "legalName": "Putnam County State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

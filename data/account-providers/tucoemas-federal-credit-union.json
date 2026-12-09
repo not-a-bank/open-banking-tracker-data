@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Tucoemas Federal Credit Union",
+  "description": "Tucoemas Federal Credit Union is a federally chartered credit union headquartered in Visalia, California. It was organized in 1948. It reported total assets of about $332 million, 26,982 members and 6 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #5718).",
   "legalName": "Tucoemas Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

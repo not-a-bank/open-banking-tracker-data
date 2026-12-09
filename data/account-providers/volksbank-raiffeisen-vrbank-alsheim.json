@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Sitz Alsheim eG",
+  "description": "VR Bank Sitz Alsheim eG is a universal bank headquartered in Alsheim, Germany. Its registered legal name is VR Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1892 as its creation date. Its SWIFT/BIC code is GENODE51AHM and its Legal Entity Identifier (LEI) is 529900GM7EERMTVWAI17.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-alsheim.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE51AHM"
+  "bic": "GENODE51AHM",
+  "legalEntityIdentifier": "529900GM7EERMTVWAI17"
 }

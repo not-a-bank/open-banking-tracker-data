@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Augsburg",
+  "description": "SSK Augsburg is a universal bank headquartered in Augsburg, Germany. Its registered legal name is Stadtsparkasse Augsburg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1926 as its creation date. Its SWIFT/BIC code is AUGSDE77XXX and its Legal Entity Identifier (LEI) is 529900ZNZD8D716HUX57.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sska.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "AUGSDE77XXX"
+  "bic": "AUGSDE77XXX",
+  "legalEntityIdentifier": "529900ZNZD8D716HUX57"
 }

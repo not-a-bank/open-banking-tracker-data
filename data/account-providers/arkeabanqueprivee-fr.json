@@ -39,10 +39,9 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://developer.arkea.com/content/sandbox"
+    "status": "available"
   },
-  "developerPortalUrl": "https://developer.arkea.com/",
+  "developerPortalUrl": "https://getarkea.com/fr/",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
@@ -57,8 +56,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/account-information",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/account-information",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -76,8 +75,8 @@
       "categories": [
         "payments"
       ],
-      "documentationUrl": "https://developer.arkea.com/apis/payment-initialisation",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/payment-initialisation",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -95,8 +94,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/fund-confirmation",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/fund-confirmation",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -114,8 +113,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/beneficiaries",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/beneficiaries",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -133,8 +132,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/end-user-identity",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/end-user-identity",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -166,7 +165,35 @@
   "financialReports": [],
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "cre-dit-mutuel-arke-a",
+      "name": "Crédit Mutuel Arkéa group IT platform",
+      "websiteUrl": "https://www.cm-arkea.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.lemondeinformatique.fr/it-direction/2024-02-28-banque-credit-mutuel-arkea-joue-le-role-de-consolidateur-de-systemes-d-information",
+      "sourceDate": "2024-02",
+      "note": "Group IT: Arkéa's in-house IS runs the federations and their subsidiaries; ABP is a group subsidiary (Arkéa Investment Services)."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud Platform",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.lemondeinformatique.fr/it-direction/2024-02-28-banque-credit-mutuel-arkea-joue-le-role-de-consolidateur-de-systemes-d-information",
+      "sourceDate": "2024-02",
+      "note": "Group IT public cloud (GCP); not ABP-specific."
+    },
+    {
+      "id": "capgemini",
+      "name": "Capgemini infrastructure services",
+      "websiteUrl": "https://www.capgemini.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.capgemini.com/fr-fr/news/le-groupe-arkea-renouvelle-sa-confiance-a-capgemini/",
+      "sourceDate": "2019-10",
+      "note": "Group IT contract; Arkéa Investment Services (ABP's parent pole) named among covered entities. Older source."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "debitAccountLicense": null,

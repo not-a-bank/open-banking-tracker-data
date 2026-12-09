@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Hypo Tirol",
+  "description": "Hypo Tirol is a universal bank headquartered in Innsbruck, Austria. Its registered legal name is HYPO TIROL BANK AG. Its legal form is Aktiengesellschaft. GLEIF lists 1998 as its creation date. Its SWIFT/BIC code is HYPTAT22XXX and its Legal Entity Identifier (LEI) is 0W5QHUNYV4W7GJO62R27.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/hypo_tirol_oauth_client_at.svg",
   "verified": true,
   "websiteUrl": "https://www.hypotirol.com",
@@ -35,7 +36,9 @@
     "gocardless",
     "lunchflow",
     "salt-edge",
-    "tink"
+    "tink",
+    "yaxi"
   ],
-  "bic": "HYPTAT22XXX"
+  "bic": "HYPTAT22XXX",
+  "legalEntityIdentifier": "0W5QHUNYV4W7GJO62R27"
 }

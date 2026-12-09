@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Rockland Savings Bank, FSB",
+  "description": "Rockland Savings Bank, FSB is a state-chartered savings bank headquartered in Rockland, Maine. FDIC records date its establishment to 1888. It reported total assets of about $91 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #28369).",
   "legalName": "Rockland Savings Bank, FSB",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

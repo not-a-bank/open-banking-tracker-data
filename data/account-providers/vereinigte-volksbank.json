@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Vereinigte Volksbank",
+  "description": "Vereinigte Volksbank is a retail bank headquartered in Brakel, Germany. Its registered legal name is Vereinigte Volksbank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1901 as its creation date. Its SWIFT/BIC code is GENODEM1STM and its Legal Entity Identifier (LEI) is 529900WUQLS77L218Z90.",
   "legalName": "Vereinigte Volksbank",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEM1STM"
+  "bic": "GENODEM1STM",
+  "legalEntityIdentifier": "529900WUQLS77L218Z90"
 }

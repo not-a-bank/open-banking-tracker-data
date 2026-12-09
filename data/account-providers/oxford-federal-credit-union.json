@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Oxford Federal Credit Union",
+  "description": "Oxford Federal Credit Union is a federally chartered credit union headquartered in Mexico, Maine. It was organized in 1938. It reported total assets of about $370 million, 20,526 members and 3 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #2645).",
   "legalName": "Oxford Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

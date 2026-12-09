@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Midstates Bank (Harlan, IA)",
+  "description": "Midstates Bank (Harlan, IA) is a nationally chartered commercial bank headquartered in Council Bluffs, Iowa. FDIC records date its establishment to 1913. Its holding company is Midstates Bancshares Inc. It reported total assets of about $629 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4465).",
   "legalName": "Midstates Bank (Harlan, IA)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

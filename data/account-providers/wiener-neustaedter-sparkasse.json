@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "WIENER NEUSTAEDTER SPARKASSE",
+  "description": "Wiener Neustädter Sparkasse is a retail bank headquartered in Wiener Neustadt, Austria. Its legal form is Sparkasse. GLEIF lists 2011 as its creation date. Its ultimate parent company is ERSTE GROUP BANK AG. Its SWIFT/BIC code is WINSATWNXXX and its Legal Entity Identifier (LEI) is 529900TZVDFQV1D69R57.",
   "legalName": "WIENER NEUSTAEDTER SPARKASSE",
   "verified": false,
   "status": "live",
@@ -27,10 +28,12 @@
     "gocardless",
     "lunchflow",
     "synci",
+    "yaxi",
     "zenith"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "WINSATWNXXX"
+  "bic": "WINSATWNXXX",
+  "legalEntityIdentifier": "529900TZVDFQV1D69R57"
 }

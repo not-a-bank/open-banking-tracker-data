@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Alerus Financial",
+  "description": "Alerus Financial is a nationally chartered commercial bank headquartered in Grand Forks, North Dakota. FDIC records date its establishment to 1933. Its holding company is Alerus Financial Corp. It reported total assets of about $5.4 billion and 26 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3931).",
   "legalName": "Alerus Financial",
   "verified": false,
   "status": "live",
@@ -23,8 +24,9 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
-    "plaid",
-    "mastercard-open-banking"
+    "lunchflow",
+    "mastercard-open-banking",
+    "plaid"
   ],
   "ownership": [],
   "stateOwned": false,

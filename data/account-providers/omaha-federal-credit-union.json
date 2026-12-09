@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Omaha Federal Credit Union",
+  "description": "Omaha Federal Credit Union is a federally chartered credit union headquartered in Omaha, Nebraska. It was organized in 1935. It reported total assets of about $118 million, 8,234 members and 4 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #135).",
   "legalName": "Omaha Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

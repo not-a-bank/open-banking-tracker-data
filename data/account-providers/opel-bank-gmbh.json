@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "OPEL BANK GMBH",
+  "description": "OPEL BANK GMBH is the Germany office of STELLANTIS BANK, which is headquartered in Poissy, France. Its SWIFT/BIC code is GMGGDE51XXX. The Legal Entity Identifier (LEI) of STELLANTIS BANK is 529900NI06KDCOI3KP85.",
   "legalName": "OPEL BANK GMBH",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GMGGDE51XXX"
+  "bic": "GMGGDE51XXX",
+  "legalEntityIdentifier": "529900NI06KDCOI3KP85"
 }

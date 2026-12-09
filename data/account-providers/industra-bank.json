@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Industra Bank",
+  "description": "Industra Bank is a retail bank headquartered in Riga, Latvia. Its registered legal name is AS Industra Bank. Its legal form is Akciju sabiedrība. GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is MULTLV2X and its Legal Entity Identifier (LEI) is 213800M5SZU3KLAROZ16.",
   "legalName": "Industra Bank",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MULTLV2X"
+  "bic": "MULTLV2X",
+  "legalEntityIdentifier": "213800M5SZU3KLAROZ16"
 }

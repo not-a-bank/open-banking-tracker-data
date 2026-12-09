@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Merrick Bank - Credit Card",
+  "description": "Merrick Bank is a state-chartered commercial bank headquartered in South Jordan, Utah. FDIC records date its establishment to 1997. It reported total assets of about $9.3 billion and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #34519).",
   "legalName": "Merrick Bank - Credit Card",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

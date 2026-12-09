@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Caixa de Enginyers",
+  "description": "Caixa de Enginyers is a universal bank headquartered in Barcelona, Spain. Its registered legal name is CAIXA DE CREDIT DELS ENGINYERS - CAJA DE CRÉDITO DE LOS INGENIEROS, S. COOP. DE CRÉDITO. Its legal form is Cooperativa de Credito. GLEIF lists 1967 as its creation date. Its SWIFT/BIC code is CDENESBB and its Legal Entity Identifier (LEI) is 5493007RT80TMKY7TO30.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/caixa_enginyers_xls_es.svg",
   "verified": false,
   "websiteUrl": "https://www.caixaenginyers.com",
@@ -71,7 +72,8 @@
   ],
   "sandbox": {
     "status": "available",
-    "sourceUrl": "No encontrado"
+    "sourceUrl": null
   },
-  "bic": "CDENESBB"
+  "bic": "CDENESBB",
+  "legalEntityIdentifier": "5493007RT80TMKY7TO30"
 }

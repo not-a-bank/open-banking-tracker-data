@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "UNITED BANK OF IOWA",
+  "description": "United Bank of Iowa is a state-chartered commercial bank headquartered in Ida Grove, Iowa. FDIC records date its establishment to 1932. Its holding company is IDA Grove Bancshares Inc. It reported total assets of about $2.5 billion and 38 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #958).",
   "legalName": "UNITED BANK OF IOWA",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

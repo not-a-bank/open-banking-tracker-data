@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Bremen",
+  "description": "SPK Bremen is a universal bank headquartered in Bremen, Germany. Its registered legal name is Die Sparkasse Bremen AG. Its legal form is Aktiengesellschaft. GLEIF lists 2003 as its creation date. Its ultimate parent company is Finanzholding der Sparkasse in Bremen. Its SWIFT/BIC code is SBREDE22XXX and its Legal Entity Identifier (LEI) is 5299009D9BIL4D4UHT93.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-bremen.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SBREDE22XXX"
+  "bic": "SBREDE22XXX",
+  "legalEntityIdentifier": "5299009D9BIL4D4UHT93"
 }

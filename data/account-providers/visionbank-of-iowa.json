@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "VisionBank of Iowa",
+  "description": "VisionBank of Iowa is a state-chartered commercial bank and Federal Reserve member headquartered in Ames, Iowa. FDIC records date its establishment to 1884. Its holding company is Visionbankshares Inc. It reported total assets of about $901 million and 13 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11763).",
   "legalName": "VisionBank of Iowa",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

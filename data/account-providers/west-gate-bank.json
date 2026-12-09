@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "West Gate Bank",
+  "description": "West Gate Bank is a state-chartered commercial bank headquartered in Lincoln, Nebraska. FDIC records date its establishment to 1968. Its holding company is West Gate Bancshares Inc. It reported total assets of about $1.5 billion and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #19850).",
   "legalName": "West Gate Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Greenfield Co-operative Bank",
+  "description": "Greenfield Co-operative Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Greenfield, Massachusetts. FDIC records date its establishment to 1905. Its holding company is Greenfield Bancorp MHC. It reported total assets of about $904 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #26397).",
   "legalName": "Greenfield Co-operative Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

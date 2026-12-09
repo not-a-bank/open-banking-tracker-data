@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Schoellerbank",
+  "description": "Schoellerbank is a universal bank headquartered in Wien, Austria. Its registered legal name is Schoellerbank Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1979 as its creation date. Its ultimate parent company is UNICREDIT, SOCIETA' PER AZIONI (Italy). Its SWIFT/BIC code is SCHOATWWXXX and its Legal Entity Identifier (LEI) is 529900ESWL1AEC189F69.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/schoellerbank_at.svg",
   "verified": true,
   "websiteUrl": "https://www.schoellerbank.at/de/startseite",
@@ -31,8 +32,10 @@
   "stockSymbol": "",
   "apiAggregators": [
     "banksapi",
-    "banksync",
-    "salt-edge"
+    "salt-edge",
+    "yaxi",
+    "banksync"
   ],
-  "bic": "SCHOATWWXXX"
+  "bic": "SCHOATWWXXX",
+  "legalEntityIdentifier": "529900ESWL1AEC189F69"
 }

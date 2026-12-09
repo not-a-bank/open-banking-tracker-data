@@ -181,7 +181,7 @@
         "accounts"
       ],
       "description": "Real-time balance and transaction enquiry for corporate current and term-deposit accounts in ISO 20022 format, for ERP and treasury systems.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/treasury-account-information",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -196,7 +196,7 @@
         "payments"
       ],
       "description": "Single, bulk and real-time payment initiation across HSBC's global network, with payment status enquiry.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/treasury-payment-initiation",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -212,7 +212,7 @@
         "fx"
       ],
       "description": "Cross-border payments in over 140 currencies from one operating account, combined with guaranteed or real-time FX quotes.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/treasury-global-disbursements",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -227,7 +227,7 @@
         "accounts"
       ],
       "description": "Create and maintain virtual accounts and retrieve their balances and transactions.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/treasury-virtual-account-management-api",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -242,7 +242,7 @@
         "payments"
       ],
       "description": "Track cross-border SWIFT gpi payments by UETR, singly or in bulk, through clearing and settlement.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/treasury-swift-gpi",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -257,7 +257,7 @@
         "loans"
       ],
       "description": "Submit approved invoices and credit notes, onboard suppliers and track invoice status for HSBC supply chain finance programmes.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/trade-finance-supply-chain-finance",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -272,7 +272,7 @@
         "loans"
       ],
       "description": "Submit invoices for financing and check invoice status, details and buyer repayments.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/trade-finance-receivables-finance",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -287,7 +287,7 @@
         "loans"
       ],
       "description": "Request, extend, settle and track TradePay buyer loans directly from an ERP or accounting platform.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/trade-finance-tradepay",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -309,8 +309,7 @@
     "equensworldline",
     "finexer",
     "finverse",
-    "flinks",
-    "friendlyscore",
+    "planky",
     "klarna",
     "lunchflow",
     "openwrks",
@@ -348,10 +347,68 @@
   "articles": [],
   "stack": [
     {
-      "id": "du-co",
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.hsbc.com/news-and-views/news/media-releases/2026/hsbc-and-google-cloud-announce-transformative-ai-banking-partnership",
+      "sourceDate": "2026-06",
+      "note": "HSBC Holdings group: multi-year AI partnership; more than 600 HSBC applications already run on Google Cloud."
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle Exadata Cloud@Customer",
+      "websiteUrl": "https://www.oracle.com",
+      "category": "data",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/hsbc-partners-with-oracle-to-accelerate-technology-transformation-301651840.html",
+      "sourceDate": "2022-10",
+      "note": "HSBC group: database platform in HSBC data centres for mission-critical systems."
+    },
+    {
+      "id": "silent-eight",
+      "name": "Silent Eight",
+      "websiteUrl": "https://www.silenteight.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.silenteight.com/blog/silent-eight-announces-expansion-of-partnership-with-hsbc-to-provide-transaction-screening-solutions",
+      "sourceDate": "2024-02",
+      "note": "HSBC group: name screening, adverse media and automated alert closure for transaction screening."
+    },
+    {
+      "id": "starburst",
+      "name": "Starburst",
+      "websiteUrl": "https://www.starburst.io",
+      "category": "data",
+      "sourceUrl": "https://www.finextra.com/pressarticle/103463/hsbc-accelerates-information-access-with-starburst-data-lakehouse",
+      "sourceDate": "2024-12",
+      "note": "HSBC Group Data Technology: data lakehouse and data virtualisation in the hybrid data platform."
+    },
+    {
+      "id": "token-io",
+      "name": "Token.io",
+      "websiteUrl": "https://token.io",
+      "category": "api-management",
+      "sourceUrl": "https://token.io/press/hsbc-paybybank-strategic-investment",
+      "sourceDate": "2025-06",
+      "note": "HSBC UK: Token.io powers HSBC Open Payments (pay by bank) since 2019; HSBC became an investor in 2025."
+    },
+    {
+      "id": "validifi",
+      "name": "ValidiFI",
+      "websiteUrl": "https://www.validifi.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/hsbc-selects-validifi-to-power-next-generation-bank-account-validation--fraud-monitoring-302594284.html",
+      "sourceDate": "2025-10",
+      "note": "HSBC Bank USA: bank account validation and fraud monitoring for credit card payments."
+    },
+    {
+      "id": "duco",
       "name": "Duco",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1635821105/icons/du-co.jpg",
-      "websiteUrl": "https://du.co/"
+      "websiteUrl": "https://du.co",
+      "category": "data",
+      "sourceUrl": "https://du.co/agentic-operations-cibc-mellon-hsbc-mizuho-discuss/",
+      "sourceDate": "2026-11",
+      "note": "HSBC group operations: HSBC COO on a Duco panel at Sibos 2026 about reconciliation and data automation work with Duco."
     }
   ],
   "thirdPartyBankingLicense": null,

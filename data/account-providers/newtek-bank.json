@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Newtek Bank",
+  "description": "Newtek Bank is a nationally chartered commercial bank headquartered in Miami, Florida. FDIC records date its establishment to 1963. Its holding company is Newtekone Inc. It reported total assets of about $2.8 billion and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #18734).",
   "legalName": "Newtek Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

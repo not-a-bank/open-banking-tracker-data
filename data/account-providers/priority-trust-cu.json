@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Priority Trust CU",
+  "description": "Priority Trust CU is a state-chartered, federally insured credit union headquartered in Houston, Texas. It was organized in 1929. It reported total assets of about $191 million, 27,109 members and 6 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #61457).",
   "legalName": "Priority Trust CU",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

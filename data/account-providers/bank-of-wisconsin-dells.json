@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Wisconsin Dells",
+  "description": "Bank of Wisconsin Dells is a state-chartered commercial bank headquartered in Wisconsin Dells, Wisconsin. FDIC records date its establishment to 1910. Its holding company is Dells Bancshares Inc. It reported total assets of about $1.1 billion and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15136).",
   "legalName": "Bank of Wisconsin Dells",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

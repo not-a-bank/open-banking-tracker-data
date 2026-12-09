@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Davis Trust Company",
+  "description": "Davis Trust Company is a state-chartered commercial bank headquartered in Elkins, West Virginia. FDIC records date its establishment to 1901. Its holding company is Davis Trust Financial Corp. It reported total assets of about $289 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #2453).",
   "legalName": "Davis Trust Company",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Blue Grass Valley Bank",
+  "description": "The Blue Grass Valley Bank is a state-chartered commercial bank headquartered in Blue Grass, Virginia. FDIC records date its establishment to 1915. It reported total assets of about $62 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8672).",
   "legalName": "The Blue Grass Valley Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

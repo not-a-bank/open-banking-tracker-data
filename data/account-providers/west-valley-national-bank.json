@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "West Valley National Bank",
+  "description": "West Valley National Bank is a nationally chartered commercial bank headquartered in Goodyear, Arizona. FDIC records date its establishment to 2006. Its holding company is West Valley Bancorp Inc. It reported total assets of about $77 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58426).",
   "legalName": "West Valley National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

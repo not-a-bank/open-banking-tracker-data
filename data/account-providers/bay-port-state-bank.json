@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bay Port State Bank",
+  "description": "Bay Port State Bank is a state-chartered commercial bank headquartered in Bay Port, Michigan. FDIC records date its establishment to 1938. Its holding company is Bay Port Financial Corp. It reported total assets of about $152 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15585).",
   "legalName": "Bay Port State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

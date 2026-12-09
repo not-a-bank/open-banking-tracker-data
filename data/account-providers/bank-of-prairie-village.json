@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Prairie Village",
+  "description": "Bank of Prairie Village is a state-chartered commercial bank headquartered in Prairie Village, Kansas. FDIC records date its establishment to 1931. Its holding company is Blue Lion Bancshares Inc. It reported total assets of about $169 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #17671).",
   "legalName": "Bank of Prairie Village",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

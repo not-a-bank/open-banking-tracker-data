@@ -10,6 +10,7 @@
   "bankingGroup": true,
   "numberOfBanks": 12,
   "name": "CaixaBank",
+  "description": "CaixaBank is a retail bank headquartered in Valencia, Spain. Its registered legal name is CAIXABANK SA. Its legal form is Sociedad Anonima. GLEIF lists 1980 as its creation date. Its SWIFT/BIC code is CAIXESBB and its Legal Entity Identifier (LEI) is 7CUNS533WID6K7DGFI87.",
   "legalName": "Caixabank, SA.",
   "ipoStatus": "public",
   "stockSymbol": "CABK:SM",
@@ -34,7 +35,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://market.apis-i.redsys.es/psd2/xs2a/nodos/caixabank"
     }
   ],
   "sandbox": {
@@ -46,7 +48,7 @@
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://apistore.caixabank.com/",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiServerEndpoints": [],
   "apiSpecs": [],
@@ -88,7 +90,9 @@
       "stage": "live"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "bankingsdk",
@@ -108,7 +112,8 @@
     "truelayer",
     "volt",
     "wealthreader",
-    "yapily"
+    "yapily",
+    "yaxi"
   ],
   "collections": [],
   "webApplication": true,
@@ -139,10 +144,76 @@
   "articles": [],
   "stack": [
     {
-      "id": "redsys-es",
+      "id": "google",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.googlecloudpresscorner.com/2026-10-09-CaixaBank-Expands-Strategic-Collaboration-with-Google-Cloud-to-Accelerate-AI-and-Data-Capabilities",
+      "sourceDate": "2026-10",
+      "note": "CaixaBank extends its 2023 Google Cloud alliance to 2033 for cloud, data and AI (Gemini Enterprise)."
+    },
+    {
+      "id": "ibm",
+      "name": "IBM Cloud Pak / Red Hat OpenShift",
+      "category": "cloud",
+      "sourceUrl": "https://www.caixabank.com/en/headlines/news/caixabank-teams-with-ibm-services-to-accelerate-cloud-transformation-and-innovation-in-the-financial-services-industry",
+      "sourceDate": "2020-06",
+      "note": "CaixaBank hybrid cloud on IBM Cloud Pak for Applications on OpenShift; IT Now JV with IBM extended 6 years."
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce (Agentforce, Data Cloud)",
+      "websiteUrl": "https://www.salesforce.com",
+      "category": "crm",
+      "sourceUrl": "https://www.caixabank.com/en/headlines/news/caixabank-and-salesforce-collaborate-to-personalise-customer-experience-in-banking-services-through-ai",
+      "sourceDate": "2025-04",
+      "note": "CaixaBank's second Salesforce agreement; Salesforce centralises sales and service interactions."
+    },
+    {
+      "id": "global-payments",
+      "name": "Global Payments Issuer Solutions",
+      "websiteUrl": "https://www.globalpayments.com",
+      "category": "cards",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1123360/000112336022000011/exhibit99120220331.htm",
+      "sourceDate": "2022-05",
+      "note": "CaixaBank signed a letter of intent naming Global Payments technology partner for its card issuing business."
+    },
+    {
+      "id": "global-payments",
+      "name": "Comercia Global Payments",
+      "websiteUrl": "https://www.comerciaglobalpayments.com",
+      "category": "payments",
+      "sourceUrl": "https://www.caixabank.com/en/headlines/news/caixabank-and-global-payments-create-a-joint-venture-with-a-view-to-leading-the-european-prepaid-services-market",
+      "sourceDate": "2020-04",
+      "note": "Merchant acquiring JV of CaixaBank and Global Payments (since 2010); partnership extended to 2040."
+    },
+    {
+      "id": "redsys",
       "name": "Redsys",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1607659998/icons/redsys-es.jpg",
-      "websiteUrl": "http://www.redsys.es/"
+      "websiteUrl": "https://redsys.es",
+      "category": "payments",
+      "sourceUrl": "https://www.cnmc.es/sites/default/files/3792836_1.pdf",
+      "sourceDate": "2021-09",
+      "note": "CNMC report (filing of 7 Sep 2021): Comercia and CaixaBank contract Redsys for card acquiring processing; CaixaBank is a Redsys shareholder."
+    },
+    {
+      "id": "feedzai",
+      "name": "Feedzai (Revelock)",
+      "websiteUrl": "https://feedzai.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.caixabank.com/en/headlines/news/caixabank-together-with-fraud-prevention-start-up-revelock-is-developing-an-artificial-intelligence-solution-to-reinforce-digital-security",
+      "sourceDate": "2021-09",
+      "note": "Behavioural-biometrics fraud detection in CaixaBankNow online banking; Revelock now part of Feedzai."
+    },
+    {
+      "id": "adobe",
+      "name": "Adobe Campaign",
+      "websiteUrl": "https://business.adobe.com",
+      "category": "crm",
+      "sourceUrl": "https://blog.adobe.com/en/publish/2021/04/27/caixabanks-personalized-banking-with-adobe-campaign",
+      "sourceDate": "2021-04",
+      "note": "CaixaBank Business Intelligence runs campaign orchestration on Adobe Campaign since 2019."
     }
   ],
   "thirdPartyBankingLicense": null,
@@ -177,5 +248,6 @@
   "integrations": [],
   "platforms": [],
   "awards": [],
-  "bic": "CAIXESBB"
+  "bic": "CAIXESBB",
+  "legalEntityIdentifier": "7CUNS533WID6K7DGFI87"
 }

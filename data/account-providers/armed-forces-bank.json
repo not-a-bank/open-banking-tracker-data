@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Armed Forces Bank",
+  "description": "Armed Forces Bank is a nationally chartered commercial bank headquartered in Fort Leavenworth, Kansas. FDIC records date its establishment to 1907. Its holding company is Dickinson Financial Corp. II. It reported total assets of about $1.4 billion and 15 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4666).",
   "legalName": "Armed Forces Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

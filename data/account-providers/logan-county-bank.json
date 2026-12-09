@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Logan County Bank",
+  "description": "Logan County Bank is a state-chartered commercial bank headquartered in Scranton, Arkansas. FDIC records date its establishment to 1926. It reported total assets of about $120 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5632).",
   "legalName": "Logan County Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

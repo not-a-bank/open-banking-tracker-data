@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ICA Banken Decoupled",
+  "description": "ICA Banken Decoupled is a retail bank headquartered in Solna, Sweden. Its registered legal name is ICA BANKEN AB. Its legal form is Bankaktiebolag. GLEIF lists 2001 as its creation date. Its ultimate parent company is ICA Gruppen Aktiebolag. Its SWIFT/BIC code is IBCASES1XXX and its Legal Entity Identifier (LEI) is 54930000FBL4N1E6OH14.",
   "legalName": "ICA Banken Decoupled",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "IBCASES1XXX"
+  "bic": "IBCASES1XXX",
+  "legalEntityIdentifier": "54930000FBL4N1E6OH14"
 }

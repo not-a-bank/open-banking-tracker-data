@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Fynske Bank",
+  "description": "Fynske Bank is a retail bank headquartered in Odense M, Denmark. Its registered legal name is FYNSKE BANK A/S. Its legal form is Aktieselskab. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is VESBDK22 and its Legal Entity Identifier (LEI) is 213800JF3JFF6MMR2P36.",
   "legalName": "Fynske Bank",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "VESBDK22"
+  "bic": "VESBDK22",
+  "legalEntityIdentifier": "213800JF3JFF6MMR2P36"
 }

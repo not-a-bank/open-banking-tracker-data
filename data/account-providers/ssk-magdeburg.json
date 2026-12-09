@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Magdeburg",
+  "description": "SSK Magdeburg is a universal bank headquartered in Magdeburg, Germany. Its registered legal name is Sparkasse MagdeBurg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1995 as its creation date. Its SWIFT/BIC code is NOLADE21MDG and its Legal Entity Identifier (LEI) is 529900ITGAKRIJ8YB966.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-magdeburg.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21MDG"
+  "bic": "NOLADE21MDG",
+  "legalEntityIdentifier": "529900ITGAKRIJ8YB966"
 }

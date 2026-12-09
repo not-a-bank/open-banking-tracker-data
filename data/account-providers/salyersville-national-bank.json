@@ -7,11 +7,12 @@
     "retail"
   ],
   "name": "Salyersville National Bank",
+  "description": "Salyersville National Bank is a nationally chartered commercial bank headquartered in Salyersville, Kentucky. FDIC records date its establishment to 1902. Its holding company is SNB Bancorp Inc. It reported total assets of about $160 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #2723).",
   "legalName": "Salyersville National Bank",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.salyersvillebank.com.ico",
-  "websiteUrl": "http://www.salyersvillebank.com",
+  "websiteUrl": "https://www.salyersvillebank.com/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

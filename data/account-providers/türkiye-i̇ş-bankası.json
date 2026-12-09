@@ -1,7 +1,12 @@
 {
   "id": "türkiye-i̇ş-bankası",
-  "type": ["account"],
-  "bankType": ["corporate","retail"],
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "corporate",
+    "retail"
+  ],
   "name": "Türkiye İş Bankası",
   "legalName": "Türkiye İş Bankası A.Ş.",
   "ipoStatus": "public",
@@ -9,35 +14,37 @@
   "icon": "https://res.cloudinary.com/banq/image/upload/v1552296092/radar/icons/T%C3%BCrkiye_%C4%B0%C5%9F_Bankas%C4%B1.jpg",
   "websiteUrl": "https://www.isbank.com.tr/EN/home/Pages/home.aspx",
   "ownership": [
-    { 
+    {
       "shareholderName": "İş Bank Pension Fund",
       "shareholderIconUrl": "https://res.cloudinary.com/banq/image/upload/v1552296092/radar/icons/T%C3%BCrkiye_%C4%B0%C5%9F_Bankas%C4%B1.jpg",
       "providerId": "türkiye-i̇ş-bankası",
-      "percentage": 40.5,
-      "sourceUrl": "https://www.isbank.com.tr/EN/about-isbank/investor-relations/corporate-overview/corporate-information/ownership-structure/Pages/ownership-structure.aspx"
+      "percentage": 40.5
     },
     {
       "shareholderName": "Treasury of Turkey",
       "shareholderIconUrl": "https://res.cloudinary.com/banq/image/upload/v1552903952/radar/icons/Treasury_of_Turkey.jpg",
       "providerId": "turkish-treasury",
-      "percentage": 28.1,
-      "sourceUrl": "https://www.isbank.com.tr/EN/about-isbank/investor-relations/corporate-overview/corporate-information/ownership-structure/Pages/ownership-structure.aspx"
+      "percentage": 28.1
     }
   ],
   "stateOwned": true,
   "countryHQ": "TR",
-  "countries": ["TR"],
+  "countries": [
+    "TR"
+  ],
   "compliance": [],
   "sandbox": {
     "status": "available",
     "sourceUrl": null
   },
   "developerPortalUrl": "https://developer.isbank.com.tr/Pages/home.aspx",
-  "apiProducts": [    
+  "apiProducts": [
     {
       "label": "Campaigns",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "https://developer.isbank.com.tr/Pages/campaigns-api.aspx",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/campaigns-api.aspx",
       "apiReferenceUrl": null,
@@ -47,7 +54,9 @@
     {
       "label": "Payment Plans",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "Loan installment options are displayed as a template with this API",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/payment-plans-api.aspx",
       "apiReferenceUrl": null,
@@ -57,7 +66,9 @@
     {
       "label": "Repayment Schedule",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "Repayment schedule of loan amount is created with this API. Repayment schedule will be displayed according to selected number of installments.",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/repayment-schedule-api.aspx",
       "apiReferenceUrl": null,
@@ -67,7 +78,9 @@
     {
       "label": "Loans",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "This API starts loan application. Loans API must be invoked and get application_id.",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/loans-api.aspx",
       "apiReferenceUrl": null,
@@ -77,7 +90,9 @@
     {
       "label": "Credit Scores",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "This API is used to start credit score query. ",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/credit-scores-api.aspx",
       "apiReferenceUrl": null,
@@ -87,7 +102,9 @@
     {
       "label": "Customer Accounts",
       "type": "accountInformation",
-      "categories": ["accounts"],
+      "categories": [
+        "accounts"
+      ],
       "description": "Customer account list is retrieved with this API. Use this API if you need to ask customer to select an account.",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/customer-accounts-api.aspx",
       "apiReferenceUrl": null,
@@ -97,7 +114,9 @@
     {
       "label": "Customers",
       "type": "accountInformation",
-      "categories": ["accounts"],
+      "categories": [
+        "accounts"
+      ],
       "description": "This API is used to get customer’s e-mail and job information.",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/customers-api.aspx",
       "apiReferenceUrl": null,
@@ -107,7 +126,9 @@
     {
       "label": "Branches",
       "type": "branchLocator",
-      "categories": ["locators"],
+      "categories": [
+        "locators"
+      ],
       "description": "Branches API returns available branches in a given city.",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/branches-api.aspx",
       "apiReferenceUrl": null,
@@ -117,7 +138,9 @@
     {
       "label": "Decisions",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "This API is used to get result of loan application.",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/decisions-api.aspx",
       "apiReferenceUrl": null,
@@ -127,7 +150,9 @@
     {
       "label": "Exchange Rates",
       "type": "other",
-      "categories": ["fx"],
+      "categories": [
+        "fx"
+      ],
       "description": "This API is used to convert any currency to TRY. By default it uses today. Date parameter is used to specify the date.",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/exchange-rates.aspx",
       "apiReferenceUrl": null,
@@ -137,7 +162,9 @@
     {
       "label": "Consumer Payments",
       "type": "paymentInitiation",
-      "categories": ["payments"],
+      "categories": [
+        "payments"
+      ],
       "description": null,
       "documentationUrl": "https://developer.isbank.com.tr/Pages/consumer-payments.aspx",
       "apiReferenceUrl": null,
@@ -157,7 +184,9 @@
     {
       "label": "Loan Agreement Notices",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "This API is used to create pre-contract information request form. If customer is applicable to get a loan, Loan Agreement Notices API is invoked to create pre-contract request form. ",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/loan-agreement-notices-api.aspx",
       "apiReferenceUrl": null,
@@ -167,7 +196,9 @@
     {
       "label": "Loan Agreements",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "This API is used to create consumer loan agreement.",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/loan-agreements-api.aspx",
       "apiReferenceUrl": null,
@@ -177,7 +208,9 @@
     {
       "label": "Loan Agreement Approvals",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "This API is used to approve consumer loan agreement. Call this API when customer approves the loan agreement to let the Is Bank know about this approval.",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/loan-agreement-approvals-api.aspx",
       "apiReferenceUrl": null,
@@ -187,7 +220,9 @@
     {
       "label": "Disbursements",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "This API is used to disburse loan to customer.",
       "documentationUrl": "https://developer.isbank.com.tr/Pages/loan-agreement-approvals-api.aspx",
       "apiReferenceUrl": null,
@@ -218,7 +253,7 @@
     }
   ],
   "stockSymbol": "IST:ISCTR",
-  "investorRelationsUrl": "https://www.isbank.com.tr/EN/about-isbank/investor-relations/Pages/investor-relations.aspx",
+  "investorRelationsUrl": null,
   "financialReports": [
     {
       "label": "Q4 2018",

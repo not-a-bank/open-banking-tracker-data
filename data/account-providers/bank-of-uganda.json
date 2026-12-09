@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANK OF UGANDA",
+  "description": "Bank of Uganda is a retail bank headquartered in Kampala, Uganda. Its legal form is Central Bank. GLEIF lists 1966 as its creation date. Its SWIFT/BIC code is UGBAUGKAXXX and its Legal Entity Identifier (LEI) is 549300NF1DEFHG8XLQ11.",
   "legalName": "BANK OF UGANDA",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "UGBAUGKAXXX"
+  "bic": "UGBAUGKAXXX",
+  "legalEntityIdentifier": "549300NF1DEFHG8XLQ11"
 }

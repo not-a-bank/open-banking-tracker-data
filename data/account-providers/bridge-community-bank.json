@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bridge Community Bank",
+  "description": "Bridge Community Bank is a state-chartered commercial bank headquartered in Mount Vernon, Iowa. FDIC records date its establishment to 1903. Its holding company is Orion Bancorp Inc. It reported total assets of about $140 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #12717).",
   "legalName": "Bridge Community Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Farmers State Bank of Hamel",
+  "description": "Farmers State Bank of Hamel is a state-chartered commercial bank headquartered in Hamel, Minnesota. FDIC records date its establishment to 1919. It reported total assets of about $192 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8214).",
   "legalName": "Farmers State Bank of Hamel",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

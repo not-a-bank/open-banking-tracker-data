@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Monte Pruno",
+  "description": "BCC Monte Pruno is a private bank headquartered in Roscigno, Italy. Its registered legal name is BANCA MONTE PRUNO - CREDITO COOPERATIVO DI FISCIANO, ROSCIGNO E LAURINO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1962 as its creation date. Its SWIFT/BIC code is CCRTIT2TMPR and its Legal Entity Identifier (LEI) is 815600BEB84262193263.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_monte_pruno_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/99999.htm",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2TMPR"
+  "bic": "CCRTIT2TMPR",
+  "legalEntityIdentifier": "815600BEB84262193263"
 }

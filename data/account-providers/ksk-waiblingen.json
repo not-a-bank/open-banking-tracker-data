@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Waiblingen",
+  "description": "KSK Waiblingen is a universal bank headquartered in Waiblingen, Germany. Its registered legal name is Kreissparkasse Waiblingen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is SOLADES1WBN and its Legal Entity Identifier (LEI) is 5299007GMRYEAD6PRW15.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kskwn.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1WBN"
+  "bic": "SOLADES1WBN",
+  "legalEntityIdentifier": "5299007GMRYEAD6PRW15"
 }

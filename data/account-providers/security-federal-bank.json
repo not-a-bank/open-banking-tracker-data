@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Security Federal Bank",
+  "description": "Security Federal Bank is a state-chartered commercial bank headquartered in Aiken, South Carolina. FDIC records date its establishment to 1922. Its holding company is Security Federal Corp. It reported total assets of about $1.6 billion and 19 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #31100).",
   "legalName": "Security Federal Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

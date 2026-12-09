@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Hoosier Heartland State Bank",
+  "description": "Hoosier Heartland State Bank is a state-chartered commercial bank headquartered in Crawfordsville, Indiana. FDIC records date its establishment to 1899. Its holding company is Hoosier Heartland ST Bancorp Employee Stock Ownership & SVG Plan Trust. It reported total assets of about $356 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15566).",
   "legalName": "Hoosier Heartland State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Rhein-Nahe",
+  "description": "Sparkasse Rhein-Nahe is a retail bank headquartered in Bad Kreuznach, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is MALADE51KRE and its Legal Entity Identifier (LEI) is 529900UZ4WGK38RQ1M84.",
   "legalName": "Sparkasse Rhein-Nahe",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MALADE51KRE"
+  "bic": "MALADE51KRE",
+  "legalEntityIdentifier": "529900UZ4WGK38RQ1M84"
 }

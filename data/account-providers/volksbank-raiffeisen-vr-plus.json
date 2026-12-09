@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR PLUS Altmark-Wendland eG",
+  "description": "VR PLUS Altmark-Wendland eG is a universal bank headquartered in Lüchow (Wendland), Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2005 as its creation date. Its SWIFT/BIC code is GENODEF1WOT and its Legal Entity Identifier (LEI) is 529900RW2U1C9FIB6J54.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-plus.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1WOT"
+  "bic": "GENODEF1WOT",
+  "legalEntityIdentifier": "529900RW2U1C9FIB6J54"
 }

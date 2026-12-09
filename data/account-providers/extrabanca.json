@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Extrabanca",
+  "description": "Extrabanca is a private bank headquartered in Milano, Italy. Its registered legal name is EXTRABANCA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 2009 as its creation date. Its SWIFT/BIC code is EXRRITM2XXX and its Legal Entity Identifier (LEI) is 81560063561A562DAF14.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/extrabanca_it.svg",
   "verified": false,
   "websiteUrl": "https://www.extrabanca.com",
@@ -36,5 +37,6 @@
     "salt-edge",
     "synci"
   ],
-  "bic": "EXRRITM2XXX"
+  "bic": "EXRRITM2XXX",
+  "legalEntityIdentifier": "81560063561A562DAF14"
 }

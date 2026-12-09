@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Bank11 für Privatkunden und Handel GmbH",
+  "description": "Bank11 für Privatkunden und Handel GmbH is a universal bank headquartered in Neuss, Germany. Its legal form is Gesellschaft mit beschränkter Haftung. GLEIF lists 2010 as its creation date. Its ultimate parent company is Wilh. Werhahn KG. Its SWIFT/BIC code is WEFZDED1XXX and its Legal Entity Identifier (LEI) is 529900T9MJ6GH7X6QA19.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://onlinebanking.bank11.de",
@@ -24,7 +25,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -38,5 +39,6 @@
     "yaxi"
   ],
   "legalName": "Bank11 für Privatkunden und Handel GmbH",
-  "bic": "WEFZDED1XXX"
+  "bic": "WEFZDED1XXX",
+  "legalEntityIdentifier": "529900T9MJ6GH7X6QA19"
 }

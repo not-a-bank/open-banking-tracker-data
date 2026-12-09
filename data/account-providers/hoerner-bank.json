@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Hoerner Bank",
+  "description": "Hoerner Bank is a retail bank headquartered in Heilbronn, Germany. Its registered legal name is Hoerner-Bank Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1934 as its creation date. Its SWIFT/BIC code is HOEBDE61XXX and its Legal Entity Identifier (LEI) is 529900P108QSOO21EE97.",
   "legalName": "Hoerner Bank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "HOEBDE61XXX"
+  "bic": "HOEBDE61XXX",
+  "legalEntityIdentifier": "529900P108QSOO21EE97"
 }

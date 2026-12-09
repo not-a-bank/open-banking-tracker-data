@@ -6,8 +6,9 @@
   "bankType": [
     "universal"
   ],
-  "status": "live",
+  "status": "discontinued",
   "name": "Eurocity Bank AG",
+  "description": "Eurocity Bank AG is a universal bank headquartered in Frankfurt am Main, Germany. Its registered legal name is Eurocity AG. Its legal form is Aktiengesellschaft. GLEIF lists 2012 as its creation date. Its SWIFT/BIC code is DLGHDEB1XXX and its Legal Entity Identifier (LEI) is 5299009DP8KGKY0MMB95.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.eurocitybank-onlinebanking.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -34,5 +35,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "DLGHDEB1XXX"
+  "bic": "DLGHDEB1XXX",
+  "legalEntityIdentifier": "5299009DP8KGKY0MMB95"
 }

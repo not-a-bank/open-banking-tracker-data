@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "VR-Bank Südwestpfalz eG Pirmasens - Zweibrücken",
+  "description": "VR-Bank Südwestpfalz eG Pirmasens - Zweibrücken is a retail bank headquartered in Pirmasens, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1892 as its creation date. Its SWIFT/BIC code is GENODE61ROA and its Legal Entity Identifier (LEI) is 5299006OTLQDMY5MX075.",
   "legalName": "VR-Bank Südwestpfalz eG Pirmasens - Zweibrücken",
   "verified": false,
   "status": "live",
@@ -25,7 +26,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -38,5 +39,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61ROA"
+  "bic": "GENODE61ROA",
+  "legalEntityIdentifier": "5299006OTLQDMY5MX075"
 }

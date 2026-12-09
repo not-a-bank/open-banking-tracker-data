@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Western Nebraska Bank",
+  "description": "Western Nebraska Bank is a state-chartered commercial bank headquartered in Curtis, Nebraska. FDIC records date its establishment to 1910. Its holding company is WNB Holdings LLC. It reported total assets of about $200 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1983).",
   "legalName": "Western Nebraska Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

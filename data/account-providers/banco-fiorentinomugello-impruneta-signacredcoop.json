@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco Fiorentino-Mugello Impruneta Signa-Cred.Coop",
+  "description": "Banco Fiorentino-Mugello Impruneta Signa-Cred.Coop is a private bank headquartered in Firenzuola, Italy. Its registered legal name is BANCO FIORENTINO - MUGELLO IMPRUNETA SIGNA - CREDITO COOPERATIVO- SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 2016 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRR910 and its Legal Entity Identifier (LEI) is 815600F20AB1ACA60919.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banco_fiorentinomugello_impruneta_signacredcoop_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancofiorentino.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "ICRAITRR910"
+  "bic": "ICRAITRR910",
+  "legalEntityIdentifier": "815600F20AB1ACA60919"
 }

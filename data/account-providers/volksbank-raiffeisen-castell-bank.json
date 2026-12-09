@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Fürstlich Castell'sche Bank Credit-Casse AG",
+  "description": "Fürstlich Castell'sche Bank Credit-Casse AG is a universal bank headquartered in Würzburg, Germany. Its registered legal name is Fürstlich Castell'sche Bank, Credit-Casse Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 2006 as its creation date. Its SWIFT/BIC code is FUCEDE77XXX and its Legal Entity Identifier (LEI) is 529900WQ56SLB1IPWX73.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.castell-bank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "FUCEDE77XXX"
+  "bic": "FUCEDE77XXX",
+  "legalEntityIdentifier": "529900WQ56SLB1IPWX73"
 }

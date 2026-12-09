@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Citizens National Bank of Woodsfield",
+  "description": "The Citizens National Bank of Woodsfield is a nationally chartered commercial bank headquartered in Woodsfield, Ohio. FDIC records date its establishment to 1933. Its holding company is CNB Bancorp Inc. It reported total assets of about $157 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #6732).",
   "legalName": "The Citizens National Bank of Woodsfield",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

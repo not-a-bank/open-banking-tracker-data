@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Dade",
+  "description": "Bank of Dade is a state-chartered commercial bank headquartered in Trenton, Georgia. FDIC records date its establishment to 1956. Its holding company is Tri-States Bankshares Inc. It reported total assets of about $164 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17543).",
   "legalName": "Bank of Dade",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Zwickau",
+  "description": "Sparkasse Zwickau is a retail bank headquartered in Zwickau, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1995 as its creation date. Its SWIFT/BIC code is WELADED1ZWI and its Legal Entity Identifier (LEI) is 529900VYIOMW258HE286.",
   "legalName": "Sparkasse Zwickau",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "WELADED1ZWI"
+  "bic": "WELADED1ZWI",
+  "legalEntityIdentifier": "529900VYIOMW258HE286"
 }

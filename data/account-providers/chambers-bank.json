@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Chambers Bank",
+  "description": "Chambers Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Danville, Arkansas. FDIC records date its establishment to 1930. Its holding company is Chambers Bancshares Inc. It reported total assets of about $1.6 billion and 26 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5615).",
   "legalName": "Chambers Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

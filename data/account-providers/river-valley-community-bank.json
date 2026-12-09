@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "River Valley Community Bank",
+  "description": "River Valley Community Bank is a state-chartered commercial bank headquartered in Yuba City, California. FDIC records date its establishment to 2006. Its holding company is River Valley Community Bancorp. It reported total assets of about $805 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58276).",
   "legalName": "River Valley Community Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Citizens Tri-County Bank",
+  "description": "Citizens Tri-County Bank is a state-chartered commercial bank headquartered in Dunlap, Tennessee. FDIC records date its establishment to 1972. Its holding company is Sequatchie Valley Bancshares. It reported total assets of about $1.6 billion and 24 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #20818).",
   "legalName": "Citizens Tri-County Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

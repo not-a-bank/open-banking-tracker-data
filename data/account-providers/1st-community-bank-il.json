@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "1st Community Bank (IL)",
+  "description": "1st Community Bank (IL) is a state-chartered commercial bank headquartered in Sherrard, Illinois. FDIC records date its establishment to 1910. Its holding company is Illinois Holding Co. It reported total assets of about $64 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11706).",
   "legalName": "1st Community Bank (IL)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

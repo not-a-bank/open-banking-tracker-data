@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Treynor State Bank",
+  "description": "Treynor State Bank is part of TS Bank, a state-chartered commercial bank headquartered in Treynor, Iowa. FDIC records date its establishment to 1923. Its holding company is TS Banking Group Inc. It reported total assets of about $429 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #14812).",
   "legalName": "Treynor State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

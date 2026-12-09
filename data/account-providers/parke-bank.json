@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Parke Bank",
+  "description": "Parke Bank is a state-chartered commercial bank headquartered in Sewell, New Jersey. FDIC records date its establishment to 1999. Its holding company is Parke Bancorp Inc. It reported total assets of about $2.3 billion and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #34888).",
   "legalName": "Parke Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

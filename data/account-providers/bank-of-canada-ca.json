@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANK OF CANADA",
+  "description": "Bank of Canada is a retail bank headquartered in Ottawa, Canada. Its legal form is Central Bank. GLEIF lists 2014 as its creation date. Its SWIFT/BIC code is BCANCAW2XXX and its Legal Entity Identifier (LEI) is 549300PN6MKI0CLP4T28.",
   "legalName": "BANK OF CANADA",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BCANCAW2XXX"
+  "bic": "BCANCAW2XXX",
+  "legalEntityIdentifier": "549300PN6MKI0CLP4T28"
 }

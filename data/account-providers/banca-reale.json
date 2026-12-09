@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Reale SpA",
+  "description": "Banca Reale SpA is a private bank headquartered in Torino, Italy. Its legal form is Società Per Azioni. GLEIF lists 1999 as its creation date. Its ultimate parent company is SOCIETA' REALE MUTUA DI ASSICURAZIONI. Its SWIFT/BIC code is BRTOITTTXXX and its Legal Entity Identifier (LEI) is 815600D852A98169B612.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_reale_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bancareale.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "BRTOITTTXXX"
+  "bic": "BRTOITTTXXX",
+  "legalEntityIdentifier": "815600D852A98169B612"
 }

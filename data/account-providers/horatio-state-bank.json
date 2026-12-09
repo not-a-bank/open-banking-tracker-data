@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Horatio State Bank",
+  "description": "Horatio State Bank is a state-chartered commercial bank headquartered in Horatio, Arkansas. FDIC records date its establishment to 1905. Its holding company is Pioneer Bancshares Horatio ARK. It reported total assets of about $318 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #109).",
   "legalName": "Horatio State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Goppert Financial Bank",
+  "description": "Goppert Financial Bank is a state-chartered commercial bank headquartered in Lathrop, Missouri. FDIC records date its establishment to 1879. Its holding company is Goppert Financial Corp. It reported total assets of about $322 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8569).",
   "legalName": "Goppert Financial Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

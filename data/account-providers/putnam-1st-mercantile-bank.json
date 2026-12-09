@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Putnam 1st Mercantile Bank",
+  "description": "Putnam 1st Mercantile Bank is a state-chartered commercial bank headquartered in Cookeville, Tennessee. FDIC records date its establishment to 2005. Its holding company is First Mercantile Financial Corp. It reported total assets of about $180 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58079).",
   "legalName": "Putnam 1st Mercantile Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

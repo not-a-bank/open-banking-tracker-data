@@ -31,8 +31,9 @@
   "stockSymbol": "",
   "apiAggregators": [
     "banksapi",
-    "banksync",
-    "salt-edge"
+    "salt-edge",
+    "yaxi",
+    "banksync"
   ],
   "bic": "OVLIAT21XXX"
 }

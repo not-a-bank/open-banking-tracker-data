@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Castelli e Iblei",
+  "description": "BCC Castelli e Iblei is a private bank headquartered in Mazzarino, Italy. Its registered legal name is \"BANCA DI CREDITO COOPERATIVO DEI CASTELLI E DEGLI IBLEI - SOCIETA' COOPERATIVA\". Its legal form is Società Cooperativa. GLEIF lists 2001 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TIBL and its Legal Entity Identifier (LEI) is 8156004429DC523F7747.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_castelli_e_iblei_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bccdeicastelliedegliiblei.it/privati",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2TIBL"
+  "bic": "CCRTIT2TIBL",
+  "legalEntityIdentifier": "8156004429DC523F7747"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Crown Bank (NJ)",
+  "description": "Crown Bank (NJ) is a state-chartered commercial bank headquartered in Elizabeth, New Jersey. FDIC records date its establishment to 1998. It reported total assets of about $616 million and 13 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #34259).",
   "legalName": "Crown Bank (NJ)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

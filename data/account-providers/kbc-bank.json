@@ -33,7 +33,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://developer.kbc.be/production"
     }
   ],
   "sandbox": {
@@ -148,7 +149,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "banksync",
@@ -199,7 +202,44 @@
       "date": "2018-03-05"
     }
   ],
-  "stack": [],
+  "stack": [
+    {
+      "id": "worldline",
+      "name": "Worldline issuing services",
+      "websiteUrl": "https://worldline.com",
+      "category": "cards",
+      "sourceUrl": "https://worldline.com/en/home/top-navigation/media-relations/press-release/worldline-extends-long-term-partnership-with-kbc-for-issuing-services",
+      "sourceDate": "2025-01",
+      "note": "KBC/CBC Belgium: card issuing and transaction processing (six-year extension)."
+    },
+    {
+      "id": "personetics",
+      "name": "Personetics Engage",
+      "websiteUrl": "https://personetics.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://personetics.com/kbc-partners-with-personetics-to-boost-digital-customer-engagement-and-financial-wellness/",
+      "sourceDate": "2023-07",
+      "note": "KBC Mobile: personalised insights and PFM."
+    },
+    {
+      "id": "opensee",
+      "name": "Opensee",
+      "websiteUrl": "https://www.opensee.io",
+      "category": "data",
+      "sourceUrl": "https://www.opensee.io/news/kbc-selects-opensee-for-market-risk-counterparty-credit-risk-analytics",
+      "sourceDate": "2026-03",
+      "note": "KBC: market and counterparty credit risk data aggregation and analytics."
+    },
+    {
+      "id": "elysiannxt",
+      "name": "ElysianNxt IFRS9",
+      "websiteUrl": "https://www.elysiannxt.com",
+      "category": "data",
+      "sourceUrl": "https://www.elysiannxt.com/kbc-group-ifrs9-replacement-with-elysiannxt/",
+      "sourceDate": "2024-06",
+      "note": "KBC Group: cloud IFRS9 credit risk calculation, live since October 2023."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

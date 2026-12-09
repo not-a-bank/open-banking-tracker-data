@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "University Bank (MI)",
+  "description": "University Bank (MI) is a state-chartered commercial bank headquartered in Ann Arbor, Michigan. FDIC records date its establishment to 1908. Its holding company is University Bancorp Inc. It reported total assets of about $1.3 billion and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #14587).",
   "legalName": "University Bank (MI)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

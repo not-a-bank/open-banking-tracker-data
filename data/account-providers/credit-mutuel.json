@@ -7,6 +7,7 @@
     "universal"
   ],
   "name": "Crédit Mutuel",
+  "description": "Crédit Mutuel is a universal bank headquartered in Paris, France. Its registered legal name is CAISSE CENTRALE DU CREDIT MUTUEL. Its legal form is SA à conseil d'administration (s.a.i.). GLEIF lists 1962 as its creation date. Its ultimate parent company is CONFEDERATION NATIONALE CREDIT MUTUEL. Its SWIFT/BIC code is CMCIFR2AXXX and its Legal Entity Identifier (LEI) is 969500CXBDY2KMHP0J53.",
   "legalName": "Crédit Mutuel",
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -30,18 +31,18 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://oauth2.creditmutuel.fr/en/devportal/index.html"
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html"
+    "status": "available"
   },
-  "developerPortalUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html",
+  "developerPortalUrl": "https://oauth2.creditmutuel.fr/en/devportal/",
   "developerCommunityUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html",
+  "apiReferenceUrl": null,
   "apiAggregators": [
     "bankingsdk",
     "banksync",
@@ -70,7 +71,7 @@
       ],
       "description": "",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html#/AISP/accountsGet",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -82,7 +83,7 @@
       ],
       "description": "",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html#/PISP/paymentRequestsPost",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -94,12 +95,14 @@
       ],
       "description": "",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html#/CBPII/fundsConfirmationsPost",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "STET"
+  ],
   "webApplication": true,
   "mobileApps": [
     {
@@ -125,5 +128,35 @@
   "github": null,
   "fca": "001b000000aS5XoAAK",
   "articles": [],
-  "bic": "CMCIFR2AXXX"
+  "bic": "CMCIFR2AXXX",
+  "legalEntityIdentifier": "969500CXBDY2KMHP0J53",
+  "stack": [
+    {
+      "id": "red-hat-ibm",
+      "name": "Red Hat OpenShift",
+      "websiteUrl": "https://www.redhat.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.creditmutuel.fr/fr/alliancefederale/presse/communiques-de-presse/lancement-ambitionS.html",
+      "sourceDate": "2021-10",
+      "note": "Crédit Mutuel Alliance Fédérale / Euro-Information private cloud on OpenShift (AmbitionS contract with IBM)."
+    },
+    {
+      "id": "ibm",
+      "name": "IBM Z",
+      "websiteUrl": "https://www.ibm.com/z",
+      "category": "core-banking",
+      "sourceUrl": "https://www.creditmutuel.fr/fr/alliancefederale/presse/communiques-de-presse/lancement-ambitionS.html",
+      "sourceDate": "2021-10",
+      "note": "Euro-Information mainframe estate runs alongside the OpenShift private cloud in Crédit Mutuel datacenters."
+    },
+    {
+      "id": "ibm",
+      "name": "IBM watsonx",
+      "websiteUrl": "https://www.ibm.com/watsonx",
+      "category": "data",
+      "sourceUrl": "https://www.creditmutuel.fr/fr/alliancefederale/presse/communiques-de-presse/intelligence-artificielle.html",
+      "sourceDate": "2024-06",
+      "note": "Crédit Mutuel Alliance Fédérale and Euro-Information deploy generative AI on watsonx on in-house infrastructure."
+    }
+  ]
 }

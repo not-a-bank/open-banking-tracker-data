@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "American Bank (PA) - Business",
+  "description": "American Bank (PA) is a state-chartered commercial bank and Federal Reserve member headquartered in Allentown, Pennsylvania. FDIC records date its establishment to 1997. It reported total assets of about $1.2 billion and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #34422).",
   "legalName": "American Bank (PA) - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

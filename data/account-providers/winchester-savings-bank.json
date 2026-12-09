@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Winchester Savings Bank",
+  "description": "Winchester Savings Bank is a state-chartered savings institution headquartered in Winchester, Massachusetts. FDIC records date its establishment to 1871. Its holding company is Winchester Bancorp MHC. It reported total assets of about $1.1 billion and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #90308).",
   "legalName": "Winchester Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

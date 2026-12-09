@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Lone Star National Bank",
+  "description": "Lone Star National Bank is a nationally chartered commercial bank headquartered in Pharr, Texas. FDIC records date its establishment to 1983. Its holding company is Lone Star National Bancshares--Texas. It reported total assets of about $3.2 billion and 36 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #24347).",
   "legalName": "Lone Star National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

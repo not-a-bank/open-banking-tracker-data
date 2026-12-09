@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Onstmettinger Bank",
+  "description": "Onstmettinger Bank is a retail bank headquartered in Albstadt, Germany. Its registered legal name is Onstmettinger Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2007 as its creation date. Its SWIFT/BIC code is GENODES1ONS and its Legal Entity Identifier (LEI) is 529900TTQ33NNFOSDF74.",
   "legalName": "Onstmettinger Bank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODES1ONS"
+  "bic": "GENODES1ONS",
+  "legalEntityIdentifier": "529900TTQ33NNFOSDF74"
 }

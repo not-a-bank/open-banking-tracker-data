@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Spiro State Bank",
+  "description": "Spiro State Bank is part of SSB Bank, a state-chartered commercial bank headquartered in Spiro, Oklahoma. FDIC records date its establishment to 1950. Its holding company is Prairie Bell Holdings Inc. It reported total assets of about $152 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16908).",
   "legalName": "Spiro State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

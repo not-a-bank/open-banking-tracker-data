@@ -18,7 +18,7 @@
       "shareholderName": "AXA",
       "shareholderIconUrl": "https://res.cloudinary.com/banq/image/upload/v1552296070/radar/icons/Axa_Bank.jpg",
       "providerId": null,
-      "percentage": 100.0
+      "percentage": 100
     }
   ],
   "stateOwned": false,
@@ -35,7 +35,7 @@
   "sandbox": {
     "status": "available"
   },
-  "developerPortalUrl": "https://api-portal.axabank.be/?_ga=2.107526082.1917875110.1560803527-23250045.1557492946",
+  "developerPortalUrl": null,
   "apiProducts": [
     {
       "label": "Account Information Service",
@@ -44,8 +44,8 @@
         "accounts"
       ],
       "description": null,
-      "documentationUrl": "https://api-portal.axabank.be/psd2-account-information-service/apis",
-      "apiReferenceUrl": "https://api-portal.axabank.be/psd2-account-information-service/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "specifications": "BERLIN1.3"
@@ -57,8 +57,8 @@
         "payments"
       ],
       "description": null,
-      "documentationUrl": "https://api-portal.axabank.be/psd2-payment-initiation-service/apis-0",
-      "apiReferenceUrl": "https://api-portal.axabank.be/psd2-payment-initiation-service/apis-0",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "specifications": "BERLIN1.3"
@@ -70,8 +70,8 @@
       "categories": [
         "auth"
       ],
-      "documentationUrl": "https://api-portal.axabank.be/psd2-oauth2-apis/apis-0",
-      "apiReferenceUrl": "https://api-portal.axabank.be/psd2-oauth2-apis/apis-0",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "specifications": "BERLIN1.3"
@@ -83,8 +83,8 @@
       "categories": [
         "funds"
       ],
-      "documentationUrl": "https://api-portal.axabank.be/psd2-funds-confirmation-service/apis-0",
-      "apiReferenceUrl": "https://api-portal.axabank.be/psd2-funds-confirmation-service/apis-0",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "specifications": "BERLIN1.3"
@@ -109,14 +109,10 @@
     {
       "operatingSystem": "ios",
       "storeUrl": "https://itunes.apple.com/be/app/axa-banque/id403678192?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=be.axa.mobilebanking&hl=en"
     }
   ],
   "stockSymbol": "EPA:CS",
-  "investorRelationsUrl": "https://group.axa.com/en/investor",
+  "investorRelationsUrl": null,
   "financialReports": [
     {
       "label": "Q4 2018",
@@ -128,5 +124,26 @@
   "crunchbase": "axa-bank",
   "github": null,
   "fca": null,
-  "articles": []
+  "articles": [],
+  "stack": [
+    {
+      "id": "sopra-banking-software",
+      "name": "Sopra Banking Software",
+      "websiteUrl": "https://www.soprabanking.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.crelan.be/sites/default/files/documents/Crelan%20EMTN%20-%20Supplement%20N3%20to%20Base%20Prospectus%20-%2016%20April%202024(148899223.10).pdf",
+      "sourceDate": "2024-04",
+      "note": "Crelan (which absorbed AXA Bank Belgium on 10 June 2024) outsources transaction processing software to Sopra Banking."
+    },
+    {
+      "id": "cegeka",
+      "name": "Cegeka",
+      "websiteUrl": "https://www.cegeka.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.cegeka.com/en/news/crelan-extends-partnership-with-cegeka",
+      "sourceDate": "2022-03",
+      "note": "Crelan IT infrastructure and cloud partner, also for the AXA Bank migration."
+    }
+  ],
+  "status": "discontinued"
 }

@@ -7,11 +7,12 @@
     "retail"
   ],
   "name": "Labette Bank",
+  "description": "Labette Bank is a state-chartered commercial bank headquartered in Altamont, Kansas. FDIC records date its establishment to 1915. Its holding company is Labette County Bankshares Inc. It reported total assets of about $525 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17068).",
   "legalName": "Labette Bank",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.lcsb.net.ico",
-  "websiteUrl": "http://www.lcsb.net/",
+  "websiteUrl": "https://labettebank.com/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

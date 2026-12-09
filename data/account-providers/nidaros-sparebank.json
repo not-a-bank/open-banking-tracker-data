@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Nidaros Sparebank",
+  "description": "Nidaros Sparebank is a retail bank headquartered in Klæbu, Norway. Its legal form is Sparebank. GLEIF lists 1857 as its creation date. Its SWIFT/BIC code is KLBUNO21 and its Legal Entity Identifier (LEI) is 5967007LIEEXZX7HVK26.",
   "legalName": "Nidaros Sparebank",
   "verified": false,
   "status": "live",
@@ -67,5 +68,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "KLBUNO21"
+  "bic": "KLBUNO21",
+  "legalEntityIdentifier": "5967007LIEEXZX7HVK26"
 }

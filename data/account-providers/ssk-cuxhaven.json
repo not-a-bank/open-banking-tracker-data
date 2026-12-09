@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Cuxhaven",
+  "description": "SSK Cuxhaven is a universal bank headquartered in Cuxhaven, Germany. Its registered legal name is Stadtsparkasse Cuxhaven. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BRLADE21CUX and its Legal Entity Identifier (LEI) is 529900LY1N4UG9EC0610.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ssk-cuxhaven.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BRLADE21CUX"
+  "bic": "BRLADE21CUX",
+  "legalEntityIdentifier": "529900LY1N4UG9EC0610"
 }

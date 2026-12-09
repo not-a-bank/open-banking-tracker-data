@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Vereinigte Volksbanken eG, Sindelfingen",
+  "description": "Vereinigte Volksbanken eG, Sindelfingen is a universal bank headquartered in Böblingen, Germany. Its registered legal name is Vereinigte Volksbanken eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2016 as its creation date. Its SWIFT/BIC code is GENODES1BBV and its Legal Entity Identifier (LEI) is 529900WF3IXMJXSVJ831.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.diebank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1BBV"
+  "bic": "GENODES1BBV",
+  "legalEntityIdentifier": "529900WF3IXMJXSVJ831"
 }

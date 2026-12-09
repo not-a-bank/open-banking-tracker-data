@@ -7,6 +7,7 @@
     "universal"
   ],
   "name": "Coop Pank",
+  "description": "Coop Pank is a universal bank headquartered in Tallinn, Estonia. Its registered legal name is COOP PANK AS. Its legal form is Aktsiaselts. GLEIF lists 1997 as its creation date. Its SWIFT/BIC code is EKRDEE22TPS and its Legal Entity Identifier (LEI) is 549300EHNXQVOI120S55.",
   "legalName": "Coop Pank aktsiaselts",
   "verified": false,
   "icon": "https://ucarecdn.com/0ddf3b7a-44b7-4257-acbb-0f1754182404/-/preview/170x170/-/crop/180x180/center/EE10237832.png",
@@ -76,5 +77,6 @@
   "webApplication": true,
   "mobileApps": [],
   "stockSymbol": null,
-  "bic": "EKRDEE22TPS"
+  "bic": "EKRDEE22TPS",
+  "legalEntityIdentifier": "549300EHNXQVOI120S55"
 }

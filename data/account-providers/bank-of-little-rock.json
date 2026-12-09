@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Little Rock",
+  "description": "Bank of Little Rock is a state-chartered commercial bank and Federal Reserve member headquartered in Little Rock, Arkansas. FDIC records date its establishment to 1927. Its holding company is Little Rock Bankshares Inc. It reported total assets of about $243 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #91280).",
   "legalName": "Bank of Little Rock",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

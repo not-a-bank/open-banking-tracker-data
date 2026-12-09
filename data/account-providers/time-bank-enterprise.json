@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Time Bank - Enterprise",
+  "description": "Time Bank is a state-chartered commercial bank headquartered in Park Ridge, Illinois. FDIC records date its establishment to 1995. Its holding company is Community Bank Corp. It reported total assets of about $703 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #34038).",
   "legalName": "Time Bank - Enterprise",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

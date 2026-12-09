@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Security State Bank",
+  "description": "Security State Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Basin, Wyoming. FDIC records date its establishment to 1929. Its holding company is Financial Security Corp. It reported total assets of about $449 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #12592).",
   "legalName": "Security State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

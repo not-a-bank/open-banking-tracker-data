@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Mohave Community FCU",
+  "description": "Mohave Community FCU is a federally chartered credit union headquartered in Kingman, Arizona. It was organized in 1957. It reported total assets of about $61 million, 5,162 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #12000).",
   "legalName": "Mohave Community FCU",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

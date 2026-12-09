@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Commercial Bank of Grayson",
+  "description": "The Commercial Bank of Grayson is a state-chartered commercial bank headquartered in Grayson, Kentucky. FDIC records date its establishment to 1891. Its holding company is Commercial Grayson Bancshares. It reported total assets of about $244 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10137).",
   "legalName": "The Commercial Bank of Grayson",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

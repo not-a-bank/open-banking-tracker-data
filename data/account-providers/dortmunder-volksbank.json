@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Dortmunder Volksbank",
+  "description": "Dortmunder Volksbank is a retail bank headquartered in Dortmund, Germany. Its registered legal name is Dortmunder Volksbank eingetragene Genossenschaft. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1899 as its creation date. Its SWIFT/BIC code is GENODEM1DOR and its Legal Entity Identifier (LEI) is 529900C61SO23HBUWX84.",
   "legalName": "Dortmunder Volksbank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEM1DOR"
+  "bic": "GENODEM1DOR",
+  "legalEntityIdentifier": "529900C61SO23HBUWX84"
 }

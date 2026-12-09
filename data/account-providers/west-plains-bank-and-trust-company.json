@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "West Plains Bank and Trust Company",
+  "description": "West Plains Bank and Trust Company is a state-chartered commercial bank headquartered in West Plains, Missouri. FDIC records date its establishment to 1883. Its holding company is West Plains Bancshares Inc. It reported total assets of about $763 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15489).",
   "legalName": "West Plains Bank and Trust Company",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

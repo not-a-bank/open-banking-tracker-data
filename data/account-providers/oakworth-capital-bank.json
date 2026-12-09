@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Oakworth Capital Bank",
+  "description": "Oakworth Capital Bank is a state-chartered commercial bank headquartered in Birmingham, Alabama. FDIC records date its establishment to 2008. Its holding company is Oakworth Capital Inc. It reported total assets of about $2.2 billion and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58783).",
   "legalName": "Oakworth Capital Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

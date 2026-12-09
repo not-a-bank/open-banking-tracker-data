@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Caja Rural de Asturias",
+  "description": "Caja Rural de Asturias is a retail bank headquartered in Oviedo, Spain. Its registered legal name is CAJA RURAL DE ASTURIAS SOCIEDAD COOPERATIVA DE CREDITO. Its legal form is Cooperativa de Credito. GLEIF lists 1963 as its creation date. Its SWIFT/BIC code is BCOEESMM059 and its Legal Entity Identifier (LEI) is 95980020140005219553.",
   "legalName": "Caja Rural de Asturias",
   "verified": false,
   "status": "live",
@@ -24,10 +25,12 @@
   "apiProducts": [],
   "apiAggregators": [
     "volt",
-    "wealthreader"
+    "wealthreader",
+    "yaxi"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BCOEESMM059"
+  "bic": "BCOEESMM059",
+  "legalEntityIdentifier": "95980020140005219553"
 }

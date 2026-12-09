@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Commercial State Bank (NE)",
+  "description": "Commercial State Bank (NE) is a state-chartered commercial bank headquartered in Wausa, Nebraska. FDIC records date its establishment to 1925. Its holding company is Wausa Bancshares Inc. It reported total assets of about $261 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #13819).",
   "legalName": "Commercial State Bank (NE)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

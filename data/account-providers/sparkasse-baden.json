@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SPARKASSE BADEN",
+  "description": "SPARKASSE BADEN is a retail bank headquartered in Baden, Austria. Its legal form is Sparkasse. GLEIF lists 2014 as its creation date. Its ultimate parent company is ERSTE GROUP BANK AG. Its SWIFT/BIC code is SPBDAT21 and its Legal Entity Identifier (LEI) is 549300X1FFW399TI1820.",
   "legalName": "SPARKASSE BADEN",
   "verified": false,
   "status": "live",
@@ -27,10 +28,12 @@
     "gocardless",
     "lunchflow",
     "synci",
+    "yaxi",
     "zenith"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SPBDAT21"
+  "bic": "SPBDAT21",
+  "legalEntityIdentifier": "549300X1FFW399TI1820"
 }

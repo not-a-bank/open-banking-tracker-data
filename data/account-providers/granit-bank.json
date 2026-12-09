@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "GRÁNIT Bank",
+  "description": "GRÁNIT Bank is a retail bank headquartered in Budapest, Hungary. Its registered legal name is GRÁNIT BANK Nyrt. Its legal form is Részvénytársaság. GLEIF lists 2014 as its creation date. Its SWIFT/BIC code is GNBAHUHBXXX and its Legal Entity Identifier (LEI) is 549300423T3ZCEZ1PP02.",
   "legalName": "GRÁNIT Bank",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GNBAHUHBXXX"
+  "bic": "GNBAHUHBXXX",
+  "legalEntityIdentifier": "549300423T3ZCEZ1PP02"
 }

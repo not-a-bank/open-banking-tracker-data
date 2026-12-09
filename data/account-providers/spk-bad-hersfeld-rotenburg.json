@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Bad Hersfeld-Rotenburg",
+  "description": "SPK Bad Hersfeld-Rotenburg is a universal bank headquartered in Bad Hersfeld, Germany. Its registered legal name is Sparkasse Bad Hersfeld-Rotenburg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is HELADEF1HER and its Legal Entity Identifier (LEI) is 529900NFJKJ2DP8JF676.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-hef.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1HER"
+  "bic": "HELADEF1HER",
+  "legalEntityIdentifier": "529900NFJKJ2DP8JF676"
 }

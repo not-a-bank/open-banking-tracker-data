@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Berliner Volksbank",
+  "description": "Berliner Volksbank is a retail bank headquartered in Berlin, Germany. Its registered legal name is Berliner Volksbank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1980 as its creation date. Its SWIFT/BIC code is BEVODEBBXXX and its Legal Entity Identifier (LEI) is 529900T7MYZUMMW4O176.",
   "legalName": "Berliner Volksbank",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BEVODEBBXXX"
+  "bic": "BEVODEBBXXX",
+  "legalEntityIdentifier": "529900T7MYZUMMW4O176"
 }

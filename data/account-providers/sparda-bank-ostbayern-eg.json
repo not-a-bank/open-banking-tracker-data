@@ -8,6 +8,7 @@
     "private"
   ],
   "name": "SPARDA-BANK OSTBAYERN EG",
+  "description": "Sparda-Bank Ostbayern eG is a retail bank headquartered in Regensburg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1931 as its creation date. Its SWIFT/BIC code is GENODEF1S05 and its Legal Entity Identifier (LEI) is 529900C7C1CTWJVRTA69.",
   "legalName": "SPARDA-BANK OSTBAYERN EG",
   "verified": false,
   "status": "live",
@@ -25,7 +26,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.sopra-financial-technology.com/psd2/psd2-english",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -42,5 +43,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1S05"
+  "bic": "GENODEF1S05",
+  "legalEntityIdentifier": "529900C7C1CTWJVRTA69"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Sprockhövel eG",
+  "description": "Volksbank Sprockhövel eG is a universal bank headquartered in Sprockhövel, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1964 as its creation date. Its SWIFT/BIC code is GENODEM1SPO and its Legal Entity Identifier (LEI) is 529900CL75BMP071NB81.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vbsprockhoevel.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEM1SPO"
+  "bic": "GENODEM1SPO",
+  "legalEntityIdentifier": "529900CL75BMP071NB81"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Citizens 1st Bank (TX)",
+  "description": "Citizens 1st Bank (TX) is a state-chartered commercial bank and Federal Reserve member headquartered in Tyler, Texas. FDIC records date its establishment to 1920. It reported total assets of about $805 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1715).",
   "legalName": "Citizens 1st Bank (TX)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

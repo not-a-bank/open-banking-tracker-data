@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VakifBank International AG, Wien ZN Deutschland",
+  "description": "VakifBank International AG, Wien ZN Deutschland is the Germany office of VakifBank International AG, which is headquartered in Wien, Austria. Its SWIFT/BIC code is TVBADEFFXXX. The Legal Entity Identifier (LEI) of VakifBank International AG is 5299007LD97EZZ8OTN38.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.onlinebanking-vakif-bank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "TVBADEFFXXX"
+  "bic": "TVBADEFFXXX",
+  "legalEntityIdentifier": "5299007LD97EZZ8OTN38"
 }

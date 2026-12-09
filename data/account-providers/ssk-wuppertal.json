@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Wuppertal",
+  "description": "SSK Wuppertal is a universal bank headquartered in Wuppertal, Germany. Its registered legal name is Stadtsparkasse Wuppertal. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is WUPSDE33XXX and its Legal Entity Identifier (LEI) is 529900KH1M4B2CNCXB28.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-wuppertal.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WUPSDE33XXX"
+  "bic": "WUPSDE33XXX",
+  "legalEntityIdentifier": "529900KH1M4B2CNCXB28"
 }

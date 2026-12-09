@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Capaccio Paestum e Serino S.C.",
+  "description": "BCC di Capaccio Paestum e Serino S.C. is a private bank headquartered in Capaccio, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DI CAPACCIO PAESTUM E SERINO - SOCIE TA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1953 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRBZ0 and its Legal Entity Identifier (LEI) is 81560085243C7A22D013.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_capaccio_paestum_e_serino_sc_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bcccapacciopaestum.it",
@@ -34,5 +35,6 @@
     "salt-edge",
     "zenith"
   ],
-  "bic": "ICRAITRRBZ0"
+  "bic": "ICRAITRRBZ0",
+  "legalEntityIdentifier": "81560085243C7A22D013"
 }

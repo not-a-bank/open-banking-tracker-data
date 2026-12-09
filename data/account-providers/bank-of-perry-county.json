@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Perry County",
+  "description": "Bank of Perry County is a state-chartered commercial bank headquartered in Lobelville, Tennessee. FDIC records date its establishment to 1905. It reported total assets of about $263 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1713).",
   "legalName": "Bank of Perry County",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

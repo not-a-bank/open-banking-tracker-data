@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "TPNB Bank",
+  "description": "TPNB Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Paris, Missouri. FDIC records date its establishment to 1865. Its holding company is Paris Bancshares Inc. It reported total assets of about $111 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4556).",
   "legalName": "TPNB Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

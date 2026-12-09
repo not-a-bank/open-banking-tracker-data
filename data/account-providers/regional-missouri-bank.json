@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Regional Missouri Bank",
+  "description": "Regional Missouri Bank is a state-chartered commercial bank headquartered in Marceline, Missouri. FDIC records date its establishment to 1908. Its holding company is RMB Bancshares Inc. It reported total assets of about $596 million and 11 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #18385).",
   "legalName": "Regional Missouri Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

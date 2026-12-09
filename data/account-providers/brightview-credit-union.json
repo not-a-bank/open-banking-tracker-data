@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Brightview Credit Union",
+  "description": "Brightview Credit Union is a federally chartered credit union headquartered in Ridgeland, Mississippi. It was organized in 1950. It reported total assets of about $38 million, 4,613 members and 3 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #6527).",
   "legalName": "Brightview Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

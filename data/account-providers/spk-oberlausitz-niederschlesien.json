@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Oberlausitz-Niederschlesien",
+  "description": "SPK Oberlausitz-Niederschlesien is a universal bank headquartered in Zittau, Germany. Its registered legal name is Sparkasse Oberlausitz-Niederschlesien. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADED1GRL and its Legal Entity Identifier (LEI) is 529900CNHJP2Y9F6Z240.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-oberlausitz-niederschlesien.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1GRL"
+  "bic": "WELADED1GRL",
+  "legalEntityIdentifier": "529900CNHJP2Y9F6Z240"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Emden",
+  "description": "SPK Emden is a universal bank headquartered in Emden, Germany. Its registered legal name is Sparkasse Emden. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1833 as its creation date. Its SWIFT/BIC code is BRLADE21EMD and its Legal Entity Identifier (LEI) is 529900JVRSMSZBR6NB58.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-emden.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BRLADE21EMD"
+  "bic": "BRLADE21EMD",
+  "legalEntityIdentifier": "529900JVRSMSZBR6NB58"
 }

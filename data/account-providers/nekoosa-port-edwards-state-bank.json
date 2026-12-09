@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Nekoosa Port Edwards State Bank",
+  "description": "Nekoosa Port Edwards State Bank is a state-chartered commercial bank headquartered in Nekoosa, Wisconsin. FDIC records date its establishment to 1913. Its holding company is Nekoosa Port Edwards Bancorp Inc. It reported total assets of about $295 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #2482).",
   "legalName": "Nekoosa Port Edwards State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

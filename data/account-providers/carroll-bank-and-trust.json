@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Carroll Bank and Trust",
+  "description": "Carroll Bank and Trust is a state-chartered commercial bank and Federal Reserve member headquartered in Huntingdon, Tennessee. FDIC records date its establishment to 1907. Its holding company is Carroll Financial Services Inc. It reported total assets of about $670 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #2380).",
   "legalName": "Carroll Bank and Trust",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

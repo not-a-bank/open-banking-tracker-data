@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Filottrano - Credi",
+  "description": "BCC di Filottrano - Credi is a private bank headquartered in Filottrano, Italy. Its registered legal name is BANCA DI FILOTTRANO - CREDITO COOPERATIVO DI FILOTTRANO E DI CAME RANO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1952 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRF90 and its Legal Entity Identifier (LEI) is 213800XNM6R7H7YDYM15.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_filottrano_credi_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.filottrano.bcc.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "ICRAITRRF90"
+  "bic": "ICRAITRRF90",
+  "legalEntityIdentifier": "213800XNM6R7H7YDYM15"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Societa' Servizi di Pagamento - Societa' Per Azioni",
+  "description": "Societa' Servizi di Pagamento - Societa' Per Azioni is a private bank headquartered in Roma, Italy. Its registered legal name is \"CASSA DEPOSITI E PRESTITI SOCIETA' PER AZIONI\" (DENOMINATA ANCHE : \"CDP S.P.A.). Its legal form is Società Per Azioni. GLEIF lists 2003 as its creation date. Its SWIFT/BIC code is CADPITRRXXX and its Legal Entity Identifier (LEI) is 81560029E2CE4D14F425.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/societa_servizi_di_pagamento_societa_per_azioni_it.svg",
   "verified": false,
   "websiteUrl": "https://www.cdp.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CADPITRRXXX"
+  "bic": "CADPITRRXXX",
+  "legalEntityIdentifier": "81560029E2CE4D14F425"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banca Monte dei Paschi",
+  "description": "Banca Monte dei Paschi is a retail bank headquartered in Siena, Italy. Its registered legal name is BANCA MONTE DEI PASCHI DI SIENA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1995 as its creation date. Its SWIFT/BIC code is PASCITMMXXX and its Legal Entity Identifier (LEI) is J4CP7MHCXR8DAQMKIL78.",
   "legalName": "Banca Monte dei Paschi",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "PASCITMMXXX"
+  "bic": "PASCITMMXXX",
+  "legalEntityIdentifier": "J4CP7MHCXR8DAQMKIL78"
 }

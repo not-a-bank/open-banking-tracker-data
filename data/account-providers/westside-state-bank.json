@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Westside State Bank",
+  "description": "Westside State Bank is a state-chartered commercial bank headquartered in Westside, Iowa. FDIC records date its establishment to 1907. Its holding company is Halbur Bancshares Inc. It reported total assets of about $273 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #18518).",
   "legalName": "Westside State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

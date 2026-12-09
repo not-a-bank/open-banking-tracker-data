@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Rastatt-Gernsbach",
+  "description": "SPK Rastatt-Gernsbach is a universal bank headquartered in Rastatt, Germany. Its registered legal name is Sparkasse Rastatt-Gernsbach. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SOLADES1RAS and its Legal Entity Identifier (LEI) is 529900IFA2AT4G50OJ06.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-rastatt-gernsbach.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1RAS"
+  "bic": "SOLADES1RAS",
+  "legalEntityIdentifier": "529900IFA2AT4G50OJ06"
 }

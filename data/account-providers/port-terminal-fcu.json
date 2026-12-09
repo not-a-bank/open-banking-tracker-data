@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Port Terminal FCU",
+  "description": "Port Terminal FCU is a federally chartered credit union headquartered in Houston, Texas. It was organized in 1961. It reported total assets of about $9 million, 651 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #14512).",
   "legalName": null,
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

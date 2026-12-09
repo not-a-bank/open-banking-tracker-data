@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "VR-Bank eG Osnabrücker Nordland",
+  "description": "VR-Bank eG Osnabrücker Nordland is a retail bank headquartered in Fürstenau, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1924 as its creation date. Its SWIFT/BIC code is GENODEF1NOP and its Legal Entity Identifier (LEI) is 529900E35VZ5S83Z3F75.",
   "legalName": "VR-Bank eG Osnabrücker Nordland",
   "verified": false,
   "status": "live",
@@ -25,7 +26,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -38,5 +39,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1NOP"
+  "bic": "GENODEF1NOP",
+  "legalEntityIdentifier": "529900E35VZ5S83Z3F75"
 }

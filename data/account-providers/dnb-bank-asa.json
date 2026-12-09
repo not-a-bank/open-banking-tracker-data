@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "DNB BANK ASA",
+  "description": "DNB BANK ASA is a retail bank headquartered in Oslo, Norway. Its legal form is Allmennaksjeselskap. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is DNBANOKKXXX and its Legal Entity Identifier (LEI) is 549300GKFG0RYRRQ1414.",
   "legalName": "DNB BANK ASA",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "DNBANOKKXXX"
+  "bic": "DNBANOKKXXX",
+  "legalEntityIdentifier": "549300GKFG0RYRRQ1414"
 }

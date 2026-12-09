@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "North Star Bank, MN",
+  "description": "North Star Bank, MN is a state-chartered commercial bank headquartered in Roseville, Minnesota. FDIC records date its establishment to 1947. It reported total assets of about $382 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16733).",
   "legalName": "North Star Bank, MN",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -7,11 +7,12 @@
     "credit-union"
   ],
   "name": "Lormet Community FCU",
+  "description": "Lormet Community FCU is a federally chartered credit union headquartered in Amherst, Ohio. It was organized in 1936. It reported total assets of about $283 million, 18,894 members and 4 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #24637).",
   "legalName": "Lormet Community FCU",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.shareteccu.com.ico",
-  "websiteUrl": "https://www.shareteccu.com/lormetfcu",
+  "websiteUrl": "https://www.shareteccu.com",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

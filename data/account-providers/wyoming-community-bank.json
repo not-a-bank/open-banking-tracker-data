@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Wyoming Community Bank",
+  "description": "Wyoming Community Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Riverton, Wyoming. FDIC records date its establishment to 1999. Its holding company is Wyoming National Bancorp Inc. It reported total assets of about $259 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #35220).",
   "legalName": "Wyoming Community Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

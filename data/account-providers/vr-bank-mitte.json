@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "VR Bank Mitte",
+  "description": "VR Bank Mitte is a retail bank headquartered in Duderstadt, Germany. Its registered legal name is VR-Bank Mitte eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2019 as its creation date. Its SWIFT/BIC code is GENODEF1ESW and its Legal Entity Identifier (LEI) is 529900Y1AW7UA055TW89.",
   "legalName": "VR Bank Mitte",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1ESW"
+  "bic": "GENODEF1ESW",
+  "legalEntityIdentifier": "529900Y1AW7UA055TW89"
 }

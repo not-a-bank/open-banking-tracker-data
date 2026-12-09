@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Journey Bank",
+  "description": "Journey Bank is a state-chartered commercial bank headquartered in Bloomsburg, Pennsylvania. FDIC records date its establishment to 1926. Its holding company is Muncy Columbia Financial Corp. It reported total assets of about $1.7 billion and 23 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #686).",
   "legalName": "Journey Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First National Bank of Pana",
+  "description": "First National Bank of Pana is a nationally chartered commercial bank headquartered in Pana, Illinois. FDIC records date its establishment to 1930. It reported total assets of about $412 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3720).",
   "legalName": "First National Bank of Pana",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "First Missouri Credit Union",
+  "description": "First Missouri Credit Union is a state-chartered, federally insured credit union headquartered in Saint Louis, Missouri. It was organized in 1927. It reported total assets of about $125 million, 7,900 members and 2 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #62716).",
   "legalName": "First Missouri Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

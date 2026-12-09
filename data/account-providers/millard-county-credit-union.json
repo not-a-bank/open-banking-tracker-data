@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Millard County Credit Union",
+  "description": "Millard County Credit Union is a state-chartered, federally insured credit union headquartered in Fillmore, Utah. It was organized in 1956. It reported total assets of about $65 million, 4,565 members and 2 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #60494).",
   "legalName": null,
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

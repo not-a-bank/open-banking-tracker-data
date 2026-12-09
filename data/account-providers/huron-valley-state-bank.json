@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Huron Valley State Bank",
+  "description": "Huron Valley State Bank is a state-chartered commercial bank headquartered in Milford, Michigan. FDIC records date its establishment to 2005. Its holding company is Huron Valley Bancorp Inc. It reported total assets of about $298 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57990).",
   "legalName": "Huron Valley State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

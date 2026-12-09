@@ -37,7 +37,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://developers.danskebank.com/regulatory-apis/endpoints"
     },
     {
       "regulation": "OB",
@@ -200,7 +201,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "OBIE"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "enablebanking",
@@ -230,10 +233,6 @@
   "webApplication": true,
   "mobileApps": [
     {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/us/app/%C3%A6ldre-version-af-mobilbank-dk/id388423462"
-    },
-    {
       "operatingSystem": "android",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.danskebank.mobilebank3.dk&hl=en"
     }
@@ -261,16 +260,58 @@
   ],
   "stack": [
     {
-      "id": "redocly",
-      "name": "Redoc.ly",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1568569720/catalog/redocly/icon128x128.jpg",
-      "websiteUrl": "https://redoc.ly/"
+      "id": "amazon-web-services",
+      "name": "AWS",
+      "websiteUrl": "https://aws.amazon.com",
+      "category": "cloud",
+      "sourceUrl": "https://danskebank.com/news-and-insights/news-archive/press-releases/2024/pr20032024",
+      "sourceDate": "2024-03",
+      "note": "Danske Bank A/S multiyear deal to move infrastructure, applications and data to AWS; extended for AI in June 2026."
     },
     {
-      "id": "aiia-eu",
-      "name": "Aiia",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1631050688/icons/aiia-eu.jpg",
-      "websiteUrl": "https://www.aiia.eu/"
+      "id": "backbase",
+      "name": "Backbase Engagement Banking Platform",
+      "websiteUrl": "https://www.backbase.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://danskebank.com/news-and-insights/news-archive/press-releases/2024/pr11012024",
+      "sourceDate": "2024-01",
+      "note": "Danske Bank A/S platform for web, mobile apps and adviser tools, rolled out over several years."
+    },
+    {
+      "id": "suntec-business-solutions",
+      "name": "SunTec Xelerate",
+      "websiteUrl": "https://www.suntecgroup.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.businesswire.com/news/home/20220208005663/en/Danske-Bank-Chooses-SunTec-SaaS-to-Implement-Its-Fee-Management-Platform-as-Part-of-Their-Digital-Core-Modernization",
+      "sourceDate": "2022-02",
+      "note": "Danske Bank group fee and pricing engine (SaaS) in its digital core modernisation."
+    },
+    {
+      "id": "dow-jones-ripjar",
+      "name": "Dow Jones Advanced Adverse Media Screening (Ripjar)",
+      "websiteUrl": "https://ripjar.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://ripjar.com/news/danske-bank-implements-dow-jones-adverse-media-screening-platform-powered-by-ripjar/",
+      "sourceDate": "2022-08",
+      "note": "Danske Bank group PEP, sanctions and adverse media screening for AML."
+    },
+    {
+      "id": "xceptor",
+      "name": "Xceptor",
+      "websiteUrl": "https://www.xceptor.com",
+      "category": "data",
+      "sourceUrl": "https://ebs.publicnow.com/view/832CD1E29BFF89C0AF25216F1CCAE25834EF0C6A",
+      "sourceDate": "2025-05",
+      "note": "Danske Bank Markets data automation for reconciliations and tax reclaims."
+    },
+    {
+      "id": "mastercard",
+      "name": "Aiia (Mastercard Open Banking)",
+      "websiteUrl": "https://www.mastercard.com",
+      "category": "api-management",
+      "sourceUrl": "https://danskebank.co.uk/about-us/news-and-insights/danske-first-to-introduce-digital-solution",
+      "sourceDate": "2022-05",
+      "note": "Danske Bank UK (Northern Ireland): multi-bank account view in the District business platform, built with Aiia. Danske sold its Aiia stake to Mastercard in 2021 but kept the partnership."
     }
   ],
   "thirdPartyBankingLicense": null,

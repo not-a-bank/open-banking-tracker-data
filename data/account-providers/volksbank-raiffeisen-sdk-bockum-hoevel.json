@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Spar- und Darlehnskasse Bockum-Hövel eG",
+  "description": "Spar- und Darlehnskasse Bockum-Hövel eG is a universal bank headquartered in Hamm, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODEM1HBH and its Legal Entity Identifier (LEI) is 529900T19CBEQCAZXJ82.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sdk-bockum-hoevel.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEM1HBH"
+  "bic": "GENODEM1HBH",
+  "legalEntityIdentifier": "529900T19CBEQCAZXJ82"
 }

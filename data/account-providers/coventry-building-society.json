@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "COVENTRY BUILDING SOCIETY",
+  "description": "COVENTRY BUILDING SOCIETY is a financial institution headquartered in Coventry, the United Kingdom. Its legal form is Building Society. GLEIF lists 1884 as its creation date. Its SWIFT/BIC code is COBSGB21XXX and its Legal Entity Identifier (LEI) is 2138004G59FXEAZ6IO10.",
   "legalName": "COVENTRY BUILDING SOCIETY",
   "verified": false,
   "status": "live",
@@ -40,8 +41,7 @@
       "documentationUrl": "https://developer.coventrybuildingsociety.co.uk/content/dam/cbs/developer-portal/pdfs/march-2019/CBS%20Account%20and%20Transaction%20API%20Specification%20v2.0.pdf",
       "apiReferenceUrl": "https://developer.coventrybuildingsociety.co.uk/content/dam/cbs/developer-portal/pdfs/march-2019/CBS%20Account%20and%20Transaction%20API%20Specification%20v2.0.pdf",
       "premium": false,
-      "stage": "live",
-      "specification": ""
+      "stage": "live"
     },
     {
       "label": "Payment Initiation",
@@ -53,8 +53,7 @@
       "documentationUrl": "https://developer.coventrybuildingsociety.co.uk/content/dam/cbs/developer-portal/pdfs/march-2019/CBS%20Payment%20API%20Specification%20v2.0.pdf",
       "apiReferenceUrl": "https://developer.coventrybuildingsociety.co.uk/content/dam/cbs/developer-portal/pdfs/march-2019/CBS%20Payment%20API%20Specification%20v2.0.pdf",
       "premium": false,
-      "stage": "live",
-      "specification": ""
+      "stage": "live"
     },
     {
       "label": "Funds Confirmation",
@@ -66,13 +65,13 @@
       "documentationUrl": "https://developer.coventrybuildingsociety.co.uk/content/dam/cbs/developer-portal/pdfs/may-2020/CBS%20confirmation%20of%20funds%20API%20specification.pdf",
       "apiReferenceUrl": "https://developer.coventrybuildingsociety.co.uk/content/dam/cbs/developer-portal/pdfs/may-2020/CBS%20confirmation%20of%20funds%20API%20specification.pdf",
       "premium": false,
-      "stage": "live",
-      "specification": ""
+      "stage": "live"
     }
   ],
   "apiAggregators": [],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "COBSGB21XXX"
+  "bic": "COBSGB21XXX",
+  "legalEntityIdentifier": "2138004G59FXEAZ6IO10"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "American Community Bank",
+  "description": "American Community Bank is a state-chartered commercial bank headquartered in Glen Cove, New York. FDIC records date its establishment to 2000. Its holding company is American Community Bancorp Inc. It reported total assets of about $315 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #35033).",
   "legalName": "American Community Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

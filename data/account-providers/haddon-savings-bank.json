@@ -7,11 +7,12 @@
     "retail"
   ],
   "name": "Haddon Savings Bank",
+  "description": "Haddon Savings Bank is a state-chartered savings institution headquartered in Haddon Heights, New Jersey. FDIC records date its establishment to 1905. It reported total assets of about $412 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #28222).",
   "legalName": "Haddon Savings Bank",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.haddonsavings.com.ico",
-  "websiteUrl": "http://www.haddonsavings.com/",
+  "websiteUrl": "https://www.haddonsavingsbank.com/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

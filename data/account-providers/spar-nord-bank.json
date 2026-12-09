@@ -42,7 +42,7 @@
   "sandbox": {
     "status": "available"
   },
-  "developerPortalUrl": "https://sparnordopenbanking.com/",
+  "developerPortalUrl": "https://apiportal00032.prod.bec.dk/openbanking/sandbox/",
   "apiProducts": [
     {
       "label": "Account",
@@ -52,7 +52,7 @@
       ],
       "description": "Retrieves the list of accounts for the user.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://sparnordopenbanking.com/docs/index.html#account",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -64,7 +64,7 @@
       ],
       "description": "Retrieves the transactions that matches the given parameters.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://sparnordopenbanking.com/docs/index.html#transactions",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -76,23 +76,14 @@
       ],
       "description": "Before make requests using the Spar Nord SDK you will need to authenticate the user.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://sparnordopenbanking.com/docs/index.html#authentication",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     }
   ],
   "apiStandards": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/us/app/spar-nord/id1099816514?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=dk.bec.android.mb1.b00369.prod&hl=en_US"
-    }
-  ],
+  "mobileApps": [],
   "stockSymbol": "CPH:SPNO",
   "investorRelationsUrl": "https://www.sparnord.com/en/investor-relations/",
   "financialReports": [

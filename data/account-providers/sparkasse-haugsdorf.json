@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SPARKASSE HAUGSDORF",
+  "description": "Sparkasse Haugsdorf Privatstiftung is a retail bank headquartered in Haugsdorf, Austria. Its legal form is Privatstiftung. GLEIF lists 2025 as its creation date. Its SWIFT/BIC code is SPHAAT21 and its Legal Entity Identifier (LEI) is 529900F5XFD7D1PQS086.",
   "legalName": "SPARKASSE HAUGSDORF",
   "verified": false,
   "status": "live",
@@ -27,10 +28,12 @@
     "gocardless",
     "lunchflow",
     "synci",
+    "yaxi",
     "zenith"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SPHAAT21"
+  "bic": "SPHAAT21",
+  "legalEntityIdentifier": "529900F5XFD7D1PQS086"
 }

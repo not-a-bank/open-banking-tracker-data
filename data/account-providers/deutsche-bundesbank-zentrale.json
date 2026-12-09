@@ -7,6 +7,7 @@
     "central"
   ],
   "name": "DEUTSCHE BUNDESBANK, ZENTRALE",
+  "description": "Deutsche Bundesbank is a central bank headquartered in Frankfurt am Main, Germany. Its legal form is Legal Entity of Public Law. GLEIF lists 1957 as its creation date. Its SWIFT/BIC code is MARKDEFFXXX and its Legal Entity Identifier (LEI) is 529900SEOICVR2VM6Y05.",
   "legalName": "DEUTSCHE BUNDESBANK, ZENTRALE",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MARKDEFFXXX"
+  "bic": "MARKDEFFXXX",
+  "legalEntityIdentifier": "529900SEOICVR2VM6Y05"
 }

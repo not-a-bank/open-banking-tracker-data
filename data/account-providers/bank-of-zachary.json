@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Zachary",
+  "description": "Bank of Zachary is a state-chartered commercial bank headquartered in Zachary, Louisiana. FDIC records date its establishment to 1904. Its holding company is Zachary Bancshares Inc. It reported total assets of about $420 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #306).",
   "legalName": "Bank of Zachary",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

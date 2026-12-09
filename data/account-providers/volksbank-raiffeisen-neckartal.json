@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Neckartal eG",
+  "description": "Volksbank Neckartal eG is a universal bank headquartered in Heidelberg, Germany. Its registered legal name is Volksbank Heidelberg-Neckartal eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1874 as its creation date. Its SWIFT/BIC code is GENODE61NGD and its Legal Entity Identifier (LEI) is 529900KTP4LDLQ7MIR59.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-neckartal.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61NGD"
+  "bic": "GENODE61NGD",
+  "legalEntityIdentifier": "529900KTP4LDLQ7MIR59"
 }

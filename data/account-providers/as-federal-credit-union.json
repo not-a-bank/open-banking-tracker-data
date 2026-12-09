@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "A&S Federal Credit Union",
+  "description": "A&S Federal Credit Union is a federally chartered credit union headquartered in Aliquippa, Pennsylvania. It was organized in 1940. It reported total assets of about $39 million, 2,394 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #3741).",
   "legalName": "A&S Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

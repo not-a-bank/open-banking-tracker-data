@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Nordeifel eG",
+  "description": "VR-Bank Nordeifel eG is a universal bank headquartered in Schleiden, Germany. Its registered legal name is VR Bank EifelLand eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1967 as its creation date. Its SWIFT/BIC code is GENODED1SLE and its Legal Entity Identifier (LEI) is 52990008S13HOOUKLR62.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vr-banknordeifel.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODED1SLE"
+  "bic": "GENODED1SLE",
+  "legalEntityIdentifier": "52990008S13HOOUKLR62"
 }

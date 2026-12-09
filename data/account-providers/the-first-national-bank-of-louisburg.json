@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The First National Bank of Louisburg",
+  "description": "The First National Bank of Louisburg is a nationally chartered commercial bank headquartered in Louisburg, Kansas. FDIC records date its establishment to 1920. It reported total assets of about $205 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4722).",
   "legalName": "The First National Bank of Louisburg",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

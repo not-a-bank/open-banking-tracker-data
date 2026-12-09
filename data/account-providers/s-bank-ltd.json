@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "S-BANK LTD",
+  "description": "S-BANK LTD is a retail bank headquartered in Helsinki, Finland. Its registered legal name is S-Pankki Oyj. Its legal form is Julkinen osakeyhtiö. GLEIF lists 2013 as its creation date. Its SWIFT/BIC code is SBANFIHHXXX and its Legal Entity Identifier (LEI) is 743700FTBNXAUN57RH30.",
   "legalName": "S-BANK LTD",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SBANFIHHXXX"
+  "bic": "SBANFIHHXXX",
+  "legalEntityIdentifier": "743700FTBNXAUN57RH30"
 }

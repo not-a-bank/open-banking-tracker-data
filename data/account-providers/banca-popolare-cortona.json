@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Popolare Cortona",
+  "description": "Banca Popolare Cortona is a private bank headquartered in Cortona, Italy. Its registered legal name is BANCA POPOLARE DI CORTONA SOCIETA' COOPERATIVA PER AZIONI. Its legal form is Società Cooperativa. GLEIF lists 1881 as its creation date. Its SWIFT/BIC code is POCSIT31 and its Legal Entity Identifier (LEI) is 815600DA9F0ECED74912.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_popolare_cortona_it.svg",
   "verified": false,
   "websiteUrl": "http://www.popcortona.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "POCSIT31"
+  "bic": "POCSIT31",
+  "legalEntityIdentifier": "815600DA9F0ECED74912"
 }

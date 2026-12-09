@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Bank im Bistum Essen eG",
+  "description": "Bank im Bistum Essen eG is a universal bank headquartered in Essen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1966 as its creation date. Its SWIFT/BIC code is GENODED1BBE and its Legal Entity Identifier (LEI) is 5299006L608JYM89QP49.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.bibessen.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1BBE"
+  "bic": "GENODED1BBE",
+  "legalEntityIdentifier": "5299006L608JYM89QP49"
 }

@@ -35,7 +35,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://developer.abnamro.com/api-products/account-information-psd2"
     },
     {
       "regulation": "OB",
@@ -286,7 +287,7 @@
       "storeUrl": "https://play.google.com/store/apps/details?id=com.abnamro.nl.mobile.payments&hl=en"
     }
   ],
-  "investorRelationsUrl": "https://www.abnamro.com/en/investor-relations/index.html",
+  "investorRelationsUrl": null,
   "financialReports": [
     {
       "label": "Q4 2018",
@@ -309,10 +310,68 @@
   ],
   "stack": [
     {
+      "id": "temenos",
+      "name": "Temenos",
+      "websiteUrl": "https://www.temenos.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.temenos.com/press_release/abn-amro-bank-signs-to-extend-partnership-on-the-temenos-banking-cloud/",
+      "sourceDate": "2022-04",
+      "note": "ABN AMRO international corporate banking, private banking and international payments on Temenos Banking Cloud."
+    },
+    {
+      "id": "mambu",
+      "name": "Mambu",
+      "websiteUrl": "https://mambu.com",
+      "category": "core-banking",
+      "sourceUrl": "https://mambu.com/en/insights/press/abn-amro-mambu-buut-neobank",
+      "sourceDate": "2025-09",
+      "note": "ABN AMRO: core for BUUT neobank and New10."
+    },
+    {
+      "id": "ncino",
+      "name": "nCino",
+      "websiteUrl": "https://www.ncino.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://investor.ncino.com/news-releases/news-release-details/abn-amro-and-ncino-partnership-driving-digital-transformation/",
+      "sourceDate": "2024-08",
+      "note": "ABN AMRO corporate lending and collateral management."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure / Fabric",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "data",
+      "sourceUrl": "https://www.microsoft.com/en/customers/story/27383-abn-amro-microsoft-fabric",
+      "sourceDate": "2026-09",
+      "note": "ABN AMRO Detecting Financial Crime analytics on Microsoft Fabric and Azure."
+    },
+    {
+      "id": "commercial-banking-applications",
+      "name": "CBA IBAS Transaction Due Diligence",
+      "websiteUrl": "https://www.cba.no",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.fintechfutures.com/baas/abn-amro-goes-live-with-cba-s-ibas-tdd-software-and-ncino-s-cloud-banking-platform",
+      "sourceDate": "2024-08",
+      "note": "ABN AMRO trade finance transaction monitoring."
+    },
+    {
+      "id": "gimi",
+      "name": "Gimi",
+      "websiteUrl": "https://gimitheapp.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.fintechfutures.com/financial-planning/bank-of-ireland-gimi-financial-literacy",
+      "sourceDate": "2026-12",
+      "note": "Article names ABN AMRO as an existing user of Gimi financial literacy technology for children."
+    },
+    {
       "id": "subaio",
       "name": "Subaio",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1589831416/catalog/subaio/icon128x128.png",
-      "websiteUrl": "https://subaio.com/"
+      "websiteUrl": "https://subaio.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.finextra.com/pressarticle/84033/abn-amro-adds-subaio-subscription-management-tool-to-grip-app",
+      "sourceDate": "2020-09",
+      "note": "ABN AMRO Grip app subscription management; only source is 2020, current status not verified."
     }
   ],
   "thirdPartyBankingLicense": null,

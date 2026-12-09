@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Coffee County Bank",
+  "description": "Coffee County Bank is a state-chartered commercial bank headquartered in Manchester, Tennessee. FDIC records date its establishment to 1975. Its holding company is Coffee County Bancshares Inc. It reported total assets of about $446 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #22090).",
   "legalName": "Coffee County Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Centro Lazio",
+  "description": "BCC Centro Lazio is a private bank headquartered in Palestrina, Italy. Its registered legal name is BANCA CENTRO LAZIO CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1909 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TBCL and its Legal Entity Identifier (LEI) is 815600592C43D4AB9174.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_centro_lazio_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/99999.htm",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2TBCL"
+  "bic": "CCRTIT2TBCL",
+  "legalEntityIdentifier": "815600592C43D4AB9174"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "PB&T Bank",
+  "description": "PB&T Bank is a state-chartered commercial bank headquartered in Pueblo, Colorado. FDIC records date its establishment to 1889. Its holding company is Pueblo Bancorp. It reported total assets of about $851 million and 17 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #12594).",
   "legalName": "PB&T Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -11,7 +11,7 @@
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.nvbank.com.ico",
-  "websiteUrl": "http://www.nvbank.com/",
+  "websiteUrl": "https://www.nvbank.bank/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +23,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

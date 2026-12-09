@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Harrison Bank",
+  "description": "First Harrison Bank is a state-chartered commercial bank headquartered in Corydon, Indiana. FDIC records date its establishment to 1891. Its holding company is First Capital Inc. It reported total assets of about $1.3 billion and 17 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #31223).",
   "legalName": "First Harrison Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Mainzer Volksbank eG",
+  "description": "Mainzer Volksbank eG is a universal bank headquartered in Mainz, Germany. Its registered legal name is Volksbank Darmstadt Mainz eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1870 as its creation date. Its SWIFT/BIC code is MVBMDE55XXX and its Legal Entity Identifier (LEI) is 529900KA1X3855ZIY689.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.mvb.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MVBMDE55XXX"
+  "bic": "MVBMDE55XXX",
+  "legalEntityIdentifier": "529900KA1X3855ZIY689"
 }

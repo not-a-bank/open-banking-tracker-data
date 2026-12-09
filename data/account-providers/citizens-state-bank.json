@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Citizens State Bank",
+  "description": "Citizens State Bank is a state-chartered commercial bank headquartered in Sealy, Texas. FDIC records date its establishment to 1907. It reported total assets of about $500 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #17214).",
   "legalName": "Citizens State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

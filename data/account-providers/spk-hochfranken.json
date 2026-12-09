@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Hochfranken",
+  "description": "SPK Hochfranken is a universal bank headquartered in Selb, Germany. Its registered legal name is Sparkasse Hochfranken. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1HOF and its Legal Entity Identifier (LEI) is 5299001PM387GO938F16.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-hochfranken.de",
@@ -36,5 +37,6 @@
     "yapily",
     "yaxi"
   ],
-  "bic": "BYLADEM1HOF"
+  "bic": "BYLADEM1HOF",
+  "legalEntityIdentifier": "5299001PM387GO938F16"
 }

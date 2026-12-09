@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Visbek",
+  "description": "Volksbank Visbek is a retail bank headquartered in Visbek, Germany. Its registered legal name is Volksbank Visbek eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1903 as its creation date. Its SWIFT/BIC code is GENODEF1VIS and its Legal Entity Identifier (LEI) is 529900MP1GFULNQLG974.",
   "legalName": "Volksbank Visbek",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1VIS"
+  "bic": "GENODEF1VIS",
+  "legalEntityIdentifier": "529900MP1GFULNQLG974"
 }

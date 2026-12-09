@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Honesdale National Bank",
+  "description": "The Honesdale National Bank is a nationally chartered commercial bank headquartered in Honesdale, Pennsylvania. FDIC records date its establishment to 1836. Its holding company is Honat Bancorp Inc. It reported total assets of about $1.2 billion and 15 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #7526).",
   "legalName": "The Honesdale National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

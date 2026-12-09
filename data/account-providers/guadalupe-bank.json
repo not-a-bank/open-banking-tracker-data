@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Guadalupe Bank",
+  "description": "Guadalupe Bank is a state-chartered commercial bank headquartered in Kerrville, Texas. FDIC records date its establishment to 2008. Its holding company is Relationship Financial Corp. It reported total assets of about $274 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58768).",
   "legalName": "Guadalupe Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

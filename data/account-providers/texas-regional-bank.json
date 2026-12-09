@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Texas Regional Bank",
+  "description": "Texas Regional Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Harlingen, Texas. FDIC records date its establishment to 1987. Its holding company is Texas State Bankshares Inc. It reported total assets of about $3.2 billion and 39 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #26906).",
   "legalName": "Texas Regional Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

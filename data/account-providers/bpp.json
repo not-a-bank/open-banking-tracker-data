@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Popolare Pugliese",
+  "description": "Banca Popolare Pugliese is a private bank headquartered in Parabita, Italy. Its registered legal name is BANCA POPOLARE PUGLIESE SOCIETA' COOPERATIVA PER AZIONI. Its legal form is Società Cooperativa. GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is BPPUIT33XXX and its Legal Entity Identifier (LEI) is 8156005C22D0BF134C40.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bpp_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bpp.it",
@@ -34,5 +35,6 @@
     "plaid",
     "salt-edge"
   ],
-  "bic": "BPPUIT33XXX"
+  "bic": "BPPUIT33XXX",
+  "legalEntityIdentifier": "8156005C22D0BF134C40"
 }

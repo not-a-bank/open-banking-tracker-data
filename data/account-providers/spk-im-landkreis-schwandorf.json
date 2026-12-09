@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK im Landkreis Schwandorf",
+  "description": "SPK im Landkreis Schwandorf is a universal bank headquartered in Schwandorf, Germany. Its registered legal name is Sparkasse im Landkreis Schwandorf. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1996 as its creation date. Its SWIFT/BIC code is BYLADEM1SAD and its Legal Entity Identifier (LEI) is 529900TLIYFNG3FNFO86.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-schwandorf.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1SAD"
+  "bic": "BYLADEM1SAD",
+  "legalEntityIdentifier": "529900TLIYFNG3FNFO86"
 }

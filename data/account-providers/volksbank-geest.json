@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Geest",
+  "description": "Volksbank Geest is a retail bank headquartered in Apensen, Germany. Its registered legal name is Volksbank Geest eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1924 as its creation date. Its SWIFT/BIC code is GENODEF1APE and its Legal Entity Identifier (LEI) is 529900DHO96Z2SV07S52.",
   "legalName": "Volksbank Geest",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1APE"
+  "bic": "GENODEF1APE",
+  "legalEntityIdentifier": "529900DHO96Z2SV07S52"
 }

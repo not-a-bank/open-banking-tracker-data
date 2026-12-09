@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Spar- und Kreditbank Evangelisch-Freikirchlicher Gemeinden eG",
+  "description": "Spar- und Kreditbank Evangelisch-Freikirchlicher Gemeinden eG is a universal bank headquartered in Bad Homburg vor der Höhe, Germany. Its registered legal name is Freikirchen.Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1927 as its creation date. Its SWIFT/BIC code is GENODE51BH2 and its Legal Entity Identifier (LEI) is 5299004VX6J1Y7H52S80.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.skb-badhomburg.de",
@@ -24,7 +25,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -38,5 +39,6 @@
     "yaxi"
   ],
   "legalName": "Spar- und Kreditbank Evangelisch-Freikirchlicher Gemeinden eG",
-  "bic": "GENODE51BH2"
+  "bic": "GENODE51BH2",
+  "legalEntityIdentifier": "5299004VX6J1Y7H52S80"
 }

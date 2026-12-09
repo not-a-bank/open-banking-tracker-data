@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Lumbee Guaranty Bank",
+  "description": "Lumbee Guaranty Bank is a state-chartered commercial bank headquartered in Pembroke, North Carolina. FDIC records date its establishment to 1971. It reported total assets of about $596 million and 14 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #20568).",
   "legalName": "Lumbee Guaranty Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,9 +7,10 @@
     "retail"
   ],
   "name": "EUROCITY BANK AG",
+  "description": "Eurocity AG is a financial institution headquartered in Frankfurt am Main, Germany. Its legal form is Aktiengesellschaft. GLEIF lists 2012 as its creation date. Its SWIFT/BIC code is DLGHDEB1XXX and its Legal Entity Identifier (LEI) is 5299009DP8KGKY0MMB95.",
   "legalName": "EUROCITY BANK AG",
   "verified": false,
-  "status": "live",
+  "status": "discontinued",
   "icon": "https://icons.duckduckgo.com/ip3/www.eurocitybank-onlinebanking.de.ico",
   "websiteUrl": "https://www.eurocitybank-onlinebanking.de",
   "countryHQ": "DE",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "DLGHDEB1XXX"
+  "bic": "DLGHDEB1XXX",
+  "legalEntityIdentifier": "5299009DP8KGKY0MMB95"
 }

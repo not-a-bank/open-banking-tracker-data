@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Westmünsterland",
+  "description": "SPK Westmünsterland is a universal bank headquartered in Dülmen, Germany. Its registered legal name is Sparkasse Westmünsterland. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADE3WXXX and its Legal Entity Identifier (LEI) is 529900JCAE554QUYE140.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-westmuensterland.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADE3WXXX"
+  "bic": "WELADE3WXXX",
+  "legalEntityIdentifier": "529900JCAE554QUYE140"
 }

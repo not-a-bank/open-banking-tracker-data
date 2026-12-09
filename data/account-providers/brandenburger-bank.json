@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Brandenburger Bank",
+  "description": "Brandenburger Bank is a retail bank headquartered in Brandenburg an der Havel, Germany. Its registered legal name is Brandenburger Bank Volksbank-Raiffeisenbank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1930 as its creation date. Its SWIFT/BIC code is GENODEF1BRB and its Legal Entity Identifier (LEI) is 5299008W44I8V87F0U52.",
   "legalName": "Brandenburger Bank",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1BRB"
+  "bic": "GENODEF1BRB",
+  "legalEntityIdentifier": "5299008W44I8V87F0U52"
 }

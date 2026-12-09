@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Dreiländereck eG",
+  "description": "Volksbank Dreiländereck eG is a universal bank headquartered in Lörrach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1901 as its creation date. Its SWIFT/BIC code is VOLODE66XXX and its Legal Entity Identifier (LEI) is 52990031PUC4WB4ZK445.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb3.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "VOLODE66XXX"
+  "bic": "VOLODE66XXX",
+  "legalEntityIdentifier": "52990031PUC4WB4ZK445"
 }

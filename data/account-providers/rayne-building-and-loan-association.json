@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Rayne Building and Loan Association",
+  "description": "Rayne Building and Loan Association is a state-chartered savings and loan association headquartered in Rayne, Louisiana. FDIC records date its establishment to 1900. It reported total assets of about $50 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #30447).",
   "legalName": "Rayne Building and Loan Association",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

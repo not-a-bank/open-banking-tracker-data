@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Reliance State Bank",
+  "description": "Reliance State Bank is a state-chartered commercial bank headquartered in Story City, Iowa. FDIC records date its establishment to 1928. Its holding company is Ames National Corp. It reported total assets of about $285 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #9299).",
   "legalName": "Reliance State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Oostburg State Bank",
+  "description": "Oostburg State Bank is a state-chartered commercial bank headquartered in Oostburg, Wisconsin. FDIC records date its establishment to 1908. Its holding company is Oostburg Bancorp Inc. It reported total assets of about $438 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10380).",
   "legalName": "Oostburg State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "OakStar Bank",
+  "description": "OakStar Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Springfield, Missouri. FDIC records date its establishment to 2005. Its holding company is Oakstar Bancshares Inc. It reported total assets of about $3.4 billion and 27 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58115).",
   "legalName": "OakStar Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

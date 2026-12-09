@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Adelphi Bank",
+  "description": "Adelphi Bank is a state-chartered commercial bank headquartered in Columbus, Ohio. FDIC records date its establishment to 2023. It reported total assets of about $136 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #59292).",
   "legalName": "Adelphi Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

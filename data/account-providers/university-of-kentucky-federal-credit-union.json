@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "University of Kentucky Federal Credit Union",
+  "description": "University of Kentucky Federal Credit Union is a federally chartered credit union headquartered in Lexington, Kentucky. It was organized in 1937. It reported total assets of about $1.8 billion, 121,057 members and 9 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #24165).",
   "legalName": "University of Kentucky Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

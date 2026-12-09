@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BSK Reichenau",
+  "description": "BSK Reichenau is a universal bank headquartered in Reichenau, Germany. Its registered legal name is Bezirkssparkasse Reichenau. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SOLADES1REN and its Legal Entity Identifier (LEI) is 529900E5ULQQ1YHY4B13.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/bsk_reichenau_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-reichenau.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1REN"
+  "bic": "SOLADES1REN",
+  "legalEntityIdentifier": "529900E5ULQQ1YHY4B13"
 }

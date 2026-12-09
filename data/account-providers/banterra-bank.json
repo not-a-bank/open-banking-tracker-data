@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Banterra Bank",
+  "description": "Banterra Bank is a state-chartered commercial bank headquartered in Marion, Illinois. FDIC records date its establishment to 1955. Its holding company is Banterra Corp. It reported total assets of about $3.5 billion and 43 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17514).",
   "legalName": "Banterra Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,11 +7,12 @@
     "retail"
   ],
   "name": "Bank of Grand Lake",
+  "description": "Bank of Grand Lake is a state-chartered commercial bank headquartered in Grove, Oklahoma. FDIC records date its establishment to 2005. Its holding company is Townsend Holding Co. It reported total assets of about $242 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57915).",
   "legalName": "Bank of Grand Lake",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.bankofgrove.com.ico",
-  "websiteUrl": "https://www.bankofgrove.com/",
+  "websiteUrl": "https://www.bankofgrandlake.com/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

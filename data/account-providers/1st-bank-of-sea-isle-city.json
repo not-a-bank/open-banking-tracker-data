@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "1st Bank of Sea Isle City",
+  "description": "1st Bank of Sea Isle City is a state-chartered savings institution headquartered in Sea Isle City, New Jersey. FDIC records date its establishment to 1882. Its holding company is Sea Isle Financial Corp. MHC. It reported total assets of about $303 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #30367).",
   "legalName": "1st Bank of Sea Isle City",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

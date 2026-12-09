@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Mittelthüringen",
+  "description": "SPK Mittelthüringen is a universal bank headquartered in Erfurt, Germany. Its registered legal name is Sparkasse Mittelthüringen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1WEM and its Legal Entity Identifier (LEI) is 529900M7DRA4N1J81L72.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-mittelthueringen.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1WEM"
+  "bic": "HELADEF1WEM",
+  "legalEntityIdentifier": "529900M7DRA4N1J81L72"
 }

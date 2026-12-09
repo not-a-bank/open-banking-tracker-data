@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Bankhaus Spangler",
+  "description": "Bankhaus Spangler is a universal bank headquartered in Salzburg, Austria. Its registered legal name is Bankhaus Carl Spängler & Co. Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is SPAEAT2SXXX and its Legal Entity Identifier (LEI) is 529900CCYCFJRG4F2935.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/bankhaus_spangler_oauth_client_at.svg",
   "verified": true,
   "websiteUrl": "https://www.spaengler.at",
@@ -34,5 +35,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "SPAEAT2SXXX"
+  "bic": "SPAEAT2SXXX",
+  "legalEntityIdentifier": "529900CCYCFJRG4F2935"
 }

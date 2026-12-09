@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Banca Aletti",
+  "description": "Banca Aletti is a retail bank headquartered in Milano, Italy. Its registered legal name is BANCA ALETTI S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1986 as its creation date. Its ultimate parent company is BANCO BPM SOCIETA' PER AZIONI. Its SWIFT/BIC code is ALETITMM and its Legal Entity Identifier (LEI) is 549300NQ32SRT0NWPB72.",
   "legalName": "Banca Aletti",
   "verified": false,
   "status": "live",
@@ -46,5 +47,6 @@
   ],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ALETITMM"
+  "bic": "ALETITMM",
+  "legalEntityIdentifier": "549300NQ32SRT0NWPB72"
 }

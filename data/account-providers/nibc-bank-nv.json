@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "NIBC BANK N.V",
+  "description": "NIBC BANK N.V is the Belgium office of NIBC Bank N.V., which is headquartered in 's-Gravenhage, the Netherlands. Its SWIFT/BIC code is DNIBBE21XXX. The Legal Entity Identifier (LEI) of NIBC Bank N.V. is B64D6Y3LBJS4ANNPCU93.",
   "legalName": "NIBC BANK N.V",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "DNIBBE21XXX"
+  "bic": "DNIBBE21XXX",
+  "legalEntityIdentifier": "B64D6Y3LBJS4ANNPCU93"
 }

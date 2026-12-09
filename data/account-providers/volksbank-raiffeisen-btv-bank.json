@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BTV Bank für Tirol und Vorarlberg AG Zweigniederlassung Deutschland",
+  "description": "BTV Bank für Tirol und Vorarlberg AG Zweigniederlassung Deutschland is the Germany office of BTV Vier Länder Bank AG, which is headquartered in Innsbruck, Austria. Its SWIFT/BIC code is BTVADE61XXX. The Legal Entity Identifier (LEI) of BTV Vier Länder Bank AG is 5299003ATVTQVPTW4735.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://servicebank.btv-bank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BTVADE61XXX"
+  "bic": "BTVADE61XXX",
+  "legalEntityIdentifier": "5299003ATVTQVPTW4735"
 }

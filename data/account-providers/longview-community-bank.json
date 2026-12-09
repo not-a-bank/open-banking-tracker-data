@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Longview Community Bank",
+  "description": "Longview Community Bank is a state-chartered commercial bank headquartered in Mount Pulaski, Illinois. FDIC records date its establishment to 1872. Its holding company is Longview Capital Corp. It reported total assets of about $343 million and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11319).",
   "legalName": "Longview Community Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

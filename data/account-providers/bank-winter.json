@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Bank Winter",
+  "description": "Bank Winter is a universal bank headquartered in Wien, Austria. Its registered legal name is Bank Winter & Co. AG. Its legal form is Aktiengesellschaft. GLEIF lists 1970 as its creation date. Its ultimate parent company is Winter, Stern Familien Privatstiftung. Its SWIFT/BIC code is WISMATWWXXX and its Legal Entity Identifier (LEI) is 529900VJCGLCR4SHRC78.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/bank_winter_oauth_client_at.svg",
   "verified": true,
   "websiteUrl": "https://www.bankwinter.com",
@@ -31,8 +32,10 @@
   "stockSymbol": "",
   "apiAggregators": [
     "banksapi",
-    "banksync",
-    "salt-edge"
+    "salt-edge",
+    "yaxi",
+    "banksync"
   ],
-  "bic": "WISMATWWXXX"
+  "bic": "WISMATWWXXX",
+  "legalEntityIdentifier": "529900VJCGLCR4SHRC78"
 }

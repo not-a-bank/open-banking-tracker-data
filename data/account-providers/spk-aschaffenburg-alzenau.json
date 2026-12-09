@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Aschaffenburg-Alzenau",
+  "description": "SPK Aschaffenburg-Alzenau is a universal bank headquartered in Aschaffenburg, Germany. Its registered legal name is Sparkasse Aschaffenburg Miltenberg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BYLADEM1ASA and its Legal Entity Identifier (LEI) is 529900BR2N56KWNZOM37.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-aschaffenburg.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1ASA"
+  "bic": "BYLADEM1ASA",
+  "legalEntityIdentifier": "529900BR2N56KWNZOM37"
 }

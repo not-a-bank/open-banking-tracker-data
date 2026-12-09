@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "All Capital Bank",
+  "description": "All Capital Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Locust Grove, Oklahoma. FDIC records date its establishment to 1949. Its holding company is Allbank Holding Co. Inc. It reported total assets of about $184 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16795).",
   "legalName": "All Capital Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

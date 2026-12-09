@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Royal Bank of Scotland International ClearSpend",
+  "description": "Royal Bank of Scotland International ClearSpend is the Luxembourg office of THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED, which is headquartered in St. Helier, Jersey. Its SWIFT/BIC code is RBOSLULL. The Legal Entity Identifier (LEI) of THE ROYAL BANK OF SCOTLAND INTERNATIONAL LIMITED is 21380078CCZSEEIIKA41.",
   "legalName": "Royal Bank of Scotland International ClearSpend",
   "verified": false,
   "status": "live",
@@ -30,5 +31,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "RBOSLULL"
+  "bic": "RBOSLULL",
+  "legalEntityIdentifier": "21380078CCZSEEIIKA41"
 }

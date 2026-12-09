@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Nord-Ostsee Sparkasse",
+  "description": "Nord-Ostsee Sparkasse is a retail bank headquartered in Flensburg, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2001 as its creation date. Its SWIFT/BIC code is NOLADE21NOS and its Legal Entity Identifier (LEI) is 529900Y2I953BJ8KOV45.",
   "legalName": "Nord-Ostsee Sparkasse",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "NOLADE21NOS"
+  "bic": "NOLADE21NOS",
+  "legalEntityIdentifier": "529900Y2I953BJ8KOV45"
 }

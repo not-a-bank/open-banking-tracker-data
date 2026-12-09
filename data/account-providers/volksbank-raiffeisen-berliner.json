@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Berliner Volksbank eG Abteilung BIT",
+  "description": "Berliner Volksbank eG Abteilung BIT is a universal bank headquartered in Berlin, Germany. Its registered legal name is Berliner Volksbank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1980 as its creation date. Its SWIFT/BIC code is BEVODEBBXXX and its Legal Entity Identifier (LEI) is 529900T7MYZUMMW4O176.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.berliner-volksbank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BEVODEBBXXX"
+  "bic": "BEVODEBBXXX",
+  "legalEntityIdentifier": "529900T7MYZUMMW4O176"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BKS Bank AG",
+  "description": "BKS Bank AG is a retail bank headquartered in Klagenfurt, Austria. Its legal form is Aktiengesellschaft. GLEIF lists 1928 as its creation date. Its SWIFT/BIC code is BFKKAT2K and its Legal Entity Identifier (LEI) is 529900B9P29R8W03IX88.",
   "legalName": "BKS BANK AG",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BFKKAT2K"
+  "bic": "BFKKAT2K",
+  "legalEntityIdentifier": "529900B9P29R8W03IX88"
 }

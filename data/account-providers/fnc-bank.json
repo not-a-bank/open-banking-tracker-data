@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FNC Bank",
+  "description": "FNC Bank is part of First National Community Bank, a nationally chartered commercial bank headquartered in New Richmond, Wisconsin. FDIC records date its establishment to 1919. Its holding company is One Corp. It reported total assets of about $349 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5357).",
   "legalName": "FNC Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

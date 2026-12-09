@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Heidenheim",
+  "description": "KSK Heidenheim is a universal bank headquartered in Heidenheim an der Brenz, Germany. Its registered legal name is Kreissparkasse Heidenheim. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SOLADES1HDH and its Legal Entity Identifier (LEI) is 529900S3OB921ZBBUG77.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-heidenheim.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1HDH"
+  "bic": "SOLADES1HDH",
+  "legalEntityIdentifier": "529900S3OB921ZBBUG77"
 }

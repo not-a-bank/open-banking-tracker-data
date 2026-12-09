@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First National Bank of Grayson",
+  "description": "First National Bank of Grayson is a nationally chartered commercial bank headquartered in Grayson, Kentucky. FDIC records date its establishment to 1902. Its holding company is First Grayson Bancorp Inc. It reported total assets of about $366 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #2695).",
   "legalName": "First National Bank of Grayson",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Watertown Savings Bank",
+  "description": "Watertown Savings Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Watertown, Massachusetts. FDIC records date its establishment to 1870. It reported total assets of about $1.4 billion and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #23298).",
   "legalName": "Watertown Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

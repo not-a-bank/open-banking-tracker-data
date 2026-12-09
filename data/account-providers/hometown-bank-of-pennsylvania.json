@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Hometown Bank of Pennsylvania",
+  "description": "Hometown Bank of Pennsylvania is a state-chartered commercial bank headquartered in Bedford, Pennsylvania. FDIC records date its establishment to 2007. It reported total assets of about $482 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58470).",
   "legalName": "Hometown Bank of Pennsylvania",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

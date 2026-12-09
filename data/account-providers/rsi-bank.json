@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "RSI BANK",
+  "description": "RSI BANK is a retail bank headquartered in Russia. Its registered legal name is \"Bank RSI\" Ltd. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is RSIRRUM1XXX and its Legal Entity Identifier (LEI) is 2534003FVQCS07729113.",
   "legalName": "RSI BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "RSIRRUM1XXX"
+  "bic": "RSIRRUM1XXX",
+  "legalEntityIdentifier": "2534003FVQCS07729113"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Malaga Bank F.S.B.",
+  "description": "Malaga Bank F.S.B. is a state-chartered savings bank headquartered in Palos Verdes Peninsula, California. FDIC records date its establishment to 1985. Its holding company is Malaga Financial Corp. It reported total assets of about $1.5 billion and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #32282).",
   "legalName": "Malaga Bank F.S.B.",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

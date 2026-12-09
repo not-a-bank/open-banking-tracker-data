@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Skagerrak Sparebank",
+  "description": "Skagerrak Sparebank is a retail bank headquartered in Porsgrunn, Norway. Its legal form is Sparebank. GLEIF lists 1849 as its creation date. Its SWIFT/BIC code is BLSPNO21 and its Legal Entity Identifier (LEI) is 5967007LIEEXZX5OAG06.",
   "legalName": "Skagerrak Sparebank",
   "verified": false,
   "status": "live",
@@ -67,5 +68,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BLSPNO21"
+  "bic": "BLSPNO21",
+  "legalEntityIdentifier": "5967007LIEEXZX5OAG06"
 }

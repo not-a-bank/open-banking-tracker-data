@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Peoples Bank of East Tennessee",
+  "description": "Peoples Bank of East Tennessee is a state-chartered commercial bank headquartered in Madisonville, Tennessee. FDIC records date its establishment to 1997. Its holding company is Peoples Bancshares of TN Inc. It reported total assets of about $454 million and 12 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #34517).",
   "legalName": "Peoples Bank of East Tennessee",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

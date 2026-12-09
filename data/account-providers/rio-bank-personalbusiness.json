@@ -7,11 +7,12 @@
     "retail"
   ],
   "name": "Rio Bank - Personal/Business",
+  "description": "Rio Bank is a state-chartered commercial bank headquartered in Mcallen, Texas. FDIC records date its establishment to 1985. Its holding company is RIO Financial Services Inc. It reported total assets of about $1.4 billion and 24 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #25886).",
   "legalName": "Rio Bank - Personal/Business",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.riobk.com.ico",
-  "websiteUrl": "http://www.riobk.com",
+  "websiteUrl": "https://www.rio.bank/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Stafford Savings Bank",
+  "description": "Stafford Savings Bank is a state-chartered savings institution headquartered in Stafford Springs, Connecticut. FDIC records date its establishment to 1872. It reported total assets of about $505 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #18227).",
   "legalName": "Stafford Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

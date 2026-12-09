@@ -7,6 +7,7 @@
     "universal"
   ],
   "name": "Optus Bank",
+  "description": "Optus Bank is a state-chartered commercial bank headquartered in Columbia, South Carolina. FDIC records date its establishment to 1999. Its holding company is Optus Financial Corp. It reported total assets of about $746 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #35241).",
   "legalName": null,
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -33,6 +34,7 @@
   "apiStandards": [],
   "apiStatusUrls": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

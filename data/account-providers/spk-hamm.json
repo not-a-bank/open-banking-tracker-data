@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Hamm",
+  "description": "SPK Hamm is a universal bank headquartered in Hamm, Germany. Its registered legal name is Sparkasse Hamm. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1950 as its creation date. Its SWIFT/BIC code is WELADED1HAM and its Legal Entity Identifier (LEI) is 529900SV6B61DRHMOP66.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-hamm.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "WELADED1HAM"
+  "bic": "WELADED1HAM",
+  "legalEntityIdentifier": "529900SV6B61DRHMOP66"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Frørup Andelskasse",
+  "description": "Frørup Andelskasse is a retail bank headquartered in Frørup, Denmark. Its legal form is Særlig Finansiel virksomhed. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is FROPDK21 and its Legal Entity Identifier (LEI) is 549300UN6U9Q1BBRSS43.",
   "legalName": "Frørup Andelskasse",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "FROPDK21"
+  "bic": "FROPDK21",
+  "legalEntityIdentifier": "549300UN6U9Q1BBRSS43"
 }

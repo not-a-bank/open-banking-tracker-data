@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CSCBANK SAL",
+  "description": "CSCBANK SAL is a retail bank headquartered in Beirut, Lebanon. GLEIF lists 2017 as its creation date. Its SWIFT/BIC code is CCSCLBBEXXX and its Legal Entity Identifier (LEI) is 549300RB9YLW2W4ZRS49.",
   "legalName": "CSCBANK SAL",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CCSCLBBEXXX"
+  "bic": "CCSCLBBEXXX",
+  "legalEntityIdentifier": "549300RB9YLW2W4ZRS49"
 }

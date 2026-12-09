@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Lake-Osceola State Bank",
+  "description": "Lake-Osceola State Bank is a state-chartered commercial bank headquartered in Baldwin, Michigan. FDIC records date its establishment to 1908. Its holding company is Lake Financial Corp. It reported total assets of about $446 million and 13 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8172).",
   "legalName": "Lake-Osceola State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

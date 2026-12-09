@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Table Grove State Bank",
+  "description": "Table Grove State Bank is a state-chartered commercial bank headquartered in Table Grove, Illinois. FDIC records date its establishment to 1946. Its holding company is TG Bancshares Inc. It reported total assets of about $48 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #16394).",
   "legalName": "Table Grove State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

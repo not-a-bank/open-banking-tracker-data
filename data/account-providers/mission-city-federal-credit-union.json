@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Mission City Federal Credit Union",
+  "description": "Mission City Federal Credit Union is a federally chartered credit union headquartered in Santa Clara, California. It was organized in 1959. It reported total assets of about $172 million, 4,526 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #13131).",
   "legalName": "Mission City Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

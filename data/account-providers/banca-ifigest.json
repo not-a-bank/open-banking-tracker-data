@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Ifigest SpA",
+  "description": "Banca Ifigest SpA is a private bank headquartered in Firenze, Italy. Its legal form is Società Per Azioni. GLEIF lists 1979 as its creation date. Its SWIFT/BIC code is IFIGIT31XXX and its Legal Entity Identifier (LEI) is 8156003440CAE1E23348.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_ifigest_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bancaifigest.com",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "IFIGIT31XXX"
+  "bic": "IFIGIT31XXX",
+  "legalEntityIdentifier": "8156003440CAE1E23348"
 }

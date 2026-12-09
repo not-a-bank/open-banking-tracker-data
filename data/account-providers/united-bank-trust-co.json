@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "United Bank & Trust Co.",
+  "description": "United Bank & Trust Co. is a state-chartered commercial bank headquartered in Marshalltown, Iowa. FDIC records date its establishment to 2002. Its holding company is Ames National Corp. It reported total assets of about $116 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57391).",
   "legalName": "United Bank & Trust Co.",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

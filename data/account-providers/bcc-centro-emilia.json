@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Centro Emilia",
+  "description": "BCC Centro Emilia is a private bank headquartered in Cento, Italy. Its registered legal name is \" BANCA CENTRO EMILIA - CREDITO COOPERATIVO \" SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1997 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TBCE and its Legal Entity Identifier (LEI) is 815600508DD477037C23.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_centro_emilia_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancacentroemilia.it/privati",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2TBCE"
+  "bic": "CCRTIT2TBCE",
+  "legalEntityIdentifier": "815600508DD477037C23"
 }

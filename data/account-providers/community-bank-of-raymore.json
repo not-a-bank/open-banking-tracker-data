@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Community Bank of Raymore",
+  "description": "Community Bank of Raymore is a state-chartered commercial bank headquartered in Raymore, Missouri. FDIC records date its establishment to 1979. Its holding company is Lolyn Financial Corp. It reported total assets of about $342 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #22867).",
   "legalName": "Community Bank of Raymore",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

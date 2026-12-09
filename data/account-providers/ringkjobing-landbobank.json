@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Ringkjøbing Landbobank",
+  "description": "Ringkjøbing Landbobank is a retail bank headquartered in Ringkøbing, Denmark. Its registered legal name is RINGKJØBING LANDBOBANK. AKTIESELSKAB. Its legal form is Aktieselskab. GLEIF lists 1886 as its creation date. Its SWIFT/BIC code is RINGDK22 and its Legal Entity Identifier (LEI) is 2138002M5U5K4OUMVV62.",
   "legalName": "Ringkjøbing Landbobank",
   "verified": false,
   "status": "live",
@@ -25,14 +26,16 @@
   "apiAggregators": [
     "gocardless",
     "lunchflow",
+    "open-banking-io",
     "synci",
     "tink",
     "volt",
-    "open-banking-io",
+    "yaxi",
     "banksync"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "RINGDK22"
+  "bic": "RINGDK22",
+  "legalEntityIdentifier": "2138002M5U5K4OUMVV62"
 }

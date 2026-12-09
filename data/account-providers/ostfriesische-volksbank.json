@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Ostfriesische Volksbank",
+  "description": "Ostfriesische Volksbank is a retail bank headquartered in Leer, Germany. Its registered legal name is Ostfriesische Volksbank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1901 as its creation date. Its SWIFT/BIC code is GENODEF1LER and its Legal Entity Identifier (LEI) is 5299000NI62AJ0DGKH76.",
   "legalName": "Ostfriesische Volksbank",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1LER"
+  "bic": "GENODEF1LER",
+  "legalEntityIdentifier": "5299000NI62AJ0DGKH76"
 }

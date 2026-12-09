@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Wiggins",
+  "description": "Bank of Wiggins is a state-chartered commercial bank headquartered in Wiggins, Mississippi. FDIC records date its establishment to 1916. It reported total assets of about $227 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8250).",
   "legalName": "Bank of Wiggins",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

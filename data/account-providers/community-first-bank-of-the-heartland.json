@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Community First Bank of the Heartland",
+  "description": "Community First Bank of the Heartland is a state-chartered commercial bank and Federal Reserve member headquartered in Mount Vernon, Illinois. FDIC records date its establishment to 1906. Its holding company is Cedar Bancorp Inc. It reported total assets of about $265 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3846).",
   "legalName": "Community First Bank of the Heartland",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

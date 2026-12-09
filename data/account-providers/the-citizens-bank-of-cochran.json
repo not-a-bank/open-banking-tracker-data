@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Citizens Bank Of Cochran",
+  "description": "The Citizens Bank Of Cochran is a state-chartered commercial bank headquartered in Cochran, Georgia. FDIC records date its establishment to 1934. Its holding company is Putnam-Greene Financial Corp. It reported total assets of about $209 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16275).",
   "legalName": "The Citizens Bank Of Cochran",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

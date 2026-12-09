@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Canton Co-operative Bank",
+  "description": "Canton Co-operative Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Canton, Massachusetts. FDIC records date its establishment to 1891. It reported total assets of about $156 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #26450).",
   "legalName": "Canton Co-operative Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Ahrweiler",
+  "description": "KSK Ahrweiler is a universal bank headquartered in Bad Neuenahr-Ahrweiler, Germany. Its registered legal name is Kreissparkasse Ahrweiler. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is MALADE51AHR and its Legal Entity Identifier (LEI) is 529900QUQNS1LW47DJ51.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kreissparkasse-ahrweiler.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MALADE51AHR"
+  "bic": "MALADE51AHR",
+  "legalEntityIdentifier": "529900QUQNS1LW47DJ51"
 }

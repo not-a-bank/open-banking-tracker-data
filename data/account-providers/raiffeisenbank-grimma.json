@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank Grimma",
+  "description": "Raiffeisenbank Grimma is a retail bank headquartered in Grimma, Germany. Its registered legal name is Raiffeisenbank Grimma eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GENODEF1GMR and its Legal Entity Identifier (LEI) is 5299003JYVV58FST1U32.",
   "legalName": "Raiffeisenbank Grimma",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1GMR"
+  "bic": "GENODEF1GMR",
+  "legalEntityIdentifier": "5299003JYVV58FST1U32"
 }

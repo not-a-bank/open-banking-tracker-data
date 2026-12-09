@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Della Valle del Trigno",
+  "description": "BCC Della Valle del Trigno is a private bank headquartered in San Salvo, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO DELLA VALLE DEL TRIGNO - SOCIETA' CO OPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1985 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRR59Z and its Legal Entity Identifier (LEI) is 8156006BE70771197135.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_della_valle_del_trigno_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccdellavalledeltrigno.it",
@@ -35,5 +36,6 @@
     "lunchflow",
     "salt-edge"
   ],
-  "bic": "ICRAITRR59Z"
+  "bic": "ICRAITRR59Z",
+  "legalEntityIdentifier": "8156006BE70771197135"
 }

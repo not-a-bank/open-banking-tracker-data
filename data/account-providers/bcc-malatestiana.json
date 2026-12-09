@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Malatestiana",
+  "description": "BCC Malatestiana is a private bank headquartered in Rimini, Italy. Its registered legal name is BANCA MALATESTIANA - CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 2002 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TMAL and its Legal Entity Identifier (LEI) is 815600E6A5F948BED362.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_malatestiana_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancamalatestiana.it/famiglie",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2TMAL"
+  "bic": "CCRTIT2TMAL",
+  "legalEntityIdentifier": "815600E6A5F948BED362"
 }

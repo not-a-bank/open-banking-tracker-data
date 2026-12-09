@@ -7,6 +7,7 @@
     "central"
   ],
   "name": "Central Bank of Kansas City",
+  "description": "Central Bank of Kansas City is a state-chartered commercial bank headquartered in Kansas City, Missouri. FDIC records date its establishment to 1950. Its holding company is Central Bancshares KS CTY Inc. It reported total assets of about $439 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17009).",
   "legalName": "Central Bank of Kansas City",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

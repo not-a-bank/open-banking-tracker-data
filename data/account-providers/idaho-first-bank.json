@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Idaho First Bank",
+  "description": "Idaho First Bank is a state-chartered commercial bank headquartered in Mccall, Idaho. FDIC records date its establishment to 2005. Its holding company is Bawag Group Ag. It reported total assets of about $1.4 billion and 9 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58095).",
   "legalName": "Idaho First Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

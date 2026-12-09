@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Gulf Atlantic Bank",
+  "description": "Gulf Atlantic Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Key West, Florida. FDIC records date its establishment to 2020. Its holding company is Gulf Atlantic Financial Corp. It reported total assets of about $277 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #59181).",
   "legalName": "Gulf Atlantic Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

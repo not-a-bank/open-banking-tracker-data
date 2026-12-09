@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Gulf Coast Business Bank",
+  "description": "Gulf Coast Business Bank is a state-chartered commercial bank headquartered in Fort Myers, Florida. FDIC records date its establishment to 2022. It reported total assets of about $198 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #59281).",
   "legalName": "Gulf Coast Business Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

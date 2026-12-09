@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "MYBANK ASA",
+  "description": "MYBANK ASA is a retail bank headquartered in Bergen, Norway. Its registered legal name is HEDER BANK ASA. Its legal form is Allmennaksjeselskap. GLEIF lists 2015 as its creation date. Its SWIFT/BIC code is MYASNOK1 and its Legal Entity Identifier (LEI) is 9845000671CA38DA6280.",
   "legalName": "MYBANK ASA",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MYASNOK1"
+  "bic": "MYASNOK1",
+  "legalEntityIdentifier": "9845000671CA38DA6280"
 }

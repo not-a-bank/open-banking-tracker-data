@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Targobank",
+  "description": "Targobank is a retail bank headquartered in Düsseldorf, Germany. Its registered legal name is TARGOBANK AG. Its legal form is Aktiengesellschaft. GLEIF lists 2018 as its creation date. Its ultimate parent company is CONFEDERATION NATIONALE CREDIT MUTUEL (France). Its SWIFT/BIC code is CMCIDEDDXXX and its Legal Entity Identifier (LEI) is 529900DSJ4S9VXG0FS94.",
   "legalName": "Targobank",
   "verified": false,
   "status": "live",
@@ -53,5 +54,6 @@
   ],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CMCIDEDDXXX"
+  "bic": "CMCIDEDDXXX",
+  "legalEntityIdentifier": "529900DSJ4S9VXG0FS94"
 }

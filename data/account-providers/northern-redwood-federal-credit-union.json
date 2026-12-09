@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Northern Redwood Federal Credit Union",
+  "description": "Northern Redwood Federal Credit Union is a federally chartered credit union headquartered in Arcata, California. It was organized in 1955. It reported total assets of about $24 million, 3,143 members and 2 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #10362).",
   "legalName": "Northern Redwood Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

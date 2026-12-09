@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Decatur County Bank",
+  "description": "Decatur County Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Decaturville, Tennessee. FDIC records date its establishment to 1899. Its holding company is Decatur Bancshares Inc. It reported total assets of about $321 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #6101).",
   "legalName": "Decatur County Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

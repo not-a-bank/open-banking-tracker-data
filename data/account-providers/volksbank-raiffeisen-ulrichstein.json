@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Ulrichstein eG",
+  "description": "Volksbank Ulrichstein eG is a universal bank headquartered in Ulrichstein, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1915 as its creation date. Its SWIFT/BIC code is GENODE51ULR and its Legal Entity Identifier (LEI) is 5299000B27VKDLQR7Z66.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-ulrichstein.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODE51ULR"
+  "bic": "GENODE51ULR",
+  "legalEntityIdentifier": "5299000B27VKDLQR7Z66"
 }

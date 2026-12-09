@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANCA INTESA",
+  "description": "Banca Intesa is a retail bank headquartered in Russia. GLEIF lists 1993 as its creation date. Its ultimate parent company is INTESA SANPAOLO SPA (Italy). Its SWIFT/BIC code is KMBBRUMMXXX and its Legal Entity Identifier (LEI) is 253400D2DDB0E8JXA126.",
   "legalName": "BANCA INTESA",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "KMBBRUMMXXX"
+  "bic": "KMBBRUMMXXX",
+  "legalEntityIdentifier": "253400D2DDB0E8JXA126"
 }

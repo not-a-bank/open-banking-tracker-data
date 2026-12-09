@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Fürth",
+  "description": "Sparkasse Fürth is a retail bank headquartered in Fürth, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1SFU and its Legal Entity Identifier (LEI) is 52990094TGOJNBK96L42.",
   "legalName": "Sparkasse Fürth",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BYLADEM1SFU"
+  "bic": "BYLADEM1SFU",
+  "legalEntityIdentifier": "52990094TGOJNBK96L42"
 }

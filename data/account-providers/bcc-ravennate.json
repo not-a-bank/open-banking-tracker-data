@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Ravennate, Forlivese e Imolese",
+  "description": "BCC Ravennate, Forlivese e Imolese is a private bank headquartered in Faenza, Italy. Its registered legal name is CREDITO COOPERATIVO RAVENNATE, FORLIVESE E IMOLESE SOCIETA' COOPERATIVA IN BREVE ANCHE LA BCC RAVENNATE, FORLIVESE E IMOLESE SOC. COOP. Its legal form is Società Cooperativa. GLEIF lists 1998 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRF20 and its Legal Entity Identifier (LEI) is 549300IMLK876H8BDA38.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_ravennate_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/99999.htm",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "ICRAITRRF20"
+  "bic": "ICRAITRRF20",
+  "legalEntityIdentifier": "549300IMLK876H8BDA38"
 }

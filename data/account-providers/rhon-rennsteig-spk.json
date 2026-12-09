@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Rhön-Rennsteig SPK",
+  "description": "Rhön-Rennsteig SPK is a universal bank headquartered in Meiningen, Germany. Its registered legal name is Zweckverbandssparkasse Rhön-Rennsteig. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is HELADEF1RRS and its Legal Entity Identifier (LEI) is 529900Z5EQP61MALQB55.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/rhon_rennsteig_spk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.rhoen-rennsteig-sparkasse.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1RRS"
+  "bic": "HELADEF1RRS",
+  "legalEntityIdentifier": "529900Z5EQP61MALQB55"
 }

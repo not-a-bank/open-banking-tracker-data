@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Eastern Michigan Bank",
+  "description": "Eastern Michigan Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Croswell, Michigan. FDIC records date its establishment to 1895. Its holding company is Mercantile Bank Corp. It reported total assets of about $588 million and 13 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #982).",
   "legalName": "Eastern Michigan Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

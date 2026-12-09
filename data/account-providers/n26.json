@@ -8,6 +8,7 @@
     "retail"
   ],
   "name": "n26",
+  "description": "n26 is a challenger bank headquartered in Berlin, Germany. Its registered legal name is N26 Bank SE. Its legal form is Europäische Aktiengesellschaft. GLEIF lists 2022 as its creation date. Its SWIFT/BIC code is NTSBDEB1XXX and its Legal Entity Identifier (LEI) is 529900JB9XYZ8E87N345.",
   "legalName": "N26 GmbH",
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -47,7 +48,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://github.com/n26/psd2-tpp-docs"
     },
     {
       "regulation": "OB",
@@ -69,7 +71,9 @@
     "banksync",
     "bridgeapi-io",
     "budget-insight",
+    "gocardless",
     "ibanity",
+    "lunchflow",
     "neonomics",
     "nordigen",
     "plaid",
@@ -109,7 +113,9 @@
       "stage": "live"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "webApplication": true,
   "mobileApps": [
     {
@@ -130,8 +136,62 @@
   "fca": "001b00000438MkSAAU",
   "articles": [],
   "stack": [
-    "token-io"
+    {
+      "id": "mambu",
+      "name": "Mambu",
+      "websiteUrl": "https://mambu.com",
+      "category": "core-banking",
+      "sourceUrl": "https://mambu.com/en/customer/n26",
+      "sourceDate": "2024-11",
+      "note": "N26: cloud core banking (sub-ledger, overdrafts) since 2016, hosted on AWS."
+    },
+    {
+      "id": "amazon-web-services",
+      "name": "AWS",
+      "websiteUrl": "https://aws.amazon.com",
+      "category": "cloud",
+      "sourceUrl": "https://mambu.com/en/customer/n26",
+      "sourceDate": "2024-11",
+      "note": "N26 runs on AWS; AWS case study also describes its Flink fraud detection on Amazon EMR (2023)."
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard",
+      "websiteUrl": "https://www.mastercard.com",
+      "category": "cards",
+      "sourceUrl": "https://n26.com/en-eu/press/press-release/n26-and-mastercard-extend-strategic-partnership-to-power-next-era-of-innovation-and-growth",
+      "sourceDate": "2026-12",
+      "note": "N26 card scheme partner; multi-year extension in December 2026."
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "websiteUrl": "https://stripe.com",
+      "category": "payments",
+      "sourceUrl": "https://www.siliconrepublic.com/business/n26-stripe-payments-banking-onboarding",
+      "sourceDate": "2022-06",
+      "note": "N26: card and wallet account top-ups during onboarding in 24 countries."
+    },
+    {
+      "id": "fourthline",
+      "name": "Fourthline",
+      "websiteUrl": "https://www.fourthline.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.fourthline.com/success-story/n26",
+      "sourceDate": "2025-04",
+      "note": "N26: identity verification, KYC and biometric re-authentication (partner since 2017)."
+    },
+    {
+      "id": "wise",
+      "name": "Wise",
+      "websiteUrl": "https://wise.com",
+      "category": "payments",
+      "sourceUrl": "https://ffnews.com/thought-leadership/exclusive-banking-in-the-cloud-power-and-possibilities-karen-mae-ching-aws-will-sorby-n26-and-justus-roux-mambu-in-the-fintech-magazine",
+      "sourceDate": "2023-03",
+      "note": "N26 Director of Product names Wise as its international transfers partner."
+    }
   ],
   "bic": "NTSBDEB1XXX",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/n26"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/n26",
+  "legalEntityIdentifier": "529900JB9XYZ8E87N345"
 }

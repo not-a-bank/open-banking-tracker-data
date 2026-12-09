@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "CODE Credit Union",
+  "description": "CODE Credit Union is a state-chartered, federally insured credit union headquartered in Dayton, Ohio. It was organized in 1940. It reported total assets of about $176 million, 13,186 members and 5 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #66840).",
   "legalName": "CODE Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

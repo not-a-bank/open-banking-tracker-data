@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Trustco Bank",
+  "description": "Trustco Bank is a state-chartered savings bank headquartered in Glenville, New York. FDIC records date its establishment to 1925. Its holding company is Trustco Bank Corp. Ny. It reported total assets of about $6.5 billion and 134 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #31945).",
   "legalName": "Trustco Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

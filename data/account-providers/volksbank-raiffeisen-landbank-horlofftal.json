@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Landbank Horlofftal eG",
+  "description": "Landbank Horlofftal eG is a universal bank headquartered in Reichelsheim (Wetterau), Germany. Its registered legal name is Landbank Horlofftal eingetragene Genossenschaft. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1896 as its creation date. Its SWIFT/BIC code is GENODE51REW and its Legal Entity Identifier (LEI) is 391200J4PA51SDPM1U90.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.landbank-horlofftal.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE51REW"
+  "bic": "GENODE51REW",
+  "legalEntityIdentifier": "391200J4PA51SDPM1U90"
 }

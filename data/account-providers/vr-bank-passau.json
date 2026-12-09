@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "VR Bank Passau",
+  "description": "VR Bank Passau is a retail bank headquartered in Passau, Germany. Its registered legal name is VR-Bank Passau eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODEF1PA1 and its Legal Entity Identifier (LEI) is 529900C850VGJ80C6E84.",
   "legalName": "VR Bank Passau",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1PA1"
+  "bic": "GENODEF1PA1",
+  "legalEntityIdentifier": "529900C850VGJ80C6E84"
 }

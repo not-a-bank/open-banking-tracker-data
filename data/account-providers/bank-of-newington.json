@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Newington",
+  "description": "Bank of Newington is a state-chartered commercial bank headquartered in Newington, Georgia. FDIC records date its establishment to 1919. It reported total assets of about $349 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5704).",
   "legalName": "Bank of Newington",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

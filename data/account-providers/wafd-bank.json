@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "WaFd Bank",
+  "description": "WaFd Bank is a state-chartered commercial bank headquartered in Seattle, Washington. FDIC records date its establishment to 1917. Its holding company is Wafd Inc. It reported total assets of about $27.2 billion and 213 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #28088).",
   "legalName": "WaFd Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

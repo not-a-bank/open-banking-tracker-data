@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Oberland",
+  "description": "SPK Oberland is a universal bank headquartered in Weilheim in Oberbayern, Germany. Its registered legal name is Sparkasse Oberland. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BYLADEM1WHM and its Legal Entity Identifier (LEI) is 529900ZDHNWPHOLBE586.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-oberland.de",
@@ -36,5 +37,6 @@
     "yapily",
     "yaxi"
   ],
-  "bic": "BYLADEM1WHM"
+  "bic": "BYLADEM1WHM",
+  "legalEntityIdentifier": "529900ZDHNWPHOLBE586"
 }

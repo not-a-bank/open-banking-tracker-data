@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of The James",
+  "description": "Bank of The James is a state-chartered commercial bank and Federal Reserve member headquartered in Lynchburg, Virginia. FDIC records date its establishment to 1999. Its holding company is Bank James Financial Group Inc. It reported total assets of about $1.1 billion and 22 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #35207).",
   "legalName": "Bank of The James",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

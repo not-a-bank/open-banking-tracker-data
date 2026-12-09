@@ -8,6 +8,7 @@
     "corporate"
   ],
   "name": "NATIONWIDE BUILDING SOCIETY",
+  "description": "NATIONWIDE BUILDING SOCIETY is a financial institution headquartered in Swindon, the United Kingdom. Its legal form is Building Society. GLEIF lists 1875 as its creation date. Its SWIFT/BIC code is NBSMGB22XXX and its Legal Entity Identifier (LEI) is 549300XFX12G42QIKN82.",
   "legalName": "NATIONWIDE BUILDING SOCIETY",
   "verified": false,
   "status": "live",
@@ -32,7 +33,7 @@
       "status": "inProgress"
     }
   ],
-  "developerPortalUrl": "https://www.nationwide.co.uk/developer",
+  "developerPortalUrl": "https://developer.nationwide.co.uk/",
   "apiStandards": [],
   "apiProducts": [
     {
@@ -42,7 +43,7 @@
         "accounts"
       ],
       "description": "Detailed Open Banking specifications for the Account and Transaction API that is available to Account Information Service Providers (AISPs) are available on the Open Banking websiteUrl.",
-      "documentationUrl": "https://www.nationwide.co.uk/developer/open-banking-api",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
@@ -54,7 +55,7 @@
         "payments"
       ],
       "description": "Detailed Open Banking specifications for the Payment Initiation API that is available to Payment Initiation Service Providers (PISPs) are available on the Open Banking websiteUrl.",
-      "documentationUrl": "https://www.nationwide.co.uk/developer/open-banking-api",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
@@ -66,7 +67,7 @@
         "auth"
       ],
       "description": "Give customers the option to initiate payments via our BNP Paribas Fortis Payment Initiation API.",
-      "documentationUrl": "https://www.nationwide.co.uk/developer/open-banking-api",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
@@ -78,7 +79,7 @@
         "products"
       ],
       "description": "The detailed Open Banking specification for the security model (Security Profile) is available on the central Open Banking websiteUrl (This link will open in a new window).",
-      "documentationUrl": "https://www.nationwide.co.uk/developer/open-banking-api",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
@@ -109,5 +110,6 @@
   "stateOwned": false,
   "stockSymbol": null,
   "bic": "NBSMGB22XXX",
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/nationwide-building-society"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/nationwide-building-society",
+  "legalEntityIdentifier": "549300XFX12G42QIKN82"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Owen County State Bank",
+  "description": "Owen County State Bank is a state-chartered commercial bank headquartered in Spencer, Indiana. FDIC records date its establishment to 1934. Its holding company is Owen Financial Corp. It reported total assets of about $388 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #13112).",
   "legalName": "Owen County State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

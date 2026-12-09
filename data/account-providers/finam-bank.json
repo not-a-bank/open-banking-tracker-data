@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FINAM BANK",
+  "description": "FINAM BANK is a retail bank headquartered in Russia. Its registered legal name is Joint Stock Company FINAM Investment Bank. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is FNMMRUMMXXX and its Legal Entity Identifier (LEI) is 253400MSF9T7H1BA5P54.",
   "legalName": "FINAM BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "FNMMRUMMXXX"
+  "bic": "FNMMRUMMXXX",
+  "legalEntityIdentifier": "253400MSF9T7H1BA5P54"
 }

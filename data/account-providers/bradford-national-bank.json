@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bradford National Bank",
+  "description": "Bradford National Bank is a nationally chartered commercial bank headquartered in Greenville, Illinois. FDIC records date its establishment to 1867. Its holding company is Bradford Bancorp Inc. It reported total assets of about $723 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3799).",
   "legalName": "Bradford National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

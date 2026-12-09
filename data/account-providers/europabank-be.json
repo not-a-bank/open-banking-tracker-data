@@ -41,7 +41,7 @@
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://devportal.tpp.europabank.be/psd2-oauth2-v5/apis",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiServerEndpoints": [],
   "apiSpecs": [],
@@ -54,8 +54,8 @@
       ],
       "specification": "BERLIN1.3",
       "description": "All XS2A AIS APIs as specified by BerlinGroup",
-      "documentationUrl": "https://devportal.tpp.europabank.be/psd2-ais-v5/apis",
-      "apiReferenceUrl": "https://devportal.tpp.europabank.be/psd2-ais-v5/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -67,8 +67,8 @@
       ],
       "specification": "BERLIN1.3",
       "description": "All XS2A PIS APIs as specified by the BerlinGroup in its 1.3",
-      "documentationUrl": "https://devportal.tpp.europabank.be/psd2-pis-v5/apis",
-      "apiReferenceUrl": "https://devportal.tpp.europabank.be/psd2-pis-v5/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -80,8 +80,8 @@
         "auth"
       ],
       "specification": "BERLIN1.3",
-      "documentationUrl": "https://devportal.tpp.europabank.be/psd2-oauth2-v5/apis",
-      "apiReferenceUrl": "https://devportal.tpp.europabank.be/psd2-oauth2-v5/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -93,8 +93,8 @@
       ],
       "specification": "BERLIN1.3",
       "description": "All XS2A PIIS APIs as specified by BerlinGroup",
-      "documentationUrl": "https://devportal.tpp.europabank.be/psd2-fcs-v5/apis",
-      "apiReferenceUrl": "https://devportal.tpp.europabank.be/psd2-fcs-v5/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }

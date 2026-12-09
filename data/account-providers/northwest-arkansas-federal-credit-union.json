@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Northwest Arkansas Federal Credit Union",
+  "description": "Northwest Arkansas Federal Credit Union is a federally chartered credit union headquartered in Fayetteville, Arkansas. It was organized in 1935. It reported total assets of about $20 million, 2,362 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #195).",
   "legalName": "Northwest Arkansas Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

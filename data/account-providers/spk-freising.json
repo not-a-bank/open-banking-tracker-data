@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Freising",
+  "description": "SPK Freising is a universal bank headquartered in Freising, Germany. Its registered legal name is Sparkasse Freising Moosburg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1FSI and its Legal Entity Identifier (LEI) is 529900IS3SXULH78V985.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-freising.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1FSI"
+  "bic": "BYLADEM1FSI",
+  "legalEntityIdentifier": "529900IS3SXULH78V985"
 }

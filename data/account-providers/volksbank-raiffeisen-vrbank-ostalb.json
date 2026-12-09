@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR-Bank Ostalb eG",
+  "description": "VR-Bank Ostalb eG is a universal bank headquartered in Aalen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1874 as its creation date. Its SWIFT/BIC code is GENODES1AAV and its Legal Entity Identifier (LEI) is 5299009EELDZG8AZOX61.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrbank-ostalb.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODES1AAV"
+  "bic": "GENODES1AAV",
+  "legalEntityIdentifier": "5299009EELDZG8AZOX61"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Donau-Iller Bank eG",
+  "description": "Donau-Iller Bank eG is a universal bank headquartered in Ehingen (Donau), Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1902 as its creation date. Its SWIFT/BIC code is GENODES1EHI and its Legal Entity Identifier (LEI) is 529900P8OKWO25XE4251.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.donau-iller-bank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1EHI"
+  "bic": "GENODES1EHI",
+  "legalEntityIdentifier": "529900P8OKWO25XE4251"
 }

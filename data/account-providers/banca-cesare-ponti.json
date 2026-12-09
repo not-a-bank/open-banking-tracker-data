@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Cesare Ponti",
+  "description": "Banca Cesare Ponti is a private bank headquartered in Milano, Italy. Its registered legal name is BANCA CESARE PONTI S.P.A. Its legal form is Società Per Azioni. GLEIF lists 2010 as its creation date. Its ultimate parent company is BPER BANCA S.P.A. Its SWIFT/BIC code is BCEPITMM and its Legal Entity Identifier (LEI) is 549300DY78U4CMKNHE48.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_cesare_ponti_it.svg",
   "verified": false,
   "websiteUrl": "https://www.gruppocarige.it",
@@ -36,5 +37,6 @@
     "synci",
     "volt"
   ],
-  "bic": "BCEPITMM"
+  "bic": "BCEPITMM",
+  "legalEntityIdentifier": "549300DY78U4CMKNHE48"
 }

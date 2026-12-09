@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Kreissparkasse Birkenfeld",
+  "description": "Kreissparkasse Birkenfeld is a retail bank headquartered in Idar-Oberstein, Germany. Its registered legal name is Kreissparkasse Birkenfeld (Birkenfelder Landesbank). Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BILADE55XXX and its Legal Entity Identifier (LEI) is 529900MPVCAOW4A6PE25.",
   "legalName": "Kreissparkasse Birkenfeld",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BILADE55XXX"
+  "bic": "BILADE55XXX",
+  "legalEntityIdentifier": "529900MPVCAOW4A6PE25"
 }

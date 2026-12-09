@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "VR-Bank Altenburger Land eG",
+  "description": "VR-Bank Altenburger Land eG is a retail bank headquartered in Schmölln, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GENODEF1SLR and its Legal Entity Identifier (LEI) is 5299009DS75AR4EWFI55.",
   "legalName": "VR-Bank Altenburger Land eG",
   "verified": false,
   "status": "live",
@@ -25,7 +26,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -39,5 +40,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1SLR"
+  "bic": "GENODEF1SLR",
+  "legalEntityIdentifier": "5299009DS75AR4EWFI55"
 }

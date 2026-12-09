@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Arbor Bank",
+  "description": "Arbor Bank is a state-chartered commercial bank headquartered in Nebraska City, Nebraska. FDIC records date its establishment to 1991. Its holding company is Oakland Financial Services Inc. It reported total assets of about $714 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #33450).",
   "legalName": "Arbor Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSSK Dillingen",
+  "description": "KSSK Dillingen is a universal bank headquartered in Dillingen an der Donau, Germany. Its registered legal name is Sparkasse Nordschwaben. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BYLADEM1DLG and its Legal Entity Identifier (LEI) is 529900SD1974X696ZY57.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/kssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-dillingen.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1DLG"
+  "bic": "BYLADEM1DLG",
+  "legalEntityIdentifier": "529900SD1974X696ZY57"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Planters & Citizens Bank",
+  "description": "Planters & Citizens Bank is a state-chartered commercial bank headquartered in Camilla, Georgia. FDIC records date its establishment to 1913. Its holding company is P&C Bank Shares Inc. It reported total assets of about $136 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10072).",
   "legalName": "Planters & Citizens Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Amerifirst Bank",
+  "description": "Amerifirst Bank is a state-chartered commercial bank headquartered in Montgomery, Alabama. FDIC records date its establishment to 1916. Its holding company is Usal Bancorp Inc. It reported total assets of about $358 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #2838).",
   "legalName": "Amerifirst Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

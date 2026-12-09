@@ -7,11 +7,12 @@
     "credit-union"
   ],
   "name": "Buffalo Police FCU",
+  "description": "Buffalo Police FCU is a federally chartered credit union headquartered in Buffalo, New York. It was organized in 1936. It reported total assets of about $17 million, 2,529 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #1157).",
   "legalName": null,
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.buffalopolicefcu.org.ico",
-  "websiteUrl": "https://www.buffalopolicefcu.org/",
+  "websiteUrl": "https://www.buffalopolicefcu.com/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

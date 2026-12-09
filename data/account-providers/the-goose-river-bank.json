@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Goose River Bank",
+  "description": "The Goose River Bank is a state-chartered commercial bank headquartered in Mayville, North Dakota. FDIC records date its establishment to 1881. Its holding company is Goose River Holding Co. It reported total assets of about $162 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10236).",
   "legalName": "The Goose River Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco Atlântico Europa S.A",
+  "description": "Banco Atlântico Europa S.A is a universal bank headquartered in Lisbon, Portugal. Its legal form is Sociedade Anónima. GLEIF lists 2014 as its creation date. Its ultimate parent company is ATLÂNTICO EUROPA, SGPS S.A. Its SWIFT/BIC code is BAPAPTPLXXX and its Legal Entity Identifier (LEI) is 21380061NK7EDRA9BS34.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/atlantico_europa_oauth_client_pt.svg",
   "verified": false,
   "websiteUrl": "https://www.atlantico.eu",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.sibsapimarket.com",
+  "developerPortalUrl": "https://developer.sibsapimarket.com/",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -37,5 +38,6 @@
     "volt",
     "zenith"
   ],
-  "bic": "BAPAPTPLXXX"
+  "bic": "BAPAPTPLXXX",
+  "legalEntityIdentifier": "21380061NK7EDRA9BS34"
 }

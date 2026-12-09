@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "HNB First Bank",
+  "description": "HNB First Bank is a state-chartered commercial bank headquartered in Headland, Alabama. FDIC records date its establishment to 1933. Its holding company is HNB Holding Co. Inc. It reported total assets of about $297 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #2805).",
   "legalName": "HNB First Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

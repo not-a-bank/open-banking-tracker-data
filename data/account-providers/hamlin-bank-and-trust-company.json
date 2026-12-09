@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Hamlin Bank and Trust Company",
+  "description": "Hamlin Bank and Trust Company is a state-chartered commercial bank headquartered in Smethport, Pennsylvania. FDIC records date its establishment to 1863. It reported total assets of about $501 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11113).",
   "legalName": "Hamlin Bank and Trust Company",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

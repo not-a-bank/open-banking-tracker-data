@@ -7,11 +7,12 @@
     "credit-union"
   ],
   "name": "Greater Springfield Credit Union",
+  "description": "Greater Springfield Credit Union is a state-chartered, federally insured credit union headquartered in Springfield, Massachusetts. It was organized in 1927. It reported total assets of about $230 million, 10,961 members and 2 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #67902).",
   "legalName": "Greater Springfield Credit Union",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.grscu.org.ico",
-  "websiteUrl": "http://www.grscu.org/ASP/home.asp",
+  "websiteUrl": "https://www.grscu.org",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

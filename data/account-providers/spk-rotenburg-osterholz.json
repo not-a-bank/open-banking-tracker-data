@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Rotenburg Osterholz",
+  "description": "SPK Rotenburg Osterholz is a universal bank headquartered in Zeven, Germany. Its registered legal name is Sparkasse Rotenburg Osterholz. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is BRLADE21ROB and its Legal Entity Identifier (LEI) is 529900IBJLNVLFIMJY19.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-row-ohz.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BRLADE21ROB"
+  "bic": "BRLADE21ROB",
+  "legalEntityIdentifier": "529900IBJLNVLFIMJY19"
 }

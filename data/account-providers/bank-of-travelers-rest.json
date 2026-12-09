@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Travelers Rest",
+  "description": "Bank of Travelers Rest is a state-chartered commercial bank headquartered in Travelers Rest, South Carolina. FDIC records date its establishment to 1946. Its holding company is Travelers Rest Bancshares Inc. It reported total assets of about $1.6 billion and 11 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16389).",
   "legalName": "Bank of Travelers Rest",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Deerwood Bank - Business",
+  "description": "Deerwood Bank is a state-chartered commercial bank headquartered in Waite Park, Minnesota. FDIC records date its establishment to 1910. Its holding company is Deerwood Bancshares Inc. It reported total assets of about $1.5 billion and 14 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5123).",
   "legalName": "Deerwood Bank - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

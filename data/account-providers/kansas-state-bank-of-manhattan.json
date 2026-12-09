@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Kansas State Bank of Manhattan",
+  "description": "Kansas State Bank of Manhattan is part of KS StateBank, a state-chartered commercial bank headquartered in Manhattan, Kansas. FDIC records date its establishment to 1969. Its holding company is Manhattan Banking Corp. It reported total assets of about $2.6 billion and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #19899).",
   "legalName": "Kansas State Bank of Manhattan",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

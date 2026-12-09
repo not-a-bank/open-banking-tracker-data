@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "E Central Credit Union",
+  "description": "E Central Credit Union is a state-chartered, federally insured credit union headquartered in Pasadena, California. It was organized in 1943. It reported total assets of about $174 million, 8,757 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #62323).",
   "legalName": "E Central Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

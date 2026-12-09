@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ING Luxembourg",
+  "description": "ING Luxembourg is a financial institution headquartered in Luxembourg. Its legal form is Société anonyme. GLEIF lists 1960 as its creation date. Its ultimate parent company is ING GROEP N.V. (Netherlands). Its SWIFT/BIC code is CELLLULLXXX and its Legal Entity Identifier (LEI) is 549300BT51N3KAXDPP56.",
   "legalName": "ING Luxembourg",
   "verified": false,
   "status": "live",
@@ -25,10 +26,12 @@
   "apiAggregators": [
     "banksync",
     "powens",
-    "volt"
+    "volt",
+    "yaxi"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CELLLULLXXX"
+  "bic": "CELLLULLXXX",
+  "legalEntityIdentifier": "549300BT51N3KAXDPP56"
 }

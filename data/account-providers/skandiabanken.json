@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SKANDIABANKEN",
+  "description": "Skandiabanken Aktiebolag (publ) is a retail bank headquartered in Stockholm, Sweden. Its legal form is Bankaktiebolag. GLEIF lists 1994 as its creation date. Its ultimate parent company is Livförsäkringsbolaget Skandia, ömsesidigt. Its SWIFT/BIC code is SKIASESSXXX and its Legal Entity Identifier (LEI) is 549300MM2G2LFEPR2M50.",
   "legalName": "SKANDIABANKEN",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SKIASESSXXX"
+  "bic": "SKIASESSXXX",
+  "legalEntityIdentifier": "549300MM2G2LFEPR2M50"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "LA BANQUE POSTALE",
+  "description": "LA BANQUE POSTALE is a retail bank headquartered in Paris, France. Its legal form is SA à directoire (s.a.i.). GLEIF lists 1998 as its creation date. Its ultimate parent company is CAISSE DES DEPOTS ET CONSIGNATIONS. Its SWIFT/BIC code is PSSTFRPPXXX and its Legal Entity Identifier (LEI) is 96950066U5XAAIRCPA78.",
   "legalName": "LA BANQUE POSTALE",
   "verified": false,
   "status": "live",
@@ -64,5 +65,6 @@
   ],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "PSSTFRPPXXX"
+  "bic": "PSSTFRPPXXX",
+  "legalEntityIdentifier": "96950066U5XAAIRCPA78"
 }

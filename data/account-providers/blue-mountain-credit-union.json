@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Blue Mountain Credit Union",
+  "description": "Blue Mountain Credit Union is a state-chartered, federally insured credit union headquartered in College Place, Washington. It was organized in 1959. It reported total assets of about $56 million, 4,431 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #68280).",
   "legalName": "Blue Mountain Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

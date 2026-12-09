@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Jackson Bank",
+  "description": "First Jackson Bank is a state-chartered commercial bank headquartered in Stevenson, Alabama. FDIC records date its establishment to 1981. Its holding company is 1st Jackson Bancshares Inc. It reported total assets of about $459 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #23376).",
   "legalName": "First Jackson Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Eastern Oregon (BEO)",
+  "description": "Bank of Eastern Oregon (BEO) is a state-chartered commercial bank headquartered in Heppner, Oregon. FDIC records date its establishment to 1945. Its holding company is BEO Bancorp. It reported total assets of about $932 million and 22 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16243).",
   "legalName": "Bank of Eastern Oregon",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

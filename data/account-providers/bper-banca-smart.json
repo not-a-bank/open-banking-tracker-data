@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BPER Banca Smart",
+  "description": "BPER Banca Smart is a retail bank headquartered in Modena, Italy. Its registered legal name is BPER BANCA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1983 as its creation date. Its SWIFT/BIC code is BPMOIT22 and its Legal Entity Identifier (LEI) is N747OI7JINV7RUUH6190.",
   "legalName": "BPER Banca Smart",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BPMOIT22"
+  "bic": "BPMOIT22",
+  "legalEntityIdentifier": "N747OI7JINV7RUUH6190"
 }

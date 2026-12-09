@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "United Prairie Bank",
+  "description": "United Prairie Bank is a state-chartered commercial bank headquartered in Mountain Lake, Minnesota. FDIC records date its establishment to 1919. Its holding company is Farmers State Corp. It reported total assets of about $930 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10958).",
   "legalName": "United Prairie Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

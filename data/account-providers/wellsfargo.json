@@ -25,7 +25,13 @@
   "countries": [
     "US"
   ],
-  "compliance": [],
+  "compliance": [
+    {
+      "regulation": "CFPB1033",
+      "status": "ready",
+      "sourceUrl": "https://akoya.com/news/wells-fargo-joins-the-akoya-data-access-network-to-advance-api-based-financial-data-aggregation"
+    }
+  ],
   "sandbox": {
     "status": "available",
     "sourceUrl": "https://developer.wellsfargo.com/"
@@ -265,15 +271,57 @@
   "stack": [
     {
       "id": "blend",
-      "name": "Blend",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1571958130/catalog/blend/icon128x128.jpg",
-      "websiteUrl": "https://blend.com/"
+      "name": "Blend digital mortgage platform",
+      "websiteUrl": "https://blend.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.reuters.com/business/finance/fannie-mae-uses-blend-rent-payment-data-credit-access-expansion-push-2022-01-11/",
+      "sourceDate": "2022-01",
+      "note": "Wells Fargo; Blend powers the mortgage application. Wells Fargo's own apply page also states Blend hosts it."
     },
     {
-      "id": "socure",
-      "name": "Socure",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1602032149/icons/socure.jpg",
-      "websiteUrl": "https://www.socure.com/"
+      "id": "microsoft",
+      "name": "Microsoft Azure",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://newsroom.wf.com/news-releases/news-details/2021/Wells-Fargo-Announces-New-Digital-Infrastructure-Strategy-and-Strategic-Partnerships-With-Microsoft-Google-Cloud/default.aspx",
+      "sourceDate": "2021-09",
+      "note": "Wells Fargo; primary public cloud provider."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud (Agentspace / Gemini Enterprise)",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://newsroom.wf.com/news-releases/news-details/2025/Wells-Fargo-announces-expansion-of-strategic-relationship-with-Google-Cloud/default.aspx",
+      "sourceDate": "2025-08",
+      "note": "Wells Fargo; second public cloud (since 2021) for AI and data, expanded to agentic AI for employees."
+    },
+    {
+      "id": "ncino",
+      "name": "nCino",
+      "websiteUrl": "https://www.ncino.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://investor.ncino.com/news-releases/news-release-details/wells-fargo-expands-adoption-ncino-transform-small-business/",
+      "sourceDate": "2022-03",
+      "note": "Wells Fargo; loan origination for commercial banking (selected 2021-09) and small business banking."
+    },
+    {
+      "id": "q2",
+      "name": "Q2 commercial relationship platform (Andi)",
+      "websiteUrl": "https://www.q2.com",
+      "category": "crm",
+      "sourceUrl": "https://www.q2.com/company/news/pr/wells-fargo-expands-its-commercial-banking-transformation-with-q2-to-drive-collaboration-across-commercial-banking-teams",
+      "sourceDate": "2025-02",
+      "note": "Wells Fargo Commercial Banking; banker relationship and insights platform."
+    },
+    {
+      "id": "trovata",
+      "name": "Trovata",
+      "websiteUrl": "https://trovata.io",
+      "category": "api-management",
+      "sourceUrl": "https://index.businessinsurance.com/businessinsurance/article/accesswire-2021-10-19-wells-fargo-rolls-out-trovata-for-multi-bank-cash-reporting-cash-flow-analysis-and-forecasting",
+      "sourceDate": "2021-10",
+      "note": "Wells Fargo CB/CIB; cash forecasting tool integrated via the Wells Fargo API Gateway."
     }
   ],
   "thirdPartyBankingLicense": null,

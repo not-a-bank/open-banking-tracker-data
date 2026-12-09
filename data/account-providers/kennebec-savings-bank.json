@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Kennebec Savings Bank",
+  "description": "Kennebec Savings Bank is a state-chartered savings institution headquartered in Augusta, Maine. FDIC records date its establishment to 1870. Its holding company is Kennebec Savings MHC. It reported total assets of about $1.9 billion and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17897).",
   "legalName": "Kennebec Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

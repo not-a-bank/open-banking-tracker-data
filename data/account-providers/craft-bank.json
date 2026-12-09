@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Craft Bank",
+  "description": "Craft Bank is a state-chartered commercial bank headquartered in Atlanta, Georgia. FDIC records date its establishment to 2020. Its holding company is Craft Bancshares Inc. It reported total assets of about $327 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #59209).",
   "legalName": "Craft Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

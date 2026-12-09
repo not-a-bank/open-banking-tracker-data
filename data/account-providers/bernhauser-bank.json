@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bernhauser Bank",
+  "description": "Bernhauser Bank is a retail bank headquartered in Filderstadt, Germany. Its registered legal name is Bernhauser Bank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1908 as its creation date. Its SWIFT/BIC code is GENODES1BBF and its Legal Entity Identifier (LEI) is 529900GCY25B7SPR3560.",
   "legalName": "Bernhauser Bank",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODES1BBF"
+  "bic": "GENODES1BBF",
+  "legalEntityIdentifier": "529900GCY25B7SPR3560"
 }

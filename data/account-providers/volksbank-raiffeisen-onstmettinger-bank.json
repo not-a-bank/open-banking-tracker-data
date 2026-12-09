@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Onstmettinger Bank eG",
+  "description": "Onstmettinger Bank eG is a universal bank headquartered in Albstadt, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2007 as its creation date. Its SWIFT/BIC code is GENODES1ONS and its Legal Entity Identifier (LEI) is 529900TTQ33NNFOSDF74.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.onstmettinger-bank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1ONS"
+  "bic": "GENODES1ONS",
+  "legalEntityIdentifier": "529900TTQ33NNFOSDF74"
 }

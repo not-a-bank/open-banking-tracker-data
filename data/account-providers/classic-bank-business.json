@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Classic Bank - Business",
+  "description": "Classic Bank is a nationally chartered commercial bank headquartered in Cameron, Texas. FDIC records date its establishment to 1889. Its holding company is Cameron Financial Corp. It reported total assets of about $703 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3126).",
   "legalName": "Classic Bank - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Wittenberg eG",
+  "description": "Volksbank Wittenberg eG is a universal bank headquartered in Lutherstadt Wittenberg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GENODEF1WB1 and its Legal Entity Identifier (LEI) is 529900RDAUUDGMI4M325.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-wittenberg.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1WB1"
+  "bic": "GENODEF1WB1",
+  "legalEntityIdentifier": "529900RDAUUDGMI4M325"
 }

@@ -7,11 +7,12 @@
     "retail"
   ],
   "name": "First Keystone Community Bank",
+  "description": "First Keystone Community Bank is a state-chartered commercial bank headquartered in Berwick, Pennsylvania. FDIC records date its establishment to 1864. Its holding company is First Keystone Corp. It reported total assets of about $1.7 billion and 19 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #7404).",
   "legalName": "First Keystone Community Bank",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/secure.fkc.bank.ico",
-  "websiteUrl": "https://secure.fkc.bank/SignOn/Logon?",
+  "websiteUrl": "https://www.fkc.bank/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

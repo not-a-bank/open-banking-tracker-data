@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank Rosenstein",
+  "description": "Raiffeisenbank Rosenstein is a retail bank headquartered in Heubach, Germany. Its registered legal name is Raiffeisenbank Rosenstein eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1893 as its creation date. Its SWIFT/BIC code is GENODES1HEU and its Legal Entity Identifier (LEI) is 5299004V945VS3CN3I34.",
   "legalName": "Raiffeisenbank Rosenstein",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODES1HEU"
+  "bic": "GENODES1HEU",
+  "legalEntityIdentifier": "5299004V945VS3CN3I34"
 }

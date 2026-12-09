@@ -39,10 +39,9 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://developer.arkea.com/content/sandbox"
+    "status": "available"
   },
-  "developerPortalUrl": "https://www.cmb.fr/banque/assurance/credit-mutuel/pro/upload/docs/application/pdf/2019-01/politique-de-gestion-des-conflits-d-interets-cma.pdf",
+  "developerPortalUrl": "https://getarkea.com/fr/",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
@@ -58,8 +57,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/account-information",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/account-information",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -77,8 +76,8 @@
       "categories": [
         "payments"
       ],
-      "documentationUrl": "https://developer.arkea.com/apis/payment-initialisation",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/payment-initialisation",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -96,8 +95,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/fund-confirmation",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/fund-confirmation",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -115,8 +114,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/beneficiaries",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/beneficiaries",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -134,8 +133,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/end-user-identity",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/end-user-identity",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -174,7 +173,44 @@
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Cr%C3%A9dit_Mutuel",
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "google",
+      "name": "Google Cloud Platform",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.lemondeinformatique.fr/it-direction/2024-02-28-banque-credit-mutuel-arkea-joue-le-role-de-consolidateur-de-systemes-d-information",
+      "sourceDate": "2024-02",
+      "note": "Crédit Mutuel Arkéa (which runs CMB's IT) adds GCP to its mainframe and private cloud."
+    },
+    {
+      "id": "starburst",
+      "name": "Starburst",
+      "websiteUrl": "https://www.starburst.io",
+      "category": "data",
+      "sourceUrl": "https://www.lemondeinformatique.fr/infrastructure-cloud/2023-10-04-credit-mutuel-arkea-mise-sur-un-environnement-data-hybride",
+      "sourceDate": "2023-10",
+      "note": "Data virtualisation across on-premise and cloud data at Crédit Mutuel Arkéa."
+    },
+    {
+      "id": "ibm",
+      "name": "IBM Instana",
+      "websiteUrl": "https://www.ibm.com/products/instana",
+      "category": "data",
+      "sourceUrl": "https://www.ibm.com/case-studies/credit-mutuel-arkea",
+      "sourceDate": "2024-05",
+      "note": "Application performance monitoring for 14,000 Arkéa application instances."
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "websiteUrl": "https://www.postman.com",
+      "category": "api-management",
+      "sourceUrl": "https://www.postman.com/customer-stories/credit-mutuel-arkea/",
+      "sourceDate": "2026-03",
+      "note": "API design, testing and partner workspaces for Arkéa's internal and open finance APIs."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "debitAccountLicense": null,

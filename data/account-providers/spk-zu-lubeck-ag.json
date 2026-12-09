@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK zu Lübeck AG",
+  "description": "SPK zu Lübeck AG is a universal bank headquartered in Lübeck, Germany. Its registered legal name is Sparkasse zu Lübeck Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 2004 as its creation date. Its SWIFT/BIC code is NOLADE21SPL and its Legal Entity Identifier (LEI) is 529900VZ4XGS0B3IH593.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-luebeck.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21SPL"
+  "bic": "NOLADE21SPL",
+  "legalEntityIdentifier": "529900VZ4XGS0B3IH593"
 }

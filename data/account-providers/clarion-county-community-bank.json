@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Clarion County Community Bank",
+  "description": "Clarion County Community Bank is a state-chartered commercial bank headquartered in Clarion, Pennsylvania. FDIC records date its establishment to 2004. Its holding company is CCCB Bancorp Inc. It reported total assets of about $261 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57624).",
   "legalName": "Clarion County Community Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ALPINE BANK",
+  "description": "Alpine Bank is a state-chartered commercial bank headquartered in Glenwood Springs, Colorado. FDIC records date its establishment to 1980. Its holding company is Alpine Banks of Colorado. It reported total assets of about $6.7 billion and 47 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #23091).",
   "legalName": "ALPINE BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Yazoo",
+  "description": "Bank of Yazoo is a state-chartered commercial bank headquartered in Yazoo City, Mississippi. FDIC records date its establishment to 1876. Its holding company is Yazoo Capital Corp. It reported total assets of about $326 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11431).",
   "legalName": "Bank of Yazoo",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

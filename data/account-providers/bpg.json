@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco Português de Gestão S.A",
+  "description": "Banco Português de Gestão S.A is a universal bank headquartered in Lisboa, Portugal. Its legal form is Sociedade Anónima. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BPGPPTPLXXX and its Legal Entity Identifier (LEI) is 213800FVJ6R9N8797493.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/bpg_oauth_client_pt.svg",
   "verified": false,
   "websiteUrl": "https://www.bpg.pt",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.sibsapimarket.com",
+  "developerPortalUrl": "https://developer.sibsapimarket.com/",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "wealthreader"
   ],
-  "bic": "BPGPPTPLXXX"
+  "bic": "BPGPPTPLXXX",
+  "legalEntityIdentifier": "213800FVJ6R9N8797493"
 }

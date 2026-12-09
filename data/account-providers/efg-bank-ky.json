@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "EFG BANK",
+  "description": "EFG BANK is the Cayman Islands office of EFG BANK AG, which is headquartered in Zurich, Switzerland. Its SWIFT/BIC code is EFGBKYKY. The Legal Entity Identifier (LEI) of EFG BANK AG is 549300TBS2M2ML45V909.",
   "legalName": "EFG BANK",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "EFGBKYKY"
+  "bic": "EFGBKYKY",
+  "legalEntityIdentifier": "549300TBS2M2ML45V909"
 }

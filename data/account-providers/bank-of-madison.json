@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank Of Madison",
+  "description": "Bank Of Madison is a state-chartered commercial bank headquartered in Madison, Georgia. FDIC records date its establishment to 1890. Its holding company is Madison Bank Corp. It reported total assets of about $447 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #148).",
   "legalName": "Bank Of Madison",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

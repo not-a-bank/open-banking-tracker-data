@@ -9,6 +9,7 @@
   ],
   "status": "live",
   "name": "Caixa Rural Galega",
+  "description": "Caixa Rural Galega is a universal bank headquartered in Lugo, Spain. Its registered legal name is CAIXA RURAL GALEGA, S.C.C.L.G. Its legal form is Cooperativa de Credito. GLEIF lists 1979 as its creation date. Its SWIFT/BIC code is BCOEESMM070 and its Legal Entity Identifier (LEI) is 95980020140005488437.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/cr_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bde.es",
@@ -77,9 +78,9 @@
     "zenith"
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://apis-i.redsys.es:20443/psd2/xs2a/api-entrada-xs2a/services/BCE/v1.1"
+    "status": "available"
   },
   "bic": "BCOEESMM070",
-  "legalName": "Caixa Rural Galega"
+  "legalName": "Caixa Rural Galega",
+  "legalEntityIdentifier": "95980020140005488437"
 }

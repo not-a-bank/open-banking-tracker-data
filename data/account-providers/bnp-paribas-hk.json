@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "BNP PARIBAS",
+  "description": "BNP PARIBAS is the Hong Kong SAR China office of BNP PARIBAS, which is headquartered in Paris, France. Its SWIFT/BIC code is BNPAHKHHXXX. The Legal Entity Identifier (LEI) of BNP PARIBAS is R0MUWSFPU8MPRO8K5P83.",
   "legalName": "BNP PARIBAS",
   "verified": false,
   "status": "live",
@@ -21,10 +22,6 @@
   ],
   "webApplication": true,
   "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/fr/app/mes-comptes-bnp-paribas/id376992697"
-    },
     {
       "operatingSystem": "android",
       "storeUrl": "https://play.google.com/store/apps/details?id=net.bnpparibas.mescomptes"
@@ -52,8 +49,8 @@
         "accounts"
       ],
       "description": "This service dedicated to account information service providers, offers free and secure access to payment account data of BNP Paribas customers.",
-      "documentationUrl": "https://apistore.bnpparibas/libraries/45269a1d-011a-4b0e-b0d9-a7281ac7431f/true",
-      "apiReferenceUrl": "https://apistore.bnpparibas/libraries/45269a1d-011a-4b0e-b0d9-a7281ac7431f/true",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -101,5 +98,44 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": "EPA:BNP",
-  "bic": "BNPAHKHHXXX"
+  "bic": "BNPAHKHHXXX",
+  "legalEntityIdentifier": "R0MUWSFPU8MPRO8K5P83",
+  "stack": [
+    {
+      "id": "eri",
+      "name": "OLYMPIC Banking System",
+      "websiteUrl": "https://www.olympicbankingsystem.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.finextra.com/pressarticle/66308/bnp-paribas-wealth-management-in-taiwan-implements-olympic-banking-system",
+      "sourceDate": "2016-09",
+      "note": "BNP Paribas Wealth Management Asia; Hong Kong operations already on OLYMPIC per this Taiwan go-live release. Older source."
+    },
+    {
+      "id": "moxtra",
+      "name": "Moxtra",
+      "websiteUrl": "https://www.moxtra.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/moxtra-designed-secure-communication-solution-for-bnp-paribas-wealth-management-clients-301392906.html",
+      "sourceDate": "2021-10",
+      "note": "BNP Paribas Wealth Management Asia; secure client messaging in myWealth Asia app (Hong Kong and Singapore)."
+    },
+    {
+      "id": "contineo",
+      "name": "Contineo",
+      "websiteUrl": "https://contineo.link",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.structuredretailproducts.com/insights/76276/bnp-paribas-wm-expands-partnership-with-contineo",
+      "sourceDate": "2020-07",
+      "note": "BNP Paribas Wealth Management; Hong Kong-based multi-issuer structured products platform."
+    },
+    {
+      "id": "investcloud",
+      "name": "InvestCloud CRM/CLM",
+      "websiteUrl": "https://investcloud.com",
+      "category": "crm",
+      "sourceUrl": "https://www.linkedin.com/posts/lawrence-yin_investcloud-activity-6823903737212469248-pzvy",
+      "sourceDate": "2021-07",
+      "note": "BNP Paribas Wealth Management (global, poster based in HK); CRM and client lifecycle management. Vendor-staff post, not a press release."
+    }
+  ]
 }

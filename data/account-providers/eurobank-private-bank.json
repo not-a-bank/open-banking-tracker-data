@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Eurobank Private Bank",
+  "description": "Eurobank Private Bank is a retail bank headquartered in Luxembourg. Its registered legal name is EUROBANK PRIVATE BANK LUXEMBOURG S.A. Its legal form is Société anonyme. GLEIF lists 1986 as its creation date. Its SWIFT/BIC code is ERBKLULL and its Legal Entity Identifier (LEI) is 529900HB1NOUF0UAGK18.",
   "legalName": "Eurobank Private Bank",
   "verified": false,
   "status": "live",
@@ -31,5 +32,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ERBKLULL"
+  "bic": "ERBKLULL",
+  "legalEntityIdentifier": "529900HB1NOUF0UAGK18"
 }

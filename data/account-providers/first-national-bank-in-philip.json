@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First National Bank in Philip",
+  "description": "First National Bank in Philip is a nationally chartered commercial bank headquartered in Philip, South Dakota. FDIC records date its establishment to 1906. Its holding company is Philip Bancorp Inc. It reported total assets of about $453 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3999).",
   "legalName": "First National Bank in Philip",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

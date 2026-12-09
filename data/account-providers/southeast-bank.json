@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SouthEast Bank",
+  "description": "SouthEast Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Farragut, Tennessee. FDIC records date its establishment to 2002. Its holding company is Education Loan Finance Inc. It reported total assets of about $3.7 billion and 15 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57348).",
   "legalName": "SouthEast Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Community First Banking Company",
+  "description": "Community First Banking Company is a state-chartered commercial bank headquartered in West Plains, Missouri. FDIC records date its establishment to 1997. Its holding company is Community Bancshares W Plains. It reported total assets of about $320 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #34610).",
   "legalName": "Community First Banking Company",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

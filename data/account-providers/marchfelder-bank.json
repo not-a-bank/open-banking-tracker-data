@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Marchfelder Bank",
+  "description": "Marchfelder Bank is a universal bank headquartered in Gänserndorf, Austria. Its registered legal name is Marchfelder Bank eG. Its legal form is Erwerbs- und Wirtschaftsgenossenschaft. GLEIF lists 1993 as its creation date. Its SWIFT/BIC code is MVOGAT22XXX and its Legal Entity Identifier (LEI) is 549300MD0MH7D38WOH93.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/marchfelder_bank_oauth_client_at.svg",
   "verified": true,
   "websiteUrl": "https://www.marchfelderbank.at",
@@ -36,7 +37,9 @@
     "lunchflow",
     "salt-edge",
     "synci",
-    "tink"
+    "tink",
+    "yaxi"
   ],
-  "bic": "MVOGAT22XXX"
+  "bic": "MVOGAT22XXX",
+  "legalEntityIdentifier": "549300MD0MH7D38WOH93"
 }

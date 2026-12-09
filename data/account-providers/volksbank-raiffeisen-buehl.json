@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Bühl eG",
+  "description": "Volksbank Bühl eG is a universal bank headquartered in Bühl, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODE61BHL and its Legal Entity Identifier (LEI) is 529900HJ5YK02028J735.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-buehl.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61BHL"
+  "bic": "GENODE61BHL",
+  "legalEntityIdentifier": "529900HJ5YK02028J735"
 }

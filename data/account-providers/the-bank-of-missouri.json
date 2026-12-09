@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Bank of Missouri",
+  "description": "The Bank of Missouri is a state-chartered commercial bank headquartered in Perryville, Missouri. FDIC records date its establishment to 1891. Its holding company is Reliable Community Bancshares Inc. It reported total assets of about $4.3 billion and 32 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1617).",
   "legalName": "The Bank of Missouri",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

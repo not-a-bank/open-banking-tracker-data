@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Schlüchtern",
+  "description": "KSK Schlüchtern is a universal bank headquartered in Schlüchtern, Germany. Its registered legal name is Kreissparkasse Schlüchtern. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1SLU and its Legal Entity Identifier (LEI) is 529900C7LGUV8N5BG037.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-schluechtern.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1SLU"
+  "bic": "HELADEF1SLU",
+  "legalEntityIdentifier": "529900C7LGUV8N5BG037"
 }

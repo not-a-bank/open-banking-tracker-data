@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Texana Bank",
+  "description": "Texana Bank is a nationally chartered commercial bank headquartered in Linden, Texas. FDIC records date its establishment to 1914. Its holding company is Linden Bancshares Inc. It reported total assets of about $322 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3302).",
   "legalName": "Texana Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

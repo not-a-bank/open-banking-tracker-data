@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Solutions North Bank",
+  "description": "Solutions North Bank is a state-chartered commercial bank headquartered in Stockton, Kansas. FDIC records date its establishment to 1951. Its holding company is Stockton Bancshares Inc. It reported total assets of about $464 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16971).",
   "legalName": "Solutions North Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

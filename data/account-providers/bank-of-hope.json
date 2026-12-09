@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANK OF HOPE",
+  "description": "Bank of Hope is a state-chartered commercial bank headquartered in Los Angeles, California. FDIC records date its establishment to 1986. Its holding company is Hope Bancorp Inc. It reported total assets of about $19.2 billion and 75 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #26610).",
   "legalName": "BANK OF HOPE",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

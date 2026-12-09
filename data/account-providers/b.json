@@ -41,20 +41,11 @@
   "apiStandards": [],
   "apiAggregators": [
     "openwrks",
-    "friendlyscore",
+    "planky",
     "salt-edge"
   ],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/gb/app/b-manage-your-money/id1051351437?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=co.uk.youandb.android.b&hl=en"
-    }
-  ],
+  "mobileApps": [],
   "stockSymbol": "LON:CYBG",
   "investorRelationsUrl": "https://www.cybg.com/investor-centre/annual-reports/",
   "financialReports": [

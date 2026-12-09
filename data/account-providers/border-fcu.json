@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Border FCU",
+  "description": "Border FCU is a federally chartered credit union headquartered in Del Rio, Texas. It was organized in 1986. It reported total assets of about $270 million, 27,601 members and 5 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #24304).",
   "legalName": null,
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

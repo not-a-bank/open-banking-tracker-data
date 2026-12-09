@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Iowa Falls State Bank",
+  "description": "Iowa Falls State Bank is a state-chartered commercial bank headquartered in Iowa Falls, Iowa. FDIC records date its establishment to 1933. Its holding company is FSB Financial Services Inc. It reported total assets of about $204 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15311).",
   "legalName": "Iowa Falls State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

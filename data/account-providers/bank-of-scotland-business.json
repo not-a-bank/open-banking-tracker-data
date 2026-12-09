@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Scotland Business",
+  "description": "Bank of Scotland Business is a retail bank headquartered in Edinburgh, the United Kingdom. Its registered legal name is BANK OF SCOTLAND PLC. Its legal form is Public Limited Company. GLEIF lists 2007 as its creation date. Its ultimate parent company is LLOYDS BANKING GROUP PLC. Its SWIFT/BIC code is BOFSGBS1 and its Legal Entity Identifier (LEI) is OQ3T05P7YR8P5YJEVI93.",
   "legalName": "Bank of Scotland Business",
   "verified": false,
   "status": "live",
@@ -34,5 +35,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BOFSGBS1"
+  "bic": "BOFSGBS1",
+  "legalEntityIdentifier": "OQ3T05P7YR8P5YJEVI93"
 }

@@ -8,6 +8,7 @@
     "universal"
   ],
   "name": "Hausbank München eG Bank für Haus- und Grundbesitz",
+  "description": "Hausbank München eG Bank für Haus- und Grundbesitz is a retail bank headquartered in München, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1908 as its creation date. Its SWIFT/BIC code is GENODEF1M04 and its Legal Entity Identifier (LEI) is 529900EDWLRSBBNPOK20.",
   "legalName": "Hausbank München eG Bank für Haus- und Grundbesitz",
   "verified": false,
   "status": "live",
@@ -25,7 +26,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -39,5 +40,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1M04"
+  "bic": "GENODEF1M04",
+  "legalEntityIdentifier": "529900EDWLRSBBNPOK20"
 }

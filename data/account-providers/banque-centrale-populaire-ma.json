@@ -7,6 +7,7 @@
     "central"
   ],
   "name": "BANQUE CENTRALE POPULAIRE",
+  "description": "BANQUE CENTRALE POPULAIRE is a central bank headquartered in Casablanca, Morocco. GLEIF lists 1961 as its creation date. Its SWIFT/BIC code is BCPOMAMCXXX and its Legal Entity Identifier (LEI) is 54930083GPEJRQSDDR70.",
   "legalName": "BANQUE CENTRALE POPULAIRE",
   "verified": false,
   "status": "live",
@@ -22,9 +23,12 @@
   "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [],
-  "apiAggregators": ["sahl"],
+  "apiAggregators": [
+    "sahl"
+  ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BCPOMAMCXXX"
+  "bic": "BCPOMAMCXXX",
+  "legalEntityIdentifier": "54930083GPEJRQSDDR70"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CAIXA GERAL DE DEPOSITOS",
+  "description": "CAIXA GERAL DE DEPOSITOS is the France office of CAIXA GERAL DE DEPÓSITOS S.A., which is headquartered in Lisbon, Portugal. Its SWIFT/BIC code is CGDIFRPP. The Legal Entity Identifier (LEI) of CAIXA GERAL DE DEPÓSITOS S.A. is 87550097TW2SOB8H1160.",
   "legalName": "CAIXA GERAL DE DEPOSITOS",
   "verified": false,
   "status": "live",
@@ -30,10 +31,12 @@
     "synci",
     "tink",
     "volt",
-    "wealthreader"
+    "wealthreader",
+    "yaxi"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "CGDIFRPP"
+  "bic": "CGDIFRPP",
+  "legalEntityIdentifier": "87550097TW2SOB8H1160"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Burke & Herbert Bank",
+  "description": "Burke & Herbert Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Alexandria, Virginia. FDIC records date its establishment to 1852. Its holding company is Burke & Herbert Financial Services. It reported total assets of about $11.0 billion and 106 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11578).",
   "legalName": "Burke & Herbert Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

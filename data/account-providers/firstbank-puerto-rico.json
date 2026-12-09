@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "FIRSTBANK PUERTO RICO",
+  "description": "FIRSTBANK PUERTO RICO is a retail bank headquartered in San Juan, Puerto Rico. Its legal form is Bank (Corporation). GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is FBPRPRSJXXX and its Legal Entity Identifier (LEI) is 549300WWJ28EP3GZG107.",
   "legalName": "FIRSTBANK PUERTO RICO",
   "verified": false,
   "status": "live",
@@ -23,10 +24,12 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "FBPRPRSJXXX"
+  "bic": "FBPRPRSJXXX",
+  "legalEntityIdentifier": "549300WWJ28EP3GZG107"
 }

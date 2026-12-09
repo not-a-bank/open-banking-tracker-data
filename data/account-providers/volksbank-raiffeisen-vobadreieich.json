@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Dreieich eG",
+  "description": "Volksbank Dreieich eG is a universal bank headquartered in Dreieich, Germany. Its registered legal name is VR Bank Dreieich - Offenbach eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1919 as its creation date. Its SWIFT/BIC code is GENODE51DRE and its Legal Entity Identifier (LEI) is 52990073W025XBYL7N92.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vobadreieich.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE51DRE"
+  "bic": "GENODE51DRE",
+  "legalEntityIdentifier": "52990073W025XBYL7N92"
 }

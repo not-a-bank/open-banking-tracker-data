@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sugar River Bank",
+  "description": "Sugar River Bank is a state-chartered savings institution headquartered in Newport, New Hampshire. FDIC records date its establishment to 1895. Its holding company is Sugar River Bancorp MHC. It reported total assets of about $416 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #18028).",
   "legalName": "Sugar River Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

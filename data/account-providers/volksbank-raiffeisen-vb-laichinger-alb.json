@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Laichinger Alb eG",
+  "description": "Volksbank Laichinger Alb eG is a universal bank headquartered in Langenau, Germany. Its registered legal name is Volksbank Alb eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1922 as its creation date. Its SWIFT/BIC code is GENODES1LAI and its Legal Entity Identifier (LEI) is 529900OBUVM58249Q315.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-laichinger-alb.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1LAI"
+  "bic": "GENODES1LAI",
+  "legalEntityIdentifier": "529900OBUVM58249Q315"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Flein-Talheim eG",
+  "description": "Volksbank Flein-Talheim eG is a universal bank headquartered in Flein, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1963 as its creation date. Its SWIFT/BIC code is GENODES1VFT and its Legal Entity Identifier (LEI) is 529900TTA3TVKU7MBC69.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-flein-talheim.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1VFT"
+  "bic": "GENODES1VFT",
+  "legalEntityIdentifier": "529900TTA3TVKU7MBC69"
 }

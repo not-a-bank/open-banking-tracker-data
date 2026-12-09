@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank Wyhl",
+  "description": "Raiffeisenbank Wyhl is a retail bank headquartered in Wyhl am Kaiserstuhl, Germany. Its registered legal name is Raiffeisenbank Wyhl eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1888 as its creation date. Its SWIFT/BIC code is GENODE61WYH and its Legal Entity Identifier (LEI) is 529900KP60PA0ZW0FO21.",
   "legalName": "Raiffeisenbank Wyhl",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61WYH"
+  "bic": "GENODE61WYH",
+  "legalEntityIdentifier": "529900KP60PA0ZW0FO21"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CONNECTONE BANK",
+  "description": "Connectone Bank is a state-chartered commercial bank headquartered in Englewood Cliffs, New Jersey. FDIC records date its establishment to 2005. Its holding company is Connectone Bancorp Inc. It reported total assets of about $14.8 billion and 57 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57919).",
   "legalName": "CONNECTONE BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

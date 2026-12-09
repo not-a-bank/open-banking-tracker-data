@@ -25,7 +25,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://developer.arkea.com/",
+  "developerPortalUrl": "https://getarkea.com/fr/",
   "apiStandards": [
     "STET"
   ],
@@ -37,8 +37,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/account-information",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/account-information",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -56,8 +56,8 @@
       "categories": [
         "payments"
       ],
-      "documentationUrl": "https://developer.arkea.com/apis/payment-initialisation",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/payment-initialisation",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -75,8 +75,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/fund-confirmation",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/fund-confirmation",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -94,8 +94,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/beneficiaries",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/beneficiaries",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -113,8 +113,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.arkea.com/apis/end-user-identity",
-      "apiReferenceUrl": "https://developer.arkea.com/apis/end-user-identity",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -143,5 +143,25 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "AGFBFRPPXXX"
+  "bic": "AGFBFRPPXXX",
+  "stack": [
+    {
+      "id": "arke-a-banking-services",
+      "name": "Arkéa Banking Services (white-label banking IS and back office)",
+      "websiteUrl": "https://www.arkea-banking-services.com",
+      "category": "core-banking",
+      "sourceUrl": "https://www.lemondeinformatique.fr/it-direction/2024-02-28-banque-credit-mutuel-arkea-joue-le-role-de-consolidateur-de-systemes-d-information",
+      "sourceDate": "2024-02",
+      "note": "Allianz Banque's banking IT production and middle/back office run on Crédit Mutuel Arkéa systems via ABS (since 2012)."
+    },
+    {
+      "id": "procapital-securities-services-arke-a-group",
+      "name": "Procapital Securities Services",
+      "websiteUrl": "https://www.procapital.fr",
+      "category": "core-banking",
+      "sourceUrl": "https://www.allianzbanque.fr/a/z/upload/docs/application/pdf/2020-09/allianz_banque_rapport_annuel_2019_.pdf",
+      "sourceDate": "2020-09",
+      "note": "Allianz Banque annual report 2019; securities services outsourced to PSS."
+    }
+  ]
 }

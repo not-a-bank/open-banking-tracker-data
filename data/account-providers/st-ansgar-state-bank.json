@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "St. Ansgar State Bank",
+  "description": "St. Ansgar State Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Saint Ansgar, Iowa. FDIC records date its establishment to 1891. Its holding company is ST Ansgar Bancorp. It reported total assets of about $180 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17259).",
   "legalName": "St. Ansgar State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

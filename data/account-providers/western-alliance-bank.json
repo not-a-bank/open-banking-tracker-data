@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "WESTERN ALLIANCE BANK",
+  "description": "Western Alliance Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Phoenix, Arizona. FDIC records date its establishment to 2003. Its holding company is Western Alliance Bancorp. It reported total assets of about $97.9 billion and 38 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57512).",
   "legalName": "WESTERN ALLIANCE BANK",
   "verified": false,
   "status": "live",
@@ -24,6 +25,7 @@
   "apiProducts": [],
   "apiAggregators": [
     "banksync",
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

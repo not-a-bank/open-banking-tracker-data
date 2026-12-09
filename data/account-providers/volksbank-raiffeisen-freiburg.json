@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Freiburg eG",
+  "description": "Volksbank Freiburg eG is a universal bank headquartered in Freiburg im Breisgau, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is GENODE61FR1 and its Legal Entity Identifier (LEI) is 529900ZK1S6WC7G7ZL10.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-freiburg.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61FR1"
+  "bic": "GENODE61FR1",
+  "legalEntityIdentifier": "529900ZK1S6WC7G7ZL10"
 }

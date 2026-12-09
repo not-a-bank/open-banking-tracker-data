@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "UBS BANK OOO",
+  "description": "UBS BANK OOO is a retail bank headquartered in Moscow, Russia. Its registered legal name is OOO UBS Bank. Its ultimate parent company is UBS Group AG (Switzerland). Its SWIFT/BIC code is UBSWRUMM and its Legal Entity Identifier (LEI) is 549300834OF1BI4QVY49.",
   "legalName": "UBS BANK OOO",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "UBSWRUMM"
+  "bic": "UBSWRUMM",
+  "legalEntityIdentifier": "549300834OF1BI4QVY49"
 }

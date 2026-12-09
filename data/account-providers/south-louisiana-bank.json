@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SOUTH LOUISIANA BANK",
+  "description": "South Louisiana Bank is a state-chartered commercial bank headquartered in Houma, Louisiana. FDIC records date its establishment to 1980. Its holding company is South Louisiana Financial Corp. It reported total assets of about $691 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #23144).",
   "legalName": "SOUTH LOUISIANA BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

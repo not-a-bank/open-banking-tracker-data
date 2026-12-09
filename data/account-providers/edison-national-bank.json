@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Edison National Bank",
+  "description": "Edison National Bank is a nationally chartered commercial bank headquartered in Fort Myers, Florida. FDIC records date its establishment to 1997. Its holding company is Edison Bancshares Inc. It reported total assets of about $443 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #34489).",
   "legalName": "Edison National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

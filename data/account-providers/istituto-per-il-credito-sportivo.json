@@ -8,11 +8,12 @@
     "private"
   ],
   "name": "ISTITUTO PER IL CREDITO SPORTIVO",
+  "description": "ISTITUTO PER IL CREDITO SPORTIVO is a retail bank headquartered in Roma, Italy. Its registered legal name is ISTITUTO PER IL CREDITO SPORTIVO E CULTURALE S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1957 as its creation date. Its SWIFT/BIC code is ISCSITRR and its Legal Entity Identifier (LEI) is 815600ACC18A758ADE66.",
   "legalName": "ISTITUTO PER IL CREDITO SPORTIVO",
   "verified": false,
   "status": "live",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/credito_valtellinese_oauth_client_it.svg",
-  "websiteUrl": "http://www.creditosportivo.it/index.html",
+  "websiteUrl": "https://www.creditosportivo.it",
   "countryHQ": "IT",
   "countries": [
     "IT"
@@ -39,5 +40,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ISCSITRR"
+  "bic": "ISCSITRR",
+  "legalEntityIdentifier": "815600ACC18A758ADE66"
 }

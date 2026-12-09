@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "LHV",
+  "description": "LHV Bank AS is a retail bank headquartered in Tallinn, Estonia. Its legal form is Aktsiaselts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is LHVBEE22 and its Legal Entity Identifier (LEI) is 529900GJOSVHI055QR67.",
   "legalName": "LHV",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "LHVBEE22"
+  "bic": "LHVBEE22",
+  "legalEntityIdentifier": "529900GJOSVHI055QR67"
 }

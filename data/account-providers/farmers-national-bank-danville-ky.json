@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Farmers National Bank(Danville,KY)",
+  "description": "Farmers National Bank(Danville,KY) is a nationally chartered commercial bank headquartered in Danville, Kentucky. FDIC records date its establishment to 1879. Its holding company is Boyle Bancorp Inc. It reported total assets of about $964 million and 15 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #2740).",
   "legalName": "Farmers National Bank(Danville,KY)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

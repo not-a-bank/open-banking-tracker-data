@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Scottsdale Community Bank",
+  "description": "Scottsdale Community Bank is a state-chartered commercial bank headquartered in Scottsdale, Arizona. FDIC records date its establishment to 2022. It reported total assets of about $143 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #59203).",
   "legalName": "Scottsdale Community Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "ISBANK AG",
+  "description": "Isbank AG is a retail bank headquartered in Frankfurt am Main, Germany. Its legal form is Aktiengesellschaft. GLEIF lists 2012 as its creation date. Its SWIFT/BIC code is ISBKDEFXXXX and its Legal Entity Identifier (LEI) is 52990089JN9S8OJ5KU82.",
   "legalName": "ISBANK AG",
   "verified": false,
   "status": "live",
@@ -29,5 +30,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "ISBKDEFXXXX"
+  "bic": "ISBKDEFXXXX",
+  "legalEntityIdentifier": "52990089JN9S8OJ5KU82"
 }

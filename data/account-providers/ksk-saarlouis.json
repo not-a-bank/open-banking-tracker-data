@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Saarlouis",
+  "description": "KSK Saarlouis is a universal bank headquartered in Saarlouis, Germany. Its registered legal name is Kreissparkasse Saarlouis. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is KRSADE55XXX and its Legal Entity Identifier (LEI) is 529900P70FRX40Z44V62.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-saarlouis.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "KRSADE55XXX"
+  "bic": "KRSADE55XXX",
+  "legalEntityIdentifier": "529900P70FRX40Z44V62"
 }

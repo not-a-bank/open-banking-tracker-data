@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First National Bank of Decatur County",
+  "description": "First National Bank of Decatur County is a nationally chartered commercial bank headquartered in Bainbridge, Georgia. FDIC records date its establishment to 2004. Its holding company is Bainbridge Bancshares Inc. It reported total assets of about $372 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57694).",
   "legalName": "First National Bank of Decatur County",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

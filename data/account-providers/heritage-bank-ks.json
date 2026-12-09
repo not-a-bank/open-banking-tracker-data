@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Heritage Bank (KS)",
+  "description": "Heritage Bank (KS) is a state-chartered commercial bank and Federal Reserve member headquartered in Topeka, Kansas. FDIC records date its establishment to 2003. Its holding company is Heritage Bancshares Inc. It reported total assets of about $313 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57548).",
   "legalName": "Heritage Bank (KS)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

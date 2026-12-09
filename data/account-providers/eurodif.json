@@ -5,6 +5,7 @@
   ],
   "bankType": [],
   "name": "EURODIF",
+  "description": "EURODIF is a financial institution headquartered in Paris, France. Its legal form is Société par actions simplifiée. GLEIF lists 1996 as its creation date. Its SWIFT/BIC code is EURDFRP1XXX and its Legal Entity Identifier (LEI) is 969500TH16CO24D12A67.",
   "legalName": "EURODIF",
   "verified": false,
   "status": "live",
@@ -24,5 +25,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "EURDFRP1XXX"
+  "bic": "EURDFRP1XXX",
+  "legalEntityIdentifier": "969500TH16CO24D12A67"
 }

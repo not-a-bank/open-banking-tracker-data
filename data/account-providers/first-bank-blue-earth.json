@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Bank Blue Earth",
+  "description": "First Bank Blue Earth is a state-chartered commercial bank and Federal Reserve member headquartered in Blue Earth, Minnesota. FDIC records date its establishment to 1869. Its holding company is FNB Bancshares Inc. It reported total assets of about $313 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #5097).",
   "legalName": "First Bank Blue Earth",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

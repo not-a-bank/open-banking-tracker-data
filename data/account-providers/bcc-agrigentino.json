@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC Agrigentino",
+  "description": "BCC Agrigentino is a private bank headquartered in Agrigento, Italy. Its registered legal name is BANCA DI CREDITO COOPERATIVO AGRIGENTINO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 2005 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRUS0 and its Legal Entity Identifier (LEI) is 815600EA7F74AD0BFC07.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_agrigentino_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "http://www.bccagrigentino.it",
@@ -38,5 +39,6 @@
     "volt",
     "zenith"
   ],
-  "bic": "ICRAITRRUS0"
+  "bic": "ICRAITRRUS0",
+  "legalEntityIdentifier": "815600EA7F74AD0BFC07"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Birkenfeld",
+  "description": "KSK Birkenfeld is a universal bank headquartered in Idar-Oberstein, Germany. Its registered legal name is Kreissparkasse Birkenfeld (Birkenfelder Landesbank). Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BILADE55XXX and its Legal Entity Identifier (LEI) is 529900MPVCAOW4A6PE25.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-birkenfeld.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BILADE55XXX"
+  "bic": "BILADE55XXX",
+  "legalEntityIdentifier": "529900MPVCAOW4A6PE25"
 }

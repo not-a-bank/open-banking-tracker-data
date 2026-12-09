@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Hardin County Savings Bank",
+  "description": "Hardin County Savings Bank is a state-chartered commercial bank headquartered in Eldora, Iowa. FDIC records date its establishment to 1868. Its holding company is Hardin County Bancorp. It reported total assets of about $416 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5817).",
   "legalName": "Hardin County Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Sylter Bank eG",
+  "description": "Sylter Bank eG is a universal bank headquartered in Sylt, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1902 as its creation date. Its SWIFT/BIC code is GENODEF1SYL and its Legal Entity Identifier (LEI) is 5299009TDMEE2DW7NF08.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sylter-bank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1SYL"
+  "bic": "GENODEF1SYL",
+  "legalEntityIdentifier": "5299009TDMEE2DW7NF08"
 }

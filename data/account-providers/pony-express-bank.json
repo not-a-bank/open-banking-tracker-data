@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Pony Express Bank",
+  "description": "Pony Express Bank is a state-chartered commercial bank headquartered in Braymer, Missouri. FDIC records date its establishment to 1890. Its holding company is Page Bancshares Inc. It reported total assets of about $389 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4526).",
   "legalName": "Pony Express Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

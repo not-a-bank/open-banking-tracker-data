@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Bank Burgenland",
+  "description": "Bank Burgenland is a universal bank headquartered in Eisenstadt, Austria. Its registered legal name is HYPO-BANK BURGENLAND Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 2005 as its creation date. Its ultimate parent company is GRAWE-Vermögensverwaltung. Its SWIFT/BIC code is EHBBAT2EXXX and its Legal Entity Identifier (LEI) is 529900AUL2XTLS3EM992.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/bank_burgenland_oauth_client_at.svg",
   "verified": true,
   "websiteUrl": "https://www.bank-bgld.at",
@@ -31,8 +32,10 @@
   "stockSymbol": "",
   "apiAggregators": [
     "banksapi",
-    "banksync",
-    "salt-edge"
+    "salt-edge",
+    "yaxi",
+    "banksync"
   ],
-  "bic": "EHBBAT2EXXX"
+  "bic": "EHBBAT2EXXX",
+  "legalEntityIdentifier": "529900AUL2XTLS3EM992"
 }

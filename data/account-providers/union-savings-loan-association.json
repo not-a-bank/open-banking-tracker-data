@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Union Savings & Loan Association",
+  "description": "Union Savings & Loan Association is a state-chartered savings bank headquartered in Connersville, Indiana. FDIC records date its establishment to 1937. It reported total assets of about $266 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #29933).",
   "legalName": "Union Savings & Loan Association",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

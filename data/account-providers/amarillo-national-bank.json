@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Amarillo National Bank",
+  "description": "Amarillo National Bank is a nationally chartered commercial bank headquartered in Amarillo, Texas. FDIC records date its establishment to 1892. Its holding company is Amarillo National Bancorp Inc. It reported total assets of about $10.4 billion and 35 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #14531).",
   "legalName": "Amarillo National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

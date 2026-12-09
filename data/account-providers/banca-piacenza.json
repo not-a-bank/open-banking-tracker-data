@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca di Piacenza",
+  "description": "Banca di Piacenza is a private bank headquartered in Piacenza, Italy. Its registered legal name is BANCA DI PIACENZA SOCIETA' COOPERATIVA PER AZIONI ENUNCIABILE ANCHE BANCA DI PIACENZA SOC.COOP. PER AZIONI. Its legal form is Società Cooperativa. GLEIF lists 1936 as its creation date. Its SWIFT/BIC code is BCPCIT2PXXX and its Legal Entity Identifier (LEI) is 815600CCA0900A16F311.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_piacenza_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancadipiacenza.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "BCPCIT2PXXX"
+  "bic": "BCPCIT2PXXX",
+  "legalEntityIdentifier": "815600CCA0900A16F311"
 }

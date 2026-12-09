@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Valley Oak Credit Union",
+  "description": "Valley Oak Credit Union is a state-chartered, federally insured credit union headquartered in Three Rivers, California. It was organized in 1944. It reported total assets of about $82 million, 6,045 members and 4 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #64122).",
   "legalName": "Valley Oak Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

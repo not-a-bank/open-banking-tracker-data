@@ -8,9 +8,10 @@
   ],
   "status": "live",
   "name": "Bankhaus Schelhammer & Schattera Aktiengesellschaft",
+  "description": "Bankhaus Schelhammer & Schattera Aktiengesellschaft is a universal bank headquartered in Wien, Austria. Its registered legal name is Schelhammer Capital Bank AG. Its legal form is Aktiengesellschaft. GLEIF lists 1990 as its creation date. Its ultimate parent company is GRAWE-Vermögensverwaltung. Its SWIFT/BIC code is BSSWATWWXXX and its Legal Entity Identifier (LEI) is 52990010T57RAF234Z30.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/bankhaus_schelhammer_schattera_aktiengesellschaft_oauth_client_at.svg",
   "verified": true,
-  "websiteUrl": "https://schelhammer.at/public",
+  "websiteUrl": "https://schelhammer.at",
   "countryHQ": "AT",
   "countries": [
     "AT"
@@ -34,5 +35,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "BSSWATWWXXX"
+  "bic": "BSSWATWWXXX",
+  "legalEntityIdentifier": "52990010T57RAF234Z30"
 }

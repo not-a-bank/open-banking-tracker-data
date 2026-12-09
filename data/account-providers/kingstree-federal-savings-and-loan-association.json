@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Kingstree Federal Savings and Loan Association",
+  "description": "Kingstree Federal Savings and Loan Association is a state-chartered savings bank headquartered in Kingstree, South Carolina. FDIC records date its establishment to 1926. Its holding company is Kingstree Bancshares M H C. It reported total assets of about $40 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #29486).",
   "legalName": "Kingstree Federal Savings and Loan Association",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

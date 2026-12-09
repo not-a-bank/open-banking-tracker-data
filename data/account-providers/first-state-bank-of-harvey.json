@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First State Bank of Harvey",
+  "description": "First State Bank of Harvey is a state-chartered commercial bank headquartered in Harvey, North Dakota. FDIC records date its establishment to 1913. Its holding company is First Harvey Bancorp Inc. It reported total assets of about $96 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8383).",
   "legalName": "First State Bank of Harvey",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

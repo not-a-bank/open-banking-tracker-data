@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Kreissparkasse Syke",
+  "description": "Kreissparkasse Syke is a retail bank headquartered in Syke, Germany. Its registered legal name is Kreissparkasse Diepholz. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BRLADE21SYK and its Legal Entity Identifier (LEI) is 529900IZPJ195088J625.",
   "legalName": "Kreissparkasse Syke",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BRLADE21SYK"
+  "bic": "BRLADE21SYK",
+  "legalEntityIdentifier": "529900IZPJ195088J625"
 }

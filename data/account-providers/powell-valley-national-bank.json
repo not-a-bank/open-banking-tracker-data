@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Powell Valley National Bank",
+  "description": "Powell Valley National Bank is a nationally chartered commercial bank headquartered in Jonesville, Virginia. FDIC records date its establishment to 1888. Its holding company is Powell Valley Bankshares Inc. It reported total assets of about $501 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #6863).",
   "legalName": "Powell Valley National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

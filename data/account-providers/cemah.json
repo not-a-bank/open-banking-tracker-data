@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Caixa Económica da Misericórdia de Angra do Heroísmo",
+  "description": "Caixa Económica da Misericórdia de Angra do Heroísmo is a universal bank headquartered in Angra Do Heroismo, Portugal. Its registered legal name is CAIXA ECONÓMICA DA MISERICÓRDIA DE ANGRA DO HEROÍSMO, CAIXA ECONÓMICA BANCÁRIA, S.A. Its legal form is Sociedade Anónima. GLEIF lists 2006 as its creation date. Its SWIFT/BIC code is CEMAPTP2XXX and its Legal Entity Identifier (LEI) is 549300GR6DZ97DTA7913.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/cemah_pt.svg",
   "verified": false,
   "websiteUrl": "https://www.cemah.pt",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.sibsapimarket.com",
+  "developerPortalUrl": "https://developer.sibsapimarket.com/",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -38,5 +39,6 @@
     "wealthreader",
     "yapily"
   ],
-  "bic": "CEMAPTP2XXX"
+  "bic": "CEMAPTP2XXX",
+  "legalEntityIdentifier": "549300GR6DZ97DTA7913"
 }

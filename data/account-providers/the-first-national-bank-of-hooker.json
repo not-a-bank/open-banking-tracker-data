@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The First National Bank of Hooker",
+  "description": "The First National Bank of Hooker is a nationally chartered commercial bank headquartered in Hooker, Oklahoma. FDIC records date its establishment to 1914. Its holding company is Hooker National Bancshares Inc. It reported total assets of about $92 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #4123).",
   "legalName": "The First National Bank of Hooker",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

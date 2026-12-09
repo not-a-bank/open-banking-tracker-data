@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Franklin",
+  "description": "Bank of Franklin is a state-chartered commercial bank headquartered in Meadville, Mississippi. FDIC records date its establishment to 1912. Its holding company is Franklin Bancshares Inc. It reported total assets of about $304 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10594).",
   "legalName": "Bank of Franklin",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

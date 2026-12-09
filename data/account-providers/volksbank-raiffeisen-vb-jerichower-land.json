@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Jerichower Land eG",
+  "description": "Volksbank Jerichower Land eG is a universal bank headquartered in Burg, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GENODEF1BRG and its Legal Entity Identifier (LEI) is 5299000RS7PHIZ9AQZ38.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-jerichower-land.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1BRG"
+  "bic": "GENODEF1BRG",
+  "legalEntityIdentifier": "5299000RS7PHIZ9AQZ38"
 }

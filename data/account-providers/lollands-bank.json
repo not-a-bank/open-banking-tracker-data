@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Lollands Bank",
+  "description": "Lollands Bank is a retail bank headquartered in Nakskov, Denmark. Its registered legal name is LOLLANDS BANK A/S. Its legal form is Aktieselskab. GLEIF lists 1907 as its creation date. Its SWIFT/BIC code is LOBADK21 and its Legal Entity Identifier (LEI) is 213800RENLNKMWZV8767.",
   "legalName": "Lollands Bank",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "LOBADK21"
+  "bic": "LOBADK21",
+  "legalEntityIdentifier": "213800RENLNKMWZV8767"
 }

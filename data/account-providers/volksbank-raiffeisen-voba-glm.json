@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Glan-Münchweiler eG",
+  "description": "Volksbank Glan-Münchweiler eG is a universal bank headquartered in Glan-Münchweiler, Germany. Its registered legal name is Volksbank Glan-Münchweiler eingetragene Genossenschaft. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1875 as its creation date. Its SWIFT/BIC code is GENODE61GLM and its Legal Entity Identifier (LEI) is 529900EFH95SYMREXV87.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.voba-glm.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61GLM"
+  "bic": "GENODE61GLM",
+  "legalEntityIdentifier": "529900EFH95SYMREXV87"
 }

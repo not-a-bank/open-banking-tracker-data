@@ -8,6 +8,7 @@
     "private"
   ],
   "name": "BBBank",
+  "description": "BBBank is a retail bank headquartered in Karlsruhe, Germany. Its registered legal name is BBBank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1921 as its creation date. Its SWIFT/BIC code is GENODE61BBB and its Legal Entity Identifier (LEI) is 529900LIZVBUANJ20E31.",
   "legalName": "BBBank",
   "verified": false,
   "status": "live",
@@ -18,16 +19,7 @@
     "DE"
   ],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/us/app/bbbank-banking/id1352527651"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=de.bbbank.banking.privat"
-    }
-  ],
+  "mobileApps": [],
   "compliance": [
     {
       "regulation": "PSD2",
@@ -50,5 +42,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE61BBB"
+  "bic": "GENODE61BBB",
+  "legalEntityIdentifier": "529900LIZVBUANJ20E31"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cassa Centrale Banca Credito Coop. Italiano",
+  "description": "Cassa Centrale Banca Credito Coop. Italiano is a private bank headquartered in Trento, Italy. Its registered legal name is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its legal form is Società Per Azioni. GLEIF lists 1974 as its creation date. Its SWIFT/BIC code is CCRTIT2T and its Legal Entity Identifier (LEI) is LOO0AWXR8GF142JCO404.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cassa_centrale_banca_it.svg",
   "verified": false,
   "websiteUrl": "https://www.cassacentrale.it",
@@ -39,5 +40,6 @@
     "tink",
     "zenith"
   ],
-  "bic": "CCRTIT2T"
+  "bic": "CCRTIT2T",
+  "legalEntityIdentifier": "LOO0AWXR8GF142JCO404"
 }

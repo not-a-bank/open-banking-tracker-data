@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Aurich-Norden",
+  "description": "SPK Aurich-Norden is a universal bank headquartered in Norden, Germany. Its registered legal name is Sparkasse Aurich-Norden in Ostfriesland - Ostfriesische Sparkasse -. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1980 as its creation date. Its SWIFT/BIC code is BRLADE21ANO and its Legal Entity Identifier (LEI) is 529900Y9OIRTHDPXDD42.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-aurich-norden.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BRLADE21ANO"
+  "bic": "BRLADE21ANO",
+  "legalEntityIdentifier": "529900Y9OIRTHDPXDD42"
 }

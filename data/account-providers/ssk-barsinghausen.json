@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SSK Barsinghausen",
+  "description": "SSK Barsinghausen is a universal bank headquartered in Barsinghausen, Germany. Its registered legal name is Stadtsparkasse Barsinghausen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is NOLADE21BAH and its Legal Entity Identifier (LEI) is 529900QJM5ZMC4NOIG04.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ssk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.stadtsparkasse-barsinghausen.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21BAH"
+  "bic": "NOLADE21BAH",
+  "legalEntityIdentifier": "529900QJM5ZMC4NOIG04"
 }

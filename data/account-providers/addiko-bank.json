@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Addiko Bank",
+  "description": "Addiko Bank is a universal bank headquartered in Wien, Austria. Its registered legal name is Addiko Bank AG. Its legal form is Aktiengesellschaft. GLEIF lists 2013 as its creation date. Its SWIFT/BIC code is HSEEAT2KXXX and its Legal Entity Identifier (LEI) is 529900UKZBMDBDZIXD62.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/addiko_at.svg",
   "verified": true,
   "websiteUrl": "https://www.addiko.at",
@@ -35,7 +36,9 @@
     "gocardless",
     "lunchflow",
     "salt-edge",
-    "tink"
+    "tink",
+    "yaxi"
   ],
-  "bic": "HSEEAT2KXXX"
+  "bic": "HSEEAT2KXXX",
+  "legalEntityIdentifier": "529900UKZBMDBDZIXD62"
 }

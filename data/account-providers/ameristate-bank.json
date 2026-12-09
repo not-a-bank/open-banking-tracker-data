@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "AmeriState Bank",
+  "description": "AmeriState Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Atoka, Oklahoma. FDIC records date its establishment to 1906. Its holding company is Atoka State Bancorp Inc. It reported total assets of about $474 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15510).",
   "legalName": "AmeriState Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

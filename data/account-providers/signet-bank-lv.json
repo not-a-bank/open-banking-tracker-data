@@ -7,6 +7,7 @@
     "universal"
   ],
   "name": "Signet Bank",
+  "description": "Signet Bank is a universal bank headquartered in Riga, Latvia. Its registered legal name is Signet Bank AS. Its legal form is Akciju sabiedrība. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is LLBBLV2X222 and its Legal Entity Identifier (LEI) is 2534005A84927EKSR789.",
   "legalName": "Signet Bank AS",
   "verified": false,
   "icon": "https://ucarecdn.com/b849d64d-7009-429c-8c98-92143a04908e/-/preview/170x170/-/crop/180x180/center/LV40003076407.png",
@@ -62,5 +63,6 @@
   "webApplication": true,
   "mobileApps": [],
   "stockSymbol": null,
-  "bic": "LLBBLV2X222"
+  "bic": "LLBBLV2X222",
+  "legalEntityIdentifier": "2534005A84927EKSR789"
 }

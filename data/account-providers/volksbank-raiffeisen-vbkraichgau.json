@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Kraichgau eG",
+  "description": "Volksbank Kraichgau eG is a universal bank headquartered in Wiesloch, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1871 as its creation date. Its SWIFT/BIC code is GENODE61WIE and its Legal Entity Identifier (LEI) is 529900P8BY9HZTZ82T70.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vbkraichgau.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE61WIE"
+  "bic": "GENODE61WIE",
+  "legalEntityIdentifier": "529900P8BY9HZTZ82T70"
 }

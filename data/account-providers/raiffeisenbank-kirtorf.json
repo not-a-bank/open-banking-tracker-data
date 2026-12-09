@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank Kirtorf",
+  "description": "Raiffeisenbank Kirtorf is a retail bank headquartered in Kirtorf, Germany. Its registered legal name is Raiffeisenbank Kirtorf eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1969 as its creation date. Its SWIFT/BIC code is GENODE51KIF and its Legal Entity Identifier (LEI) is 529900PNPVP5HJMZ7735.",
   "legalName": "Raiffeisenbank Kirtorf",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODE51KIF"
+  "bic": "GENODE51KIF",
+  "legalEntityIdentifier": "529900PNPVP5HJMZ7735"
 }

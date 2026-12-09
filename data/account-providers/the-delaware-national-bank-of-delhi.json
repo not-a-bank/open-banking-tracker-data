@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Delaware National Bank of Delhi",
+  "description": "The Delaware National Bank of Delhi is a nationally chartered commercial bank headquartered in Delhi, New York. FDIC records date its establishment to 1839. Its holding company is Delhi Bank Corp. It reported total assets of about $382 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #7025).",
   "legalName": "The Delaware National Bank of Delhi",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

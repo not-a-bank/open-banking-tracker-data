@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Caja Rural Adamuz",
+  "description": "Caja Rural Adamuz is a universal bank headquartered in Adamuz, Spain. Its registered legal name is CAJA RURAL NUESTRA MADRE DEL SOL S.C.A.C. Its legal form is Cooperativa de Credito. GLEIF lists 1958 as its creation date. Its ultimate parent company is CAJA RURAL DE ALMENDRALEJO SCC. Its SWIFT/BIC code is BCOEESMM115 and its Legal Entity Identifier (LEI) is 959800STU2BCZ8XZG570.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/es/cr_es.svg",
   "verified": false,
   "websiteUrl": "https://www.bde.es",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "BCOEESMM115"
+  "bic": "BCOEESMM115",
+  "legalEntityIdentifier": "959800STU2BCZ8XZG570"
 }

@@ -8,6 +8,7 @@
     "private"
   ],
   "name": "DEUTSCHE BUNDESBANK",
+  "description": "Deutsche Bundesbank is a retail bank headquartered in Frankfurt am Main, Germany. Its legal form is Legal Entity of Public Law. GLEIF lists 1957 as its creation date. Its SWIFT/BIC code is MARKDEFFXXX and its Legal Entity Identifier (LEI) is 529900SEOICVR2VM6Y05.",
   "legalName": "DEUTSCHE BUNDESBANK",
   "verified": false,
   "status": "live",
@@ -25,7 +26,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.bank-verlag.de/psd2-degussabank",
+  "developerPortalUrl": "https://resources.bank-verlag.de/fileadmin/PSD2/PSD2_test_documentation_v2.0.pdf",
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -39,5 +40,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MARKDEFFXXX"
+  "bic": "MARKDEFFXXX",
+  "legalEntityIdentifier": "529900SEOICVR2VM6Y05"
 }

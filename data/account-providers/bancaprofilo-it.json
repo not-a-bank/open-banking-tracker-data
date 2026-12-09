@@ -32,7 +32,7 @@
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://cse-profilo-psd2.obp.sia.eu/sapr/APP/connector/0/90/source/redoc.html",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiServerEndpoints": [
     {
@@ -60,8 +60,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://cse-profilo-psd2.obp.sia.eu/sapr/APP/connector/0/90/source/redoc.html#tag/Accounts",
-      "apiReferenceUrl": "https://cse-profilo-psd2.obp.sia.eu/sapr/APP/connector/0/90/source/redoc.html#tag/Accounts",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -72,8 +72,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://cse-profilo-psd2.obp.sia.eu/sapr/APP/connector/0/90/source/redoc.html#tag/Payments",
-      "apiReferenceUrl": "https://cse-profilo-psd2.obp.sia.eu/sapr/APP/connector/0/90/source/redoc.html#tag/Payments",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -84,8 +84,8 @@
         "funds"
       ],
       "description": "",
-      "documentationUrl": "https://cse-profilo-psd2.obp.sia.eu/sapr/APP/connector/0/90/source/redoc.html#tag/Funds-Confirmations",
-      "apiReferenceUrl": "https://cse-profilo-psd2.obp.sia.eu/sapr/APP/connector/0/90/source/redoc.html#tag/Funds-Confirmations",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -96,8 +96,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://cse-profilo-psd2.obp.sia.eu/sapr/APP/connector/0/90/source/redoc.html#tag/Consents",
-      "apiReferenceUrl": "https://cse-profilo-psd2.obp.sia.eu/sapr/APP/connector/0/90/source/redoc.html#tag/Consents",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }
@@ -119,8 +119,7 @@
     {
       "id": "sia-eu",
       "name": "SIA S.p.A.",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1596921106/icons/sia-eu.jpg",
-      "websiteUrl": "https://www.sia.eu"
+      "icon": "https://res.cloudinary.com/apideck/image/upload/v1596921106/icons/sia-eu.jpg"
     }
   ],
   "thirdPartyBankingLicense": null,

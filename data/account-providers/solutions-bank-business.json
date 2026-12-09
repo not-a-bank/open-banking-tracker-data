@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Solutions Bank  - Business",
+  "description": "Solutions Bank is a state-chartered commercial bank headquartered in Forreston, Illinois. FDIC records date its establishment to 1887. Its holding company is High Point Financial Services Inc. It reported total assets of about $482 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11741).",
   "legalName": "Solutions Bank  - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

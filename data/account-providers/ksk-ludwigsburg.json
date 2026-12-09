@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Ludwigsburg",
+  "description": "KSK Ludwigsburg is a universal bank headquartered in Ludwigsburg, Germany. Its registered legal name is Kreissparkasse Ludwigsburg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is SOLADES1LBG and its Legal Entity Identifier (LEI) is 529900L26863H1FN4S52.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksklb.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1LBG"
+  "bic": "SOLADES1LBG",
+  "legalEntityIdentifier": "529900L26863H1FN4S52"
 }

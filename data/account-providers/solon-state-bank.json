@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Solon State Bank",
+  "description": "Solon State Bank is a state-chartered commercial bank headquartered in Solon, Iowa. FDIC records date its establishment to 1932. Its holding company is Solon Financial Inc. It reported total assets of about $118 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #232).",
   "legalName": "Solon State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

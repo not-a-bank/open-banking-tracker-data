@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Dickson",
+  "description": "Bank of Dickson is a state-chartered commercial bank headquartered in Dickson, Tennessee. FDIC records date its establishment to 1954. Its holding company is Dickson Financial Corp. It reported total assets of about $292 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17327).",
   "legalName": "Bank of Dickson",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

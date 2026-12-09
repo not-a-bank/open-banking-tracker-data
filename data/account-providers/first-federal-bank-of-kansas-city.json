@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Federal Bank of Kansas City",
+  "description": "First Federal Bank of Kansas City is a state-chartered savings institution headquartered in Lees Summit, Missouri. FDIC records date its establishment to 1934. Its holding company is Cosperity Bancorp Inc. It reported total assets of about $962 million and 9 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #29047).",
   "legalName": "First Federal Bank of Kansas City",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

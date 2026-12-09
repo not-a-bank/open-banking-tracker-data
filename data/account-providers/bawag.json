@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BAWAG",
+  "description": "BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft is a retail bank headquartered in Wien, Austria. Its legal form is Aktiengesellschaft. GLEIF lists 2001 as its creation date. Its ultimate parent company is BAWAG Group AG. Its SWIFT/BIC code is BAWAATWWXXX and its Legal Entity Identifier (LEI) is 529900ICA8XQYGIKR372.",
   "legalName": "BAWAG",
   "verified": false,
   "status": "live",
@@ -25,10 +26,12 @@
   "apiAggregators": [
     "banksapi",
     "powens",
-    "volt"
+    "volt",
+    "yaxi"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BAWAATWWXXX"
+  "bic": "BAWAATWWXXX",
+  "legalEntityIdentifier": "529900ICA8XQYGIKR372"
 }

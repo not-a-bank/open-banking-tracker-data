@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "JSC 'mtbank'",
+  "description": "JSC 'mtbank' is a retail bank headquartered in Belarus. Its registered legal name is Joint-Stock Company \"Minsk Transit Bank\". GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is MTBKBY22XXX and its Legal Entity Identifier (LEI) is 2534006V8K8528P81R91.",
   "legalName": "JSC 'MTBANK'",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "MTBKBY22XXX"
+  "bic": "MTBKBY22XXX",
+  "legalEntityIdentifier": "2534006V8K8528P81R91"
 }

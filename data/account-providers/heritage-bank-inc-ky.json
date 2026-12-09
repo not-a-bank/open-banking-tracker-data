@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Heritage Bank, Inc. (KY)",
+  "description": "Heritage Bank, Inc. (KY) is a state-chartered commercial bank headquartered in Burlington, Kentucky. FDIC records date its establishment to 1990. Its holding company is Commonwealth Holdings L L C. It reported total assets of about $1.9 billion and 19 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #33119).",
   "legalName": "Heritage Bank, Inc. (KY)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

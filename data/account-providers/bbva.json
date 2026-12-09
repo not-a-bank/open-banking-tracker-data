@@ -32,7 +32,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://market.apis-i.redsys.es/psd2/xs2a/nodos/bbva"
     },
     {
       "regulation": "OB",
@@ -215,7 +216,9 @@
       ]
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "apiStatusUrls": [],
   "apiAggregators": [
     "bankingsdk",
@@ -223,7 +226,6 @@
     "bridgeapi-io",
     "budget-insight",
     "equensworldline",
-    "flinks",
     "gocardless",
     "ibanity",
     "klarna",
@@ -238,6 +240,7 @@
     "volt",
     "wealthreader",
     "yapily",
+    "yaxi",
     "zenith"
   ],
   "collections": [],
@@ -279,10 +282,59 @@
   ],
   "stack": [
     {
+      "id": "amazon-web-services",
+      "name": "AWS",
+      "websiteUrl": "https://aws.amazon.com",
+      "category": "data",
+      "sourceUrl": "https://www.bbva.com/en/innovation/bbva-migrates-its-data-platform-to-the-aws-cloud-in-europe/",
+      "sourceDate": "2024-12",
+      "note": "BBVA group ADA data and AI platform on AWS, live in Europe and Uruguay; chosen in June 2023."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.bbva.com/en/innovation/bbva-deepens-partnership-with-google-cloud-to-innovate-with-ai/",
+      "sourceDate": "2025-07",
+      "note": "BBVA group: Google Cloud partner since 2011; Google Workspace with Gemini for all employees."
+    },
+    {
+      "id": "featurespace-visa",
+      "name": "Featurespace ARIC Risk Hub",
+      "websiteUrl": "https://www.featurespace.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.einpresswire.com/article/597732693/bbva-and-featurespace-collaborate-in-the-fight-against-fraud",
+      "sourceDate": "2022-10",
+      "note": "BBVA: card, payment and origination fraud prevention in Spain, Argentina and Colombia."
+    },
+    {
+      "id": "finastra",
+      "name": "Finastra Essence",
+      "websiteUrl": "https://www.finastra.com",
+      "category": "core-banking",
+      "sourceUrl": "https://fintechmagazine.com/news/why-bbva-overhauls-international-core-banking-with-finastra",
+      "sourceDate": "2026-11",
+      "note": "BBVA Corporate & Investment Banking: new core for 13 international offices, phased rollout."
+    },
+    {
+      "id": "genesys",
+      "name": "Genesys Cloud CX",
+      "websiteUrl": "https://www.genesys.com",
+      "category": "crm",
+      "sourceUrl": "https://www.bbva.com/en/innovation/bbva-migrates-customer-care-services-to-the-cloud-to-improve-service/",
+      "sourceDate": "2022-06",
+      "note": "BBVA contact centres in Spain and Latin America."
+    },
+    {
       "id": "typingdna",
       "name": "TypingDNA",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1572016224/catalog/typingdna/icon128x128.jpg",
-      "websiteUrl": "https://www.typingdna.com/"
+      "websiteUrl": "https://www.typingdna.com",
+      "category": "fraud-aml",
+      "sourceUrl": "https://www.biometricupdate.com/202010/typingdna-and-buguroo-each-present-behavioral-biometrics-advantages-for-banks",
+      "sourceDate": "2020-10",
+      "note": "BBVA Mexico (not the Spanish parent): typing biometrics in the mobile app as a second authentication factor."
     }
   ],
   "thirdPartyBankingLicense": null,

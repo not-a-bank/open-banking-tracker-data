@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BANQUE DU LIBAN",
+  "description": "BANQUE DU LIBAN is a retail bank headquartered in Beirut, Lebanon. GLEIF lists 1963 as its creation date. Its SWIFT/BIC code is BDLCLBBXXXX and its Legal Entity Identifier (LEI) is 549300CRG6KNLZMYZH16.",
   "legalName": "BANQUE DU LIBAN",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BDLCLBBXXXX"
+  "bic": "BDLCLBBXXXX",
+  "legalEntityIdentifier": "549300CRG6KNLZMYZH16"
 }

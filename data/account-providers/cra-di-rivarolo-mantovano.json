@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CRA di Rivarolo Mantovano",
+  "description": "CRA di Rivarolo Mantovano is a private bank headquartered in Rivarolo Mantovano, Italy. Its registered legal name is CASSA RURALE ED ARTIGIANA DI RIVAROLO MANTOVANO (MANTOVA) CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1912 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRLE0 and its Legal Entity Identifier (LEI) is 815600949D9905878C77.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cra_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bccrivarolo.it",
@@ -37,5 +38,6 @@
     "synci",
     "zenith"
   ],
-  "bic": "ICRAITRRLE0"
+  "bic": "ICRAITRRLE0",
+  "legalEntityIdentifier": "815600949D9905878C77"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Seymour Bank",
+  "description": "The Seymour Bank is a state-chartered commercial bank headquartered in Seymour, Missouri. FDIC records date its establishment to 1939. Its holding company is Cottonrudy Investment Co. It reported total assets of about $222 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15701).",
   "legalName": "The Seymour Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

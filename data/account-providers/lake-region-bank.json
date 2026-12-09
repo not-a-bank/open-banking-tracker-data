@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Lake Region Bank",
+  "description": "Lake Region Bank is a state-chartered commercial bank headquartered in New London, Minnesota. FDIC records date its establishment to 1915. Its holding company is Kandi Bancshares Inc. It reported total assets of about $148 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10965).",
   "legalName": "Lake Region Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

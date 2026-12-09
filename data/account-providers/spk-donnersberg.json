@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Donnersberg",
+  "description": "SPK Donnersberg is a universal bank headquartered in Rockenhausen, Germany. Its registered legal name is Sparkasse Donnersberg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1994 as its creation date. Its SWIFT/BIC code is MALADE51ROK and its Legal Entity Identifier (LEI) is 52990098I6TY2VB6EF33.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-donnersberg.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MALADE51ROK"
+  "bic": "MALADE51ROK",
+  "legalEntityIdentifier": "52990098I6TY2VB6EF33"
 }

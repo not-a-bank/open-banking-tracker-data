@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Merzig-Wadern",
+  "description": "SPK Merzig-Wadern is a universal bank headquartered in Merzig, Germany. Its registered legal name is Sparkasse Merzig-Wadern. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is MERZDE55XXX and its Legal Entity Identifier (LEI) is 529900TN4E8LNV05YJ02.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkassemerzig-wadern.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "MERZDE55XXX"
+  "bic": "MERZDE55XXX",
+  "legalEntityIdentifier": "529900TN4E8LNV05YJ02"
 }

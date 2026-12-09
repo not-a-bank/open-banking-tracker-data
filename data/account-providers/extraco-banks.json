@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Extraco Banks",
+  "description": "Extraco Banks is a nationally chartered commercial bank headquartered in Temple, Texas. FDIC records date its establishment to 1933. Its holding company is Extraco Corp. It reported total assets of about $2.6 billion and 16 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5551).",
   "legalName": "Extraco Banks",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

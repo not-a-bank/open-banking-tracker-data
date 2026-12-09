@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Unity Trust Bank",
+  "description": "Unity Trust Bank is a universal bank headquartered in Birmingham, the United Kingdom. Its registered legal name is UNITY TRUST BANK PLC. Its legal form is Public Limited Company. GLEIF lists 1983 as its creation date. Its SWIFT/BIC code is UYTBGB21 and its Legal Entity Identifier (LEI) is 213800PX57VULWV8AK43.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/gb/unity_gb.svg",
   "verified": false,
   "websiteUrl": "https://www.unity.co.uk",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "UYTBGB21"
+  "bic": "UYTBGB21",
+  "legalEntityIdentifier": "213800PX57VULWV8AK43"
 }

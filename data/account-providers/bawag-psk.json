@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BAWAG P.S.K.",
+  "description": "BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft is a universal bank headquartered in Wien, Austria. Its legal form is Aktiengesellschaft. GLEIF lists 2001 as its creation date. Its ultimate parent company is BAWAG Group AG. Its SWIFT/BIC code is BAWAATWW and its Legal Entity Identifier (LEI) is 529900ICA8XQYGIKR372.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/bawag_at.svg",
   "verified": true,
   "websiteUrl": "https://www.bawagpsk.com/BAWAGPSK/PK",
@@ -37,5 +38,6 @@
     "synci",
     "tink"
   ],
-  "bic": "BAWAATWW"
+  "bic": "BAWAATWW",
+  "legalEntityIdentifier": "529900ICA8XQYGIKR372"
 }

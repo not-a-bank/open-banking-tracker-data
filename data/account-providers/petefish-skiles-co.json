@@ -5,6 +5,7 @@
   ],
   "bankType": [],
   "name": "Petefish, Skiles & Co.",
+  "description": "Petefish, Skiles & Co. is a state-chartered commercial bank headquartered in Virginia, Illinois. FDIC records date its establishment to 1870. Its holding company is Petefish Skiles Bancshares Inc. It reported total assets of about $505 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #10829).",
   "legalName": "Petefish, Skiles & Co.",
   "verified": false,
   "status": "live",
@@ -21,6 +22,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Sistema",
+  "description": "Banca Sistema is a private bank headquartered in Milano, Italy. Its registered legal name is BANCA SISTEMA S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is BSISITMMXXX and its Legal Entity Identifier (LEI) is 815600B5C61A10BBB451.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_sistema_it.svg",
   "verified": false,
   "websiteUrl": "https://bancasistema.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "BSISITMMXXX"
+  "bic": "BSISITMMXXX",
+  "legalEntityIdentifier": "815600B5C61A10BBB451"
 }

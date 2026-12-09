@@ -16,7 +16,7 @@
   "verified": false,
   "status": "live",
   "icon": "https://res.cloudinary.com/banq/image/upload/v1552296071/radar/icons/ING_Groep.png",
-  "websiteUrl": "https://www.ing.com/Home.htm",
+  "websiteUrl": "https://ing.com",
   "ownership": [],
   "stateOwned": false,
   "countryHQ": "NL",
@@ -41,8 +41,7 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://www.ing.com/Newsroom/All-news/ING-launches-Developer-Portal.htm"
+    "status": "available"
   },
   "developerPortalUrl": "https://developer.ing.com/openbanking/",
   "developerCommunityUrl": null,
@@ -174,17 +173,8 @@
   ],
   "collections": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/be/app/ing-smart-banking-for-iphone/id437203741?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=MyING.be&hl=en"
-    }
-  ],
-  "investorRelationsUrl": "https://www.ing.com/Investor-relations/Financial-Reports/Quarterly-results.htm",
+  "mobileApps": [],
+  "investorRelationsUrl": null,
   "financialReports": [
     {
       "label": "Q4 2018",
@@ -199,18 +189,61 @@
   "github": "ing-bank",
   "fca": "001b000000MfF4VAAV",
   "alumni": [],
-  "articles": [
-    {
-      "url": "https://www.ing.com/Newsroom/All-news/ING-launches-Developer-Portal.htm",
-      "date": "2018-05-24"
-    }
-  ],
+  "articles": [],
   "stack": [
     {
-      "id": "24sessions",
-      "name": "24sessions",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1531304322/catalog/24sessions/icon128x128.png",
-      "websiteUrl": "https://www.24sessions.com/"
+      "id": "kong",
+      "name": "Kong Gateway",
+      "websiteUrl": "https://konghq.com",
+      "category": "api-management",
+      "sourceUrl": "https://konghq.com/customer-stories/ing-constructs-high-velocity-banking-architecture-with-kong",
+      "sourceDate": "2025-12",
+      "note": "ING Private Cloud API management; control plane in Azure, data planes on-prem."
+    },
+    {
+      "id": "broadcom",
+      "name": "VMware Cloud Foundation 9",
+      "websiteUrl": "https://www.vmware.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.broadcom.com/company/news/product-releases/63691",
+      "sourceDate": "2025-12",
+      "note": "ING Group private cloud modernisation."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://news.microsoft.com/es-es/2022/11/07/ing-utiliza-las-soluciones-de-seguridad-de-microsoft-para-redefinir-la-banca-para-un-publico-digital/",
+      "sourceDate": "2022-11",
+      "note": "ING uses Azure, Oracle Cloud and GCP; Microsoft Sentinel and Defender for security."
+    },
+    {
+      "id": "databricks",
+      "name": "Azure Databricks",
+      "websiteUrl": "https://www.databricks.com",
+      "category": "data",
+      "sourceUrl": "https://news.microsoft.com/es-es/2022/11/07/ing-utiliza-las-soluciones-de-seguridad-de-microsoft-para-redefinir-la-banca-para-un-publico-digital/",
+      "sourceDate": "2022-11",
+      "note": "Integration and ML layer for ING security detection."
+    },
+    {
+      "id": "google",
+      "name": "Google Dialogflow CX / Vertex AI",
+      "websiteUrl": "https://cloud.google.com/dialogflow",
+      "category": "digital-banking",
+      "sourceUrl": "https://medium.com/ing-blog/transforming-ings-contact-center-with-generative-ai-02cb4f24c542",
+      "sourceDate": "2025-03",
+      "note": "Conversational and generative AI in ING's Contact Center 2.0 chatbot."
+    },
+    {
+      "id": "twilio",
+      "name": "Twilio",
+      "websiteUrl": "https://www.twilio.com",
+      "category": "crm",
+      "sourceUrl": "https://medium.com/ing-blog/transforming-ings-contact-center-with-generative-ai-02cb4f24c542",
+      "sourceDate": "2025-03",
+      "note": "Voice, chat and video for ING Contact Center 2.0."
     }
   ],
   "thirdPartyBankingLicense": null,

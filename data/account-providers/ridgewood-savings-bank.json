@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Ridgewood Savings Bank",
+  "description": "Ridgewood Savings Bank is a state-chartered savings institution headquartered in Ridgewood, New York. FDIC records date its establishment to 1921. It reported total assets of about $7.6 billion and 38 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16026).",
   "legalName": "Ridgewood Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

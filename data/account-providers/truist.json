@@ -21,7 +21,13 @@
   "countries": [
     "US"
   ],
-  "compliance": [],
+  "compliance": [
+    {
+      "regulation": "CFPB1033",
+      "status": "ready",
+      "sourceUrl": "https://developer.truist.com/"
+    }
+  ],
   "developerPortalUrl": "https://developer.truist.com/",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
@@ -68,6 +74,7 @@
   "apiStatusUrls": [],
   "apiAggregators": [
     "banksync",
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

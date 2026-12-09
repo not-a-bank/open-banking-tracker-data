@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "LAEGERNES BANK",
+  "description": "LAEGERNES BANK is a retail bank headquartered in Frederiksberg, Denmark. Its registered legal name is LÆGERNES BANK A/S. Its legal form is Aktieselskab. GLEIF lists 1992 as its creation date. Its ultimate parent company is LÆGERNES PENSION - pensionskassen for læger. Its SWIFT/BIC code is LAPNDKK1 and its Legal Entity Identifier (LEI) is 529900SEFOTJH1MLGZ92.",
   "legalName": "LAEGERNES BANK",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "LAPNDKK1"
+  "bic": "LAPNDKK1",
+  "legalEntityIdentifier": "529900SEFOTJH1MLGZ92"
 }

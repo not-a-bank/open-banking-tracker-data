@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Wien",
+  "description": "Volksbank Wien is a universal bank headquartered in Wien, Austria. Its registered legal name is VOLKSBANK WIEN AG. Its legal form is Aktiengesellschaft. GLEIF lists 2001 as its creation date. Its SWIFT/BIC code is VBOEATWW and its Legal Entity Identifier (LEI) is 529900D4CD6DIB3CI904.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/volksbank_at.svg",
   "verified": true,
   "websiteUrl": "https://www.volksbankwien.at",
@@ -36,7 +37,9 @@
     "salt-edge",
     "synci",
     "volt",
+    "yaxi",
     "zenith"
   ],
-  "bic": "VBOEATWW"
+  "bic": "VBOEATWW",
+  "legalEntityIdentifier": "529900D4CD6DIB3CI904"
 }

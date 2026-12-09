@@ -7,6 +7,7 @@
     "challenger"
   ],
   "name": "Banco Original",
+  "description": "Banco Original is a challenger bank headquartered in sao paulo, Brazil. Its registered legal name is Banco Original S.A. Its legal form is Sociedade Anônima. GLEIF lists 2013 as its creation date. Its SWIFT/BIC code is BORIBRSPXXX and its Legal Entity Identifier (LEI) is 8945002M2OUB2W5CAA54.",
   "legalName": "BANCO ORIGINAL S.A.",
   "verified": false,
   "status": "live",
@@ -19,8 +20,8 @@
   "webApplication": true,
   "mobileApps": [],
   "compliance": [],
-  "developerPortalUrl": "https://developers.original.com.br/",
-  "apiReferenceUrl": "https://developers.original.com.br/docs",
+  "developerPortalUrl": null,
+  "apiReferenceUrl": null,
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -31,5 +32,6 @@
   "stockSymbol": null,
   "bic": "BORIBRSPXXX",
   "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/banco-original",
-  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/banco-original"
+  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/banco-original",
+  "legalEntityIdentifier": "8945002M2OUB2W5CAA54"
 }

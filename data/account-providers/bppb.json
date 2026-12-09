@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Popolare di Puglia e Basilicata",
+  "description": "Banca Popolare di Puglia e Basilicata is a private bank headquartered in Altamura, Italy. Its registered legal name is BANCA POPOLARE DI PUGLIA E BASILICATA,SOCIETA' COOPERATIVA PER AZIONI. Its legal form is Società Cooperativa. GLEIF lists 1995 as its creation date. Its SWIFT/BIC code is BPDMIT3BXXX and its Legal Entity Identifier (LEI) is 8156004BBB6E6B9B6F10.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bppb_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bppb.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "BPDMIT3BXXX"
+  "bic": "BPDMIT3BXXX",
+  "legalEntityIdentifier": "8156004BBB6E6B9B6F10"
 }

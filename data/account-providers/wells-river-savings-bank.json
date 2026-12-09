@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Wells River Savings Bank",
+  "description": "Wells River Savings Bank is a state-chartered savings institution headquartered in Wells River, Vermont. FDIC records date its establishment to 1892. It reported total assets of about $270 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #14136).",
   "legalName": "Wells River Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

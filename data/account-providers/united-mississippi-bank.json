@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "United Mississippi Bank",
+  "description": "United Mississippi Bank is a state-chartered commercial bank headquartered in Natchez, Mississippi. FDIC records date its establishment to 1973. Its holding company is Southwest Security Inc. It reported total assets of about $595 million and 13 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #21083).",
   "legalName": "United Mississippi Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

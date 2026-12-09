@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sonora Bank",
+  "description": "Sonora Bank is a nationally chartered commercial bank headquartered in Sonora, Texas. FDIC records date its establishment to 1900. Its holding company is First Sonora Bancshares Inc. It reported total assets of about $717 million and 9 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5531).",
   "legalName": "Sonora Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

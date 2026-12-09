@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Laubach-Hungen",
+  "description": "SPK Laubach-Hungen is a universal bank headquartered in Laubach, Germany. Its registered legal name is Sparkasse Laubach-Hungen. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1LAU and its Legal Entity Identifier (LEI) is 529900S333RWFYXPZ609.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.spk-laubach-hungen.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "HELADEF1LAU"
+  "bic": "HELADEF1LAU",
+  "legalEntityIdentifier": "529900S333RWFYXPZ609"
 }

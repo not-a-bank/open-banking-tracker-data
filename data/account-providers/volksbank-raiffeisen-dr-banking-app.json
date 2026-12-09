@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Donner & Reuschel AG",
+  "description": "Donner & Reuschel AG is a universal bank headquartered in Hamburg, Germany. Its registered legal name is Donner & Reuschel Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1994 as its creation date. Its ultimate parent company is SIGNAL IDUNA Lebensversicherung a. G. Its SWIFT/BIC code is CHDBDEHHXXX and its Legal Entity Identifier (LEI) is 23ZYQ4KSBEDVYML8NC86.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://banking.donner-reuschel.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "CHDBDEHHXXX"
+  "bic": "CHDBDEHHXXX",
+  "legalEntityIdentifier": "23ZYQ4KSBEDVYML8NC86"
 }

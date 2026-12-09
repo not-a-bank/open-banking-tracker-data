@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "North Easton Savings Bank",
+  "description": "North Easton Savings Bank is a state-chartered savings institution headquartered in South Easton, Massachusetts. FDIC records date its establishment to 1864. Its holding company is 1864 Bancorp MHC. It reported total assets of about $1.9 billion and 14 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #90259).",
   "legalName": "North Easton Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

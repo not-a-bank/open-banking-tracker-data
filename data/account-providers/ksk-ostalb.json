@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Ostalb",
+  "description": "KSK Ostalb is a universal bank headquartered in Aalen, Germany. Its registered legal name is Kreissparkasse Ostalb. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1973 as its creation date. Its SWIFT/BIC code is OASPDE6AXXX and its Legal Entity Identifier (LEI) is 52990008SP9ETV9I7047.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-ostalb.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "OASPDE6AXXX"
+  "bic": "OASPDE6AXXX",
+  "legalEntityIdentifier": "52990008SP9ETV9I7047"
 }

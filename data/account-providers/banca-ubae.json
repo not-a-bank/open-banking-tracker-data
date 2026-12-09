@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Ubae",
+  "description": "Banca Ubae is a private bank headquartered in Roma, Italy. Its registered legal name is BANCA UBAE - SOCIETA' PER AZIONI IN FORMA ABBREVIATA \"BANCA UBAE S.P.A.\". Its legal form is Società Per Azioni. GLEIF lists 1972 as its creation date. Its SWIFT/BIC code is UBAIITRRXXX and its Legal Entity Identifier (LEI) is 815600097949D6B08F83.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_ubae_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancaubae.it",
@@ -36,5 +37,6 @@
     "salt-edge",
     "synci"
   ],
-  "bic": "UBAIITRRXXX"
+  "bic": "UBAIITRRXXX",
+  "legalEntityIdentifier": "815600097949D6B08F83"
 }

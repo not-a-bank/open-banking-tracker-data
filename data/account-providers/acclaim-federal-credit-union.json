@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Acclaim Federal Credit Union",
+  "description": "Acclaim Federal Credit Union is a federally chartered credit union headquartered in Greensboro, North Carolina. It was organized in 1979. It reported total assets of about $60 million, 5,030 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #23386).",
   "legalName": "Acclaim Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

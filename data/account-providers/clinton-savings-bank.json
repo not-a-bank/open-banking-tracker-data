@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Clinton Savings Bank",
+  "description": "Clinton Savings Bank is a state-chartered savings institution headquartered in Clinton, Massachusetts. FDIC records date its establishment to 1851. Its holding company is Clinton Financial Services MHC. It reported total assets of about $742 million and 9 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #90181).",
   "legalName": "Clinton Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CROSS RIVER BANK",
+  "description": "Cross River Bank is a state-chartered commercial bank headquartered in Fort Lee, New Jersey. FDIC records date its establishment to 2008. Its holding company is CRB Group Inc. It reported total assets of about $9.0 billion and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58410).",
   "legalName": "CROSS RIVER BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

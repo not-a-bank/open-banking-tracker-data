@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Southern Bank (IL)",
+  "description": "First Southern Bank (IL) is a state-chartered commercial bank headquartered in Marion, Illinois. FDIC records date its establishment to 1937. Its holding company is Midwest Community Bancshares Inc. It reported total assets of about $1.0 billion and 19 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15565).",
   "legalName": "First Southern Bank (IL)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

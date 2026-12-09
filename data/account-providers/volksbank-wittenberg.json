@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Volksbank Wittenberg",
+  "description": "Volksbank Wittenberg is a retail bank headquartered in Lutherstadt Wittenberg, Germany. Its registered legal name is Volksbank Wittenberg eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is GENODEF1WB1 and its Legal Entity Identifier (LEI) is 529900RDAUUDGMI4M325.",
   "legalName": "Volksbank Wittenberg",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1WB1"
+  "bic": "GENODEF1WB1",
+  "legalEntityIdentifier": "529900RDAUUDGMI4M325"
 }

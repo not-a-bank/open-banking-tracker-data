@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Northeast Bank of Nebraska",
+  "description": "First Northeast Bank of Nebraska is a state-chartered commercial bank and Federal Reserve member headquartered in Lyons, Nebraska. FDIC records date its establishment to 1902. Its holding company is Farm & Home Insurance Agency Inc. It reported total assets of about $474 million and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5432).",
   "legalName": "First Northeast Bank of Nebraska",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

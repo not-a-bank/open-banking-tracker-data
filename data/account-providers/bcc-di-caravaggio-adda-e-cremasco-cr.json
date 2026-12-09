@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BCC di Caravaggio Adda e Cremasco CR",
+  "description": "BCC di Caravaggio Adda e Cremasco CR is a private bank headquartered in Caravaggio, Italy. Its registered legal name is CREDITO COOPERATIVO DI CARAVAGGIO ADDA E CREMASCO - CASSA RURALE - SOCIETA' COOPERATIVA, DENOMINATA ANCHE BCC CARAVAGGIO E CREMASCO. Its legal form is Società Cooperativa. GLEIF lists 2016 as its creation date. Its ultimate parent company is ICCREA BANCA SPA - ISTITUTO CENTRALE DEL CREDITO COOPERATIVO E PIU' BREVEMENTE ICCREA BANCA SPA. Its SWIFT/BIC code is ICRAITRRC90 and its Legal Entity Identifier (LEI) is 815600516E0DFDFB1A29.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/bcc_di_caravaggio_adda_e_cremasco_cr_oauth_client_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bcccaravaggio.it",
@@ -34,5 +35,6 @@
     "salt-edge",
     "zenith"
   ],
-  "bic": "ICRAITRRC90"
+  "bic": "ICRAITRRC90",
+  "legalEntityIdentifier": "815600516E0DFDFB1A29"
 }

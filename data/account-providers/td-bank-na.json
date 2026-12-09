@@ -41,8 +41,9 @@
     }
   ],
   "apiAggregators": [
-    "banksync",
     "akoya",
+    "banksync",
+    "flinks",
     "plaid"
   ],
   "ownership": [],

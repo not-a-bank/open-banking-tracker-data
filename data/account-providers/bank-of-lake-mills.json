@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Lake Mills",
+  "description": "Bank of Lake Mills is a state-chartered commercial bank headquartered in Lake Mills, Wisconsin. FDIC records date its establishment to 1893. It reported total assets of about $578 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #8695).",
   "legalName": "Bank of Lake Mills",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

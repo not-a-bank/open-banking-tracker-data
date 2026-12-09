@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Wartburg-Sparkasse",
+  "description": "Wartburg-Sparkasse is a universal bank headquartered in Eisenach, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is HELADEF1WAK and its Legal Entity Identifier (LEI) is 529900YOZLXHAJRXOV38.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/wartburg_sparkasse_de.svg",
   "verified": false,
   "websiteUrl": "https://www.wartburg-sparkasse.de",
@@ -40,5 +41,6 @@
     "volt",
     "yaxi"
   ],
-  "bic": "HELADEF1WAK"
+  "bic": "HELADEF1WAK",
+  "legalEntityIdentifier": "529900YOZLXHAJRXOV38"
 }

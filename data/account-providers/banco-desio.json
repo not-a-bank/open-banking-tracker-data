@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco Desio e della Brianza Privati e Aziende (Dweb)",
+  "description": "Banco Desio e della Brianza Privati e Aziende (Dweb) is a universal bank headquartered in Desio, Italy. Its registered legal name is BANCO DI DESIO E DELLA BRIANZA SOCIETA' PER AZIONI. Its legal form is Società Per Azioni. GLEIF lists 1926 as its creation date. Its ultimate parent company is BRIANZA UNIONE DI LUIGI GAVAZZI E STEFANO LADO S.A.P.A. Its SWIFT/BIC code is BDBDIT22 and its Legal Entity Identifier (LEI) is 81560026D234790EB288.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banco_desio_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancodesio.it",
@@ -35,5 +36,6 @@
     "tink",
     "yapily"
   ],
-  "bic": "BDBDIT22"
+  "bic": "BDBDIT22",
+  "legalEntityIdentifier": "81560026D234790EB288"
 }

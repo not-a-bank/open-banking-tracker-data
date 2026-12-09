@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "CNB St. Louis Bank",
+  "description": "CNB St. Louis Bank is a state-chartered commercial bank headquartered in Maplewood, Missouri. FDIC records date its establishment to 1915. Its holding company is Cardinal Bancorp Inc. It reported total assets of about $811 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4549).",
   "legalName": "CNB St. Louis Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

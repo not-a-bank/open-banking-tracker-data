@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Gouverneur Savings & Loan Association",
+  "description": "Gouverneur Savings & Loan Association is a state-chartered savings and loan association headquartered in Gouverneur, New York. FDIC records date its establishment to 1892. Its holding company is Gouverneur Bancorp Inc. It reported total assets of about $192 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #30976).",
   "legalName": "Gouverneur Savings & Loan Association",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

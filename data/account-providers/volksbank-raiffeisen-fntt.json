@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Friedrichshafen-Tettnang eG",
+  "description": "Volksbank Friedrichshafen-Tettnang eG is a universal bank headquartered in Tettnang, Germany. Its registered legal name is Volksbank Bodensee-Oberschwaben eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1898 as its creation date. Its SWIFT/BIC code is GENODES1TET and its Legal Entity Identifier (LEI) is 529900SJCTAFXG6DYL72.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-fntt.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -34,5 +35,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1TET"
+  "bic": "GENODES1TET",
+  "legalEntityIdentifier": "529900SJCTAFXG6DYL72"
 }

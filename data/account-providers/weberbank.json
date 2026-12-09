@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Weberbank",
+  "description": "Weberbank is a universal bank headquartered in Berlin, Germany. Its registered legal name is Weberbank Actiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 2005 as its creation date. Its ultimate parent company is Mittelbrandenburgische Sparkasse in Potsdam. Its SWIFT/BIC code is WELADED1WBB and its Legal Entity Identifier (LEI) is 5299002UTTT1XULL7E86.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/weberbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.weberbank.de",
@@ -41,5 +42,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "WELADED1WBB"
+  "bic": "WELADED1WBB",
+  "legalEntityIdentifier": "5299002UTTT1XULL7E86"
 }

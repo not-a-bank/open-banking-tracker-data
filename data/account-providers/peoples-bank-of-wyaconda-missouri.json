@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Peoples Bank of Wyaconda, Missouri",
+  "description": "Peoples Bank of Wyaconda, Missouri is a state-chartered commercial bank headquartered in Kahoka, Missouri. FDIC records date its establishment to 1914. Its holding company is Clark County Bancshares Inc. It reported total assets of about $150 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15415).",
   "legalName": "Peoples Bank of Wyaconda, Missouri",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

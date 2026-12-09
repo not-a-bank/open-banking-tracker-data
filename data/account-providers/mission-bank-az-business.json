@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Mission Bank (AZ) - Business",
+  "description": "Mission Bank (AZ) is a state-chartered commercial bank headquartered in Kingman, Arizona. FDIC records date its establishment to 2001. Its holding company is Community Bancshares Inc. It reported total assets of about $184 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57137).",
   "legalName": "Mission Bank (AZ) - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "APPLE BANK FOR SAVINGS",
+  "description": "Apple Bank for Savings is a state-chartered savings institution headquartered in New York, New York. FDIC records date its establishment to 1863. Its holding company is Apple Financial Holdings Inc. It reported total assets of about $20.0 billion and 79 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16068).",
   "legalName": "APPLE BANK FOR SAVINGS",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

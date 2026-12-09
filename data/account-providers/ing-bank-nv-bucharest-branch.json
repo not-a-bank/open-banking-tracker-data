@@ -7,11 +7,12 @@
     "retail"
   ],
   "name": "ING BANK N.V., BUCHAREST BRANCH",
+  "description": "ING BANK N.V., BUCHAREST BRANCH is the Romania office of ING BANK N.V., which is headquartered in Amsterdam, the Netherlands. Its SWIFT/BIC code is INGBROBUXXX. The Legal Entity Identifier (LEI) of ING BANK N.V. is 3TK20IVIUJ8J3ZU0QE75.",
   "legalName": "ING BANK N.V., BUCHAREST BRANCH",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.ing.com.ico",
-  "websiteUrl": "https://www.ing.com/Home.htm",
+  "websiteUrl": "https://ing.com",
   "countryHQ": "RO",
   "countries": [
     "RO"
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "INGBROBUXXX"
+  "bic": "INGBROBUXXX",
+  "legalEntityIdentifier": "3TK20IVIUJ8J3ZU0QE75"
 }

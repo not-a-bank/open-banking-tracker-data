@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Raiffeisenbank Pfaffenhausen",
+  "description": "Raiffeisenbank Pfaffenhausen is a retail bank headquartered in Pfaffenhausen, Germany. Its registered legal name is Raiffeisenbank Pfaffenhausen eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1905 as its creation date. Its SWIFT/BIC code is GENODEF1PFA and its Legal Entity Identifier (LEI) is 529900R5H5GXPKRNHH06.",
   "legalName": "Raiffeisenbank Pfaffenhausen",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "GENODEF1PFA"
+  "bic": "GENODEF1PFA",
+  "legalEntityIdentifier": "529900R5H5GXPKRNHH06"
 }

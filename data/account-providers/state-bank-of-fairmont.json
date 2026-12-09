@@ -7,11 +7,12 @@
     "retail"
   ],
   "name": "State Bank of Fairmont",
+  "description": "State Bank of Fairmont is a state-chartered commercial bank headquartered in Fairmont, Minnesota. FDIC records date its establishment to 1917. Its holding company is WEB Inc. It reported total assets of about $153 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #8541).",
   "legalName": "State Bank of Fairmont",
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/sbof.com.ico",
-  "websiteUrl": "http://sbof.com/default.aspx",
+  "websiteUrl": "https://sbof.com",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

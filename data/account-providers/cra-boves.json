@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CRA Boves",
+  "description": "CRA Boves is a private bank headquartered in Boves, Italy. Its registered legal name is CASSA RURALE ED ARTIGIANA DI BOVES - BANCA DI CREDITO COOPERATIVO (BOVES-CUNEO) - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1888 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TBOV and its Legal Entity Identifier (LEI) is 529900A89KU7DB0XKP06.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cra_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancadiboves.it/",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2TBOV"
+  "bic": "CCRTIT2TBOV",
+  "legalEntityIdentifier": "529900A89KU7DB0XKP06"
 }

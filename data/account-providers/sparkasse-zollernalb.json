@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Zollernalb",
+  "description": "Sparkasse Zollernalb is a retail bank headquartered in Balingen, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SOLADES1BAL and its Legal Entity Identifier (LEI) is 529900SSWVMON8NEA304.",
   "legalName": "Sparkasse Zollernalb",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SOLADES1BAL"
+  "bic": "SOLADES1BAL",
+  "legalEntityIdentifier": "529900SSWVMON8NEA304"
 }

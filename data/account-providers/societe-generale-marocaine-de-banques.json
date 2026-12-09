@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SOCIETE GENERALE MAROCAINE DE BANQUES",
+  "description": "SOCIETE GENERALE MAROCAINE DE BANQUES is a retail bank headquartered in Casablanca, Morocco. Its registered legal name is SAHAM BANK. Its legal form is Societe Anonyme - (SA). GLEIF lists 1964 as its creation date. Its ultimate parent company is Saham Finances. Its SWIFT/BIC code is SGMBMAMCXXX and its Legal Entity Identifier (LEI) is 549300WHIMVBNIDQWK21.",
   "legalName": "SOCIETE GENERALE MAROCAINE DE BANQUES",
   "verified": false,
   "status": "live",
@@ -22,9 +23,12 @@
   "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [],
-  "apiAggregators": ["sahl"],
+  "apiAggregators": [
+    "sahl"
+  ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SGMBMAMCXXX"
+  "bic": "SGMBMAMCXXX",
+  "legalEntityIdentifier": "549300WHIMVBNIDQWK21"
 }

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Home Federal Bank - Business",
+  "description": "Home Federal Bank is a state-chartered savings bank headquartered in Shreveport, Louisiana. FDIC records date its establishment to 1924. Its holding company is Home Federal Bancorp Inc. of La. It reported total assets of about $656 million and 11 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #27654).",
   "legalName": "Home Federal Bank - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

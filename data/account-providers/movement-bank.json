@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Movement Bank",
+  "description": "Movement Bank is a state-chartered commercial bank headquartered in Danville, Virginia. FDIC records date its establishment to 1919. It reported total assets of about $159 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #9502).",
   "legalName": "Movement Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Century Savings Bank",
+  "description": "Century Savings Bank is a state-chartered savings institution headquartered in Vineland, New Jersey. FDIC records date its establishment to 1865. Its holding company is Century Bancorp MHC. It reported total assets of about $640 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #30428).",
   "legalName": "Century Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

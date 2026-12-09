@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Inland Valley Federal Credit Union",
+  "description": "Inland Valley Federal Credit Union is a federally chartered credit union headquartered in fontana, California. It was organized in 1948. It reported total assets of about $54 million, 3,124 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #5684).",
   "legalName": "Inland Valley Federal Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Hawaii National Bank",
+  "description": "Hawaii National Bank is a nationally chartered commercial bank headquartered in Honolulu, Hawaii. FDIC records date its establishment to 1960. Its holding company is Hawaii National Bancshares Inc. It reported total assets of about $868 million and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #18296).",
   "legalName": "Hawaii National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

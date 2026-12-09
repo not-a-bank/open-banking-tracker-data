@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Security First Bank - Business",
+  "description": "Security First Bank is a state-chartered commercial bank headquartered in Lincoln, Nebraska. FDIC records date its establishment to 1924. Its holding company is Stockmens Financial Corp. It reported total assets of about $2.3 billion and 37 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5415).",
   "legalName": "Security First Bank - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

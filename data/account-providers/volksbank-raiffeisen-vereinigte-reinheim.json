@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Vereinigte Volksbank Raiffeisenbank eG, Reinheim",
+  "description": "Vereinigte Volksbank Raiffeisenbank eG, Reinheim is a universal bank headquartered in Reinheim, Germany. Its registered legal name is Vereinigte Volksbank Raiffeisenbank eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1967 as its creation date. Its SWIFT/BIC code is GENODE51MIC and its Legal Entity Identifier (LEI) is 529900TBT1Z4FKTX5T93.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vvrb.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODE51MIC"
+  "bic": "GENODE51MIC",
+  "legalEntityIdentifier": "529900TBT1Z4FKTX5T93"
 }

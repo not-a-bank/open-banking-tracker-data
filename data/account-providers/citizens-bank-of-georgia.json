@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Citizens Bank of Georgia",
+  "description": "Citizens Bank of Georgia is a state-chartered commercial bank headquartered in Cumming, Georgia. FDIC records date its establishment to 1997. Its holding company is Forsyth Bancshares Inc. It reported total assets of about $606 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #34229).",
   "legalName": "Citizens Bank of Georgia",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

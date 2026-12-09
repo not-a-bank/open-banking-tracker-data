@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banca Progetto",
+  "description": "Banca Progetto is a private bank headquartered in Milano, Italy. Its registered legal name is BANCA PROGETTO S.P.A. Its legal form is Società Per Azioni. GLEIF lists 1996 as its creation date. Its SWIFT/BIC code is BPTTITMMXXX and its Legal Entity Identifier (LEI) is 81560091FE0AABE37693.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banca_progetto_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancaprogetto.it",
@@ -38,5 +39,6 @@
     "tink",
     "zenith"
   ],
-  "bic": "BPTTITMMXXX"
+  "bic": "BPTTITMMXXX",
+  "legalEntityIdentifier": "81560091FE0AABE37693"
 }

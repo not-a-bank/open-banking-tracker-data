@@ -10,7 +10,7 @@
   "bankingGroup": true,
   "numberOfBanks": 183,
   "name": "OP Financial Group",
-  "description": null,
+  "description": "OP Financial Group is a retail bank headquartered in Helsinki, Finland. Its registered legal name is OP Yrityspankki Oyj. Its legal form is Julkinen osakeyhtiö. GLEIF lists 1948 as its creation date. Its ultimate parent company is OP Osuuskunta. Its SWIFT/BIC code is OKOYFIHH and its Legal Entity Identifier (LEI) is 549300NQ588N7RWKBP98.",
   "legalName": "OP Osuuskunta",
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -34,7 +34,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://op-developer.fi/p/psd2-info"
     }
   ],
   "sandbox": {
@@ -60,7 +61,7 @@
       ],
       "description": "Effortless access to account and transaction information.",
       "documentationUrl": "https://op-developer.fi/docs/#Banking",
-      "apiReferenceUrl": "https://op-developer.fi/docs/api/3Oo5zCujXGw2SGEi00skug/Accounts%20V3.0",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -72,7 +73,7 @@
       ],
       "description": null,
       "documentationUrl": "https://op-developer.fi/docs/#Banking",
-      "apiReferenceUrl": "https://op-developer.fi/docs/api/3q56PNZ49yiYWOCuAOYU40/Payments",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -84,7 +85,7 @@
       ],
       "description": null,
       "documentationUrl": "https://op-developer.fi/docs/#Banking",
-      "apiReferenceUrl": "https://op-developer.fi/docs/api/3q56PNZ49yiYWOCuAOYU40/Payments#tag/Transfer",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -108,7 +109,7 @@
       ],
       "description": null,
       "documentationUrl": "https://op-developer.fi/docs/#Banking",
-      "apiReferenceUrl": "https://op-developer.fi/docs/api/6OC4VgQIY8Sg4EsGa8E0OG/One-off%20Loan",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -144,7 +145,7 @@
       ],
       "description": "Accounts with AI 2.0: Accounts with AI APIs provide access points to basic, enriched, and predictive information on accounts and transactions.",
       "documentationUrl": "https://op-developer.fi/docs/#Banking",
-      "apiReferenceUrl": "https://op-developer.fi/docs/api/6mU2J4ZntSISWMiOmueYKG/Accounts-2.0",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "deprecated"
     },
@@ -312,7 +313,53 @@
   "github": null,
   "alumni": [],
   "articles": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "microsoft",
+      "name": "Microsoft Azure",
+      "websiteUrl": "https://azure.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://news.microsoft.com/fi-fi/2023/08/22/op-ryhma-aloittaa-kattavan-pilvisiirtyman-ja-hyodyntaa-microsoftin-suomeen-rakentuvia-pilvipalveluja/",
+      "sourceDate": "2023-08",
+      "note": "OP Financial Group; broad cloud migration, new digital services and data platform built on Azure in Finland."
+    },
+    {
+      "id": "worldline",
+      "name": "Worldline card back-office platform",
+      "websiteUrl": "https://worldline.com",
+      "category": "cards",
+      "sourceUrl": "https://worldline.com/en/home/top-navigation/media-relations/press-release/worldline-and-op-financial-group-strengthen-partnership-with-a-new-12-year-agreement",
+      "sourceDate": "2025-02",
+      "note": "OP Financial Group; 12-year renewal, card payment infrastructure and migration to Worldline's strategic back-office platform."
+    },
+    {
+      "id": "tuum",
+      "name": "Tuum core platform",
+      "websiteUrl": "https://tuum.com",
+      "category": "core-banking",
+      "sourceUrl": "https://tuum.com/customers/op-financial-group-transforms-lending/",
+      "sourceDate": "2025-05",
+      "note": "OP Financial Group; core for unsecured consumer lending (Celent Model Bank 2024)."
+    },
+    {
+      "id": "pegasystems",
+      "name": "Pega Customer Decision Hub",
+      "websiteUrl": "https://www.pega.com",
+      "category": "crm",
+      "sourceUrl": "https://www.pega.com/customers/op-financial-customer-decision-hub",
+      "sourceDate": "2024-09",
+      "note": "OP Financial Group; real-time next-best-action across 7 channels incl. OP Mobile app."
+    },
+    {
+      "id": "accenture",
+      "name": "Accenture myWizard",
+      "websiteUrl": "https://www.accenture.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://newsroom.accenture.com/news/2021/op-collaborates-with-accenture-to-transform-its-digital-banking-operations",
+      "sourceDate": "2021-12",
+      "note": "OP; automation platform for digital banking operations."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,
@@ -345,5 +392,6 @@
   "platforms": [],
   "pricingUrl": null,
   "awards": [],
-  "bic": "OKOYFIHH"
+  "bic": "OKOYFIHH",
+  "legalEntityIdentifier": "549300NQ588N7RWKBP98"
 }

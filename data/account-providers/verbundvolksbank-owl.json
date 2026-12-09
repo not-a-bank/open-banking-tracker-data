@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "VerbundVolksbank OWL",
+  "description": "VerbundVolksbank OWL is a retail bank headquartered in Paderborn, Germany. Its registered legal name is VerbundVolksbank OWL eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1900 as its creation date. Its SWIFT/BIC code is DGPBDE3MXXX and its Legal Entity Identifier (LEI) is 529900NYZV9N6UZ09F32.",
   "legalName": "VerbundVolksbank OWL",
   "verified": false,
   "status": "live",
@@ -33,5 +34,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "DGPBDE3MXXX"
+  "bic": "DGPBDE3MXXX",
+  "legalEntityIdentifier": "529900NYZV9N6UZ09F32"
 }

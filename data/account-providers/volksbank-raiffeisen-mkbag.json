@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "MKB Mittelstandskreditbank AG",
+  "description": "MKB Mittelstandskreditbank AG is a universal bank headquartered in Hamburg, Germany. Its registered legal name is MKB Mittelstandskreditbank Aktiengesellschaft. Its legal form is Aktiengesellschaft. GLEIF lists 1956 as its creation date. Its ultimate parent company is MEGA eG. Its SWIFT/BIC code is GENODEF1MKB and its Legal Entity Identifier (LEI) is 391200NDSKH9BHFGEJ93.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.mkbag.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODEF1MKB"
+  "bic": "GENODEF1MKB",
+  "legalEntityIdentifier": "391200NDSKH9BHFGEJ93"
 }

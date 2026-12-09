@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The Cowboy Bank of Texas",
+  "description": "The Cowboy Bank of Texas is a state-chartered commercial bank headquartered in Maypearl, Texas. FDIC records date its establishment to 1930. Its holding company is Maypearl Bancshares Inc. It reported total assets of about $107 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #12298).",
   "legalName": "The Cowboy Bank of Texas",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Anhalt-Bitterfeld",
+  "description": "KSK Anhalt-Bitterfeld is a universal bank headquartered in Bitterfeld-Wolfen, Germany. Its registered legal name is Kreissparkasse Anhalt-Bitterfeld. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is NOLADE21BTF and its Legal Entity Identifier (LEI) is 52990013RUF1YVQ45842.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-anhalt-bitterfeld.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21BTF"
+  "bic": "NOLADE21BTF",
+  "legalEntityIdentifier": "52990013RUF1YVQ45842"
 }

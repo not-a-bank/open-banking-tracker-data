@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Cassa Rurale FVG",
+  "description": "Cassa Rurale FVG is a private bank headquartered in Gorizia, Italy. Its registered legal name is CREDITO COOPERATIVO - CASSA RURALE ED ARTIGIANA DEL FRIULI VENEZIA GIULIA (ABBREVIATO CASSA RURALE FVG) - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1973 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2T96A and its Legal Entity Identifier (LEI) is 8156006E5A083C759043.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cassa_rurale_fvg_it.svg",
   "verified": false,
   "websiteUrl": "https://www.inbank.it/go/cms/99999.htm",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2T96A"
+  "bic": "CCRTIT2T96A",
+  "legalEntityIdentifier": "8156006E5A083C759043"
 }

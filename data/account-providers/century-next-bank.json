@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Century Next Bank",
+  "description": "Century Next Bank is a state-chartered savings bank headquartered in Ruston, Louisiana. FDIC records date its establishment to 1905. Its holding company is Century Next Financial Corp. It reported total assets of about $931 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #29700).",
   "legalName": "Century Next Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

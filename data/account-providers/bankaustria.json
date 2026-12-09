@@ -113,7 +113,8 @@
     "synci",
     "tink",
     "powens",
-    "yapily"
+    "yapily",
+    "yaxi"
   ],
   "collections": [],
   "apiAccess": "verifiedTpp",
@@ -122,10 +123,6 @@
     {
       "operatingSystem": "android",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.bankaustria.android.olb&hl=de"
-    },
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/at/app/bank-austria-mobilebanking/id452969591"
     },
     {
       "operatingSystem": "android",
@@ -137,7 +134,61 @@
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Bank_Austria",
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "worldline",
+      "name": "equensWorldline payments processing",
+      "websiteUrl": "https://worldline.com",
+      "category": "payments",
+      "sourceUrl": "https://www.unicreditgroup.eu/en/press-media/press-releases/2022/unicredit-prolunga-la-partnership-con-worldline-per-il-servizio-.html",
+      "sourceDate": "2022-04",
+      "note": "UniCredit Austria and Germany; SEPA, instant and high-value payment processing (contract signed 2020-02)."
+    },
+    {
+      "id": "worldline",
+      "name": "Worldline Open Banking TPP service",
+      "websiteUrl": "https://worldline.com",
+      "category": "api-management",
+      "sourceUrl": "https://www.unicreditgroup.eu/en/press-media/press-releases/2022/unicredit-prolunga-la-partnership-con-worldline-per-il-servizio-.html",
+      "sourceDate": "2022-04",
+      "note": "UniCredit group; AIS/PIS to other European banks via one API."
+    },
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.unicreditgroup.eu/en/press-media/press-releases/2025/may/unicredit-partners-with-google-cloud-to-accelerate-digital-trans.html",
+      "sourceDate": "2025-05",
+      "note": "UniCredit group, all 13 banks incl. Austria; 10-year MoU, cloud and AI platform."
+    },
+    {
+      "id": "ibm-accenture",
+      "name": "IBM Z (infrastructure JV with Accenture)",
+      "category": "core-banking",
+      "sourceUrl": "https://www.marketscreener.com/news/unicredit-accenture-and-ibm-collaborate-to-build-europe-s-next-generation-banking-platform-ce7f50d9db8df62d",
+      "sourceDate": "2026-08",
+      "note": "UniCredit group IT; Accenture takes majority of IBM JV running much of UniCredit infrastructure, IBM supplies IBM Z."
+    },
+    {
+      "id": "fiserv",
+      "name": "Fiserv / First Data Clover",
+      "websiteUrl": "https://www.fiserv.com",
+      "category": "payments",
+      "sourceUrl": "https://www.unicreditgroup.eu/en/press-media/press-releases/2026/july/2-500-new-customers--unicredit-bank-austria-significantly-streng.html",
+      "sourceDate": "2026-07",
+      "note": "UniCredit Bank Austria; existing Fiserv partnership, Clover terminals and TeleCash merchant migration."
+    },
+    {
+      "id": "allfunds",
+      "name": "Allfunds Tech Solutions",
+      "websiteUrl": "https://allfunds.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://allfunds.com/en/blog/2023/29/03/ATS-partnership-unicredit/",
+      "sourceDate": "2023-03",
+      "note": "UniCredit (Italy, Germany, Austria); multi-asset investment platform and client portals."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "debitAccountLicense": null,

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Dettenhausen eG",
+  "description": "Volksbank Dettenhausen eG is a universal bank headquartered in Dettenhausen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1892 as its creation date. Its SWIFT/BIC code is GENODES1DEH and its Legal Entity Identifier (LEI) is 391200GMTVGSRN2HEJ21.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-dettenhausen.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1DEH"
+  "bic": "GENODES1DEH",
+  "legalEntityIdentifier": "391200GMTVGSRN2HEJ21"
 }

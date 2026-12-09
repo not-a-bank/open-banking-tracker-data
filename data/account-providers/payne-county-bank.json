@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Payne County Bank",
+  "description": "Payne County Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Perkins, Oklahoma. FDIC records date its establishment to 1898. Its holding company is Employee Stock Ownership Plan EMP Payne County Bank. It reported total assets of about $314 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #12485).",
   "legalName": "Payne County Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

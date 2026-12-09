@@ -7,6 +7,7 @@
     "central"
   ],
   "name": "Central Bank Illinois",
+  "description": "Central Bank Illinois is a state-chartered commercial bank headquartered in Geneseo, Illinois. FDIC records date its establishment to 1907. Its holding company is Central Banc Inc. It reported total assets of about $1.5 billion and 12 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11670).",
   "legalName": "Central Bank Illinois",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

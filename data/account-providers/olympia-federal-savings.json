@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Olympia Federal Savings",
+  "description": "Olympia Federal Savings is a state-chartered savings institution headquartered in Olympia, Washington. FDIC records date its establishment to 1906. It reported total assets of about $1.0 billion and 9 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #28599).",
   "legalName": "Olympia Federal Savings",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

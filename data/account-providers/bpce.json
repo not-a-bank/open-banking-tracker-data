@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "BPCE",
+  "description": "BPCE is a financial institution headquartered in Paris 13, France. Its legal form is SA à directoire (s.a.i.). GLEIF lists 2006 as its creation date. Its SWIFT/BIC code is BPCEFRPPXXX and its Legal Entity Identifier (LEI) is 9695005MSX1OYEMGDF46.",
   "legalName": "BPCE",
   "verified": false,
   "status": "live",
@@ -28,5 +29,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BPCEFRPPXXX"
+  "bic": "BPCEFRPPXXX",
+  "legalEntityIdentifier": "9695005MSX1OYEMGDF46"
 }

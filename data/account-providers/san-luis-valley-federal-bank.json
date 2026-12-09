@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "San Luis Valley Federal Bank",
+  "description": "San Luis Valley Federal Bank is a state-chartered savings bank headquartered in Alamosa, Colorado. FDIC records date its establishment to 1899. Its holding company is Colorado Mutual Holding Co. It reported total assets of about $389 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #28208).",
   "legalName": "San Luis Valley Federal Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

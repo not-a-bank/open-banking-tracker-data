@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Gibsland Bank & Trust",
+  "description": "Gibsland Bank & Trust is a state-chartered commercial bank headquartered in Gibsland, Louisiana. FDIC records date its establishment to 1948. Its holding company is Gibsland Bancshares Inc. It reported total assets of about $631 million and 13 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #16689).",
   "legalName": "Gibsland Bank & Trust",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

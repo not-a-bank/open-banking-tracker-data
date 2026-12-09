@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Great Rivers Bank",
+  "description": "Great Rivers Bank is a state-chartered commercial bank headquartered in Barry, Illinois. FDIC records date its establishment to 1901. Its holding company is FNB Barry Bancorp Inc. It reported total assets of about $216 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #3762).",
   "legalName": "Great Rivers Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Susquehanna Valley FCU",
+  "description": "Susquehanna Valley FCU is a federally chartered credit union headquartered in Camp Hill, Pennsylvania. It was organized in 1967. It reported total assets of about $87 million, 5,619 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #18242).",
   "legalName": "Susquehanna Valley FCU",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

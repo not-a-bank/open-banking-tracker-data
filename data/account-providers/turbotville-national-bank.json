@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Turbotville National Bank",
+  "description": "Turbotville National Bank is a nationally chartered commercial bank headquartered in Turbotville, Pennsylvania. FDIC records date its establishment to 1910. Its holding company is Turbotville National Bancorp Inc. It reported total assets of about $248 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #7789).",
   "legalName": "Turbotville National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

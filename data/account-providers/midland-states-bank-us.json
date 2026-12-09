@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "MIDLAND STATES BANK",
+  "description": "Midland States Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Effingham, Illinois. FDIC records date its establishment to 1881. Its holding company is Midland States Bancorp Inc. It reported total assets of about $6.8 billion and 60 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1040).",
   "legalName": "MIDLAND STATES BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

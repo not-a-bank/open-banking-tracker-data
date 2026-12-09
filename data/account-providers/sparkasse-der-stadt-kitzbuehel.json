@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "SPARKASSE DER STADT KITZBUEHEL",
+  "description": "Sparkasse der Stadt Kitzbühel is a retail bank headquartered in Kitzbühel, Austria. Its legal form is Sparkasse. GLEIF lists 1979 as its creation date. Its ultimate parent company is ERSTE GROUP BANK AG. Its SWIFT/BIC code is SPKIAT2K and its Legal Entity Identifier (LEI) is 5299005F2A4SAXE4PE25.",
   "legalName": "SPARKASSE DER STADT KITZBUEHEL",
   "verified": false,
   "status": "live",
@@ -27,10 +28,12 @@
     "gocardless",
     "lunchflow",
     "synci",
+    "yaxi",
     "zenith"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "SPKIAT2K"
+  "bic": "SPKIAT2K",
+  "legalEntityIdentifier": "5299005F2A4SAXE4PE25"
 }

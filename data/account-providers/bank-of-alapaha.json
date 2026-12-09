@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank Of Alapaha",
+  "description": "Bank Of Alapaha is a state-chartered commercial bank headquartered in Alapaha, Georgia. FDIC records date its establishment to 1905. Its holding company is Alapaha Holding Co. It reported total assets of about $241 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #155).",
   "legalName": "Bank Of Alapaha",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

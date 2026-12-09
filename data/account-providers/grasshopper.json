@@ -8,6 +8,7 @@
     "commercial"
   ],
   "name": "Grasshopper Bank",
+  "description": "Grasshopper Bank is a nationally chartered commercial bank headquartered in New York, New York. FDIC records date its establishment to 2019. Its holding company is Grasshopper Bancorp Inc. It reported total assets of about $1.6 billion and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #59113).",
   "legalName": "Grasshopper Bancorp Inc.",
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -130,6 +131,7 @@
   "apiStandards": [],
   "apiStatusUrls": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

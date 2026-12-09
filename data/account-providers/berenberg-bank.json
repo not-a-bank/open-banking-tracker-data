@@ -4,7 +4,7 @@
     "account"
   ],
   "bankType": [
-    "merchant"
+    "private"
   ],
   "name": "Berenberg Bank",
   "description": "Joh. Berenberg, Gossler & Co. KG, commonly known as Berenberg Bank and also branded as simply Berenberg, is a Hamburg-based multinational full-service investment bank. It was founded by the Flemish-origined Berenberg family in 1590 and is the world's oldest merchant bank.",
@@ -90,6 +90,7 @@
     "gocardless",
     "lunchflow",
     "synci",
+    "yaxi",
     "zenith"
   ],
   "collections": [],
@@ -100,7 +101,44 @@
   "twitter": "berenberg1590",
   "bloomberg": null,
   "alumni": [],
-  "stack": [],
+  "stack": [
+    {
+      "id": "google-cloud",
+      "name": "Google Cloud (Vertex AI, Gemini Enterprise)",
+      "websiteUrl": "https://cloud.google.com",
+      "category": "cloud",
+      "sourceUrl": "https://www.berenberg.de/news/pressemeldung/ki-offensive-von-berenberg/",
+      "sourceDate": "2026-02",
+      "note": "Berenberg; strategic Google Cloud partnership since 2022, bank-wide Gemini Enterprise rollout."
+    },
+    {
+      "id": "backbase",
+      "name": "Backbase",
+      "websiteUrl": "https://www.backbase.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://www.backbase.com/press/berenberg-and-backbase-make-digital-portal-a-reality",
+      "sourceDate": "2020-02",
+      "note": "Berenberg Wealth Management; client web portal and iOS app."
+    },
+    {
+      "id": "kaizen",
+      "name": "Kaizen ReportShield",
+      "websiteUrl": "https://www.kaizenreporting.com",
+      "category": "data",
+      "sourceUrl": "https://www.kaizenreporting.com/berenberg-selects-kaizen-for-regulatory-reporting-assurance/",
+      "sourceDate": "2024-04",
+      "note": "Berenberg; MiFIR transaction reporting accuracy testing."
+    },
+    {
+      "id": "simcorp",
+      "name": "SimCorp Dimension",
+      "websiteUrl": "https://www.simcorp.com",
+      "category": "data",
+      "sourceUrl": "https://www.finextra.com/pressarticle/12731/berenberg-bank-deploys-simcorp-dimension-swedbank-rolls-out-imex-63",
+      "sourceDate": "2007-01",
+      "note": "Berenberg asset management investment platform. Very old source, current use not confirmed."
+    }
+  ],
   "thirdPartyBankingLicense": null,
   "debitCardLicense": null,
   "creditCardLicense": null,

@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Vermont State Bank",
+  "description": "Vermont State Bank is a state-chartered commercial bank headquartered in Vermont, Illinois. FDIC records date its establishment to 1947. It reported total assets of about $32 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #16585).",
   "legalName": "Vermont State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

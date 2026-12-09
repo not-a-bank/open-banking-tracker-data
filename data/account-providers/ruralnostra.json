@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Ruralnostra",
+  "description": "Ruralnostra is a retail bank headquartered in Betxí, Spain. Its registered legal name is RURALNOSTRA SOCIEDAD COOPERATIVA DE CREDITO VALENCIANA. Its legal form is Cooperativa de Credito. GLEIF lists 1943 as its creation date. Its SWIFT/BIC code is BCOEESMM138 and its Legal Entity Identifier (LEI) is 95980020140005310054.",
   "legalName": "Ruralnostra",
   "verified": false,
   "status": "live",
@@ -29,10 +30,12 @@
     "tink",
     "volt",
     "wealthreader",
+    "yaxi",
     "zenith"
   ],
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "BCOEESMM138"
+  "bic": "BCOEESMM138",
+  "legalEntityIdentifier": "95980020140005310054"
 }

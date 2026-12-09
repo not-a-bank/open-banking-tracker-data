@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "RiverBank",
+  "description": "RiverBank is a state-chartered commercial bank headquartered in Pocahontas, Arkansas. FDIC records date its establishment to 1974. Its holding company is Riverbank Bancshares Inc. It reported total assets of about $192 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #31711).",
   "legalName": "RiverBank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

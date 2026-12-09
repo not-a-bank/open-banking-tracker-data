@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "VR Bank Starnberg-Herrsching-Landsberg eG",
+  "description": "VR Bank Starnberg-Herrsching-Landsberg eG is a universal bank headquartered in Starnberg, Germany. Its registered legal name is VR Bank Starnberg-Zugspitze eG. Its legal form is Eingetragene Genossenschaft. GLEIF lists 2002 as its creation date. Its SWIFT/BIC code is GENODEF1STH and its Legal Entity Identifier (LEI) is 529900JXM2IQSPJHMK02.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vrsta.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -36,5 +37,6 @@
     "yaxi",
     "zenith"
   ],
-  "bic": "GENODEF1STH"
+  "bic": "GENODEF1STH",
+  "legalEntityIdentifier": "529900JXM2IQSPJHMK02"
 }

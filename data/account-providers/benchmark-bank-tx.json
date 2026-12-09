@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Benchmark Bank (TX)",
+  "description": "Benchmark Bank (TX) is a state-chartered commercial bank and Federal Reserve member headquartered in Plano, Texas. FDIC records date its establishment to 1964. Its holding company is Quinlan Bancshares Inc. It reported total assets of about $1.7 billion and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #19215).",
   "legalName": "Benchmark Bank (TX)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

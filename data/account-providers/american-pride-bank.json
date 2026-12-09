@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "American Pride Bank",
+  "description": "American Pride Bank is a state-chartered commercial bank headquartered in Macon, Georgia. FDIC records date its establishment to 2007. Its holding company is American Bancorp Inc. It reported total assets of about $1.2 billion and 8 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58584).",
   "legalName": "American Pride Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

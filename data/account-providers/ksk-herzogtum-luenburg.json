@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Herzogtum Lauenburg",
+  "description": "KSK Herzogtum Lauenburg is a universal bank headquartered in Mölln, Germany. Its registered legal name is Kreissparkasse Herzogtum Lauenburg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is NOLADE21RZB and its Legal Entity Identifier (LEI) is 529900C993QTFX14KV96.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.ksk-ratzeburg.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "NOLADE21RZB"
+  "bic": "NOLADE21RZB",
+  "legalEntityIdentifier": "529900C993QTFX14KV96"
 }

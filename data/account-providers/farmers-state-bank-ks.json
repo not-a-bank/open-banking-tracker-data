@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Farmers State Bank (KS)",
+  "description": "Farmers State Bank (KS) is a state-chartered commercial bank headquartered in Westmoreland, Kansas. FDIC records date its establishment to 1898. It reported total assets of about $250 million and 3 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15164).",
   "legalName": "Farmers State Bank (KS)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

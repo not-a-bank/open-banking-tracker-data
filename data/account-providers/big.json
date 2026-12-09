@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "BANCO DE INVESTIMENTO GLOBAL ESPANHA, SA",
+  "description": "BANCO DE INVESTIMENTO GLOBAL ESPANHA, SA is the Spain office of BANCO DE INVESTIMENTO GLOBAL S.A., which is headquartered in Lisboa, Portugal. Its SWIFT/BIC code is IGSEESMMXXX. The Legal Entity Identifier (LEI) of BANCO DE INVESTIMENTO GLOBAL S.A. is 213800L7WX45LP7FYJ46.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/big_oauth_client_pt.svg",
   "verified": false,
   "websiteUrl": "https://www.bancobig.es",
@@ -37,8 +38,8 @@
     "zenith"
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://sandbox.sibspayments.com/sibs/spg/v2/"
+    "status": "available"
   },
-  "bic": "IGSEESMMXXX"
+  "bic": "IGSEESMMXXX",
+  "legalEntityIdentifier": "213800L7WX45LP7FYJ46"
 }

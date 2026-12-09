@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Rogue Credit Union",
+  "description": "Rogue Credit Union is a state-chartered, federally insured credit union headquartered in Medford, Oregon. It was organized in 1956. It reported total assets of about $4.3 billion, 245,187 members and 36 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #68660).",
   "legalName": "Rogue Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

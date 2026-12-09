@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Crédit Agricole de Normandie",
+  "description": "Crédit Agricole de Normandie is a retail bank headquartered in Caen, France. Its registered legal name is CAISSE REG CREDIT AGRIC MUT NORMANDIE. Its legal form is Caisse de crédit agricole mutuel. GLEIF lists 2004 as its creation date. Its SWIFT/BIC code is AGRIFRPP866 and its Legal Entity Identifier (LEI) is SQEISV1ELQFV4EDRBN58.",
   "legalName": "Crédit Agricole de Normandie",
   "verified": false,
   "status": "live",
@@ -32,5 +33,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "AGRIFRPP866"
+  "bic": "AGRIFRPP866",
+  "legalEntityIdentifier": "SQEISV1ELQFV4EDRBN58"
 }

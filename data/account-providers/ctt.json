@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco CTT S.A",
+  "description": "Banco CTT S.A is a universal bank headquartered in Lisboa, Portugal. Its legal form is Sociedade Anónima. GLEIF lists 2015 as its creation date. Its ultimate parent company is CTT - CORREIOS DE PORTUGAL S.A. Its SWIFT/BIC code is CTTVPTPLXXX and its Legal Entity Identifier (LEI) is 5299008FEH4GQXGZNP50.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/pt/ctt_oauth_client_pt.svg",
   "verified": false,
   "websiteUrl": "https://www.bancoctt.pt",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.sibsapimarket.com",
+  "developerPortalUrl": "https://developer.sibsapimarket.com/",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -33,5 +34,6 @@
     "salt-edge",
     "wealthreader"
   ],
-  "bic": "CTTVPTPLXXX"
+  "bic": "CTTVPTPLXXX",
+  "legalEntityIdentifier": "5299008FEH4GQXGZNP50"
 }

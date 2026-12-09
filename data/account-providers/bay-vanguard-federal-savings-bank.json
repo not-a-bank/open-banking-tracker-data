@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bay-Vanguard Federal Savings Bank",
+  "description": "Bay-Vanguard Federal Savings Bank is part of BayVanguard Bank, a state-chartered commercial bank headquartered in Baltimore, Maryland. FDIC records date its establishment to 1873. Its holding company is BV Financial Inc. It reported total assets of about $869 million and 12 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #32527).",
   "legalName": "Bay-Vanguard Federal Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

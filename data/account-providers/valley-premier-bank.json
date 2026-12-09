@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Valley Premier Bank",
+  "description": "Valley Premier Bank is a state-chartered commercial bank headquartered in Hawley, Minnesota. FDIC records date its establishment to 1892. Its holding company is Valley Premier Bank Employee Stock Ownership Plan & Trust. It reported total assets of about $137 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11409).",
   "legalName": "Valley Premier Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Neumarkt i.d.OPf.-Parsberg",
+  "description": "SPK Neumarkt i.d.OPf.-Parsberg is a universal bank headquartered in Neumarkt in der Oberpfalz, Germany. Its registered legal name is Sparkasse Neumarkt i.d. OPf. - Parsberg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is BYLADEM1NMA and its Legal Entity Identifier (LEI) is 529900C09PDSUJ27W947.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-neumarkt.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "BYLADEM1NMA"
+  "bic": "BYLADEM1NMA",
+  "legalEntityIdentifier": "529900C09PDSUJ27W947"
 }

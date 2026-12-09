@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sparkasse Uckermark",
+  "description": "Sparkasse Uckermark is a retail bank headquartered in Prenzlau, Germany. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1999 as its creation date. Its SWIFT/BIC code is WELADED1UMP and its Legal Entity Identifier (LEI) is 529900O69726X9LT9896.",
   "legalName": "Sparkasse Uckermark",
   "verified": false,
   "status": "live",
@@ -35,5 +36,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "WELADED1UMP"
+  "bic": "WELADED1UMP",
+  "legalEntityIdentifier": "529900O69726X9LT9896"
 }

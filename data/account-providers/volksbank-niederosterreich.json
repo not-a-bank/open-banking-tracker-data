@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Niederosterreich",
+  "description": "Volksbank Niederosterreich is a universal bank headquartered in St. Pölten, Austria. Its registered legal name is Volksbank Niederösterreich AG. Its legal form is Aktiengesellschaft. GLEIF lists 1991 as its creation date. Its SWIFT/BIC code is VBOEATWWNOM and its Legal Entity Identifier (LEI) is 529900TJVZO6PPBYKU80.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/volksbank_at.svg",
   "verified": true,
   "websiteUrl": "https://www.vbnoe.at",
@@ -34,5 +35,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "VBOEATWWNOM"
+  "bic": "VBOEATWWNOM",
+  "legalEntityIdentifier": "529900TJVZO6PPBYKU80"
 }

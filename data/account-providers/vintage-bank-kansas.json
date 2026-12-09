@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Vintage Bank Kansas",
+  "description": "Vintage Bank Kansas is a state-chartered commercial bank headquartered in Leon, Kansas. FDIC records date its establishment to 1902. Its holding company is Vintage Bancorp Inc. It reported total assets of about $281 million and 12 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #17927).",
   "legalName": "Vintage Bank Kansas",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

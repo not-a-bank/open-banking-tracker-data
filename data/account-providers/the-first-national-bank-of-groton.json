@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The First National Bank of Groton",
+  "description": "The First National Bank of Groton is a nationally chartered commercial bank headquartered in Groton, New York. FDIC records date its establishment to 1865. It reported total assets of about $204 million and 2 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #7085).",
   "legalName": "The First National Bank of Groton",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

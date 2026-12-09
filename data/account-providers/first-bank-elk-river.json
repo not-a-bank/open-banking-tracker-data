@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Bank Elk River",
+  "description": "First Bank Elk River is a state-chartered commercial bank headquartered in Elk River, Minnesota. FDIC records date its establishment to 1907. Its holding company is First National Financial Services Inc. It reported total assets of about $356 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #5136).",
   "legalName": "First Bank Elk River",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

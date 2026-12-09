@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Banco Marchigiano Credito Cooperativo SimplyBank",
+  "description": "Banco Marchigiano Credito Cooperativo SimplyBank is a universal bank headquartered in Civitanova Marche, Italy. Its registered legal name is BANCO MARCHIGIANO CREDITO COOPERATIVO. Its legal form is Società Cooperativa. GLEIF lists 1898 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2TCIV and its Legal Entity Identifier (LEI) is 213800AGKVL18YKQSV51.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/banco_marchigiano_credito_cooperativo_it.svg",
   "verified": false,
   "websiteUrl": "https://www.bancomarchigiano.it",
@@ -34,5 +35,6 @@
     "salt-edge",
     "zenith"
   ],
-  "bic": "CCRTIT2TCIV"
+  "bic": "CCRTIT2TCIV",
+  "legalEntityIdentifier": "213800AGKVL18YKQSV51"
 }

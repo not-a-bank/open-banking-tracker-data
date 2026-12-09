@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "SPK Wolfach",
+  "description": "SPK Wolfach is a universal bank headquartered in Wolfach, Germany. Its registered legal name is Sparkasse Wolfach. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1996 as its creation date. Its SWIFT/BIC code is SOLADES1WOF and its Legal Entity Identifier (LEI) is 529900TKRAC1FVTIP419.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/spk_aschaffenburg_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-wolfach.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1WOF"
+  "bic": "SOLADES1WOF",
+  "legalEntityIdentifier": "529900TKRAC1FVTIP419"
 }

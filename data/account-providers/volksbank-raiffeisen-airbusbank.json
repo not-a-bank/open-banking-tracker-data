@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Airbus Bank GmbH",
+  "description": "Airbus Bank GmbH is a universal bank headquartered in München, Germany. Its legal form is Gesellschaft mit beschränkter Haftung. GLEIF lists 2014 as its creation date. Its ultimate parent company is AIRBUS SE (Netherlands). Its SWIFT/BIC code is AGBMDEMMXXX and its Legal Entity Identifier (LEI) is 529900E1WHT64CB20277.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://banking.airbusbank.com",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "AGBMDEMMXXX"
+  "bic": "AGBMDEMMXXX",
+  "legalEntityIdentifier": "529900E1WHT64CB20277"
 }

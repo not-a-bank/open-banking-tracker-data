@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Farm Bureau Family Credit Union",
+  "description": "Farm Bureau Family Credit Union is a state-chartered, federally insured credit union headquartered in Lansing, Michigan. It was organized in 1934. It reported total assets of about $27 million, 2,501 members and 1 branch as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #62330).",
   "legalName": "Farm Bureau Family Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

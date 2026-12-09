@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Fulton Savings Bank",
+  "description": "Fulton Savings Bank is a state-chartered savings institution headquartered in Fulton, New York. FDIC records date its establishment to 1871. It reported total assets of about $486 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15966).",
   "legalName": "Fulton Savings Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

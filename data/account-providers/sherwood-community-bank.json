@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Sherwood Community Bank",
+  "description": "Sherwood Community Bank is a state-chartered commercial bank headquartered in Creighton, Missouri. FDIC records date its establishment to 1902. It reported total assets of about $77 million and 4 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1612).",
   "legalName": "Sherwood Community Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

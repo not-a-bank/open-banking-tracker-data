@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "The State Bank Group",
+  "description": "The State Bank Group is part of First Secure State Bank, a state-chartered commercial bank headquartered in Wonder Lake, Illinois. FDIC records date its establishment to 1979. Its holding company is First Secure Bank Group Inc. It reported total assets of about $286 million and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #22971).",
   "legalName": "The State Bank Group",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

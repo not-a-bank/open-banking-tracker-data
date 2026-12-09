@@ -7,6 +7,7 @@
     "credit-union"
   ],
   "name": "Omni Community Credit Union",
+  "description": "Omni Community Credit Union is a state-chartered, federally insured credit union headquartered in Battle Creek, Michigan. It was organized in 1952. It reported total assets of about $662 million, 47,039 members and 12 branches as of June 2026, according to NCUA call report data. Deposits are insured by the NCUA (charter #60105).",
   "legalName": "Omni Community Credit Union",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

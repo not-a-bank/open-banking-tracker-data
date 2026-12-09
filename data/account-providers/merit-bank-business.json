@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Merit Bank - Business",
+  "description": "Merit Bank is a state-chartered commercial bank headquartered in Huntsville, Alabama. FDIC records date its establishment to 1935. Its holding company is Merit Holdings LLC. It reported total assets of about $606 million and 1 domestic office as of September 2026. Deposits are insured by the FDIC (certificate #15270).",
   "legalName": "Merit Bank - Business",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

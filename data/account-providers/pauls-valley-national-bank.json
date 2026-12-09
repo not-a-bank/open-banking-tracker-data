@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Pauls Valley National Bank",
+  "description": "Pauls Valley National Bank is a nationally chartered commercial bank headquartered in Pauls Valley, Oklahoma. FDIC records date its establishment to 1905. Its holding company is Pauls Valley Bancorp Inc. It reported total assets of about $350 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #4173).",
   "legalName": "Pauls Valley National Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

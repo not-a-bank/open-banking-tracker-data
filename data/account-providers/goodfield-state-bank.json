@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Goodfield State Bank",
+  "description": "Goodfield State Bank is a state-chartered commercial bank headquartered in Goodfield, Illinois. FDIC records date its establishment to 1920. Its holding company is Goodfield Financial Corp. It reported total assets of about $292 million and 6 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #11699).",
   "legalName": "Goodfield State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

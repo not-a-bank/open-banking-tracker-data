@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Wellworth Bank",
+  "description": "Wellworth Bank is a state-chartered commercial bank headquartered in Lafayette, Tennessee. FDIC records date its establishment to 1909. Its holding company is Citizens Bancorp Investment Inc. It reported total assets of about $1.8 billion and 20 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #1711).",
   "legalName": "Wellworth Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

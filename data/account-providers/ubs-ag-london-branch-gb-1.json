@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "UBS AG LONDON BRANCH",
+  "description": "UBS AG LONDON BRANCH is the United Kingdom office of UBS AG, which is headquartered in Zurich, Switzerland. Its SWIFT/BIC code is UBSWGB55XXX. The Legal Entity Identifier (LEI) of UBS AG is BFM8T61CT2L1QCEMIK50.",
   "legalName": "UBS AG LONDON BRANCH",
   "verified": false,
   "status": "live",
@@ -26,5 +27,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "bic": "UBSWGB55XXX"
+  "bic": "UBSWGB55XXX",
+  "legalEntityIdentifier": "BFM8T61CT2L1QCEMIK50"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Bernhauser Bank eG",
+  "description": "Bernhauser Bank eG is a universal bank headquartered in Filderstadt, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1908 as its creation date. Its SWIFT/BIC code is GENODES1BBF and its Legal Entity Identifier (LEI) is 529900GCY25B7SPR3560.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.bernhauser-bank.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1BBF"
+  "bic": "GENODES1BBF",
+  "legalEntityIdentifier": "529900GCY25B7SPR3560"
 }

@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "CR Val di Sole",
+  "description": "CR Val di Sole is a private bank headquartered in Male', Italy. Its registered legal name is CASSA RURALE VAL DI SOLE - BANCA DI CREDITO COOPERATIVO - SOCIETA' COOPERATIVA. Its legal form is Società Cooperativa. GLEIF lists 1989 as its creation date. Its ultimate parent company is CASSA CENTRALE BANCA - CREDITO COOPERATIVO ITALIANO S.P.A., O IN FORMA ABBREVIATA CASSA CENTRALE. Its SWIFT/BIC code is CCRTIT2T43A and its Legal Entity Identifier (LEI) is 549300JXVNVNY1YSBO15.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/it/cr_bologna_it.svg",
   "verified": false,
   "websiteUrl": "https://www.cr-valdisole.it",
@@ -33,5 +34,6 @@
     "banksync",
     "salt-edge"
   ],
-  "bic": "CCRTIT2T43A"
+  "bic": "CCRTIT2T43A",
+  "legalEntityIdentifier": "549300JXVNVNY1YSBO15"
 }

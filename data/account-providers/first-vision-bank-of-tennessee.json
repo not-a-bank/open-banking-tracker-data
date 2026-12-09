@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "First Vision Bank of Tennessee",
+  "description": "First Vision Bank of Tennessee is a state-chartered commercial bank and Federal Reserve member headquartered in Tullahoma, Tennessee. FDIC records date its establishment to 2005. Its holding company is First Vision Financial Inc. It reported total assets of about $425 million and 5 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #58201).",
   "legalName": "First Vision Bank of Tennessee",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

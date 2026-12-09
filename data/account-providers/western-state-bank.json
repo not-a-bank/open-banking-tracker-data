@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Western State Bank",
+  "description": "Western State Bank is a state-chartered commercial bank headquartered in Devils Lake, North Dakota. FDIC records date its establishment to 1902. Its holding company is Western ST Agency Employee Stock Ownership Plan & Trust. It reported total assets of about $2.5 billion and 10 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #9123).",
   "legalName": "Western State Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

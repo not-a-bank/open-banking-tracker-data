@@ -8,6 +8,7 @@
     "corporate"
   ],
   "name": "BANK OF SCOTLAND",
+  "description": "BANK OF SCOTLAND is a retail bank headquartered in Edinburgh, the United Kingdom. Its registered legal name is BANK OF SCOTLAND PLC. Its legal form is Public Limited Company. GLEIF lists 2007 as its creation date. Its ultimate parent company is LLOYDS BANKING GROUP PLC. Its SWIFT/BIC code is BOFSGB22XXX and its Legal Entity Identifier (LEI) is OQ3T05P7YR8P5YJEVI93.",
   "legalName": "BANK OF SCOTLAND",
   "verified": false,
   "status": "live",
@@ -34,7 +35,7 @@
       "status": "inProgress"
     }
   ],
-  "developerPortalUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2",
+  "developerPortalUrl": "https://developer.lloydsbanking.com/",
   "apiStandards": [],
   "apiProducts": [
     {
@@ -45,7 +46,7 @@
       ],
       "description": "Gets a list of all Branch objects.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-branches-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -57,7 +58,7 @@
       ],
       "description": "Gets a list of all Personal Current Account objects.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-personal-current-accounts-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -69,7 +70,7 @@
         "locators"
       ],
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-atms-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -81,7 +82,7 @@
       ],
       "description": "Gets a list of all Branch Current Account objects.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-business-current-accounts-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -93,7 +94,7 @@
         "loans"
       ],
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-unsecured-sme-loans-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -105,7 +106,7 @@
         "accounts"
       ],
       "documentationUrl": null,
-      "apiReferenceUrl": "https://developer.bankofscotland.co.uk/opendata-v2.2#get-commercial-credit-cards-2.2",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     }
@@ -117,7 +118,7 @@
     "equensworldline",
     "finexer",
     "fintecture",
-    "friendlyscore",
+    "planky",
     "klarna",
     "moneyhub-enterprise",
     "nordigen",
@@ -134,11 +135,11 @@
       "shareholderName": "Lloyds Banking Group",
       "shareholderIconUrl": "https://res.cloudinary.com/banq/image/upload/v1552296073/radar/icons/Lloyds_Banking_Group.jpg",
       "providerId": "lloyds",
-      "percentage": 100,
-      "sourceUrl": "https://www.lloydsbankinggroup.com/Our-Group/our-heritage/our-history/bank-of-scotland/bank-of-scotland/"
+      "percentage": 100
     }
   ],
   "stateOwned": false,
   "stockSymbol": "LON:LLOY",
-  "bic": "BOFSGB22XXX"
+  "bic": "BOFSGB22XXX",
+  "legalEntityIdentifier": "OQ3T05P7YR8P5YJEVI93"
 }

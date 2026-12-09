@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank Nagelmackers",
+  "description": "Bank Nagelmackers is a retail bank headquartered in Brussel, Belgium. Its registered legal name is BANQUE NAGELMACKERS. Its legal form is Naamloze vennootschap. GLEIF lists 1966 as its creation date. Its ultimate parent company is BPCE (France). Its SWIFT/BIC code is BNAGBEBBXXX and its Legal Entity Identifier (LEI) is 549300F0CVELHBU9A156.",
   "legalName": "Bank Nagelmackers nv",
   "ipoStatus": "private",
   "stockSymbol": null,
@@ -30,7 +31,8 @@
   "compliance": [
     {
       "regulation": "PSD2",
-      "status": "inProgress"
+      "status": "ready",
+      "sourceUrl": "https://openbankingdevportal.nagelmackers.be/"
     }
   ],
   "sandbox": {
@@ -62,7 +64,7 @@
         "accounts"
       ],
       "description": ".",
-      "documentationUrl": "https://openbankingdevportal.nagelmackers.be/psd2-ais/apis",
+      "documentationUrl": null,
       "apiReferenceUrl": "",
       "premium": false,
       "stage": "live",
@@ -75,7 +77,7 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://openbankingdevportal.nagelmackers.be/psd2-pis/apis",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
@@ -88,7 +90,7 @@
       "categories": [
         "auth"
       ],
-      "documentationUrl": "https://openbankingdevportal.nagelmackers.be/psd2-oauth2-apis/apis",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
@@ -101,14 +103,16 @@
       "categories": [
         "funds"
       ],
-      "documentationUrl": "https://openbankingdevportal.nagelmackers.be/psd2-fcs/apis",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": false,
       "stage": "live",
       "specifications": "BERLIN1.3"
     }
   ],
-  "apiStandards": [],
+  "apiStandards": [
+    "BERLIN"
+  ],
   "webApplication": true,
   "mobileApps": [],
   "investorRelationsUrl": "https://www.nagelmackers.be/fr/donnees-entreprise-et-structure/donnees-de-l-entreprise",
@@ -125,5 +129,35 @@
   "github": null,
   "fca": "001b000000MfLYpAAN",
   "articles": [],
-  "bic": "BNAGBEBBXXX"
+  "bic": "BNAGBEBBXXX",
+  "legalEntityIdentifier": "549300F0CVELHBU9A156",
+  "stack": [
+    {
+      "id": "objectway",
+      "name": "Objectway Suite",
+      "websiteUrl": "https://objectway.com",
+      "category": "digital-banking",
+      "sourceUrl": "https://objectway.com/nagelmackers-partners-with-objectway-to-implement-new-private-client-offering/",
+      "sourceDate": "2023-01",
+      "note": "Private client wealth platform on private cloud, replacing legacy systems."
+    },
+    {
+      "id": "groupe-bpce",
+      "name": "BPCE Payment Services",
+      "websiteUrl": "https://www.groupebpce.com",
+      "category": "payments",
+      "sourceUrl": "https://fr.linkedin.com/posts/nagelmackers_une-%C3%A9tape-majeure-pour-nagelmackers-rendue-activity-7510259222081794048-Dd2y",
+      "sourceDate": "2026-09",
+      "note": "Nagelmackers (BPCE-owned since 2025) moved its SWIFT flows to BPCE Payment Services; further phases in 2027."
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft 365",
+      "websiteUrl": "https://www.microsoft.com",
+      "category": "cloud",
+      "sourceUrl": "https://be.insight.com/en_BE/content-and-resources/2024/case-studies/Nagelmackers-case-study.html",
+      "sourceDate": "2024-02",
+      "note": "Move to Microsoft online services and Teams, via integrator Insight."
+    }
+  ]
 }

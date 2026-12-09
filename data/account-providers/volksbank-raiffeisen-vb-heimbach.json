@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Heimbach eG",
+  "description": "Volksbank Heimbach eG is a universal bank headquartered in Heimbach, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1978 as its creation date. Its SWIFT/BIC code is GENODED1HMB and its Legal Entity Identifier (LEI) is 529900BVQ5YZ4U2VLU24.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.vb-heimbach.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODED1HMB"
+  "bic": "GENODED1HMB",
+  "legalEntityIdentifier": "529900BVQ5YZ4U2VLU24"
 }

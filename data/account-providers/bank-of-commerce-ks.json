@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "Bank of Commerce (KS)",
+  "description": "Bank of Commerce (KS) is a state-chartered commercial bank and Federal Reserve member headquartered in Chanute, Kansas. FDIC records date its establishment to 1985. Its holding company is Southeast Bancshares Inc. It reported total assets of about $480 million and 15 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #26217).",
   "legalName": "Bank of Commerce (KS)",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

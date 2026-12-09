@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "Volksbank Münsingen eG",
+  "description": "Volksbank Münsingen eG is a universal bank headquartered in Münsingen, Germany. Its legal form is Eingetragene Genossenschaft. GLEIF lists 1898 as its creation date. Its SWIFT/BIC code is GENODES1MUN and its Legal Entity Identifier (LEI) is 529900T35VSXHR9Q1Q56.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/volksbank_de.svg",
   "verified": false,
   "websiteUrl": "https://www.volksbank-muensingen.de",
@@ -23,7 +24,7 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "ownership": [],
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "GENODES1MUN"
+  "bic": "GENODES1MUN",
+  "legalEntityIdentifier": "529900T35VSXHR9Q1Q56"
 }

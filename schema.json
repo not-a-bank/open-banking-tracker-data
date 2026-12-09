@@ -113,7 +113,7 @@
       "description": "Name of the provider",
       "examples": ["ABN Amro"]
     },
-    "desription": {
+    "description": {
       "title": "Description",
       "type": "string",
       "description": "Description of the provider",
@@ -334,7 +334,8 @@
                   "PSD2",
                   "OB",
                   "GDPR",
-                  "CDR"
+                  "CDR",
+                  "CFPB1033"
                 ]
               },
               "status": { 
@@ -455,6 +456,8 @@
               "budget-insight",
               "catego",
               "celcoin",
+              "chirp",
+              "decisionlogic",
               "emisso-connect",
               "enablebanking",
               "enfuce",
@@ -468,9 +471,9 @@
               "fiskil",
               "flinks",
               "floid-io",
-              "friendlyscore",
               "gocardless",
               "ibanity",
+              "inverite",
               "klarna",
               "klavi",
               "leantech",
@@ -485,13 +488,16 @@
               "open-banking-io",
               "openwrks",
               "plaid",
+              "planky",
               "pluggy",
               "powens",
               "redbark",
+              "rightfoot",
               "sahl",
               "salt-edge",
               "six-group-b-link",
               "snaptrade",
+              "sophtron",
               "spiir",
               "synci",
               "tarabutgateway",

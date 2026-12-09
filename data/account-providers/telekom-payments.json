@@ -1,0 +1,31 @@
+{
+  "id": "telekom-payments",
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "retail"
+  ],
+  "name": "Telekom Payments",
+  "legalName": null,
+  "verified": false,
+  "status": "live",
+  "icon": null,
+  "websiteUrl": null,
+  "countryHQ": "GR",
+  "countries": [
+    "GR"
+  ],
+  "webApplication": true,
+  "mobileApps": [],
+  "compliance": [],
+  "developerPortalUrl": null,
+  "apiStandards": [],
+  "apiProducts": [],
+  "apiAggregators": [
+    "yaxi"
+  ],
+  "ownership": [],
+  "stateOwned": false,
+  "stockSymbol": null
+}

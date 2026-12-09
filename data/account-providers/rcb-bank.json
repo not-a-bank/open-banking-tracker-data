@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "RCB Bank",
+  "description": "RCB Bank is a state-chartered commercial bank and Federal Reserve member headquartered in Claremore, Oklahoma. FDIC records date its establishment to 1936. Its holding company is RCB Holding Co. Inc. It reported total assets of about $3.9 billion and 62 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #15399).",
   "legalName": "RCB Bank",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

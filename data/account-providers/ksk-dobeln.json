@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Döbeln",
+  "description": "KSK Döbeln is a universal bank headquartered in Döbeln, Germany. Its registered legal name is Kreissparkasse Döbeln. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 2000 as its creation date. Its SWIFT/BIC code is SOLADES1DLN and its Legal Entity Identifier (LEI) is 529900FLLALM2RHDWW17.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.sparkasse-doebeln.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1DLN"
+  "bic": "SOLADES1DLN",
+  "legalEntityIdentifier": "529900FLLALM2RHDWW17"
 }

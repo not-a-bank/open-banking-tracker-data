@@ -7,6 +7,7 @@
     "retail"
   ],
   "name": "MERIDIAN BANK",
+  "description": "Meridian Bank is a state-chartered commercial bank headquartered in Wayne, Pennsylvania. FDIC records date its establishment to 2004. Its holding company is Meridian Corp. It reported total assets of about $2.6 billion and 7 domestic offices as of September 2026. Deposits are insured by the FDIC (certificate #57777).",
   "legalName": "MERIDIAN BANK",
   "verified": false,
   "status": "live",
@@ -23,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

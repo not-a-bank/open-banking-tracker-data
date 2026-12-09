@@ -8,6 +8,7 @@
   ],
   "status": "live",
   "name": "KSK Ravensburg",
+  "description": "KSK Ravensburg is a universal bank headquartered in Ravensburg, Germany. Its registered legal name is Kreissparkasse Ravensburg. Its legal form is Anstalt des öffentlichen Rechts. GLEIF lists 1821 as its creation date. Its SWIFT/BIC code is SOLADES1RVB and its Legal Entity Identifier (LEI) is 5299002GZMVW234JRW43.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/de/ksk_de.svg",
   "verified": false,
   "websiteUrl": "https://www.kreissparkasse-ravensburg.de",
@@ -35,5 +36,6 @@
     "salt-edge",
     "yaxi"
   ],
-  "bic": "SOLADES1RVB"
+  "bic": "SOLADES1RVB",
+  "legalEntityIdentifier": "5299002GZMVW234JRW43"
 }
