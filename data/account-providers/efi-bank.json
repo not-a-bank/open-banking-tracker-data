@@ -16,7 +16,7 @@
   "webApplication": true,
   "mobileApps": [],
   "compliance": [],
-  "developerPortalUrl": null,
+  "developerPortalUrl": "https://dev.efipay.com.br/",
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
@@ -29,5 +29,27 @@
   "bankType": [
     "retail"
   ],
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/ef-bank"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/ef-bank",
+  "mcpServer": {
+    "type": "local",
+    "transport": "stdio",
+    "repositoryUrl": "https://github.com/efipay/mcp-server-efi",
+    "npmPackage": "mcp-server-efi",
+    "authType": "oauth",
+    "documentationUrl": "https://dev.efipay.com.br/en/docs/modulos/mcp/",
+    "programStatus": "live",
+    "accessLevel": "read-write",
+    "launchDate": "2025-07-21",
+    "capabilities": [
+      "payments",
+      "pix-charges",
+      "refunds",
+      "webhooks",
+      "account-data"
+    ],
+    "supportedModels": [
+      "Claude",
+      "VS Code"
+    ]
+  }
 }
