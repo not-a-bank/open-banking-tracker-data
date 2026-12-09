@@ -1,0 +1,19 @@
+data/account-providers/alliance-capital.json
+  s_b5499d704f9d85::t_012856f4bc570d 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "92ddcf9e7d1075218eb785cd50b5fc836a6423aa",
+  "prompts": {},
+  "sessions": {
+    "s_b5499d704f9d85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6228ba1d-9c5f-43b6-8300-b0ca425d7902",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
