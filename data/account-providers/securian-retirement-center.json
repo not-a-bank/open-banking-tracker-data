@@ -7,7 +7,7 @@
   "name": "Securian Retirement Center",
   "legalName": "Securian Retirement Center",
   "verified": false,
-  "status": "live",
+  "status": "discontinued",
   "icon": "https://icons.duckduckgo.com/ip3/web2.securianretirementcenter.com.ico",
   "websiteUrl": "https://web2.securianretirementcenter.com/secured/PIN.asp",
   "countryHQ": "US",
@@ -21,6 +21,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

@@ -1,7 +1,11 @@
 {
   "id": "boost-bank",
-  "type": ["account"],
-  "bankType": ["challenger"],
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "challenger"
+  ],
   "status": "live",
   "name": "Boost Bank",
   "legalName": "Boost Bank Berhad",
@@ -12,7 +16,9 @@
   "ownership": [],
   "stateOwned": false,
   "countryHQ": "MY",
-  "countries": ["MY"],
+  "countries": [
+    "MY"
+  ],
   "compliance": [],
   "sandbox": {
     "status": "unavailable"
@@ -26,10 +32,6 @@
     {
       "operatingSystem": "ios",
       "storeUrl": "https://apps.apple.com/my/app/boost-bank/id6446249758"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=my.boostbank.app"
     }
   ],
   "stockSymbol": null,

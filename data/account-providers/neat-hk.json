@@ -12,7 +12,7 @@
   "ipoStatus": "private",
   "stockSymbol": null,
   "verified": false,
-  "status": "live",
+  "status": "discontinued",
   "icon": "https://res.cloudinary.com/apideck/image/upload/v1586618086/radar/icons/neat-hk.jpg",
   "websiteUrl": "https://neatcommerce.com",
   "ownership": [],
@@ -32,16 +32,7 @@
   "apiAggregators": [],
   "collections": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/hk/app/neat-app/id1164004921?l=en"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=hk.neat"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "twitter": "neat_app",
   "bloomberg": null,

@@ -37,7 +37,7 @@
     "status": "available",
     "sourceUrl": "https://xs2a-developer.comdirect.de/"
   },
-  "developerPortalUrl": "https://www.comdirect.de/wertpapierhandel/wertpapierhandel.html",
+  "developerPortalUrl": "https://xs2a-developer.comdirect.de/",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
@@ -53,8 +53,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://xs2a-developer.comdirect.de/psd2-ais-v5/apis",
-      "apiReferenceUrl": "https://xs2a-developer.comdirect.de/psd2-ais-v5/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -65,8 +65,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://xs2a-developer.comdirect.de/psd2-pis-v5/apis",
-      "apiReferenceUrl": "https://xs2a-developer.comdirect.de/psd2-pis-v5/apis",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -77,8 +77,8 @@
         "funds"
       ],
       "description": "",
-      "documentationUrl": "https://xs2a-developer.comdirect.de/psd2-fcs-v5/apis",
-      "apiReferenceUrl": "https://xs2a-developer.comdirect.de/psd2-fcs-v5/apis/post/berlingroup/v1/funds-confirmations",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }

@@ -12,7 +12,7 @@
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.netit.financial-net.com.ico",
-  "websiteUrl": "https://www.netit.financial-net.com/ascu/cgi-bin/ebs",
+  "websiteUrl": "https://artesiacu.org/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -24,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

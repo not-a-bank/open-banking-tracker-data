@@ -10,7 +10,7 @@
   "legalName": "AS \"PrivatBank\"",
   "verified": false,
   "icon": "https://ucarecdn.com/e36d10c1-4fff-4cb0-ad25-c2cddeef386e/-/preview/170x170/-/crop/180x180/center/LV50003086271.png",
-  "websiteUrl": "https://www.privatbank.lv/",
+  "websiteUrl": "https://bluorbank.lv/en",
   "ownership": [],
   "stateOwned": false,
   "countryHQ": "LV",
@@ -27,7 +27,7 @@
     "status": "available",
     "sourceUrl": null
   },
-  "developerPortalUrl": "https://open.privatbank.lv/",
+  "developerPortalUrl": null,
   "apiStandards": [],
   "apiProducts": [
     {
@@ -72,5 +72,6 @@
   ],
   "webApplication": true,
   "mobileApps": [],
-  "stockSymbol": null
+  "stockSymbol": null,
+  "status": "discontinued"
 }

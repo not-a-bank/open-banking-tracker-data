@@ -1,7 +1,11 @@
 {
   "id": "akbank",
-  "type": ["account"],
-  "bankType": ["universal"],
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "universal"
+  ],
   "name": "Akbank",
   "legalName": "Akbank T.A.Ş.",
   "ipoStatus": "public",
@@ -9,7 +13,7 @@
   "icon": "https://res.cloudinary.com/banq/image/upload/v1552296069/radar/icons/Akbank.jpg",
   "websiteUrl": "https://www.akbank.com/tr-tr/sayfalar/default.aspx",
   "ownership": [
-    { 
+    {
       "shareholderName": "Hacı Ömer Sabancı Holding A.Ş.",
       "shareholderIconUrl": "https://res.cloudinary.com/banq/image/upload/v1552906629/radar/icons/Hac%C4%B1_%C3%96mer_Sabanc%C4%B1_Holding_A.%C5%9E..jpg",
       "providerId": "Haci-Omer",
@@ -19,7 +23,9 @@
   ],
   "stateOwned": true,
   "countryHQ": "TR",
-  "countries": ["TR"],
+  "countries": [
+    "TR"
+  ],
   "compliance": [],
   "sandbox": {
     "status": "available",
@@ -30,90 +36,108 @@
     {
       "label": "Credit Card Application",
       "type": "cards",
-      "categories": ["cards"],
+      "categories": [
+        "cards"
+      ],
       "description": "This API allows you to apply for Akbank credit card.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://apiportal.akbank.com/documentation/CreditCardApplicationService",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
     {
       "label": "Credit Interest Rates",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "Credit Interest Rates API allows you to get current interest rates.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://apiportal.akbank.com/documentation/creditInterestRatesMock",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
     {
       "label": "Credit Payment Plan",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "This API allows you to get credit payment plan.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://apiportal.akbank.com/documentation/creditPaymentPlanMock",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
     {
       "label": "Credit Application",
       "type": "other",
-      "categories": ["loans"],
+      "categories": [
+        "loans"
+      ],
       "description": "This API allows you to apply Akbank credit.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://apiportal.akbank.com/documentation/CreditApplicationService",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
     {
       "label": "Exchange Rates",
       "type": "other",
-      "categories": ["fx"],
+      "categories": [
+        "fx"
+      ],
       "description": "Exchange Rates API allows you to get current and historical exchange rates.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://apiportal.akbank.com/documentation/exchangeRatesMock",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
     {
       "label": "Find ATM",
       "type": "atmLocator",
-      "categories": ["locators"],
+      "categories": [
+        "locators"
+      ],
       "description": "This API allows you to find ATMs in the specified search area.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://apiportal.akbank.com/documentation/findAtmMock",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
     {
       "label": "Find Branch",
       "type": "branchLocator",
-      "categories": ["locators"],
+      "categories": [
+        "locators"
+      ],
       "description": "This API allows you to find nearest branches in the specified search area.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://apiportal.akbank.com/documentation/findBranchMock",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
     {
       "label": "Fund Prices",
       "type": "other",
-      "categories": ["products"],
+      "categories": [
+        "products"
+      ],
       "description": "Fund Prices API allows you to get current fund values.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://apiportal.akbank.com/documentation/fundPricesMock",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
     {
       "label": "Stock Values",
       "type": "other",
-      "categories": ["products"],
+      "categories": [
+        "products"
+      ],
       "description": "Stock Values API allows you to get current stock values...",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://apiportal.akbank.com/documentation/stockValuesMock",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }
@@ -131,7 +155,7 @@
     }
   ],
   "stockSymbol": "IST:AKBNK",
-  "investorRelationsUrl": "https://www.akbank.com/en-us/investor-relations/Pages/default.aspx",
+  "investorRelationsUrl": null,
   "financialReports": [
     {
       "label": "Q4 2018",

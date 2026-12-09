@@ -36,14 +36,13 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html"
+    "status": "available"
   },
-  "developerPortalUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html",
+  "developerPortalUrl": "https://oauth2.creditmutuel.fr/en/devportal/",
   "developerCommunityUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html",
+  "apiReferenceUrl": null,
   "apiAggregators": [
     "anessa",
     "bankingsdk",
@@ -72,7 +71,7 @@
       ],
       "description": "",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html#/AISP/accountsGet",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -84,7 +83,7 @@
       ],
       "description": "",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html#/PISP/paymentRequestsPost",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -96,7 +95,7 @@
       ],
       "description": "",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://www.creditmutuel.fr/oauth2/en/devportal/stetpsd2-spec.html#/CBPII/fundsConfirmationsPost",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }

@@ -45,21 +45,13 @@
   "apiStandards": [],
   "apiStatusUrls": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],
   "collections": [],
   "webApplication": false,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/us/app/the-provident-bank-mobile/id574017667"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.theprovidentbank.mobile"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "twitter": "BankProv",
   "bloomberg": null,

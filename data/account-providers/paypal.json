@@ -66,9 +66,12 @@
   "apiAggregators": [
     "banksapi",
     "banksync",
+    "gocardless",
+    "lunchflow",
     "plaid",
     "salt-edge"
   ],
   "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/paypal",
-  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/paypal"
+  "embeddedFinanceIndexVendorUrl": "https://www.embeddedfinanceindex.com/vendors/paypal",
+  "bic": "PPLXLULLXXX"
 }

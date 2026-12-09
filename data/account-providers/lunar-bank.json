@@ -39,8 +39,10 @@
   "apiStandards": [],
   "apiStatusUrls": [],
   "apiAggregators": [
-    "tink",
-    "open-banking-io"
+    "gocardless",
+    "lunchflow",
+    "open-banking-io",
+    "tink"
   ],
   "collections": [],
   "webApplication": false,
@@ -121,5 +123,6 @@
   ],
   "platforms": [],
   "awards": [],
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/lunar"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/lunar",
+  "bic": "LUNADK22"
 }

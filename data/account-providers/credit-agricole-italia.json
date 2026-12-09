@@ -47,14 +47,13 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://www.creditagricolestore.fr/castore-data-provider/docs/V1/index.html"
+    "status": "available"
   },
-  "developerPortalUrl": "https://www.creditagricolestore.fr/castore-data-provider/docs/V1/index.html",
+  "developerPortalUrl": "https://www.credit-agricole.it/psd2-novita/psd2-terza-parte",
   "developerCommunityUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://www.creditagricolestore.fr/castore-data-provider/docs/V1/index.html",
+  "apiReferenceUrl": null,
   "apiAggregators": [
     "klarna",
     "equensworldline"
@@ -68,23 +67,14 @@
       ],
       "description": "",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://www.creditagricolestore.fr/castore-data-provider/docs/V1/resource_Compte.html",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     }
   ],
   "apiStandards": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/it/app/nowbanking/id891029339?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=it.gruppocariparma.nowbanking&hl=en"
-    }
-  ],
+  "mobileApps": [],
   "investorRelationsUrl": "https://www.credit-agricole.com/en/finance/finance",
   "financialReports": [
     {

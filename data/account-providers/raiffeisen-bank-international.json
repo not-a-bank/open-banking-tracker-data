@@ -49,8 +49,7 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://developer.rb.cz/psd2"
+    "status": "available"
   },
   "developerPortalUrl": "https://api.rbinternational.com/",
   "developerCommunityUrl": null,
@@ -69,8 +68,8 @@
         "accounts"
       ],
       "description": "The Accounts API allows third party applications to interact with the current and credit card accounts of a bank user on his behalf, allowing the following operations:List of accounts, Account balances, and Account transactions. Since Account API provides only information about the current and credit card account(s) and transaction(s), it is read-only, and therefore this API supports only GET requests.",
-      "documentationUrl": "https://developer.rb.cz/accounts_cz_api",
-      "apiReferenceUrl": "https://developer.rb.cz/node/251",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox",
       "rateLimits": [
@@ -87,8 +86,8 @@
         "payments"
       ],
       "description": "The Payments API allows third party applications to perform money transfers from a bank client's account on his behalf, including the following operations: single Domestic (CZK) transfer, single SEPA Credit Transfer, and single Foreign Payment",
-      "documentationUrl": "https://developer.rb.cz/payments_cz_api",
-      "apiReferenceUrl": "https://developer.rb.cz/node/388",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox",
       "rateLimits": [
@@ -105,8 +104,8 @@
         "accounts"
       ],
       "description": "The BalanceCheck CZ API allows third party applications to confirm sufficient funds on the accounts of a bank user. Similarly to Accounts CZ API you need to obtain consent from the bank user through Authorization CZ API prior using this API.",
-      "documentationUrl": "https://developer.rb.cz/balancecheck_cz_api",
-      "apiReferenceUrl": "https://developer.rb.cz/node/383",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox",
       "rateLimits": [
@@ -123,8 +122,8 @@
         "accounts"
       ],
       "description": null,
-      "documentationUrl": "https://developer.rb.cz/authorization_cz_api",
-      "apiReferenceUrl": "https://developer.rb.cz/node/386",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox",
       "rateLimits": [
@@ -141,8 +140,8 @@
         "payments"
       ],
       "description": null,
-      "documentationUrl": "https://developer.rb.cz/authorization_cz_api",
-      "apiReferenceUrl": "https://developer.rb.cz/node/386",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox",
       "rateLimits": [
@@ -159,8 +158,8 @@
         "accounts"
       ],
       "description": null,
-      "documentationUrl": "https://developer.rb.cz/authorization_cz_api",
-      "apiReferenceUrl": "https://developer.rb.cz/node/386",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox",
       "rateLimits": [
@@ -261,10 +260,6 @@
     {
       "operatingSystem": "ios",
       "storeUrl": "https://itunes.apple.com/us/app/raiffeisenbank-mobiln%C3%AD-ekonto/id538751727?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.advantage.RaiffeisenBank&hl=en"
     }
   ],
   "investorRelationsUrl": "http://investor.rbinternational.com/index.php?id=498&L=1&type=1",
@@ -295,8 +290,7 @@
     {
       "id": "imvision-ai",
       "name": "Imvision",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1627010771/icons/imvision-ai.png",
-      "websiteUrl": "https://www.imvision.ai/"
+      "icon": "https://res.cloudinary.com/apideck/image/upload/v1627010771/icons/imvision-ai.png"
     }
   ],
   "thirdPartyBankingLicense": null,

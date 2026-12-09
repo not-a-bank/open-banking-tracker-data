@@ -113,7 +113,8 @@
     "synci",
     "tink",
     "powens",
-    "yapily"
+    "yapily",
+    "yaxi"
   ],
   "collections": [],
   "apiAccess": "verifiedTpp",
@@ -122,10 +123,6 @@
     {
       "operatingSystem": "android",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.bankaustria.android.olb&hl=de"
-    },
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/at/app/bank-austria-mobilebanking/id452969591"
     },
     {
       "operatingSystem": "android",
@@ -168,7 +165,6 @@
     {
       "id": "ibm-accenture",
       "name": "IBM Z (infrastructure JV with Accenture)",
-      "websiteUrl": "https://www.ibm.com",
       "category": "core-banking",
       "sourceUrl": "https://www.marketscreener.com/news/unicredit-accenture-and-ibm-collaborate-to-build-europe-s-next-generation-banking-platform-ce7f50d9db8df62d",
       "sourceDate": "2026-08",

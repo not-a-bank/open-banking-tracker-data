@@ -1,0 +1,34 @@
+{
+  "id": "podravska-banka-corporate",
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "retail"
+  ],
+  "name": "Podravska Banka Corporate",
+  "legalName": "Podravska Banka Corporate",
+  "verified": false,
+  "status": "live",
+  "icon": "https://icons.duckduckgo.com/ip3/www.podravska-banka-corporate.com.ico",
+  "websiteUrl": null,
+  "countryHQ": "HR",
+  "countries": [
+    "HR"
+  ],
+  "webApplication": true,
+  "mobileApps": [],
+  "compliance": [],
+  "developerPortalUrl": null,
+  "apiStandards": [],
+  "apiProducts": [],
+  "apiAggregators": [
+    "gocardless",
+    "lunchflow",
+    "zenith"
+  ],
+  "ownership": [],
+  "stateOwned": false,
+  "stockSymbol": null,
+  "bic": "PDKCHR2X"
+}

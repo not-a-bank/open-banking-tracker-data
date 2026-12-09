@@ -20,7 +20,13 @@
   ],
   "webApplication": true,
   "mobileApps": [],
-  "compliance": [],
+  "compliance": [
+    {
+      "regulation": "CFPB1033",
+      "status": "ready",
+      "sourceUrl": "https://akoya.com/news/akoya-and-jpmorganchase-renew-agreement-to-advance-consumer-permissioned-data-access"
+    }
+  ],
   "developerPortalUrl": "https://developer.chase.com/",
   "apiAuth": [
     "OAUTH2"
@@ -87,6 +93,8 @@
   ],
   "apiAggregators": [
     "akoya",
+    "flinks",
+    "lunchflow",
     "mastercard-open-banking",
     "plaid",
     "yodlee"

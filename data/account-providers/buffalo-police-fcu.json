@@ -12,7 +12,7 @@
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.buffalopolicefcu.org.ico",
-  "websiteUrl": "https://www.buffalopolicefcu.org/",
+  "websiteUrl": "https://www.buffalopolicefcu.com/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -24,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking"
   ],
   "ownership": [],

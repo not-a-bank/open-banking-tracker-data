@@ -12,7 +12,7 @@
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.gulfsidebank.com.ico",
-  "websiteUrl": "https://www.gulfsidebank.com/login",
+  "websiteUrl": "https://www.gulfsidebank.com",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -24,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

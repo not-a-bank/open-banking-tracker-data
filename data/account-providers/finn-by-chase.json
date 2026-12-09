@@ -1,7 +1,11 @@
 {
   "id": "finn-by-chase",
-  "type": ["account"],
-  "bankType": ["challenger"],
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "challenger"
+  ],
   "name": "Finn by Chase℠",
   "legalName": "JPMorgan Chase & Co.",
   "ipoStatus": "public",
@@ -10,7 +14,7 @@
   "icon": "https://res.cloudinary.com/banq/image/upload/v1560982958/radar/icons/finn-by-chase.jpg",
   "websiteUrl": "https://www.chase.com/personal/finnbank",
   "ownership": [
-    { 
+    {
       "shareholderName": "JPMorgan Chase",
       "shareholderIconUrl": "https://res.cloudinary.com/banq/image/upload/v1560982867/radar/icons/chase.jpg",
       "providerId": "jpmorgan-chase",
@@ -20,7 +24,9 @@
   ],
   "stateOwned": false,
   "countryHQ": "US",
-  "countries": ["US"],
+  "countries": [
+    "US"
+  ],
   "compliance": null,
   "sandbox": {
     "status": "unavailable"
@@ -34,16 +40,7 @@
   "apiProducts": [],
   "apiStandards": [],
   "webApplication": false,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/us/app/finn-by-chase/id1268782377"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.chase.finn&hl=en"
-    }
-  ],
+  "mobileApps": [],
   "stockSymbol": "NYSE: JPM",
   "investorRelationsUrl": "https://www.jpmorganchase.com/corporate/investor-relations/investor-relations.htm",
   "financialReports": [],
@@ -60,15 +57,16 @@
     "visa"
   ],
   "creditCards": [],
-  "applePay": false, 
-  "googlePay": false, 
-  "samsungPay": false, 
-  "fitbitPay": false, 
+  "applePay": false,
+  "googlePay": false,
+  "samsungPay": false,
+  "fitbitPay": false,
   "fscsProtected": false,
   "products": {},
-  "partnerships": [], 
+  "partnerships": [],
   "platforms": [
-    "mobile", "web"
+    "mobile",
+    "web"
   ],
   "awards": [],
   "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/finn-by-chase"

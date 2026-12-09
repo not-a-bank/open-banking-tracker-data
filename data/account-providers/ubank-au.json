@@ -34,15 +34,14 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://www.ubank.com.au/content/ubank/en/developer/products"
+    "status": "available"
   },
-  "developerPortalUrl": "https://www.ubank.com.au/content/ubank/en/developer/products",
+  "developerPortalUrl": "https://www.ubank.com.au/cdr/apis",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://www.ubank.com.au/content/ubank/en/developer/products",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiServerEndpoints": [],
   "apiSpecs": [],
@@ -70,16 +69,7 @@
   ],
   "collections": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/au/app/ubank-mobile-banking/id1313119623?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=au.com.ubank.internetbanking"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "twitter": "UBank",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/UBank",

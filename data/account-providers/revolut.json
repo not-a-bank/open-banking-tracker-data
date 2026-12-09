@@ -65,8 +65,7 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://blog.revolut.com/introducing-revolut-for-business-open-api/"
+    "status": "available"
   },
   "developerPortalUrl": "https://www.revolut.com/en-BE/open-api",
   "developerCommunityUrl": null,
@@ -162,12 +161,7 @@
   "github": "revolut",
   "fca": "001b000002zyAwNAAU",
   "alumni": [],
-  "articles": [
-    {
-      "url": "https://blog.revolut.com/introducing-revolut-for-business-open-api/",
-      "date": "2018-05-17"
-    }
-  ],
+  "articles": [],
   "stack": [
     {
       "id": "google-cloud",
@@ -305,7 +299,6 @@
       "websiteUrl": "https://www.adzooma.com/",
       "title": "Revolut Partners with Adzooma to provide marketing assistance to its Business Clients",
       "description": "The London based Digital Bank, Revolut has partnered with a digital advertising platform, Adzooma to ensure the provision of assistance with regards to marketing to its business clients. The Adzooma platform has established effective online strategies for marketing that help the SMEs through this proprietary software.",
-      "sourceUrl": "https://www.martechcube.com/revolut-partners-with-adzooma-to-provide-marketing/",
       "sourceDate": "2020-05-06",
       "features": [
         "digital-advertising"
@@ -457,8 +450,7 @@
     {
       "id": "yolt",
       "name": "Yolt",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1565432650/catalog/yolt/icon128x128.jpg",
-      "websiteUrl": "https://yolt.com"
+      "icon": "https://res.cloudinary.com/apideck/image/upload/v1565432650/catalog/yolt/icon128x128.jpg"
     }
   ],
   "platforms": [],

@@ -32,10 +32,9 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://developers.bankdata.dk/products"
+    "status": "available"
   },
-  "developerPortalUrl": "https://developers.bankdata.dk/products",
+  "developerPortalUrl": "https://www.bankdata.dk/developers",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
@@ -51,8 +50,8 @@
         "accounts"
       ],
       "description": "Account allows you to access payment account data and enhance your financial management services.",
-      "documentationUrl": "https://developers.bankdata.dk/products/ais/docs/reference",
-      "apiReferenceUrl": "https://developers.bankdata.dk/products/ais/docs/reference",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -63,8 +62,8 @@
         "payments"
       ],
       "description": "Payment allows third party apps to offer money transfer services to pre-authorized users.",
-      "documentationUrl": "https://developers.bankdata.dk/products/pis/docs/reference",
-      "apiReferenceUrl": "https://developers.bankdata.dk/products/pis/docs/reference",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     },
@@ -75,8 +74,8 @@
       "categories": [
         "funds"
       ],
-      "documentationUrl": "https://developers.bankdata.dk/products/cof/docs/reference",
-      "apiReferenceUrl": "https://developers.bankdata.dk/products/cof/docs/reference",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "sandbox"
     }
@@ -90,23 +89,15 @@
     "gocardless",
     "lunchflow",
     "neonomics",
+    "open-banking-io",
     "synci",
     "tink",
     "volt",
-    "open-banking-io"
+    "yaxi"
   ],
   "collections": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/dk/app/jyske-mobilbank/id418816320?l=da"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=dk.jyskebank.mobilbank&hl=en"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "twitter": "jyskebank",
   "crunchbase": "jyske-bank",

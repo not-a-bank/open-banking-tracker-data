@@ -11,7 +11,7 @@
   "description": "Hypo Noe is a universal bank headquartered in St.Pölten, Austria. Its registered legal name is HYPO NOE Landesbank für Niederösterreich und Wien AG. Its legal form is Aktiengesellschaft. GLEIF lists 1992 as its creation date. Its SWIFT/BIC code is HYPNATWWXXX and its Legal Entity Identifier (LEI) is 5493007BWYDPQZLZ0Y27.",
   "icon": "https://d1uuj3mi6rzwpm.cloudfront.net/logos/providers/at/hypo_noe_oauth_client_at.svg",
   "verified": true,
-  "websiteUrl": "https://www.hyponoe.at/en/home",
+  "websiteUrl": "https://www.hyponoe.at/private",
   "countryHQ": "AT",
   "countries": [
     "AT"
@@ -32,7 +32,8 @@
   "stockSymbol": "",
   "apiAggregators": [
     "banksapi",
-    "salt-edge"
+    "salt-edge",
+    "yaxi"
   ],
   "bic": "HYPNATWWXXX",
   "legalEntityIdentifier": "5493007BWYDPQZLZ0Y27"

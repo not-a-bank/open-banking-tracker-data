@@ -11,7 +11,7 @@
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.greenleafwaysidebank.com.ico",
-  "websiteUrl": "https://www.greenleafwaysidebank.com/",
+  "websiteUrl": "https://www.greenleaf.bank/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -23,6 +23,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

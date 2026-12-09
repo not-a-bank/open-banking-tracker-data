@@ -1,7 +1,12 @@
 {
   "id": "kbc-ireland",
-  "type": ["account"],
-  "bankType": ["retail","corporate"],
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "retail",
+    "corporate"
+  ],
   "name": "KBC Ireland",
   "legalName": "KBC Bank Ireland plc",
   "ipoStatus": "private",
@@ -9,18 +14,20 @@
   "icon": "https://res.cloudinary.com/banq/image/upload/v1552296071/radar/icons/KBC_Ireland.jpg",
   "websiteUrl": "https://www.kbc.ie/",
   "ownership": [
-    { 
+    {
       "shareholderName": "KBC Group",
       "shareholderIconUrl": "https://res.cloudinary.com/banq/image/upload/v1552296071/radar/icons/KBC_Ireland.jpg",
       "providerId": "kbc-bank",
-      "percentage": 100.0
+      "percentage": 100
     }
   ],
   "stateOwned": false,
   "countryHQ": "IE",
-  "countries": ["IE"],
+  "countries": [
+    "IE"
+  ],
   "compliance": [
-    { 
+    {
       "regulation": "PSD2",
       "status": "inProgress"
     }
@@ -29,16 +36,18 @@
     "status": "available",
     "sourceUrl": null
   },
-  "developerPortalUrl": "https://kbcireland.dev.ca.com/admin/login?to-default-config=true&zone=topnav",
+  "developerPortalUrl": null,
   "apiAggregators": [
     "banqup",
     "planky"
   ],
   "apiProducts": [
-     {
+    {
       "label": "Account Information Service (AIS)",
       "type": "accountInformation",
-      "categories": ["accounts"],
+      "categories": [
+        "accounts"
+      ],
       "description": "Access current account or credit card information (with your customer's explicit consent).",
       "documentationUrl": "https://www.kbc.ie/psd2-developer-portal/apis/ais",
       "apiReferenceUrl": null,
@@ -48,7 +57,9 @@
     {
       "label": "Payment Initiation Services (PIS)",
       "type": "paymentInitiation",
-      "categories": ["payments"],
+      "categories": [
+        "payments"
+      ],
       "description": "Initiate an immediate payment to a SEPA-zone beneficiary (with your customer's explicit consent)",
       "documentationUrl": "https://www.kbc.ie/psd2-developer-portal/apis/pis",
       "apiReferenceUrl": null,
@@ -58,7 +69,9 @@
     {
       "label": "Confirmation of Funds (COF)",
       "type": "fundsConfirmation",
-      "categories": ["funds"],
+      "categories": [
+        "funds"
+      ],
       "description": "Check availability of a KBC customer's current account or credit card funds (with their explicit consent).",
       "documentationUrl": "https://www.kbc.ie/psd2-developer-portal/apis/cof",
       "apiReferenceUrl": null,
@@ -89,5 +102,6 @@
   "crunchbase": null,
   "github": null,
   "fca": "001b000000MfJyeAAF",
-  "articles": []
+  "articles": [],
+  "status": "discontinued"
 }

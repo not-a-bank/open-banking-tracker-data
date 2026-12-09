@@ -64,8 +64,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3327",
-      "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3123",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -83,8 +83,8 @@
         "accounts"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3327",
-      "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3326",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -102,8 +102,8 @@
         "funds"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3327",
-      "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3125",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -121,7 +121,7 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3332",
+      "documentationUrl": null,
       "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3127",
       "apiSpecs": [
         {
@@ -140,7 +140,7 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3332",
+      "documentationUrl": null,
       "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3331",
       "apiSpecs": [
         {
@@ -159,8 +159,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3332",
-      "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3328",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -178,8 +178,8 @@
         "payments"
       ],
       "description": "The Bulk TSU Payment Initiation API enables you to initiate a bulk TSU (Taxa Social Única) payment using the payment product made available by the Bank of the Payment Service User in his internet Banking. With this API it is possible to integrate this type of bulk TSU payments in an online store as well as to provide personal finance services to both private and corporate clients. The API is designed on a REST model using JSON structures.",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3332",
-      "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3330",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -197,8 +197,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3332",
-      "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3329",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -216,8 +216,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3332",
-      "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3329",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -235,8 +235,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3338",
-      "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3335",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -254,8 +254,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3338",
-      "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3134",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -273,8 +273,8 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3338",
-      "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3336",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "apiSpecs": [
         {
           "type": "swagger",
@@ -292,7 +292,7 @@
         "payments"
       ],
       "description": "",
-      "documentationUrl": "https://developer.sibsapimarket.com/sandbox/node/3338",
+      "documentationUrl": null,
       "apiReferenceUrl": "https://developer.sibsapimarket.com/sandbox/node/3337",
       "apiSpecs": [
         {
@@ -320,6 +320,7 @@
     "volt",
     "wealthreader",
     "yapily",
+    "yaxi",
     "zenith"
   ],
   "collections": [],
@@ -354,7 +355,6 @@
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1591439762/icons/sibsapimarket.png",
       "websiteUrl": "https://www.sibs.com",
       "category": "api-management",
-      "sourceUrl": "https://www.sibs.com/wp-content/uploads/sites/13/2019/09/2019-09-12_SIBS-API-Market.pdf",
       "sourceDate": "2019-09",
       "note": "Millennium bcp exposes its PSD2 APIs through the shared SIBS API Market."
     },

@@ -84,7 +84,7 @@
       ],
       "description": "Details of Standard Chartered ATMs and Branches",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://axess.sc.com/apis/locations/list-of-atm-and-branch-locations",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -96,7 +96,7 @@
       ],
       "description": "Details of Standard Chartered ATMs and Branches.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://axess.sc.com/apis/locations/list-of-atm-and-branch-locations",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -108,7 +108,7 @@
       ],
       "description": "Information on products and services for Retail customers.",
       "documentationUrl": null,
-      "apiReferenceUrl": "https://axess.sc.com/apis/products/list-of-products",
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },
@@ -240,8 +240,7 @@
     {
       "id": "starling-as-a-service",
       "name": "Starling-as-a-Service",
-      "icon": "https://res.cloudinary.com/apideck/image/upload/v1632954382/icons/starling-as-a-service.jpg",
-      "websiteUrl": "https://international.starlingbank.com/"
+      "icon": "https://res.cloudinary.com/apideck/image/upload/v1632954382/icons/starling-as-a-service.jpg"
     },
     {
       "id": "amazon-web-services",

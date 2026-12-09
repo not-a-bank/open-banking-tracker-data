@@ -35,6 +35,7 @@
   "apiStatusUrls": [],
   "apiAggregators": [
     "banksync",
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],
@@ -72,10 +73,8 @@
       "id": "samsung-pay",
       "name": "Samsung Pay",
       "icon": "https://res.cloudinary.com/apideck/image/upload/v1586822028/catalog/samsung-pay/icon128x128.svg",
-      "websiteUrl": "https://www.samsung.com/global/galaxy/samsung-pay/",
       "title": "Samsung Pay is launching a debit card and cash management account in partnership with SoFi",
       "description": "Samsung Pay is partnering with student loan-based fintech SoFi on an innovative debit card accompanied by a cash management account.",
-      "sourceUrl": "https://www.businessinsider.com/samsung-sofi-announce-forthcoming-debit-card-2020-5",
       "features": [
         "debit-card",
         "cash-management-account"

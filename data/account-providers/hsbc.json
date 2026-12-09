@@ -181,7 +181,7 @@
         "accounts"
       ],
       "description": "Real-time balance and transaction enquiry for corporate current and term-deposit accounts in ISO 20022 format, for ERP and treasury systems.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/treasury-account-information",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -196,7 +196,7 @@
         "payments"
       ],
       "description": "Single, bulk and real-time payment initiation across HSBC's global network, with payment status enquiry.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/treasury-payment-initiation",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -212,7 +212,7 @@
         "fx"
       ],
       "description": "Cross-border payments in over 140 currencies from one operating account, combined with guaranteed or real-time FX quotes.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/treasury-global-disbursements",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -227,7 +227,7 @@
         "accounts"
       ],
       "description": "Create and maintain virtual accounts and retrieve their balances and transactions.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/treasury-virtual-account-management-api",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -242,7 +242,7 @@
         "payments"
       ],
       "description": "Track cross-border SWIFT gpi payments by UETR, singly or in bulk, through clearing and settlement.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/treasury-swift-gpi",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -257,7 +257,7 @@
         "loans"
       ],
       "description": "Submit approved invoices and credit notes, onboard suppliers and track invoice status for HSBC supply chain finance programmes.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/trade-finance-supply-chain-finance",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -272,7 +272,7 @@
         "loans"
       ],
       "description": "Submit invoices for financing and check invoice status, details and buyer repayments.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/trade-finance-receivables-finance",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -287,7 +287,7 @@
         "loans"
       ],
       "description": "Request, extend, settle and track TradePay buyer loans directly from an ERP or accounting platform.",
-      "documentationUrl": "https://develop.hsbc.com/api-overview/trade-finance-tradepay",
+      "documentationUrl": null,
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -308,7 +308,6 @@
     "equensworldline",
     "finexer",
     "finverse",
-    "flinks",
     "planky",
     "klarna",
     "lunchflow",

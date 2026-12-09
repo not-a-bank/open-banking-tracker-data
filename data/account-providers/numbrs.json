@@ -12,7 +12,7 @@
   "ipoStatus": "private",
   "stockSymbol": null,
   "verified": false,
-  "status": "live",
+  "status": "discontinued",
   "icon": "https://res.cloudinary.com/apideck/image/upload/v1594864172/radar/icons/numbrs.png",
   "websiteUrl": "https://numbrs.com",
   "ownership": [],
@@ -45,16 +45,7 @@
   "apiAggregators": [],
   "collections": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/gb/app/centralway-numbrs-mobile-banking/id652918824?mt=8&l=en"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.centralway.numbrs&hl=en_gb"
-    }
-  ],
+  "mobileApps": [],
   "financialReports": [],
   "twitter": "https://twitter.com/numbrs",
   "wikipediaUrl": "https://en.wikipedia.org/wiki/Numbrs_Personal_Finance_AG",

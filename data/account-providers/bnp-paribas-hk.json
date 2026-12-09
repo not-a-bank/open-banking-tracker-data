@@ -23,10 +23,6 @@
   "webApplication": true,
   "mobileApps": [
     {
-      "operatingSystem": "ios",
-      "storeUrl": "https://apps.apple.com/fr/app/mes-comptes-bnp-paribas/id376992697"
-    },
-    {
       "operatingSystem": "android",
       "storeUrl": "https://play.google.com/store/apps/details?id=net.bnpparibas.mescomptes"
     }
@@ -53,8 +49,8 @@
         "accounts"
       ],
       "description": "This service dedicated to account information service providers, offers free and secure access to payment account data of BNP Paribas customers.",
-      "documentationUrl": "https://apistore.bnpparibas/libraries/45269a1d-011a-4b0e-b0d9-a7281ac7431f/true",
-      "apiReferenceUrl": "https://apistore.bnpparibas/libraries/45269a1d-011a-4b0e-b0d9-a7281ac7431f/true",
+      "documentationUrl": null,
+      "apiReferenceUrl": null,
       "premium": false,
       "stage": "live"
     },

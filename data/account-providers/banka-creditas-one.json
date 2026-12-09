@@ -1,0 +1,33 @@
+{
+  "id": "banka-creditas-one",
+  "type": [
+    "account"
+  ],
+  "bankType": [
+    "retail"
+  ],
+  "name": "Banka Creditas One",
+  "legalName": "Banka Creditas One",
+  "verified": false,
+  "status": "live",
+  "icon": "https://icons.duckduckgo.com/ip3/www.banka-creditas-one.com.ico",
+  "websiteUrl": null,
+  "countryHQ": "CZ",
+  "countries": [
+    "CZ"
+  ],
+  "webApplication": true,
+  "mobileApps": [],
+  "compliance": [],
+  "developerPortalUrl": null,
+  "apiStandards": [],
+  "apiProducts": [],
+  "apiAggregators": [
+    "gocardless",
+    "lunchflow"
+  ],
+  "ownership": [],
+  "stateOwned": false,
+  "stockSymbol": null,
+  "bic": "CTASCZ22"
+}

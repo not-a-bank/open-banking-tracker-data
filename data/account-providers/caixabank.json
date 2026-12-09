@@ -48,7 +48,7 @@
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://apistore.caixabank.com/",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiServerEndpoints": [],
   "apiSpecs": [],
@@ -111,7 +111,8 @@
     "truelayer",
     "volt",
     "wealthreader",
-    "yapily"
+    "yapily",
+    "yaxi"
   ],
   "collections": [],
   "webApplication": true,
@@ -153,7 +154,6 @@
     {
       "id": "ibm",
       "name": "IBM Cloud Pak / Red Hat OpenShift",
-      "websiteUrl": "https://www.ibm.com",
       "category": "cloud",
       "sourceUrl": "https://www.caixabank.com/en/headlines/news/caixabank-teams-with-ibm-services-to-accelerate-cloud-transformation-and-innovation-in-the-financial-services-industry",
       "sourceDate": "2020-06",

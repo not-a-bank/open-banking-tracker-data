@@ -16,7 +16,7 @@
   "verified": false,
   "status": "live",
   "icon": "https://res.cloudinary.com/banq/image/upload/v1552296071/radar/icons/ING_Groep.png",
-  "websiteUrl": "https://www.ing.com/Home.htm",
+  "websiteUrl": "https://ing.com",
   "ownership": [],
   "stateOwned": false,
   "countryHQ": "NL",
@@ -41,8 +41,7 @@
     }
   ],
   "sandbox": {
-    "status": "available",
-    "sourceUrl": "https://www.ing.com/Newsroom/All-news/ING-launches-Developer-Portal.htm"
+    "status": "available"
   },
   "developerPortalUrl": "https://developer.ing.com/openbanking/",
   "developerCommunityUrl": null,
@@ -173,17 +172,8 @@
   ],
   "collections": [],
   "webApplication": true,
-  "mobileApps": [
-    {
-      "operatingSystem": "ios",
-      "storeUrl": "https://itunes.apple.com/be/app/ing-smart-banking-for-iphone/id437203741?mt=8"
-    },
-    {
-      "operatingSystem": "android",
-      "storeUrl": "https://play.google.com/store/apps/details?id=MyING.be&hl=en"
-    }
-  ],
-  "investorRelationsUrl": "https://www.ing.com/Investor-relations/Financial-Reports/Quarterly-results.htm",
+  "mobileApps": [],
+  "investorRelationsUrl": null,
   "financialReports": [
     {
       "label": "Q4 2018",
@@ -198,12 +188,7 @@
   "github": "ing-bank",
   "fca": "001b000000MfF4VAAV",
   "alumni": [],
-  "articles": [
-    {
-      "url": "https://www.ing.com/Newsroom/All-news/ING-launches-Developer-Portal.htm",
-      "date": "2018-05-24"
-    }
-  ],
+  "articles": [],
   "stack": [
     {
       "id": "kong",

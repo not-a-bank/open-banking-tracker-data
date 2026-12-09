@@ -56,7 +56,7 @@
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
-  "apiReferenceUrl": "https://developers.coinbase.com/api/v2",
+  "apiReferenceUrl": null,
   "apiPerformanceReports": [],
   "apiServerEndpoints": [],
   "apiSpecs": [],
@@ -77,22 +77,19 @@
       "id": "ruby",
       "name": "Ruby",
       "type": "ruby",
-      "official": true,
-      "websiteUrl": "https://developers.coinbase.com/api/v2#"
+      "official": true
     },
     {
       "id": "python",
       "name": "Python",
       "type": "python",
-      "official": true,
-      "websiteUrl": "https://developers.coinbase.com/api/v2#"
+      "official": true
     },
     {
       "id": "node",
       "name": "Node",
       "type": "node",
-      "official": true,
-      "websiteUrl": "https://developers.coinbase.com/api/v2#"
+      "official": true
     },
     {
       "id": "php",

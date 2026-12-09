@@ -12,7 +12,7 @@
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.haddonsavings.com.ico",
-  "websiteUrl": "http://www.haddonsavings.com/",
+  "websiteUrl": "https://www.haddonsavingsbank.com/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -24,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],

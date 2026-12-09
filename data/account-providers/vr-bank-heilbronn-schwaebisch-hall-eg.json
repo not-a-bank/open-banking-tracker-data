@@ -26,11 +26,13 @@
       "status": "unknown"
     }
   ],
-  "developerPortalUrl": "https://www.fiduciagad.de/service/xs2a-drittanbieter-schnittstelle.html",
+  "developerPortalUrl": "https://atruvia.de/drittanbieter-schnittstelle-xs2a",
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
     "banksapi",
+    "gocardless",
+    "lunchflow",
     "salt-edge",
     "volt",
     "yaxi"

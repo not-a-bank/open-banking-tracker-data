@@ -12,7 +12,7 @@
   "verified": false,
   "status": "live",
   "icon": "https://icons.duckduckgo.com/ip3/www.empowerbluecu.com.ico",
-  "websiteUrl": "http://www.EmpowerBlueCU.com",
+  "websiteUrl": "https://www.empowerbluecu.org/",
   "countryHQ": "US",
   "countries": [
     "US"
@@ -24,6 +24,7 @@
   "apiStandards": [],
   "apiProducts": [],
   "apiAggregators": [
+    "lunchflow",
     "mastercard-open-banking",
     "plaid"
   ],
