@@ -1,0 +1,79 @@
+data/account-providers/amundi-esr.json
+  s_9666878aca059e::t_2b583c937e1f89 1-29
+data/account-providers/bank-of-scotland-gb.json
+  s_9666878aca059e::t_a2fd109041258b 115
+data/account-providers/banquepopulaire-fr.json
+  s_9666878aca059e::t_e80fabf701b651 161-162
+data/account-providers/barclays.json
+  s_9666878aca059e::t_b51ba694b9a032 208
+data/account-providers/boursobank.json
+  s_9666878aca059e::t_ce8f3f52683810 27,33-34
+data/account-providers/bred-banque-populaire.json
+  s_9666878aca059e::t_699a931eca2726 14-15,27
+data/account-providers/caisse-epargne.json
+  s_9666878aca059e::t_9d8a7594c6870e 122-123
+data/account-providers/credit-agricole.json
+  s_9666878aca059e::t_01cdbb1b1a1c0f 47
+data/account-providers/credit-mutuel.json
+  s_9666878aca059e::t_cf36ae1f1c7af0 47
+data/account-providers/fidelity-international.json
+  s_9666878aca059e::t_4675a12b8b3f1e 1-30
+data/account-providers/finary.json
+  s_9666878aca059e::t_b3030808815ea7 1-29
+data/account-providers/fortuneo.json
+  s_9666878aca059e::t_dd9be16d0807ba 130
+data/account-providers/freetrade.json
+  s_9666878aca059e::t_e279cdc6c25d8f 1-29
+data/account-providers/halifax-uk.json
+  s_9666878aca059e::t_4f91ed30a12ec3 132,142-143
+data/account-providers/hargreaves-lansdown-asset-management-limited.json
+  s_9666878aca059e::t_8bfd2f6d05cd0f 7-9,12-13,24-26
+data/account-providers/interactive-investor.json
+  s_9666878aca059e::t_374cbedc7f5c28 1-30
+data/account-providers/la-banque-postale-fr.json
+  s_9666878aca059e::t_610e733c265648 41
+data/account-providers/lcl.json
+  s_9666878aca059e::t_c294d15bb5717c 26,33-34
+data/account-providers/legal-and-general-assurance-society-limited.json
+  s_9666878aca059e::t_1f85359295594a 7-9,12-13,24-26
+data/account-providers/lloyds.json
+  s_9666878aca059e::t_b84a0866f42baf 248
+data/account-providers/moneybox.json
+  s_9666878aca059e::t_5141f48683f55b 1-29
+data/account-providers/monzo.json
+  s_9666878aca059e::t_98d8382fd35ed4 77
+data/account-providers/nationwide-building-society-gb.json
+  s_9666878aca059e::t_2ebf9df9d7f45a 89
+data/account-providers/natwest.json
+  s_9666878aca059e::t_96fc0cc9acb8f3 188
+data/account-providers/nest-pensions.json
+  s_9666878aca059e::t_287476a5a3d43c 1-29
+data/account-providers/revolut.json
+  s_9666878aca059e::t_c109be1196c6cd 110
+data/account-providers/santander-uk.json
+  s_9666878aca059e::t_b0bd0d5bda3048 40
+data/account-providers/soc-gen.json
+  s_9666878aca059e::t_8961eec3ac9e7c 46
+data/account-providers/trade-republic.json
+  s_9666878aca059e::t_ecabb28465d59b 49-50
+data/account-providers/trading212.json
+  s_9666878aca059e::t_e3bcfd22bb12ee 13,15,28-29
+data/api-aggregators/anessa.json
+  s_9666878aca059e::t_a0b54747f19034 25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b9f7b6d0b65cee08d426620ce1e6c1174d6b8faa",
+  "prompts": {},
+  "sessions": {
+    "s_9666878aca059e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ef55182f-01b9-443e-adc8-36e2384b6318",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
