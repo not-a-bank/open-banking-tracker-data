@@ -1,0 +1,21 @@
+data/account-providers/seapoint-ie.json
+  s_50d3319ccb940e::t_ff7c3222ffc152 14
+data/account-providers/seapoint-uk.json
+  s_50d3319ccb940e::t_4d5e9efb267b69 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f7ca544cbd7c586edea1470e326a51485b767ca0",
+  "prompts": {},
+  "sessions": {
+    "s_50d3319ccb940e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "39c50b1b-aa41-448e-b5af-5d1bac9f56ff",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
