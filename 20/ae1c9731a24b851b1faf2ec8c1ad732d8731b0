@@ -1,0 +1,19 @@
+data/api-aggregators/atoa.json
+  s_4063227c93427b::t_77c27901c14eea 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "20ae1c9731a24b851b1faf2ec8c1ad732d8731b0",
+  "prompts": {},
+  "sessions": {
+    "s_4063227c93427b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "98a3cd8f-4093-481c-a4f1-15453aa70f47",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
