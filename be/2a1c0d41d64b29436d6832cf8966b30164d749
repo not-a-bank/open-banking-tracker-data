@@ -1,0 +1,19 @@
+data/api-aggregators/atoa.json
+  s_c5383c5604281b::t_d5354e6bb8eb95 9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "be2a1c0d41d64b29436d6832cf8966b30164d749",
+  "prompts": {},
+  "sessions": {
+    "s_c5383c5604281b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_c5383c5604281b",
+        "model": "unknown"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
