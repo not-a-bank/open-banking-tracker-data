@@ -36,7 +36,9 @@
       "type": "paymentInitiation"
     }
   ],
-  "apiAggregators": [],
+  "apiAggregators": [
+    "distyra"
+  ],
   "ownership": [
     {
       "name": "Piraeus Financial Holdings",

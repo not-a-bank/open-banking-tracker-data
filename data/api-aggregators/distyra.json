@@ -1,0 +1,48 @@
+{
+  "id": "distyra",
+  "label": "Distyra",
+  "website": "https://www.distyra.eu/",
+  "iconUrl": "https://www.distyra.eu/assets/brand/apple-touch-icon-180.png",
+  "developerPortalUrl": "https://www.distyra.eu/developers",
+  "statusUrl": "https://www.distyra.eu/status",
+  "countryHQ": "NL",
+  "verified": false,
+  "description": "European bank-data API with three products: Connect (PSD2 account connections), Enrichment (clean merchant names, logos and categories for bank transactions) and Underwriting (cash-flow features for lenders, from bank statements or Connect data). Connect works under Enable Banking's licensed account-information service; Distyra is not itself an account-information service provider.",
+  "marketFocus": "Europe",
+  "upstreamAggregators": [
+    "enablebanking"
+  ],
+  "marketCoverage": {
+    "live": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+    ]
+  }
+}
