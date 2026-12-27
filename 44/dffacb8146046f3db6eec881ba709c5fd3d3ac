@@ -1,0 +1,19 @@
+data/account-providers/hsbc.json
+  s_44a5818ee2aa4c::t_693f623ada4ef6 44,184,199,215,230,245,260,275,290-467
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "44dffacb8146046f3db6eec881ba709c5fd3d3ac",
+  "prompts": {},
+  "sessions": {
+    "s_44a5818ee2aa4c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3c3e663a-3b7b-4d6f-9a2d-fef60d997b96",
+        "model": "unknown"
+      },
+      "human_author": "GJ <info@gertjandewilde.com>"
+    }
+  }
+}
