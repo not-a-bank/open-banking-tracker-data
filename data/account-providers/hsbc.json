@@ -41,7 +41,7 @@
     "status": "available",
     "sourceUrl": "https://www.businesswire.com/news/home/20190307005306/en/HSBC-Launches-PSD2-Developer-Portal-Expanded-APIs"
   },
-  "developerPortalUrl": "https://develop.hsbc.com/",
+  "developerPortalUrl": "https://developer.hsbc.com/",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
@@ -181,7 +181,7 @@
         "accounts"
       ],
       "description": "Real-time balance and transaction enquiry for corporate current and term-deposit accounts in ISO 20022 format, for ERP and treasury systems.",
-      "documentationUrl": null,
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=treasury-account-information-v3",
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -196,7 +196,7 @@
         "payments"
       ],
       "description": "Single, bulk and real-time payment initiation across HSBC's global network, with payment status enquiry.",
-      "documentationUrl": null,
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=treasury-payment-initiation-v3",
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -212,7 +212,7 @@
         "fx"
       ],
       "description": "Cross-border payments in over 140 currencies from one operating account, combined with guaranteed or real-time FX quotes.",
-      "documentationUrl": null,
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=treasury-global-disbursements-v3",
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -227,7 +227,7 @@
         "accounts"
       ],
       "description": "Create and maintain virtual accounts and retrieve their balances and transactions.",
-      "documentationUrl": null,
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=treasury-virtual-account-management-v1.0.0",
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -242,7 +242,7 @@
         "payments"
       ],
       "description": "Track cross-border SWIFT gpi payments by UETR, singly or in bulk, through clearing and settlement.",
-      "documentationUrl": null,
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=treasury-swift-gpi-v1",
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -257,7 +257,7 @@
         "loans"
       ],
       "description": "Submit approved invoices and credit notes, onboard suppliers and track invoice status for HSBC supply chain finance programmes.",
-      "documentationUrl": null,
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=trade-finance-supply-chain-finance-v3.0.0",
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -272,7 +272,7 @@
         "loans"
       ],
       "description": "Submit invoices for financing and check invoice status, details and buyer repayments.",
-      "documentationUrl": null,
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=trade-finance-receivables-finance-v3.0.0",
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
@@ -287,7 +287,184 @@
         "loans"
       ],
       "description": "Request, extend, settle and track TradePay buyer loans directly from an ERP or accounting platform.",
-      "documentationUrl": null,
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=tradepay-v3.0.0",
+      "apiReferenceUrl": null,
+      "premium": true,
+      "stage": "live",
+      "customerTypes": [
+        "corporate"
+      ]
+    },
+    {
+      "label": "Payment Pre-validation",
+      "type": "other",
+      "categories": [
+        "payments"
+      ],
+      "description": "Payee verification before a payment is sent, to catch missing or incorrect beneficiary account and name details. In pilot in multiple markets.",
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=treasury-payment-pre-validation-v1",
+      "apiReferenceUrl": null,
+      "premium": true,
+      "stage": "privateBeta",
+      "customerTypes": [
+        "corporate"
+      ]
+    },
+    {
+      "label": "Credit Notifications",
+      "type": "accountInformation",
+      "categories": [
+        "accounts",
+        "payments"
+      ],
+      "description": "Webhook notifications of incoming electronic payments booked to a corporate current account, in ISO 20022 camt.054 format.",
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=treasury-credit-notifications-v1",
+      "apiReferenceUrl": null,
+      "premium": true,
+      "stage": "live",
+      "customerTypes": [
+        "corporate"
+      ]
+    },
+    {
+      "label": "Direct Debit Collections",
+      "type": "paymentRequest",
+      "categories": [
+        "payments"
+      ],
+      "description": "Direct debit authorisation and collection instructions for corporate customers in Hong Kong and Singapore.",
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=treasury-direct-debit-collections-v1",
+      "apiReferenceUrl": null,
+      "premium": true,
+      "stage": "live",
+      "customerTypes": [
+        "corporate"
+      ],
+      "countries": [
+        "HK",
+        "SG"
+      ]
+    },
+    {
+      "label": "Boleto Initiation",
+      "type": "paymentRequest",
+      "categories": [
+        "payments"
+      ],
+      "description": "Register and issue boletos to payers in Brazil, with instructions for fines, interest, discounts and rebates.",
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=treasury-boleto-initiation-v1.2.0",
+      "apiReferenceUrl": null,
+      "premium": true,
+      "stage": "live",
+      "customerTypes": [
+        "corporate"
+      ],
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "label": "API Pix",
+      "type": "paymentRequest",
+      "categories": [
+        "payments"
+      ],
+      "description": "Collections over Pix, the Banco Central do Brasil instant payment scheme, through the standard BCB Pix API specification.",
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=api-pix-v2.10.0",
+      "apiReferenceUrl": null,
+      "premium": true,
+      "stage": "live",
+      "customerTypes": [
+        "corporate"
+      ],
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "label": "Tokenised Deposit Service",
+      "type": "other",
+      "categories": [
+        "accounts",
+        "payments"
+      ],
+      "description": "Real-time tokenised deposit balances and 24/7 transfers across HSBC's permissioned distributed ledger.",
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=tokenised-deposit-service-v1",
+      "apiReferenceUrl": null,
+      "premium": true,
+      "stage": "live",
+      "customerTypes": [
+        "corporate"
+      ]
+    },
+    {
+      "label": "Omni Collect",
+      "type": "paymentRequest",
+      "categories": [
+        "payments"
+      ],
+      "description": "One API for merchants to accept cards, e-wallets and real-time payment methods.",
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=omni-collect-single-api-v1.0",
+      "apiReferenceUrl": null,
+      "premium": true,
+      "stage": "live",
+      "customerTypes": [
+        "corporate"
+      ]
+    },
+    {
+      "label": "Custody Holdings",
+      "type": "other",
+      "categories": [
+        "accounts"
+      ],
+      "description": "Latest holdings positions across the securities accounts of custody clients, available 24/7.",
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=custody-holdings-v3.0.0",
+      "apiReferenceUrl": null,
+      "premium": true,
+      "stage": "live",
+      "customerTypes": [
+        "corporate"
+      ]
+    },
+    {
+      "label": "Fund Administration",
+      "type": "other",
+      "categories": [
+        "funds"
+      ],
+      "description": "Fund accounting data for Securities Services clients: the assets and liabilities behind a fund's NAV. Separate APIs cover NAV prices, valuations, ledger balances and transactions.",
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=fund-administration-fund-nav-summary-v2.0.0",
+      "apiReferenceUrl": null,
+      "premium": true,
+      "stage": "live",
+      "customerTypes": [
+        "corporate"
+      ]
+    },
+    {
+      "label": "Transfer Agency",
+      "type": "other",
+      "categories": [
+        "funds"
+      ],
+      "description": "Unitholder transactions such as subscriptions, redemptions, switches and transfers. Separate APIs cover holdings, dividends, fund prices and standing instructions.",
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=transfer-agency-transactions-v1",
+      "apiReferenceUrl": null,
+      "premium": true,
+      "stage": "live",
+      "customerTypes": [
+        "corporate"
+      ]
+    },
+    {
+      "label": "Import Letters of Credit",
+      "type": "other",
+      "categories": [
+        "loans"
+      ],
+      "description": "Submit applications and amendments for import letters of credit from an ERP, and check their status, outstanding amount and payment due date.",
+      "documentationUrl": "https://developer.hsbc.com/web-hub/apis?api=trade-finance-import-letters-of-credit-v3.0.0",
       "apiReferenceUrl": null,
       "premium": true,
       "stage": "live",
