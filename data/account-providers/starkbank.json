@@ -22,18 +22,65 @@
     "BR"
   ],
   "compliance": [],
-  "developerPortalUrl": "https://starkbank.com/sandbox",
-  "apiReferenceUrl": "https://starkbank.com/docs/api",
+  "developerPortalUrl": "https://docs.starkbank.com/",
+  "apiReferenceUrl": "https://docs.starkbank.com/api",
   "developerCommunityUrl": null,
   "openBankProjectUrl": null,
   "slackCommunity": false,
   "apiAuth": [],
   "apiPerformanceReports": [],
   "apiServerEndpoints": [],
-  "apiSpecs": [],
-  "apiProducts": [],
+  "apiSpecs": [
+    {
+      "type": "openapi",
+      "format": "yaml",
+      "url": "https://docs.starkbank.com/static/starkbank-openapi.yml"
+    }
+  ],
+  "apiProducts": [
+    {
+      "label": "Pix Invoice",
+      "type": "other",
+      "categories": [
+        "payments"
+      ],
+      "description": "Issue Pix charges and track their status.",
+      "documentationUrl": "https://docs.starkbank.com/get-started/pix-invoice",
+      "apiReferenceUrl": "https://docs.starkbank.com/api/v2/invoice",
+      "premium": false,
+      "stage": "live"
+    },
+    {
+      "label": "Boleto",
+      "type": "other",
+      "categories": [
+        "payments"
+      ],
+      "description": "Issue and track boletos for collections.",
+      "documentationUrl": "https://docs.starkbank.com/get-started/boleto",
+      "apiReferenceUrl": "https://docs.starkbank.com/api/v2/boleto",
+      "premium": false,
+      "stage": "live"
+    },
+    {
+      "label": "Card Payment",
+      "type": "cards",
+      "categories": [
+        "cards"
+      ],
+      "description": "Accept and manage credit and debit card payments.",
+      "documentationUrl": "https://docs.starkbank.com/api/v2/merchant-purchase",
+      "apiReferenceUrl": "https://docs.starkbank.com/api/v2/merchant-purchase",
+      "premium": false,
+      "stage": "live"
+    }
+  ],
   "apiStandards": [],
-  "apiStatusUrls": [],
+  "apiStatusUrls": [
+    {
+      "url": "https://status.starkbank.com/"
+    }
+  ],
   "apiAggregators": [
     "belvo"
   ],
@@ -125,5 +172,9 @@
   ],
   "platforms": [],
   "awards": [],
-  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/stark-bank"
+  "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/stark-bank",
+  "sandbox": {
+    "status": "available",
+    "sourceUrl": "https://docs.starkbank.com/sandbox"
+  }
 }
