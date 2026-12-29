@@ -1,0 +1,27 @@
+{
+  "id": "wealthica",
+  "label": "Wealthica",
+  "website": "https://wealthica.com/investment-api/",
+  "iconUrl": "https://wealthica.com/assets/svg/wealthica-icon.svg",
+  "developerPortalUrl": "https://wealthica.com/docs/",
+  "statusUrl": "https://status.wealthica.com/",
+  "twitter": "wealthica",
+  "countryHQ": "CA",
+  "verified": false,
+  "description": "Canadian investment data API. Users connect their bank, brokerage and investment accounts through a hosted widget or SDK, and the API returns balances, positions, securities and transactions.",
+  "marketFocus": "Canada",
+  "marketCoverage": {
+    "live": [
+      "CA",
+      "US"
+    ]
+  },
+  "sourceUrl": "https://wealthica.com/integrations/",
+  "mcpServer": {
+    "type": "hosted",
+    "serverUrl": "https://mcp.wealthica.com",
+    "transport": "streamable-http",
+    "authType": "oauth",
+    "documentationUrl": "https://wealthica.com/wealthica-ai/"
+  }
+}
