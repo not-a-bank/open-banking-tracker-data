@@ -4,21 +4,92 @@
     "third-party"
   ],
   "name": "Wealthica",
-  "legalName": "Wealthica",
+  "legalName": "Wealthica Financial Technology Inc.",
   "verified": false,
   "status": "live",
   "icon": "https://passiv-brokerage-logos.s3.ca-central-1.amazonaws.com/wealthica-logo-square.png",
   "websiteUrl": "https://wealthica.com/",
-  "countryHQ": "US",
+  "countryHQ": "CA",
   "countries": [
+    "CA",
     "US"
   ],
   "webApplication": true,
-  "mobileApps": [],
+  "mobileApps": [
+    {
+      "operatingSystem": "ios",
+      "storeUrl": "https://apps.apple.com/ca/app/wealthica-portfolio-tracker/id1189909042"
+    },
+    {
+      "operatingSystem": "android",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.wealthica"
+    }
+  ],
   "compliance": [],
-  "developerPortalUrl": null,
+  "sandbox": {
+    "status": "available",
+    "sourceUrl": "https://wealthica.com/investment-api/demo/"
+  },
+  "developerPortalUrl": "https://wealthica.com/docs/",
+  "apiReferenceUrl": "https://wealthica.com/docs/api/",
+  "apiSpecs": [
+    {
+      "type": "swagger",
+      "format": "yaml",
+      "url": "https://wealthica.com/docs/swagger.yml"
+    }
+  ],
+  "apiStatusUrls": [
+    {
+      "countries": [
+        "CA"
+      ],
+      "url": "https://status.wealthica.com/"
+    }
+  ],
+  "sdks": [
+    {
+      "type": "node",
+      "official": true,
+      "githubUrl": "https://github.com/wealthica/wealthica-sdk-js"
+    }
+  ],
+  "mcpServer": {
+    "type": "hosted",
+    "serverUrl": "https://mcp.wealthica.com",
+    "authType": "oauth",
+    "documentationUrl": "https://wealthica.com/wealthica-ai/",
+    "programStatus": "live",
+    "accessLevel": "read-only"
+  },
+  "github": "wealthica",
+  "twitter": "wealthica",
   "apiStandards": [],
-  "apiProducts": [],
+  "apiProducts": [
+    {
+      "label": "Wealthica Investment API",
+      "type": "accountInformation",
+      "categories": [
+        "accounts"
+      ],
+      "description": "Lets users connect their Canadian bank, brokerage and investment accounts to an app, and returns balances, positions, securities and transactions.",
+      "documentationUrl": "https://wealthica.com/docs/",
+      "apiReferenceUrl": "https://wealthica.com/docs/api/",
+      "apiSpecs": [
+        {
+          "type": "swagger",
+          "format": "yaml",
+          "url": "https://wealthica.com/docs/swagger.yml"
+        }
+      ],
+      "statusUrl": "https://status.wealthica.com/",
+      "premium": true,
+      "stage": "live",
+      "countries": [
+        "CA"
+      ]
+    }
+  ],
   "apiAggregators": [
     "lunchflow",
     "snaptrade",
@@ -28,6 +99,6 @@
   "ownership": [],
   "stateOwned": false,
   "stockSymbol": null,
-  "description": "Wealthica is a 3rd party account aggregator for your brokerage account.",
+  "description": "Wealthica is a Canadian investment and net worth tracker that brings accounts from banks, brokerages and crypto platforms into one dashboard. Its Investment API gives fintechs and financial institutions access to accounts, balances, positions and transactions from Canadian financial institutions.",
   "embeddedFinanceIndexUrl": "https://www.embeddedfinanceindex.com/companies/wealthica"
 }
